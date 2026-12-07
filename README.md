@@ -175,3 +175,29 @@ src/ui/                       theme and shared components
 __tests__/                    Jest tests
 e2e/web-smoke.mjs             small-phone and offline smoke test
 ```
+
+## IFSTA chapter details and draft practice questions
+
+`src/content/curriculum.json` now carries the title, page range and main section headings for
+IFSTA chapters 1-19, checked against the 4th Edition table of contents. The reading screen
+shows them under "In this chapter" so learners can find each topic in their own copy.
+
+`src/content/practice/drafts/ifsta-paad-4e.json` holds original flashcards and multiple-choice
+questions written from the facts in each chapter, each with a chapter and page reference. No
+book text and no Chapter Review Questions are copied or reworded. Every item starts as
+`"reviewStatus": "draft"`, so **production builds never show them** until they are approved.
+
+Review workflow:
+
+```bash
+npm run review -- list                       # writes docs/review/draft-questions.md
+npm run start:review                         # dev build that shows drafts, tagged "DRAFT"
+# fix any wording directly in src/content/practice/drafts/ifsta-paad-4e.json, then:
+npm run review -- approve --by "Your Name" ifsta-ch05-q-01 ifsta-ch05-card-02
+npm run review -- approve --by "Your Name" --chapter 5    # a whole chapter
+npm run review -- retire ifsta-ch05-q-03                  # drop an item
+npm test                                                  # validates everything
+```
+
+Approving moves items into `src/content/practice/reviewed.json` with the reviewer's name and
+date. Only those items appear for learners.

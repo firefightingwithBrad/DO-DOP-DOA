@@ -1,3 +1,4 @@
+import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewedContent from '@/content/practice/reviewed.json';
 import { validatePracticeItems, type MultipleChoiceQuestion, type PracticeItem } from '@/content/schema';
 import { curriculum, getTrack } from '@/lib/curriculum';
@@ -18,13 +19,20 @@ export function loadPracticeItems(raw: unknown, options: LoadOptions = {}): Prac
   );
 }
 
-function shouldIncludeUnreviewed(): boolean {
+export function shouldIncludeUnreviewed(): boolean {
   const isDev = typeof __DEV__ !== 'undefined' && __DEV__;
   return isDev && process.env.EXPO_PUBLIC_SHOW_UNREVIEWED === '1';
 }
 
-/** The practice bank used by the app. Swap in more JSON files here as content is approved. */
-export const practiceItems: PracticeItem[] = loadPracticeItems(reviewedContent, {
+/**
+ * Every practice file the app ships. Draft files hold unreviewed items: they are validated
+ * like everything else but filtered out unless review mode is on (dev builds only).
+ * Approve items with `npm run review -- approve ...`, which moves them into reviewed.json.
+ */
+export const allPracticeContent: unknown[] = [...(reviewedContent as unknown[]), ...(ifstaDrafts as unknown[])];
+
+/** The practice bank used by the app. */
+export const practiceItems: PracticeItem[] = loadPracticeItems(allPracticeContent, {
   includeUnreviewed: shouldIncludeUnreviewed(),
 });
 

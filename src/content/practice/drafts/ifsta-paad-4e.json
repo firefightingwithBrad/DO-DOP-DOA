@@ -1,0 +1,3047 @@
+[
+  {
+    "id": "ifsta-ch01-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "front": "What does diesel exhaust fluid (DEF) do?",
+    "back": "It is a urea and deionized water mix injected into the exhaust so the SCR system can cut nitrogen oxide (NOx) emissions."
+  },
+  {
+    "id": "ifsta-ch01-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "front": "Curb weight",
+    "back": "The apparatus weight empty: no water, tools, equipment or people aboard."
+  },
+  {
+    "id": "ifsta-ch01-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "front": "GAWR vs. GVWR",
+    "back": "GAWR is the most weight one axle may carry. GVWR is the most the whole loaded vehicle may weigh."
+  },
+  {
+    "id": "ifsta-ch01-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A load sequencer on an apparatus electrical system does what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Locks out the pump while the vehicle is moving"
+      },
+      {
+        "id": "b",
+        "text": "Turns electrical loads on one at a time at set intervals"
+      },
+      {
+        "id": "c",
+        "text": "Measures current flowing to the battery"
+      },
+      {
+        "id": "d",
+        "text": "Shuts off loads when chassis voltage drops"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Staggering start-up avoids a sudden heavy draw. Shedding loads at low voltage is the load management system's job."
+  },
+  {
+    "id": "ifsta-ch01-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which device keeps a wheel from locking during hard braking by releasing brake pressure on that wheel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Engine compression brake"
+      },
+      {
+        "id": "b",
+        "text": "Antilock braking system (ABS)"
+      },
+      {
+        "id": "c",
+        "text": "Load monitor"
+      },
+      {
+        "id": "d",
+        "text": "Power take-off (PTO)"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "ABS senses a wheel about to lock and briefly releases the brake on it so the driver keeps steering control."
+  },
+  {
+    "id": "ifsta-ch01-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which choice is preventive maintenance rather than repair?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Replacing a failed alternator after a breakdown"
+      },
+      {
+        "id": "b",
+        "text": "Towing a disabled apparatus to the shop"
+      },
+      {
+        "id": "c",
+        "text": "Scheduled servicing meant to keep a breakdown from happening"
+      },
+      {
+        "id": "d",
+        "text": "Rebuilding a pump after cavitation damage"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Preventive maintenance is planned in advance to avoid failures; repairs fix something already broken."
+  },
+  {
+    "id": "ifsta-ch01-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the chassis of an apparatus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The frame, suspension, steering and wheels, without the body"
+      },
+      {
+        "id": "b",
+        "text": "The aerial device and turntable"
+      },
+      {
+        "id": "c",
+        "text": "The cab and body compartments"
+      },
+      {
+        "id": "d",
+        "text": "The pump and its plumbing"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The chassis is the running gear and frame the body is built on."
+  },
+  {
+    "id": "ifsta-ch02-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "front": "Total stopping distance is made of which parts?",
+    "back": "Perception distance, driver reaction distance, and braking distance."
+  },
+  {
+    "id": "ifsta-ch02-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "front": "Tail swing",
+    "back": "When the apparatus turns, the body behind the rear axle swings out in the opposite direction of the turn."
+  },
+  {
+    "id": "ifsta-ch02-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "front": "Lugging",
+    "back": "Giving more throttle than the engine can use in the current gear. The fix is to shift to a lower gear."
+  },
+  {
+    "id": "ifsta-ch02-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Braking distance is measured from which point to which point?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From when the brakes are applied to when the vehicle stops"
+      },
+      {
+        "id": "b",
+        "text": "From recognizing a hazard to the foot reaching the brake"
+      },
+      {
+        "id": "c",
+        "text": "From seeing a hazard to recognizing it"
+      },
+      {
+        "id": "d",
+        "text": "From seeing a hazard to when the vehicle stops"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Seeing to recognizing is perception distance, and recognizing to braking is reaction distance. Braking distance starts when the brakes are applied."
+  },
+  {
+    "id": "ifsta-ch02-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What causes brake fade?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Low tire pressure"
+      },
+      {
+        "id": "b",
+        "text": "Overusing the service brakes until they overheat"
+      },
+      {
+        "id": "c",
+        "text": "Air in a hydraulic brake line"
+      },
+      {
+        "id": "d",
+        "text": "Driving with the auxiliary brake off"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Heavy, continuous braking overheats the brakes and they lose stopping power."
+  },
+  {
+    "id": "ifsta-ch02-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During a backing operation, where should the spotter be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Behind the apparatus, where the driver can see them"
+      },
+      {
+        "id": "b",
+        "text": "Inside the cab beside the driver"
+      },
+      {
+        "id": "c",
+        "text": "Directing traffic a block away"
+      },
+      {
+        "id": "d",
+        "text": "At the front bumper"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A spotter walks behind the backing apparatus and stays in the driver's view to guide it."
+  },
+  {
+    "id": "ifsta-ch02-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of a baffle in a water tank?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To reduce the surge of water when the vehicle starts, stops or turns"
+      },
+      {
+        "id": "b",
+        "text": "To filter debris from the water"
+      },
+      {
+        "id": "c",
+        "text": "To prevent freezing"
+      },
+      {
+        "id": "d",
+        "text": "To measure the tank level"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Moving water shifts weight and can push the vehicle. Baffles slow that surge."
+  },
+  {
+    "id": "ifsta-ch02-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which skid happens when the driver accelerates too quickly?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hydroplane skid"
+      },
+      {
+        "id": "b",
+        "text": "Acceleration skid"
+      },
+      {
+        "id": "c",
+        "text": "Locked-wheel skid"
+      },
+      {
+        "id": "d",
+        "text": "Jackknife skid"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Giving too much power too fast spins the drive wheels and starts an acceleration skid."
+  },
+  {
+    "id": "ifsta-ch03-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "front": "Level I staging",
+    "back": "The first apparatus of each type goes to the scene. Others stop about a block or two away, at the last intersection before the scene, and wait for orders."
+  },
+  {
+    "id": "ifsta-ch03-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "front": "Level II staging",
+    "back": "Used at large incidents. Incoming units go to a set remote location run by a staging area manager."
+  },
+  {
+    "id": "ifsta-ch03-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "front": "Dual pumping",
+    "back": "One strong hydrant feeds two pumpers that are connected intake-to-intake. Often wrongly called tandem pumping."
+  },
+  {
+    "id": "ifsta-ch03-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is tandem pumping?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A short relay where the source pumper pumps into a second pumper to raise pressure beyond what one pump could give"
+      },
+      {
+        "id": "b",
+        "text": "One pumper supplying two standpipes"
+      },
+      {
+        "id": "c",
+        "text": "Two pumpers connected intake-to-intake on one hydrant"
+      },
+      {
+        "id": "d",
+        "text": "Two pumpers drafting from the same pond"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Tandem pumping is a short relay used when one pump cannot reach the needed pressure."
+  },
+  {
+    "id": "ifsta-ch03-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is cavitation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Air leaking into the intake hose"
+      },
+      {
+        "id": "b",
+        "text": "Water freezing in the pump"
+      },
+      {
+        "id": "c",
+        "text": "Overheating of the transmission"
+      },
+      {
+        "id": "d",
+        "text": "Vacuum pockets forming at the impeller because intake pressure is too low"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Low pressure lets vapor bubbles form and collapse near the impeller vanes, causing vibration, lost efficiency and damage."
+  },
+  {
+    "id": "ifsta-ch03-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In hazard-control zones, which zone holds the incident command post and support functions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Collapse zone"
+      },
+      {
+        "id": "b",
+        "text": "Warm zone"
+      },
+      {
+        "id": "c",
+        "text": "Cold zone"
+      },
+      {
+        "id": "d",
+        "text": "Hot zone"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The cold zone is the support zone. Decontamination happens in the warm zone; the hot zone is the hazard area."
+  },
+  {
+    "id": "ifsta-ch03-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a siamese appliance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two or more female inlets feeding one male outlet, usually with clappers"
+      },
+      {
+        "id": "b",
+        "text": "One female inlet feeding several gated male outlets"
+      },
+      {
+        "id": "c",
+        "text": "A nozzle with a built-in eductor"
+      },
+      {
+        "id": "d",
+        "text": "A valve that reduces standpipe pressure"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A siamese combines lines. A wye splits one line into several."
+  },
+  {
+    "id": "ifsta-ch04-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "front": "How much pressure does one foot of water elevation create?",
+    "back": "0.434 psi per foot of height (9.82 kPa per meter)."
+  },
+  {
+    "id": "ifsta-ch04-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "front": "Residual pressure",
+    "back": "The pressure left at a test hydrant while water is flowing from other hydrants."
+  },
+  {
+    "id": "ifsta-ch04-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 184"
+    },
+    "reviewStatus": "draft",
+    "front": "Water hammer",
+    "back": "A pressure surge caused by stopping moving water suddenly, such as closing a nozzle or valve too fast."
+  },
+  {
+    "id": "ifsta-ch04-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of gauge reads pressure both above and below atmospheric pressure and is used on the pump intake?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pitot gauge"
+      },
+      {
+        "id": "b",
+        "text": "Flowmeter"
+      },
+      {
+        "id": "c",
+        "text": "Compound gauge"
+      },
+      {
+        "id": "d",
+        "text": "Tachometer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A compound gauge shows positive pressure and vacuum, which matters when drafting."
+  },
+  {
+    "id": "ifsta-ch04-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 170"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Roughly how much does atmospheric pressure drop for each 1,000 feet above sea level?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It does not change"
+      },
+      {
+        "id": "b",
+        "text": "About 0.5 psi (1 inch of mercury)"
+      },
+      {
+        "id": "c",
+        "text": "About 5 psi"
+      },
+      {
+        "id": "d",
+        "text": "About 0.1 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Lower atmospheric pressure at altitude reduces how high a pump can lift water when drafting."
+  },
+  {
+    "id": "ifsta-ch04-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 170"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these does NOT add to friction loss in a hose lay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Worn hose linings"
+      },
+      {
+        "id": "b",
+        "text": "Kinks and sharp bends"
+      },
+      {
+        "id": "c",
+        "text": "Adapters that change hose size"
+      },
+      {
+        "id": "d",
+        "text": "Shortening the lay"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Shorter hose means less friction loss. Kinks, worn hose and size changes all add to it."
+  },
+  {
+    "id": "ifsta-ch04-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the stem of an OS&Y valve tell you?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "How much water is flowing"
+      },
+      {
+        "id": "b",
+        "text": "Whether the valve is open or closed"
+      },
+      {
+        "id": "c",
+        "text": "Which direction water is moving"
+      },
+      {
+        "id": "d",
+        "text": "The residual pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The exposed stem shows when the valve is open, so you can check its position at a glance."
+  },
+  {
+    "id": "ifsta-ch05-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "pages": "p. 200"
+    },
+    "reviewStatus": "draft",
+    "front": "Solid stream vs. straight stream",
+    "back": "A solid stream comes from a smooth bore nozzle. A straight stream is the tightest pattern of a fog nozzle."
+  },
+  {
+    "id": "ifsta-ch05-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "pages": "p. 200"
+    },
+    "reviewStatus": "draft",
+    "front": "Handline nozzle",
+    "back": "A nozzle flowing less than 350 gpm that one to three firefighters can control."
+  },
+  {
+    "id": "ifsta-ch05-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "draft",
+    "front": "Nozzle reaction",
+    "back": "The push-back force on the nozzle as water leaves it (Newton's third law). It limits how much flow a crew can safely hold."
+  },
+  {
+    "id": "ifsta-ch05-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "pages": "p. 197"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which smooth bore pressures does this chapter use for handlines and master streams?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "75 psi for both"
+      },
+      {
+        "id": "b",
+        "text": "80 psi handline, 50 psi master stream"
+      },
+      {
+        "id": "c",
+        "text": "50 psi handline, 80 psi master stream"
+      },
+      {
+        "id": "d",
+        "text": "100 psi handline, 100 psi master stream"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Smooth bore handlines run at 50 psi and smooth bore master streams at 80 psi."
+  },
+  {
+    "id": "ifsta-ch05-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "pages": "p. 197"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why use a low-pressure fog nozzle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It needs no pump"
+      },
+      {
+        "id": "b",
+        "text": "It throws water farther"
+      },
+      {
+        "id": "c",
+        "text": "It gives less nozzle reaction for the same flow"
+      },
+      {
+        "id": "d",
+        "text": "It works only with foam"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Lower nozzle pressure means less reaction force, so the line is easier to handle at the same gpm."
+  },
+  {
+    "id": "ifsta-ch05-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A piercing nozzle is used to:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Make high-expansion foam"
+      },
+      {
+        "id": "b",
+        "text": "Reach a hidden fire by being driven through a wall or other barrier"
+      },
+      {
+        "id": "c",
+        "text": "Put out chimney fires with a fine mist"
+      },
+      {
+        "id": "d",
+        "text": "Supply a master stream"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "It is a hardened hollow rod driven through a surface with a maul to reach a hidden fire."
+  },
+  {
+    "id": "ifsta-ch06-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "front": "Pump discharge pressure formula",
+    "back": "PDP = nozzle pressure + total pressure loss (PDP = NP + TPL)."
+  },
+  {
+    "id": "ifsta-ch06-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "front": "Elevation pressure rule of thumb (customary)",
+    "back": "0.5 psi per foot of height, or 5 psi per floor above the first in a multistory building."
+  },
+  {
+    "id": "ifsta-ch06-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "front": "Friction loss formula (customary)",
+    "back": "FL = C x Q squared x L, where Q is gpm/100 and L is feet of hose/100."
+  },
+  {
+    "id": "ifsta-ch06-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the flow in a hoseline doubles, friction loss:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Becomes about four times greater"
+      },
+      {
+        "id": "b",
+        "text": "Stays the same"
+      },
+      {
+        "id": "c",
+        "text": "Doubles"
+      },
+      {
+        "id": "d",
+        "text": "Is cut in half"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Friction loss changes with the square of the flow, so twice the flow gives about four times the loss."
+  },
+  {
+    "id": "ifsta-ch06-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which appliance loss does this manual use for any master stream appliance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 psi"
+      },
+      {
+        "id": "b",
+        "text": "0 psi"
+      },
+      {
+        "id": "c",
+        "text": "10 psi"
+      },
+      {
+        "id": "d",
+        "text": "25 psi"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Master stream appliances get 25 psi. Other appliances get 10 psi at 350 gpm or more and 0 below that."
+  },
+  {
+    "id": "ifsta-ch06-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A nozzle is operating on the fourth floor. Using the multistory rule, what is the elevation pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "25 psi"
+      },
+      {
+        "id": "b",
+        "text": "15 psi"
+      },
+      {
+        "id": "c",
+        "text": "10 psi"
+      },
+      {
+        "id": "d",
+        "text": "20 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "5 psi x (4 - 1) = 15 psi."
+  },
+  {
+    "id": "ifsta-ch06-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When the nozzle is below the pump, elevation pressure is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Doubled"
+      },
+      {
+        "id": "b",
+        "text": "Subtracted, because gravity helps the flow"
+      },
+      {
+        "id": "c",
+        "text": "Ignored"
+      },
+      {
+        "id": "d",
+        "text": "Added to pump discharge pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Below the pump, the drop is a pressure gain, so less pump pressure is needed."
+  },
+  {
+    "id": "ifsta-ch06-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "pages": "p. 218"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a manifold in a hose layout?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A device that adds foam"
+      },
+      {
+        "id": "b",
+        "text": "A portable hydrant that splits one large supply line into three or more smaller lines"
+      },
+      {
+        "id": "c",
+        "text": "A valve that lowers standpipe pressure"
+      },
+      {
+        "id": "d",
+        "text": "A double-female adapter"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A manifold takes a large-diameter supply and feeds several smaller lines."
+  },
+  {
+    "id": "ifsta-ch07-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "pages": "p. 262"
+    },
+    "reviewStatus": "draft",
+    "front": "Two common flowmeter types",
+    "back": "Paddlewheel and spring probe."
+  },
+  {
+    "id": "ifsta-ch07-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "pages": "p. 263"
+    },
+    "reviewStatus": "draft",
+    "front": "How accurate must a working flowmeter be?",
+    "back": "Within plus or minus 5 percent, reading in steps of 10 gpm or less."
+  },
+  {
+    "id": "ifsta-ch07-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "pages": "p. 270"
+    },
+    "reviewStatus": "draft",
+    "front": "Pressure governor",
+    "back": "A pressure control device that adjusts engine speed to keep pressure from getting dangerously high."
+  },
+  {
+    "id": "ifsta-ch07-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "pages": "p. 263"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where must a discharge's flowmeter readout be mounted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Anywhere on the pump panel"
+      },
+      {
+        "id": "b",
+        "text": "At the nozzle"
+      },
+      {
+        "id": "c",
+        "text": "On the dash in the cab"
+      },
+      {
+        "id": "d",
+        "text": "Within 6 inches of that discharge's control valve centerline"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If a pressure gauge sits in that 6-inch spot, the flowmeter goes within 2 inches of the gauge."
+  },
+  {
+    "id": "ifsta-ch07-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "pages": "p. 262"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a downside of relying only on a flowmeter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It can let the operator exceed safe pressures for hose or standpipes"
+      },
+      {
+        "id": "b",
+        "text": "It cannot show gpm"
+      },
+      {
+        "id": "c",
+        "text": "It only works when drafting"
+      },
+      {
+        "id": "d",
+        "text": "It needs constant hydraulic calculations"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A flowmeter shows flow, not pressure, so the operator must still watch safe pressure limits."
+  },
+  {
+    "id": "ifsta-ch07-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "pages": "p. 262"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does a spring probe flowmeter need little maintenance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is replaced every year"
+      },
+      {
+        "id": "b",
+        "text": "It sits outside the water"
+      },
+      {
+        "id": "c",
+        "text": "It has no electronics"
+      },
+      {
+        "id": "d",
+        "text": "It has only one moving part"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The spring is the only moving part."
+  },
+  {
+    "id": "ifsta-ch08-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "front": "Stripping edges",
+    "back": "Edges in the pump volute that split the water into two streams 180 degrees apart to cancel radial thrust."
+  },
+  {
+    "id": "ifsta-ch08-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "front": "Volute",
+    "back": "The widening spiral chamber in a centrifugal pump that turns the water's speed into pressure."
+  },
+  {
+    "id": "ifsta-ch08-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 311"
+    },
+    "reviewStatus": "draft",
+    "front": "Transfer valve",
+    "back": "Switches a multistage centrifugal pump between volume mode and pressure mode."
+  },
+  {
+    "id": "ifsta-ch08-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 309"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which pump type do most modern fire pumps use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rotary vane"
+      },
+      {
+        "id": "b",
+        "text": "Piston"
+      },
+      {
+        "id": "c",
+        "text": "Centrifugal"
+      },
+      {
+        "id": "d",
+        "text": "Rotary gear"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Centrifugal pumps are standard. Positive displacement pumps are used for priming and aerial hydraulics."
+  },
+  {
+    "id": "ifsta-ch08-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does a positive displacement pump work well as a priming device?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is self-priming and can pull air out to create a vacuum"
+      },
+      {
+        "id": "b",
+        "text": "It cools the engine"
+      },
+      {
+        "id": "c",
+        "text": "It needs no power"
+      },
+      {
+        "id": "d",
+        "text": "It produces the highest flow"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Removing the air creates a partial vacuum, and atmospheric pressure pushes water into the pump."
+  },
+  {
+    "id": "ifsta-ch08-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a thermal relief valve do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Opens when the pump overheats, sending water to the tank or the ground"
+      },
+      {
+        "id": "b",
+        "text": "Lets air out of an intake hose"
+      },
+      {
+        "id": "c",
+        "text": "Lowers discharge pressure"
+      },
+      {
+        "id": "d",
+        "text": "Locks the pump in gear"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "It protects the pump from overheating when water is not flowing."
+  },
+  {
+    "id": "ifsta-ch08-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a tank-to-pump line have a check valve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To add foam"
+      },
+      {
+        "id": "b",
+        "text": "To measure tank level"
+      },
+      {
+        "id": "c",
+        "text": "To keep hydrant pressure from flowing back and damaging the tank"
+      },
+      {
+        "id": "d",
+        "text": "To prime the pump"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "When the pump is on a pressurized source, the check valve keeps that pressure out of the tank."
+  },
+  {
+    "id": "ifsta-ch09-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "front": "Forward lay vs. reverse lay",
+    "back": "A forward lay goes from the water source to the fire. A reverse lay goes from the fire to the water source."
+  },
+  {
+    "id": "ifsta-ch09-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "front": "Dry-barrel hydrant",
+    "back": "The operating valve is at the water main, so the barrel stays empty when not in use. Used where water can freeze."
+  },
+  {
+    "id": "ifsta-ch09-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "front": "Steamer connection",
+    "back": "The large outlet on a hydrant, usually 4.5 inches."
+  },
+  {
+    "id": "ifsta-ch09-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Wet-barrel hydrants are used where:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only drafting is possible"
+      },
+      {
+        "id": "b",
+        "text": "There is no danger of freezing"
+      },
+      {
+        "id": "c",
+        "text": "Freezing is a concern"
+      },
+      {
+        "id": "d",
+        "text": "Water mains are dead-ended"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Water stays in the barrel up to the outlets, so they suit warm climates."
+  },
+  {
+    "id": "ifsta-ch09-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a dead-end main?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A main that has been shut off"
+      },
+      {
+        "id": "b",
+        "text": "A main that is not looped, so water reaches a point from only one direction"
+      },
+      {
+        "id": "c",
+        "text": "A private supply main"
+      },
+      {
+        "id": "d",
+        "text": "A main with no hydrants"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "With only one feed direction, dead-end mains often deliver less water."
+  },
+  {
+    "id": "ifsta-ch09-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Medium-diameter hose is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1.75 inch"
+      },
+      {
+        "id": "b",
+        "text": "1.5 inch"
+      },
+      {
+        "id": "c",
+        "text": "2.5 or 3 inch"
+      },
+      {
+        "id": "d",
+        "text": "5 inch"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It is used for both attack lines and relay supply."
+  },
+  {
+    "id": "ifsta-ch09-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a blitz attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An interior attack with 1.75-inch lines"
+      },
+      {
+        "id": "b",
+        "text": "A quick, aggressive exterior attack with a large stream of 2.5 inches or more"
+      },
+      {
+        "id": "c",
+        "text": "A defensive foam attack"
+      },
+      {
+        "id": "d",
+        "text": "An attack from an aerial device only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "It knocks down a fire fast from outside with a big stream."
+  },
+  {
+    "id": "ifsta-ch10-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "pages": "p. 381"
+    },
+    "reviewStatus": "draft",
+    "front": "Theoretical lift at sea level",
+    "back": "33.9 feet. It goes down as elevation goes up."
+  },
+  {
+    "id": "ifsta-ch10-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "pages": "p. 381"
+    },
+    "reviewStatus": "draft",
+    "front": "Dependable lift",
+    "back": "The height a pump can reliably draft, usually about 14.7 feet once losses are counted."
+  },
+  {
+    "id": "ifsta-ch10-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "pages": "p. 381"
+    },
+    "reviewStatus": "draft",
+    "front": "Maximum lift formula (customary)",
+    "back": "1.13 x the vacuum the pump creates, in inches of mercury."
+  },
+  {
+    "id": "ifsta-ch10-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "pages": "p. 381"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is lift when drafting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The length of hard-suction hose"
+      },
+      {
+        "id": "b",
+        "text": "The depth of the water source"
+      },
+      {
+        "id": "c",
+        "text": "The pump's rated pressure"
+      },
+      {
+        "id": "d",
+        "text": "The height difference between the water surface and the center of the pump intake"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lift is measured from the water surface up to the pump intake centerline."
+  },
+  {
+    "id": "ifsta-ch10-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "pages": "p. 381"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is hard-suction hose used for drafting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It will not collapse under vacuum"
+      },
+      {
+        "id": "b",
+        "text": "It can be charged by a hydrant"
+      },
+      {
+        "id": "c",
+        "text": "It has the lowest friction loss"
+      },
+      {
+        "id": "d",
+        "text": "It is lighter"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Drafting creates a vacuum in the hose, and soft hose would collapse."
+  },
+  {
+    "id": "ifsta-ch10-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "pages": "p. 381"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Back flushing a pump means:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Draining the tank"
+      },
+      {
+        "id": "b",
+        "text": "Flowing water through it in the opposite direction to clean it"
+      },
+      {
+        "id": "c",
+        "text": "Running the pump dry"
+      },
+      {
+        "id": "d",
+        "text": "Priming the pump"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Reversing the flow pushes out debris."
+  },
+  {
+    "id": "ifsta-ch11-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 414"
+    },
+    "reviewStatus": "draft",
+    "front": "Offensive vs. defensive strategy",
+    "back": "Offensive means attacking the fire directly or doing search and rescue. Defensive means protecting exposures from outside."
+  },
+  {
+    "id": "ifsta-ch11-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "front": "Transitional attack",
+    "back": "An exterior attack through a ventilation opening to cool the space before crews go in."
+  },
+  {
+    "id": "ifsta-ch11-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "front": "Waste line (dump line)",
+    "back": "A secured hoseline used to get rid of excess water in a relay."
+  },
+  {
+    "id": "ifsta-ch11-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 414"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a hydrant assist valve allow?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Boosting hydrant pressure without stopping the flow"
+      },
+      {
+        "id": "b",
+        "text": "Drafting from a hydrant"
+      },
+      {
+        "id": "c",
+        "text": "Shutting a hydrant without a wrench"
+      },
+      {
+        "id": "d",
+        "text": "Testing hydrant flow"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A second pumper can connect and boost pressure while water keeps flowing."
+  },
+  {
+    "id": "ifsta-ch11-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does an intake relief valve protect against?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Foam backflow"
+      },
+      {
+        "id": "b",
+        "text": "Cavitation"
+      },
+      {
+        "id": "c",
+        "text": "Freezing"
+      },
+      {
+        "id": "d",
+        "text": "Water hammer and sudden pressure surges"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "It protects the pump from spikes in incoming pressure."
+  },
+  {
+    "id": "ifsta-ch11-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A pressure-reducing valve on a standpipe usually limits outlet pressure to about:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "150 psi"
+      },
+      {
+        "id": "b",
+        "text": "50 psi"
+      },
+      {
+        "id": "c",
+        "text": "100 psi"
+      },
+      {
+        "id": "d",
+        "text": "200 psi"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "These valves bring standpipe pressure down to a set level, typically 100 psi."
+  },
+  {
+    "id": "ifsta-ch11-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "pages": "p. 414"
+    },
+    "reviewStatus": "draft",
+    "prompt": "An indirect attack:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Aims streams at the ceiling to make steam that cools the compartment"
+      },
+      {
+        "id": "b",
+        "text": "Uses foam only"
+      },
+      {
+        "id": "c",
+        "text": "Protects exposures only"
+      },
+      {
+        "id": "d",
+        "text": "Puts water directly on the burning fuel"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A combination attack uses both direct and indirect methods."
+  },
+  {
+    "id": "ifsta-ch12-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "pages": "p. 450"
+    },
+    "reviewStatus": "draft",
+    "front": "Dump site vs. fill site",
+    "back": "The dump site is where shuttle apparatus unload. The fill site is where they load."
+  },
+  {
+    "id": "ifsta-ch12-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "pages": "p. 450"
+    },
+    "reviewStatus": "draft",
+    "front": "Dump chute",
+    "back": "An extension that lets water leaving the dump valve land in the portable tank."
+  },
+  {
+    "id": "ifsta-ch12-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "pages": "p. 450"
+    },
+    "reviewStatus": "draft",
+    "front": "Open butt",
+    "back": "A charged hoseline flowing with no nozzle or valve at the end."
+  },
+  {
+    "id": "ifsta-ch12-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "pages": "p. 450"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who rates communities' fire defenses with a fire-suppression rating schedule?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "UL Solutions"
+      },
+      {
+        "id": "b",
+        "text": "The state fire marshal"
+      },
+      {
+        "id": "c",
+        "text": "NFPA"
+      },
+      {
+        "id": "d",
+        "text": "Insurance Services Office (ISO)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "ISO, also called the Rating Bureau, is a private insurance organization."
+  },
+  {
+    "id": "ifsta-ch12-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "pages": "p. 450"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fire flow can mean:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The water available for firefighting beyond normal use, or the water needed to put out a fire"
+      },
+      {
+        "id": "b",
+        "text": "Only the pump's rated capacity"
+      },
+      {
+        "id": "c",
+        "text": "Hose friction loss"
+      },
+      {
+        "id": "d",
+        "text": "The speed of a water shuttle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The term has both meanings."
+  },
+  {
+    "id": "ifsta-ch12-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "pages": "p. 450"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A very large water vehicle (about 4,000 gallons or more) parked at the scene as a reservoir is called a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Quint"
+      },
+      {
+        "id": "b",
+        "text": "Water tower"
+      },
+      {
+        "id": "c",
+        "text": "Nurse unit"
+      },
+      {
+        "id": "d",
+        "text": "Attack pumper"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It serves as a portable reservoir rather than running the shuttle."
+  },
+  {
+    "id": "ifsta-ch13-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "front": "Expansion ratio",
+    "back": "Finished foam volume compared with the foam solution volume used to make it."
+  },
+  {
+    "id": "ifsta-ch13-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "front": "Foam solution vs. finished foam",
+    "back": "Foam solution is concentrate plus water. Finished foam is that solution after air is added."
+  },
+  {
+    "id": "ifsta-ch13-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 487"
+    },
+    "reviewStatus": "draft",
+    "front": "Induction vs. injection",
+    "back": "Induction draws concentrate in with the Venturi effect. Injection forces it in with an external pump or head pressure."
+  },
+  {
+    "id": "ifsta-ch13-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 485"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which foam is made for polar solvents such as alcohols?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "AFFF"
+      },
+      {
+        "id": "b",
+        "text": "High-expansion foam"
+      },
+      {
+        "id": "c",
+        "text": "AR-AFFF"
+      },
+      {
+        "id": "d",
+        "text": "Class A foam"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Alcohol-resistant AFFF is designed for fuels that mix with water."
+  },
+  {
+    "id": "ifsta-ch13-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 485"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a drawback of batch mixing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It only works with Class A foam"
+      },
+      {
+        "id": "b",
+        "text": "It requires an eductor"
+      },
+      {
+        "id": "c",
+        "text": "It cannot be used in a tank"
+      },
+      {
+        "id": "d",
+        "text": "The solution must be used or discarded after the incident"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Concentrate added to the water tank cannot be stored long-term."
+  },
+  {
+    "id": "ifsta-ch13-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Class D fires involve:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Combustible metals such as magnesium"
+      },
+      {
+        "id": "b",
+        "text": "Flammable liquids"
+      },
+      {
+        "id": "c",
+        "text": "Cooking oils"
+      },
+      {
+        "id": "d",
+        "text": "Ordinary combustibles"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Class K is cooking media, Class B is flammable liquids and gases, Class A is ordinary combustibles."
+  },
+  {
+    "id": "ifsta-ch13-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Class A foam mainly works by:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Forming a vapor barrier on fuel"
+      },
+      {
+        "id": "b",
+        "text": "Cooling by evaporation only"
+      },
+      {
+        "id": "c",
+        "text": "Lowering water's surface tension so it soaks in"
+      },
+      {
+        "id": "d",
+        "text": "Smothering metal fires"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It acts as a wetting agent on ordinary combustibles."
+  },
+  {
+    "id": "ifsta-ch14-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 496"
+    },
+    "reviewStatus": "draft",
+    "front": "When must in-service pump testing be done?",
+    "back": "At least yearly, after major pump or powertrain repairs, and after changes that affect pump operation."
+  },
+  {
+    "id": "ifsta-ch14-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 496"
+    },
+    "reviewStatus": "draft",
+    "front": "Static source requirements for a pump test",
+    "back": "Water at least 4 feet deep, with the strainer at least 2 feet under the surface."
+  },
+  {
+    "id": "ifsta-ch14-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 505"
+    },
+    "reviewStatus": "draft",
+    "front": "Overload test",
+    "back": "Run right after the rated capacity test to check for wear."
+  },
+  {
+    "id": "ifsta-ch14-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 496"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the maximum lift for a pump rated at 1,500 gpm or less during testing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 feet"
+      },
+      {
+        "id": "b",
+        "text": "14.7 feet"
+      },
+      {
+        "id": "c",
+        "text": "10 feet"
+      },
+      {
+        "id": "d",
+        "text": "8 feet"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "1,750 gpm pumps get 8 feet and 2,000 gpm pumps get 6 feet."
+  },
+  {
+    "id": "ifsta-ch14-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 496"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Above what elevation should an overload test be part of acceptance testing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any elevation"
+      },
+      {
+        "id": "b",
+        "text": "1,000 feet"
+      },
+      {
+        "id": "c",
+        "text": "2,000 feet"
+      },
+      {
+        "id": "d",
+        "text": "5,000 feet"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It shows the engine has enough power at higher altitude."
+  },
+  {
+    "id": "ifsta-ch14-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 497"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During a pump test, when should you stop and replace a hose because of coupling slip?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After 1 inch of movement"
+      },
+      {
+        "id": "b",
+        "text": "If the mark moves at all"
+      },
+      {
+        "id": "c",
+        "text": "If the scribe mark moves more than 3/8 inch from the coupling"
+      },
+      {
+        "id": "d",
+        "text": "Only if water leaks"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Marks scribed at the coupling show if it is pulling apart."
+  },
+  {
+    "id": "ifsta-ch14-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "pages": "p. 505"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which test confirms the apparatus meets the bid specifications?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hydrostatic test"
+      },
+      {
+        "id": "b",
+        "text": "In-service test"
+      },
+      {
+        "id": "c",
+        "text": "Flow test"
+      },
+      {
+        "id": "d",
+        "text": "Acceptance test"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Acceptance testing happens at the factory or after delivery."
+  },
+  {
+    "id": "ifsta-ch15-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 560"
+    },
+    "reviewStatus": "draft",
+    "front": "Quint",
+    "back": "An apparatus with a fire pump, water tank, ground ladders, hose bed, and aerial device."
+  },
+  {
+    "id": "ifsta-ch15-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 559"
+    },
+    "reviewStatus": "draft",
+    "front": "Grade vs. slope level indicator",
+    "back": "Grade shows front-to-back angle. Slope shows side-to-side angle."
+  },
+  {
+    "id": "ifsta-ch15-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 559"
+    },
+    "reviewStatus": "draft",
+    "front": "Deadman switch",
+    "back": "A foot pedal at the aerial control pedestal that must be held down to operate the controls."
+  },
+  {
+    "id": "ifsta-ch15-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 558"
+    },
+    "reviewStatus": "draft",
+    "prompt": "An articulating aerial platform:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Has two or more booms joined by hinges that fold"
+      },
+      {
+        "id": "b",
+        "text": "Is mounted on a trailer"
+      },
+      {
+        "id": "c",
+        "text": "Has no platform"
+      },
+      {
+        "id": "d",
+        "text": "Telescopes straight out"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Its hinged booms let it reach over and around obstacles."
+  },
+  {
+    "id": "ifsta-ch15-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 560"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which device is NOT designed to be climbed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Aerial ladder"
+      },
+      {
+        "id": "b",
+        "text": "Water tower"
+      },
+      {
+        "id": "c",
+        "text": "Aerial ladder platform"
+      },
+      {
+        "id": "d",
+        "text": "Tractor-drawn aerial"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A water tower is built to deliver elevated master streams."
+  },
+  {
+    "id": "ifsta-ch15-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 559"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does an emergency power unit (EPU) do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Charges the batteries"
+      },
+      {
+        "id": "b",
+        "text": "Powers scene lights"
+      },
+      {
+        "id": "c",
+        "text": "Runs a backup hydraulic pump if the main hydraulic system fails"
+      },
+      {
+        "id": "d",
+        "text": "Starts the engine"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It lets the operator bring the aerial device back if main hydraulics fail."
+  },
+  {
+    "id": "ifsta-ch15-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 560"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do stabilizers do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Transfer the center of gravity and keep the apparatus from tipping"
+      },
+      {
+        "id": "b",
+        "text": "Level the turntable"
+      },
+      {
+        "id": "c",
+        "text": "Raise the apparatus for tire changes"
+      },
+      {
+        "id": "d",
+        "text": "Steer the trailer"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "They spread the load as the aerial device extends away from the chassis."
+  },
+  {
+    "id": "ifsta-ch15-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "pages": "p. 559"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a ground pad for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To spread the stabilizer's load over a larger area"
+      },
+      {
+        "id": "b",
+        "text": "To protect the street from oil"
+      },
+      {
+        "id": "c",
+        "text": "To chock the wheels"
+      },
+      {
+        "id": "d",
+        "text": "To level the turntable"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The pad goes under the stabilizer shoe."
+  },
+  {
+    "id": "ifsta-ch16-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "front": "Mid-mount vs. rear-mount aerial",
+    "back": "Mid-mount has the turntable right behind the cab. Rear-mount has it over the rear axles."
+  },
+  {
+    "id": "ifsta-ch16-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "front": "Scrub area",
+    "back": "The area the aerial device can reach from where it is parked."
+  },
+  {
+    "id": "ifsta-ch16-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "front": "Vaulted surfaces",
+    "back": "Ground over underground spaces such as parking garages, utility chases, culverts or basements. They may not hold the apparatus weight."
+  },
+  {
+    "id": "ifsta-ch16-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Short-jacking is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Raising the jacks too high"
+      },
+      {
+        "id": "b",
+        "text": "Skipping ground pads"
+      },
+      {
+        "id": "c",
+        "text": "Setting the stabilizers on one side shorter than the other because space is limited"
+      },
+      {
+        "id": "d",
+        "text": "Retracting the stabilizers early"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It is done when full stabilization is not possible."
+  },
+  {
+    "id": "ifsta-ch16-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which loads are dynamic (shock) loads?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The tiller cab"
+      },
+      {
+        "id": "b",
+        "text": "The weight of the bedded ladder"
+      },
+      {
+        "id": "c",
+        "text": "Wind, vibration, moving vehicles, falling objects or a sudden added load"
+      },
+      {
+        "id": "d",
+        "text": "The water tank"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Dynamic loads involve motion."
+  },
+  {
+    "id": "ifsta-ch16-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a tractor-drawn aerial be jackknifed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To increase stability during aerial operations"
+      },
+      {
+        "id": "b",
+        "text": "To park in narrow streets"
+      },
+      {
+        "id": "c",
+        "text": "To tow it"
+      },
+      {
+        "id": "d",
+        "text": "To check the brakes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Angling the tractor from the trailer widens the base."
+  },
+  {
+    "id": "ifsta-ch17-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch17",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "front": "Box stabilizer (H-jack)",
+    "back": "An arm that extends straight out from the vehicle plus a jack that goes down from the end of the arm to the ground."
+  },
+  {
+    "id": "ifsta-ch17-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch17",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "front": "Fulcrum-type stabilizer",
+    "back": "A stabilizer that extends down and out at an angle from the chassis. Also called A-frame, scissor or X-style."
+  },
+  {
+    "id": "ifsta-ch17-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch17",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "pages": "p. 620"
+    },
+    "reviewStatus": "draft",
+    "front": "Stabilizer shoe",
+    "back": "A flat metal plate at the bottom of a stabilizer for firm footing. Also called a boot or foot."
+  },
+  {
+    "id": "ifsta-ch17-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch17",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "pages": "p. 620"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the gravity circle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A theoretical safety zone around the apparatus center of gravity"
+      },
+      {
+        "id": "b",
+        "text": "The aerial's turning radius"
+      },
+      {
+        "id": "c",
+        "text": "The area of the ground pad"
+      },
+      {
+        "id": "d",
+        "text": "The tiller's sweep"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Keeping the center of gravity inside it keeps the apparatus stable."
+  },
+  {
+    "id": "ifsta-ch17-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch17",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a tractor-drawn aerial, where is the stabilizer extension arm usually stored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In a side compartment"
+      },
+      {
+        "id": "b",
+        "text": "On the turntable"
+      },
+      {
+        "id": "c",
+        "text": "Under the cab"
+      },
+      {
+        "id": "d",
+        "text": "In a recess under the gooseneck of the trailer"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Pins hold it in place until it is swung out."
+  },
+  {
+    "id": "ifsta-ch18-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 668"
+    },
+    "reviewStatus": "draft",
+    "front": "Ice shrugging",
+    "back": "Slowly extending and retracting the aerial device to knock off built-up ice."
+  },
+  {
+    "id": "ifsta-ch18-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 668"
+    },
+    "reviewStatus": "draft",
+    "front": "Pinch effect",
+    "back": "On a tractor-drawn aerial, the space between the tractor's rear and the trailer's front gets smaller in a tight turn."
+  },
+  {
+    "id": "ifsta-ch18-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 668"
+    },
+    "reviewStatus": "draft",
+    "front": "Waterway mode",
+    "back": "Positioning the ladder-mounted master stream at the tip for the most reach."
+  },
+  {
+    "id": "ifsta-ch18-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 668"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Over-tillering is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overcorrecting while trying to keep the trailer in line with the tractor"
+      },
+      {
+        "id": "b",
+        "text": "Turning too wide"
+      },
+      {
+        "id": "c",
+        "text": "Not steering the trailer"
+      },
+      {
+        "id": "d",
+        "text": "Driving the tiller too fast"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The tiller operator makes too big a correction."
+  },
+  {
+    "id": "ifsta-ch18-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 649"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common reason for below-grade aerial operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Special rescue, such as victims in trenches or vehicles over an embankment"
+      },
+      {
+        "id": "b",
+        "text": "Ventilation"
+      },
+      {
+        "id": "c",
+        "text": "Ice removal"
+      },
+      {
+        "id": "d",
+        "text": "Hydrant testing"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Most aerials are not designed to work below grade, so follow manufacturer limits."
+  },
+  {
+    "id": "ifsta-ch18-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 649"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which aerial device is especially well suited for below-grade rescue, such as reaching under a bridge?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water tower"
+      },
+      {
+        "id": "b",
+        "text": "Straight aerial ladder"
+      },
+      {
+        "id": "c",
+        "text": "Bed ladder pipe"
+      },
+      {
+        "id": "d",
+        "text": "Three-boom articulating platform"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Its booms can reach out, down and under."
+  },
+  {
+    "id": "ifsta-ch18-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch18",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "pages": "p. 668"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Auxiliary hydraulic power is used when:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pumping water"
+      },
+      {
+        "id": "b",
+        "text": "The main hydraulic system fails"
+      },
+      {
+        "id": "c",
+        "text": "Tillering"
+      },
+      {
+        "id": "d",
+        "text": "Rotating fast"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "It lets the operator move the aerial device in an emergency."
+  },
+  {
+    "id": "ifsta-ch19-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 687"
+    },
+    "reviewStatus": "draft",
+    "front": "Three priorities at every emergency scene",
+    "back": "Life safety, incident stabilization, and property conservation."
+  },
+  {
+    "id": "ifsta-ch19-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 715"
+    },
+    "reviewStatus": "draft",
+    "front": "Seat of fire",
+    "back": "The area where the main body of the fire is."
+  },
+  {
+    "id": "ifsta-ch19-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 715"
+    },
+    "reviewStatus": "draft",
+    "front": "Parapet wall",
+    "back": "A wall that extends above the roofline."
+  },
+  {
+    "id": "ifsta-ch19-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 688"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which weather condition favors an offensive attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Freezing rain"
+      },
+      {
+        "id": "b",
+        "text": "Attacking from the upwind side"
+      },
+      {
+        "id": "c",
+        "text": "High wind creating flow paths"
+      },
+      {
+        "id": "d",
+        "text": "Attacking into the wind"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Attacking into the wind or wind-driven flow paths points to defensive operations."
+  },
+  {
+    "id": "ifsta-ch19-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 688"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which construction factor points to a defensive strategy?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lightweight construction"
+      },
+      {
+        "id": "b",
+        "text": "High-rise"
+      },
+      {
+        "id": "c",
+        "text": "Occupied structure"
+      },
+      {
+        "id": "d",
+        "text": "Known construction type"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Lightweight construction, below-grade areas and known hazards favor defensive operations."
+  },
+  {
+    "id": "ifsta-ch19-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 715"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A defensive attack focuses on:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Interior search"
+      },
+      {
+        "id": "b",
+        "text": "Limiting spread and protecting exposures from outside"
+      },
+      {
+        "id": "c",
+        "text": "Rescue"
+      },
+      {
+        "id": "d",
+        "text": "Ventilation only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "It is an exterior attack."
+  },
+  {
+    "id": "ifsta-ch19-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch19",
+    "sourceRef": {
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "pages": "p. 715"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Torsional load produces:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heat"
+      },
+      {
+        "id": "b",
+        "text": "Vibration only"
+      },
+      {
+        "id": "c",
+        "text": "Compression only"
+      },
+      {
+        "id": "d",
+        "text": "A twisting effect that causes shear stress"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The load is offset from the member's center."
+  }
+]

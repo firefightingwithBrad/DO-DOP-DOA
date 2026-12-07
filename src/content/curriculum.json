@@ -1,0 +1,254 @@
+{
+  "$comment": "CBFPD Driver Operator reading list, July 2026. Chapter titles are intentionally null until verified against the textbook.",
+  "curriculumVersion": {
+    "id": "cbfpd-2026-07",
+    "organization": "CBFPD",
+    "label": "CBFPD reading list, July 2026"
+  },
+  "sources": [
+    {
+      "id": "ifsta-paad-4e",
+      "shortName": "IFSTA",
+      "title": "Pumping and Aerial Apparatus Driver/Operator Handbook",
+      "edition": "4th Edition",
+      "unitLabel": "Chapter"
+    },
+    {
+      "id": "co-cdl-2023",
+      "shortName": "Colorado CDL Manual",
+      "title": "Colorado Commercial Driver’s License Manual",
+      "edition": "2023 Printing",
+      "unitLabel": "Section"
+    }
+  ],
+  "readings": [
+    {
+      "id": "ifsta-paad-4e-ch01",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch02",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch03",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch04",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch05",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch06",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch07",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch08",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch09",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch10",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch11",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch12",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch13",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch14",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch15",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch16",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch17",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch18",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch19",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "title": null,
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "co-cdl-2023-sec02",
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "title": "Driver Safety",
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "co-cdl-2023-sec05",
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "title": "Air Brakes",
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "co-cdl-2023-sec11",
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "title": "Vehicle Inspection Test",
+      "links": [],
+      "studyMaterials": []
+    }
+  ],
+  "tracks": [
+    {
+      "id": "driver-operator",
+      "name": "Driver Operator",
+      "shortName": "Driver Operator",
+      "readingIds": [
+        "ifsta-paad-4e-ch01",
+        "ifsta-paad-4e-ch02",
+        "ifsta-paad-4e-ch03",
+        "co-cdl-2023-sec02",
+        "co-cdl-2023-sec11"
+      ]
+    },
+    {
+      "id": "driver-operator-pumper",
+      "name": "Driver Operator Pumper",
+      "shortName": "Pumper",
+      "readingIds": [
+        "ifsta-paad-4e-ch02",
+        "ifsta-paad-4e-ch03",
+        "ifsta-paad-4e-ch04",
+        "ifsta-paad-4e-ch05",
+        "ifsta-paad-4e-ch06",
+        "ifsta-paad-4e-ch07",
+        "ifsta-paad-4e-ch08",
+        "ifsta-paad-4e-ch09",
+        "ifsta-paad-4e-ch10",
+        "ifsta-paad-4e-ch11",
+        "ifsta-paad-4e-ch12",
+        "ifsta-paad-4e-ch13",
+        "ifsta-paad-4e-ch14",
+        "co-cdl-2023-sec02",
+        "co-cdl-2023-sec05",
+        "co-cdl-2023-sec11"
+      ]
+    },
+    {
+      "id": "driver-operator-aerial",
+      "name": "Driver Operator Aerial",
+      "shortName": "Aerial",
+      "readingIds": [
+        "ifsta-paad-4e-ch15",
+        "ifsta-paad-4e-ch16",
+        "ifsta-paad-4e-ch17",
+        "ifsta-paad-4e-ch18",
+        "ifsta-paad-4e-ch19",
+        "co-cdl-2023-sec02",
+        "co-cdl-2023-sec05",
+        "co-cdl-2023-sec11"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fixture-card-shared-ch02",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 2 },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Test fixture",
+    "reviewedOn": "2026-07-01",
+    "front": "[TEST FIXTURE] Card A front",
+    "back": "[TEST FIXTURE] Card A back"
+  },
+  {
+    "id": "fixture-card-sec05",
+    "kind": "flashcard",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": { "sourceId": "co-cdl-2023", "unit": 5 },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Test fixture",
+    "reviewedOn": "2026-07-01",
+    "front": "[TEST FIXTURE] Card B front",
+    "back": "[TEST FIXTURE] Card B back"
+  },
+  {
+    "id": "fixture-q-ch02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch02",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 2, "pages": "fixture pages" },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Test fixture",
+    "reviewedOn": "2026-07-01",
+    "prompt": "[TEST FIXTURE] Question 1",
+    "choices": [
+      { "id": "a", "text": "Fixture choice A" },
+      { "id": "b", "text": "Fixture choice B" },
+      { "id": "c", "text": "Fixture choice C" }
+    ],
+    "answerId": "b",
+    "explanation": "[TEST FIXTURE] Explanation 1"
+  },
+  {
+    "id": "fixture-q-ch16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch16",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 16 },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Test fixture",
+    "reviewedOn": "2026-07-01",
+    "prompt": "[TEST FIXTURE] Question 2",
+    "choices": [
+      { "id": "a", "text": "Fixture choice A" },
+      { "id": "b", "text": "Fixture choice B" }
+    ],
+    "answerId": "a"
+  },
+  {
+    "id": "fixture-q-sec05",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": { "sourceId": "co-cdl-2023", "unit": 5 },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Test fixture",
+    "reviewedOn": "2026-07-01",
+    "prompt": "[TEST FIXTURE] Question 3",
+    "choices": [
+      { "id": "a", "text": "Fixture choice A" },
+      { "id": "b", "text": "Fixture choice B" }
+    ],
+    "answerId": "a"
+  },
+  {
+    "id": "fixture-card-draft",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 1 },
+    "reviewStatus": "draft",
+    "front": "[TEST FIXTURE] Draft card front",
+    "back": "[TEST FIXTURE] Draft card back"
+  },
+  {
+    "id": "fixture-q-in-review",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch01",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 1 },
+    "reviewStatus": "in_review",
+    "prompt": "[TEST FIXTURE] In-review question",
+    "choices": [
+      { "id": "a", "text": "Fixture choice A" },
+      { "id": "b", "text": "Fixture choice B" }
+    ],
+    "answerId": "a"
+  },
+  {
+    "id": "fixture-card-retired",
+    "kind": "flashcard",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": { "sourceId": "co-cdl-2023", "unit": 11 },
+    "reviewStatus": "retired",
+    "front": "[TEST FIXTURE] Retired card front",
+    "back": "[TEST FIXTURE] Retired card back"
+  }
+]

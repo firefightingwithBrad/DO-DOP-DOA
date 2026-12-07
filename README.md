@@ -1,5 +1,177 @@
 # Driver Operator Study
 
-Study app for the CBFPD Driver Operator, Pumper and Aerial reading list.
+An iOS-first study app for the CBFPD Driver Operator reading list (July 2026). Learners can see
+what they need to read for each track, track their progress, keep private notes, and practice
+with reviewed flashcards and quizzes as that material is approved.
 
-The app itself is added in the first pull request.
+Built with Expo (SDK 58), React Native, TypeScript and Expo Router. All data is bundled with the
+app and all progress is stored on the device, so the app works fully offline. There is no
+sign-in, sync or backend.
+
+This is an independent study aid. It is not an official CBFPD publication.
+
+## Run the app
+
+Requirements: Node 20+ and npm. For the iOS Simulator you need a Mac with Xcode; otherwise use
+the Expo Go app on an iPhone.
+
+```bash
+npm install
+npm run ios        # iOS Simulator (Mac only)
+npm start          # then scan the QR code with Expo Go on your phone
+npm run web        # browser preview
+```
+
+Checks:
+
+```bash
+npm run typecheck  # TypeScript
+npm run lint       # ESLint (expo lint)
+npm test           # Jest: content validation, progress, persistence, practice, screens
+npm run check      # all three
+```
+
+Small-phone and offline smoke test (uses a local Chrome; set `CHROME_PATH` if it is not at
+`/usr/bin/google-chrome`):
+
+```bash
+npx expo export --platform web
+node e2e/web-smoke.mjs dist e2e/screenshots
+```
+
+## Change the app name
+
+The display name lives in one place: `brand.json` (`displayName`). `app.config.ts` and the
+in-app header both read it.
+
+## Replace the app icon
+
+Icon files live in `assets/branding/`:
+
+| File | Purpose |
+| --- | --- |
+| `icon-artwork-transparent.png` | The approved artwork (red fire truck facing right, gold aerial ladder), transparent background. Kept as the source. |
+| `app-icon-1024.png` | Opaque 1024 × 1024 bundled icon used for iOS and the web favicon. |
+| `icon-foreground.png` | Transparent foreground for the Android adaptive icon and the splash screen. |
+
+To replace the icon:
+
+- If you have an **opaque 1024 × 1024 export**, save it as `assets/branding/app-icon-1024.png`.
+  Done.
+- If you only have **transparent artwork**, save it as
+  `assets/branding/icon-artwork-transparent.png` and run `npm run icons`
+  (needs Python 3 with Pillow: `python3 -m pip install pillow`). The script composites it onto
+  the brand charcoal for the opaque icon and sizes the adaptive-icon foreground.
+
+Then rebuild the native app (`npx expo prebuild --clean` or a new EAS build) to pick up the
+new icon.
+
+## Curriculum
+
+`src/content/curriculum.json` is the source of truth for the reading list. It defines:
+
+- `curriculumVersion`: shown on every track (currently "CBFPD reading list, July 2026").
+- `sources`: the IFSTA *Pumping and Aerial Apparatus Driver/Operator Handbook*, 4th Edition,
+  and the *Colorado Commercial Driver's License Manual*, 2023 Printing.
+- `readings`: one entry per chapter or section, with a stable, edition-specific ID such as
+  `ifsta-paad-4e-ch02` or `co-cdl-2023-sec05`.
+- `tracks`: Driver Operator (5 readings), Driver Operator Pumper (16) and Driver Operator
+  Aerial (8), each listing its reading IDs.
+
+Completion is stored per reading ID, so finishing IFSTA chapter 2 counts for both Driver
+Operator and Pumper, and CDL section 5 counts for Pumper and Aerial. Each track's percentage
+uses only its own assigned readings. A new edition gets new IDs, so old progress is never
+counted against a different edition.
+
+IFSTA chapter titles are left as `null` on purpose. Add a title only after checking it against
+the 4th Edition; the app shows "Chapter N" until then.
+
+## Add reviewed study content
+
+All content is validated when the app loads and in `npm test`. Invalid content fails the tests
+with a list of problems, so you never need to edit screens to add material.
+
+### Links and study notes for a reading
+
+In `src/content/curriculum.json`, add to a reading's `links` or `studyMaterials`:
+
+```json
+"links": [
+  { "id": "cdl-sec05-official", "label": "Colorado CDL Manual, Section 5", "url": "https://…", "authorizedBy": "Training Officer name" }
+],
+"studyMaterials": [
+  { "id": "sec05-summary", "title": "Air brake check summary", "body": "…", "reviewStatus": "reviewed", "reviewedBy": "Name", "reviewedOn": "2026-08-01" }
+]
+```
+
+Only add URLs that the department is allowed to share. Links must use HTTPS. Study material
+appears only when `reviewStatus` is `reviewed`.
+
+### Flashcards and quiz questions
+
+Add items to `src/content/practice/reviewed.json`:
+
+```json
+[
+  {
+    "id": "pumper-ch05-card-001",
+    "kind": "flashcard",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 5, "pages": "pp. 120–121" },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Name",
+    "reviewedOn": "2026-08-01",
+    "front": "…",
+    "back": "…"
+  },
+  {
+    "id": "pumper-ch05-q-001",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-paad-4e-ch05",
+    "sourceRef": { "sourceId": "ifsta-paad-4e", "unit": 5 },
+    "reviewStatus": "reviewed",
+    "reviewedBy": "Name",
+    "reviewedOn": "2026-08-01",
+    "prompt": "…",
+    "choices": [{ "id": "a", "text": "…" }, { "id": "b", "text": "…" }],
+    "answerId": "a",
+    "explanation": "…"
+  }
+]
+```
+
+Rules enforced by the validator:
+
+- `id` is unique, lowercase kebab-case, and never reused once published (bookmarks and quiz
+  history refer to it).
+- `readingId` must exist, and `sourceRef` must match that reading's source and number.
+- `reviewStatus` is one of `draft`, `in_review`, `reviewed`, `retired`. Reviewed items need
+  `reviewedBy` and `reviewedOn`.
+- Questions need at least two choices, and `answerId` must be one of them.
+
+Only `reviewed` items appear in the app. To preview drafts in a development build, run with
+`EXPO_PUBLIC_SHOW_UNREVIEWED=1 npm start`; this has no effect in production builds, and retired
+items are never shown.
+
+Test fixtures live in `src/content/practice/__fixtures__/` and are only used by tests. They are
+clearly labeled `[TEST FIXTURE]` and are not training content.
+
+## Project layout
+
+```
+brand.json                    app display name and identifiers
+app.config.ts                 Expo config (reads brand.json, icon paths)
+assets/branding/              icon artwork
+src/app/                      screens (Expo Router)
+  (tabs)/index.tsx            Home: tracks, progress, Continue Studying
+  (tabs)/practice.tsx         Practice: filters, bookmarked queue, recent quizzes
+  track/[trackId].tsx         Track detail
+  reading/[readingId].tsx     Reading detail and private note
+  session/                    Flashcards, quiz, results
+src/content/                  curriculum + practice JSON and the validator
+src/lib/                      curriculum, practice and session logic
+src/state/                    on-device state (AsyncStorage) and reducer
+src/ui/                       theme and shared components
+__tests__/                    Jest tests
+e2e/web-smoke.mjs             small-phone and offline smoke test
+```

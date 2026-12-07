@@ -43,6 +43,251 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - The cab and body compartments
     - The pump and its plumbing
   - Why: The chassis is the running gear and frame the body is built on.
+- [ ] `ifsta-ch01-q-05` Question (p. 9)
+  - Which NFPA standard sets the professional qualifications this chapter is built on?
+    - NFPA 1910
+    - **NFPA 1010** (answer)
+    - NFPA 1900
+    - NFPA 1581
+  - Why: The chapter follows the driver/operator job requirements in NFPA 1010 (2024).
+- [ ] `ifsta-ch01-q-06` Question (p. 9)
+  - What is the difference between a visual check and an operational check?
+    - A visual check is done only by a mechanic
+    - An operational check is done only once a year
+    - **A visual check looks for condition problems; an operational check confirms a component works** (answer)
+    - They are the same thing
+  - Why: Looking tells you condition. Running it tells you function.
+- [ ] `ifsta-ch01-q-07` Question (p. 10)
+  - Which task is a typical driver/operator maintenance duty?
+    - **Topping off engine oil and inflating tires** (answer)
+    - Rebuilding the transmission
+    - Replacing brake shoes
+    - Certifying the aerial device
+  - Why: Filling fuel and water, correcting oil, inflating tires and cleaning are D/O tasks. Major repairs go to technicians.
+- [ ] `ifsta-ch01-q-08` Question (p. 11)
+  - How often should volunteer or part-time departments check apparatus, at a minimum?
+    - **At least weekly and within 24 hours after an incident** (answer)
+    - Monthly
+    - Only after an incident
+    - Every 6 months
+  - Why: Career departments usually check daily, with more detailed weekly checks.
+- [ ] `ifsta-ch01-q-09` Question (p. 11)
+  - How many technician certification levels does the Emergency Vehicle Technician program offer?
+    - **Three** (answer)
+    - Two
+    - One
+    - Four
+  - Why: Level I, Level II and Level III, also called Master EVT.
+- [ ] `ifsta-ch01-q-10` Question (p. 14)
+  - A leak where drops form but do not fall from the part is which class?
+    - Class 1
+    - Class 4
+    - **Class 2** (answer)
+    - Class 3
+  - Why: Class 1 is seepage with no drops. Class 3 is drops that form and fall.
+- [ ] `ifsta-ch01-q-11` Question (p. 15)
+  - Which leak is an out-of-service condition?
+    - **Class 2 leakage on a fuel line** (answer)
+    - Condensation from the AC
+    - Class 1 seepage on a door hinge
+    - A damp windshield washer cap
+  - Why: Fuel leaks are a fire hazard, so even Class 2 fuel leakage takes the apparatus out of service. Class 3 oil leaks do too.
+- [ ] `ifsta-ch01-q-12` Question (p. 14)
+  - Why can a steam cleaner or pressure washer cause problems on an apparatus?
+    - It makes the paint shinier
+    - It cools the engine too fast
+    - **It removes lubrication and can force water in, leading to corrosion** (answer)
+    - It is required by NFPA
+  - Why: Some parts may need to be lubricated again after this kind of cleaning.
+- [ ] `ifsta-ch01-q-13` Question (p. 15)
+  - Where should contaminated PPE never be carried?
+    - **In the crew-riding compartment of the cab** (answer)
+    - In a ventilated storage area
+    - In a sealed bag
+    - In an exterior compartment
+  - Why: Contaminants in gear can spread to everyone in the cab.
+- [ ] `ifsta-ch01-q-14` Question (p. 16)
+  - A driver/operator smells diesel while fueling. Which statement is correct?
+    - They must go out of service
+    - They are neither exposed nor contaminated
+    - They are contaminated and need decon
+    - **They have been exposed by inhalation, but are not contaminated** (answer)
+  - Why: Exposure means it entered the body. Contamination means the material stays on the person or their clothing.
+- [ ] `ifsta-ch01-q-15` Question (p. 16)
+  - What should you use to remove loose dirt from the cab interior?
+    - A leaf blower
+    - A dry towel
+    - Compressed shop air
+    - **A HEPA vacuum** (answer)
+  - Why: Blowing with compressed air puts hazardous particles in the air where they can be breathed in.
+- [ ] `ifsta-ch01-q-16` Question (p. 17)
+  - Under the clean cab concept, where is SCBA usually stored?
+    - Behind the seats in the cab
+    - On the dashboard
+    - **In separate storage, often outside the cab** (answer)
+    - In the hose bed
+  - Why: Clean cab separates contaminated gear and SCBA from the crew area.
+- [ ] `ifsta-ch01-q-17` Question (p. 17)
+  - Why should alcohol-based cleaning wipes be avoided for skin decon?
+    - **They open skin pores and let more contaminants in** (answer)
+    - They leave a smell
+    - They are too expensive
+    - They damage PPE
+  - Why: Use soap-and-water or approved cleaners instead.
+- [ ] `ifsta-ch01-q-18` Question (p. 17)
+  - How should a new apparatus be washed during its first six months?
+    - Never, until the paint cures
+    - Pressure-washed weekly
+    - **Often, with cold water and a low-pressure garden hose** (answer)
+    - With hot water and solvent
+  - Why: Cold water helps the fresh paint harden. High pressure can drive grit into the finish.
+- [ ] `ifsta-ch01-q-19` Question (p. 18)
+  - When washing, where should you start?
+    - At the rear bumper
+    - **At the top, working down** (answer)
+    - It does not matter
+    - At the wheels
+  - Why: Starting at the top keeps dirty water from running onto clean areas.
+- [ ] `ifsta-ch01-q-20` Question (p. 18)
+  - Which item is acceptable for drying apparatus paint?
+    - **A rubber squeegee made for automotive paint** (answer)
+    - A rag used for grease
+    - A towel with metal shavings in it
+    - Compressed shop air
+  - Why: Also fine: a clean chamois, a paint-safe air blower, or a microfiber towel.
+- [ ] `ifsta-ch01-q-21` Question (p. 19)
+  - Why may waxing a newer apparatus be a bad idea?
+    - **It may be unnecessary and can damage clear-coat finishes** (answer)
+    - Wax is flammable
+    - It voids the pump warranty
+    - It attracts road salt
+  - Why: Follow the manufacturer's instructions on wax and polish.
+- [ ] `ifsta-ch01-q-22` Question (p. 20)
+  - Which product is acceptable for cleaning a windshield?
+    - Lacquer thinner
+    - Steel wool
+    - Bleach
+    - **Safely diluted ammonia** (answer)
+  - Why: Commercial glass cleaner and warm soapy water also work.
+- [ ] `ifsta-ch01-q-23` Question (p. 21)
+  - What naming convention for the sides of the apparatus does this handbook use?
+    - Street side and curb side
+    - Left and right only
+    - **Driver's side and officer's side** (answer)
+    - Port and starboard
+  - Why: Departments differ, so use your AHJ's terms when documenting.
+- [ ] `ifsta-ch01-q-24` Question (p. 21)
+  - Who decides that a defective component puts the apparatus out of service?
+    - The driver/operator
+    - The company officer
+    - **An AHJ-approved technician** (answer)
+    - The manufacturer
+  - Why: The D/O finds and reports the problem. AHJ rules may keep the apparatus out of service until a technician inspects it.
+- [ ] `ifsta-ch01-q-25` Question (p. 22)
+  - Why should a tilt cab still be raised weekly, even with inspection doors?
+    - To air out the cab
+    - It is not needed
+    - **For a thorough engine compartment inspection** (answer)
+    - To test the hydraulics
+  - Why: Inspection doors allow quick fluid checks, but the full look needs the cab up.
+- [ ] `ifsta-ch01-q-26` Question (p. 23)
+  - In the CDLPMS acronym for engine compartment checks, what does PMS mean?
+    - Preventive maintenance schedule
+    - **Properly mounted and secured** (answer)
+    - Pump maintenance system
+    - Pressure, mileage, speed
+  - Why: CDLPMS stands for cracks, dents, leaks, properly mounted and secured.
+- [ ] `ifsta-ch01-q-27` Question (p. 23)
+  - What gas can batteries give off that is highly explosive?
+    - Nitrogen
+    - Methane
+    - Carbon monoxide
+    - **Hydrogen** (answer)
+  - Why: Ventilate the area when servicing batteries.
+- [ ] `ifsta-ch01-q-28` Question (p. 24)
+  - Which fluid level is usually checked with the engine running?
+    - **Transmission fluid** (answer)
+    - Brake fluid
+    - Coolant
+    - Engine oil
+  - Why: Most other fluid checks are best done before starting.
+- [ ] `ifsta-ch01-q-29` Question (p. 25)
+  - A hydraulic reservoir is low. What is the most likely cause?
+    - Normal consumption
+    - **A leak somewhere in the system** (answer)
+    - Cold weather
+    - Evaporation
+  - Why: Unlike oil and coolant, hydraulic fluid is not used up.
+- [ ] `ifsta-ch01-q-30` Question (p. 25)
+  - What does the prove-out (self-check) stage involve?
+    - **Turning the ignition on without starting the engine** (answer)
+    - Testing the brakes while moving
+    - Starting the engine at high idle
+    - Running the pump at capacity
+  - Why: Gauges and warning lights cycle so you can confirm they work.
+- [ ] `ifsta-ch01-q-31` Question (p. 26)
+  - Which dash light means stop the vehicle as soon as it is safe to do so?
+    - HEST light
+    - **Red stop engine lamp** (answer)
+    - MIL
+    - Amber check engine lamp
+  - Why: Amber means service soon. HEST means hot exhaust, usually during regeneration.
+- [ ] `ifsta-ch01-q-32` Question (p. 26)
+  - What is the common fuel practice for fire apparatus?
+    - Keep it nearly empty to save weight
+    - **Keep at least three-quarters full and top off at shift start** (answer)
+    - Keep at least half full
+    - Fill only after each call
+  - Why: Exact rules vary by jurisdiction.
+- [ ] `ifsta-ch01-q-33` Question (p. 27)
+  - Why are engine hours often more important than miles for apparatus maintenance?
+    - **Engines idle and pump a lot while parked** (answer)
+    - Odometers are unreliable
+    - Fire apparatus have no odometer
+    - NFPA does not track miles
+  - Why: Standby and pumping time wear the engine without adding miles.
+- [ ] `ifsta-ch01-q-34` Question (p. 28)
+  - Which statement about ABS is correct?
+    - It works only on dry roads
+    - It replaces air brakes
+    - **It helps keep the vehicle straight and controlled, but may not stop faster** (answer)
+    - It always shortens stopping distance
+  - Why: ABS reduces slides, jackknifes and spins during heavy braking.
+- [ ] `ifsta-ch01-q-35` Question (p. 28)
+  - Water found in the wet air tank most likely means:
+    - The tank is overfilled
+    - **The air dryer desiccant may be saturated** (answer)
+    - Normal operation
+    - The compressor is new
+  - Why: Report it for service.
+- [ ] `ifsta-ch01-q-36` Question (p. 29)
+  - Where is DEF injected in an SCR system?
+    - Into the engine intake
+    - **Into the exhaust downstream of the DPF** (answer)
+    - Into the fuel tank
+    - Into the radiator
+  - Why: It reduces NOx emissions.
+- [ ] `ifsta-ch01-q-37` Question (p. 30)
+  - In general, how much steering wheel play is the maximum?
+    - **10 degrees either way** (answer)
+    - Any amount is fine
+    - 20 degrees either way
+    - 5 degrees either way
+  - Why: On a 20-inch wheel, that is about 2 inches either way.
+- [ ] `ifsta-ch01-q-38` Question (p. 30)
+  - Insufficient clutch free play on a manual transmission causes:
+    - Steering pull
+    - **The clutch to slip** (answer)
+    - Brake fade
+    - Hard shifting
+  - Why: Free play is pedal travel before the throw-out bearing contacts the release fingers.
+- [ ] `ifsta-ch01-q-39` Question (p. 30)
+  - An inverter powers two 500-watt floodlights and the cab air conditioning shuts off. What happened?
+    - Alternator failure
+    - A blown fuse
+    - **Load shedding by the load monitor** (answer)
+    - Battery failure
+  - Why: The system drops less important loads to prevent an overload.
 ## Chapter 2
 
 - [ ] `ifsta-ch02-card-01` Flashcard (p. 105)
@@ -89,6 +334,314 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Locked-wheel skid
     - Jackknife skid
   - Why: Giving too much power too fast spins the drive wheels and starts an acceleration skid.
+- [ ] `ifsta-ch02-q-06` Question (p. 54)
+  - Which skill lets a driver/operator solve friction loss problems?
+    - Writing skills
+    - Computer skills
+    - Reading skills
+    - **Mathematical skills** (answer)
+  - Why: Hydraulic calculations need basic math.
+- [ ] `ifsta-ch02-q-07` Question (p. 54)
+  - When may a driver/operator use the mobile computer?
+    - Only on the highway
+    - Any time with lights on
+    - While driving at low speed
+    - **Not while driving; driving gets full attention** (answer)
+  - Why: Focus on driving only.
+- [ ] `ifsta-ch02-q-08` Question (p. 54)
+  - Which standard covers periodic medical evaluation for emergency responders' fitness for duty?
+    - NFPA 1900
+    - **NFPA 1550** (answer)
+    - NFPA 1910
+    - NFPA 1010
+  - Why: NFPA 1550 covers emergency responder health and safety.
+- [ ] `ifsta-ch02-q-09` Question (p. 55)
+  - Which standard has specific vision and hearing requirements for firefighters?
+    - NFPA 1971
+    - **NFPA 1582** (answer)
+    - NFPA 1500
+    - NFPA 1901
+  - Why: NFPA 1582 covers the comprehensive occupational medical program, including hearing frequencies.
+- [ ] `ifsta-ch02-q-10` Question (p. 55)
+  - According to NFPA 1010, what is required before someone can be an aerial driver/operator?
+    - EMT certification
+    - **Fire Fighter I certification** (answer)
+    - Ten years of service
+    - A Class A CDL
+  - Why: Some departments also make the D/O a promoted position.
+- [ ] `ifsta-ch02-q-11` Question (p. 55)
+  - Which U.S. agency sets large-vehicle licensing requirements?
+    - OSHA
+    - **FMCSA, part of the Department of Transportation** (answer)
+    - FEMA
+    - NFPA
+  - Why: Transport Canada plays the same role in Canada.
+- [ ] `ifsta-ch02-q-12` Question (p. 56)
+  - What do all Canadian provinces require of air brake vehicle drivers?
+    - Nothing extra
+    - A Class A license
+    - **An additional air brake endorsement** (answer)
+    - A hazmat endorsement
+  - Why: Some U.S. states exempt firefighters from CDL rules; provinces still require the air brake endorsement.
+- [ ] `ifsta-ch02-q-13` Question (p. 56)
+  - When driving under nonemergency conditions, a driver/operator must:
+    - Use the siren at intersections
+    - Ignore speed limits
+    - Use lights only
+    - **Obey all traffic laws like any other driver** (answer)
+  - Why: Exemptions only apply when responding to an emergency with warning devices on, where the law allows.
+- [ ] `ifsta-ch02-q-14` Question (p. 56)
+  - Which is a typical exemption some jurisdictions give emergency vehicles responding with warning devices?
+    - Not wearing seat belts
+    - **Speed limits and direction of travel** (answer)
+    - Skipping vehicle inspections
+    - Driving impaired
+  - Why: Exemptions can include speed, direction of travel and turns, and parking rules.
+- [ ] `ifsta-ch02-q-15` Question (p. 56)
+  - Does ignorance of the law limit a driver/operator's liability?
+    - Only during emergencies
+    - **No** (answer)
+    - Only for volunteers
+    - Yes, always
+  - Why: D/Os must know all laws that apply to them.
+- [ ] `ifsta-ch02-q-16` Question (p. 57)
+  - An apparatus with lights and siren on comes up behind a school bus with its red lights flashing. What should it do?
+    - Pass if the road is clear
+    - Sound the air horn and pass
+    - **Stop, and go only after the bus driver or a police officer signals it is safe** (answer)
+    - Pass carefully on the left
+  - Why: Then continue slowly and watch for children.
+- [ ] `ifsta-ch02-q-17` Question (p. 57)
+  - Driving under the influence of alcohol is an example of:
+    - Due regard
+    - Ordinary negligence
+    - An exempt act
+    - **Gross negligence and recklessness** (answer)
+  - Why: Officers in charge may also be held liable.
+- [ ] `ifsta-ch02-q-18` Question (p. 57)
+  - Who may be held responsible when a negligent driver/operator crashes?
+    - Only the driver/operator
+    - **Both the driver/operator and their jurisdiction** (answer)
+    - Only the department
+    - Nobody, if lights were on
+  - Why: Emergency privileges do not remove the duty of due regard for others.
+- [ ] `ifsta-ch02-q-19` Question (p. 57)
+  - Which standard requires everyone riding on fire apparatus to wear seat belts?
+    - **NFPA 1550** (answer)
+    - NFPA 1010
+    - NFPA 1582
+    - NFPA 1910
+  - Why: NFPA 1550 and NFPA 1900 both address seat belt use.
+- [ ] `ifsta-ch02-q-20` Question (p. 58)
+  - One of the most common causes of driver/operator injuries is:
+    - **Slips and falls while mounting or dismounting** (answer)
+    - Back strain from hose
+    - Hearing loss
+    - Burns
+  - Why: Face the apparatus, use the steps and handholds, and keep three points of contact.
+- [ ] `ifsta-ch02-q-21` Question (p. 58)
+  - How many points of contact should you keep while climbing on or off apparatus?
+    - One
+    - Two
+    - **Three** (answer)
+    - Four
+  - Why: Always face inward toward steps and handholds.
+- [ ] `ifsta-ch02-q-22` Question (p. 58)
+  - Which side should crews exit from whenever possible?
+    - The side facing oncoming traffic
+    - It does not matter
+    - **The side not exposed to oncoming traffic** (answer)
+    - The rear only
+  - Why: If you must exit on the traffic side, wait for a break in traffic.
+- [ ] `ifsta-ch02-q-23` Question (p. 59)
+  - Should firefighters wear helmets while seated in an enclosed cab with seat-back protection?
+    - Only at night
+    - Only on the highway
+    - **No, helmets should not be worn there** (answer)
+    - Yes, always
+  - Why: Helmets can cause head and neck injuries in a crash. They are worn in an open cab or open tiller.
+- [ ] `ifsta-ch02-q-24` Question (p. 59)
+  - When may the driver/operator move the apparatus?
+    - **Only after all riders are seated and belted** (answer)
+    - As soon as the officer is aboard
+    - Once the engine is warm
+    - Once the bay door is open
+  - Why: NFPA 1550 requires riders to be secured before moving.
+- [ ] `ifsta-ch02-q-25` Question (p. 60)
+  - Why should crews put on their gear in the station before boarding?
+    - To keep the cab clean
+    - It is faster
+    - It is required by the CDL
+    - **So they are not tempted to unbuckle while moving** (answer)
+  - Why: Unbelted passengers endanger everyone in a crash.
+- [ ] `ifsta-ch02-q-26` Question (p. 61)
+  - Which is one of NFPA 1550's three exceptions to wearing a seat belt while the apparatus moves?
+    - **Providing needed emergency medical care** (answer)
+    - Talking on the radio
+    - Putting on SCBA
+    - Reading a map
+  - Why: The other two are tiller training and hose loading, each under written SOPs.
+- [ ] `ifsta-ch02-q-27` Question (p. 61)
+  - How should the driver/operator confirm everyone is belted before moving?
+    - **By verbal confirmation from the firefighters** (answer)
+    - By the seat belt alarm alone
+    - It is the officer's job only
+    - By looking in the mirror
+  - Why: Firefighters must confirm verbally before the D/O moves the vehicle.
+- [ ] `ifsta-ch02-q-28` Question (p. 62)
+  - During a moving hose-loading operation, what is the top speed?
+    - 15 mph
+    - 10 mph
+    - **5 mph (10 km/h)** (answer)
+    - 2 mph
+  - Why: Drive forward only, straddling or beside the hose.
+- [ ] `ifsta-ch02-q-29` Question (p. 62)
+  - Who must be assigned during a moving hose-loading operation?
+    - A second driver
+    - A police escort
+    - **A safety observer in view and voice contact with the driver/operator** (answer)
+    - The chief
+  - Why: The observer is someone other than the D/O and the crew loading hose.
+- [ ] `ifsta-ch02-q-30` Question (p. 62)
+  - Above what noise level must firefighters use hearing protection?
+    - 110 dB
+    - 70 dB
+    - **90 dB** (answer)
+    - 80 dB
+  - Why: NFPA 1550 and OSHA both use 90 decibels.
+- [ ] `ifsta-ch02-q-31` Question (p. 63)
+  - Which hearing protection may not seal well for people who wear glasses?
+    - **Earmuffs** (answer)
+    - Molded plugs
+    - Foam plugs
+    - Canal caps
+  - Why: Glasses frames can break the earmuff seal.
+- [ ] `ifsta-ch02-q-32` Question (p. 63)
+  - Which standard says what a vehicle data recorder must capture?
+    - NFPA 1582
+    - **NFPA 1900** (answer)
+    - NFPA 1550
+    - NFPA 1010
+  - Why: It records items such as speed, braking, throttle, seat belt use and warning devices.
+- [ ] `ifsta-ch02-q-33` Question (p. 64)
+  - Which practice keeps responders safe at a roadway incident?
+    - Turning off scene lights
+    - Walking with your back to traffic
+    - Standing between vehicles
+    - **Wearing a high-visibility garment and walking facing oncoming traffic** (answer)
+  - Why: Look before moving and keep an eye on traffic.
+- [ ] `ifsta-ch02-q-34` Question (p. 64)
+  - At a vehicle crash with a fuel spill, who must wear full PPE and SCBA?
+    - **Firefighters standing by with a charged handline** (answer)
+    - Everyone on scene
+    - Only the driver/operator
+    - Nobody
+  - Why: The charged line protects the scene from a fuel spill fire.
+- [ ] `ifsta-ch02-q-35` Question (p. 65)
+  - What is the first priority when a vehicle has brought down a power line onto itself?
+    - Move the vehicle
+    - Cut the line
+    - **Secure the scene and have the electric company shut off power** (answer)
+    - Extricate the patient
+  - Why: Do not approach downed lines until the power is off.
+- [ ] `ifsta-ch02-q-36` Question (p. 65)
+  - What is ground gradient?
+    - Soil firmness for stabilizers
+    - A type of traffic zone
+    - Slope of the road
+    - **The energized area around where a power line touches the ground, with voltage dropping farther out** (answer)
+  - Why: It can reach several yards from the contact point.
+- [ ] `ifsta-ch02-q-37` Question (p. 65)
+  - Which traffic control area lets oncoming traffic merge away from the incident?
+    - Termination area
+    - Advance warning area
+    - **Transition area** (answer)
+    - Activity area
+  - Why: The termination area lets traffic return to normal lanes past the incident.
+- [ ] `ifsta-ch02-q-38` Question (p. 67)
+  - When starting the engine, what should you avoid?
+    - Checking mirrors
+    - **Revving before oil pressure is normal** (answer)
+    - Putting the transmission in neutral
+    - Applying the parking brake
+  - Why: Also stay under the manufacturer's recommended rpm.
+- [ ] `ifsta-ch02-q-39` Question (p. 67)
+  - Why should unnecessary diesel idling be avoided?
+    - **It wastes fuel and builds carbon that can damage the engine and emission controls** (answer)
+    - It overheats the pump
+    - It drains the battery
+    - It is illegal everywhere
+  - Why: For extended idling, most manufacturers recommend high idle.
+- [ ] `ifsta-ch02-q-40` Question (p. 67)
+  - What does derate mean on a diesel apparatus?
+    - Cleaning the DPF
+    - **Reducing engine torque or limiting speed** (answer)
+    - Raising engine power for pumping
+    - Draining DEF
+  - Why: Some fire apparatus are exempt from derating.
+- [ ] `ifsta-ch02-q-41` Question (p. 68)
+  - Which DPF regeneration happens only with the vehicle parked and needs operator action?
+    - **Manual (parked)** (answer)
+    - Passive
+    - Automatic
+    - Active
+  - Why: Passive and active regeneration need no input from the driver.
+- [ ] `ifsta-ch02-q-42` Question (p. 68)
+  - Why should parked regeneration not be done while connected to an exhaust extraction system?
+    - **The very hot exhaust can damage the extraction system** (answer)
+    - It voids the warranty
+    - It takes too long
+    - The regen will not start
+  - Why: Also keep people away from the exhaust outlet.
+- [ ] `ifsta-ch02-q-43` Question (p. 69)
+  - If an apparatus with SCR runs its DEF tank empty, what can happen?
+    - The DPF regenerates
+    - The pump disengages
+    - Nothing
+    - **The engine may derate, possibly to about 5 mph** (answer)
+  - Why: Top off DEF at every fuel fill and carry a spare jug.
+- [ ] `ifsta-ch02-q-44` Question (p. 69)
+  - When would you use the regeneration inhibit switch?
+    - When pumping
+    - To speed up regeneration
+    - **When parked on dry grass or other material the hot exhaust could ignite** (answer)
+    - When DEF is low
+  - Why: It stops the engine from starting an active regeneration.
+- [ ] `ifsta-ch02-q-45` Question (p. 70)
+  - Usually, how long should a diesel idle to cool down before shutdown after a full load?
+    - No cooldown is needed
+    - **3 to 5 minutes** (answer)
+    - 15 minutes
+    - 30 seconds
+  - Why: Shutting down hot can damage cylinder heads, manifolds and the turbocharger.
+- [ ] `ifsta-ch02-q-46` Question (p. 70)
+  - Why should a diesel engine never be shut down while the apparatus is moving?
+    - It triggers the ABS
+    - It drains the battery
+    - It locks the steering
+    - **It cuts injector lubrication and automatic transmission lubrication** (answer)
+  - Why: Parts of the automatic transmission are lubricated only while the engine turns.
+- [ ] `ifsta-ch02-q-47` Question (p. 70)
+  - Where should lights be placed for a spotter when backing at night?
+    - Lights are not needed
+    - **About 8 to 10 feet behind the apparatus, where the spotter stands** (answer)
+    - On the front bumper
+    - Inside the cab
+  - Why: Pre-position lights so the driver can see the spotter.
+- [ ] `ifsta-ch02-q-48` Question (p. 71)
+  - Where should the spotter stand when backing?
+    - Directly behind the apparatus
+    - **Preferably visible in the driver's side mirror, about 8 to 10 feet behind and slightly to the left** (answer)
+    - Inside the cab
+    - In front of the apparatus
+  - Why: The spotter should not change position once set.
+- [ ] `ifsta-ch02-q-49` Question (p. 71)
+  - What should the driver/operator do if they lose sight of the spotter while backing?
+    - **Stop immediately** (answer)
+    - Sound the horn and continue
+    - Use the backup camera
+    - Slow down
+  - Why: Backup cameras never replace spotters.
 ## Chapter 3
 
 - [ ] `ifsta-ch03-card-01` Flashcard (p. 149)
@@ -128,6 +681,272 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - A nozzle with a built-in eductor
     - A valve that reduces standpipe pressure
   - Why: A siamese combines lines. A wye splits one line into several.
+- [ ] `ifsta-ch03-q-05` Question (p. 123)
+  - When positioning any apparatus, what should the driver/operator always keep?
+    - The cab facing north
+    - The pump panel facing the fire
+    - **An exit so they do not have to back out** (answer)
+    - A view of the hydrant
+  - Why: Plan a way out in case conditions change.
+- [ ] `ifsta-ch03-q-06` Question (p. 123)
+  - What is a fire department pumper's main job on the fireground?
+    - **Providing water for fire streams or supporting other apparatus** (answer)
+    - Lighting
+    - Rescue
+    - Ventilation
+  - Why: That can mean attack lines or supplying other pumpers or aerials.
+- [ ] `ifsta-ch03-q-07` Question (p. 124)
+  - On arrival with no fire showing, why should the apparatus pull past the front of the structure if possible?
+    - To save hose
+    - To block traffic
+    - **So crews can see three sides of the building** (answer)
+    - To reach the hydrant
+  - Why: Make sure it will not block an arriving aerial.
+- [ ] `ifsta-ch03-q-08` Question (p. 124)
+  - Who sets the scene for apparatus that arrive later?
+    - Dispatch
+    - **The first-arriving company, with local guidelines and the Incident Commander's orders** (answer)
+    - The aerial operator
+    - The last company in
+  - Why: Initial positioning shapes the whole incident.
+- [ ] `ifsta-ch03-q-09` Question (p. 125)
+  - What is the first tactical priority at any incident?
+    - Exposure protection
+    - **Life safety** (answer)
+    - Property conservation
+    - Water supply
+  - Why: If a rescue is obvious, position for the most efficient deployment of equipment.
+- [ ] `ifsta-ch03-q-10` Question (p. 125)
+  - When protecting exposures, what should you avoid?
+    - **Placing the apparatus where falling debris, radiant heat or embers could make it an exposure** (answer)
+    - Parking near a hydrant
+    - Using a master stream
+    - Laying a supply line
+  - Why: The apparatus itself can become an exposure.
+- [ ] `ifsta-ch03-q-11` Question (p. 126)
+  - A confirmed fire is down a narrow driveway. What should the first-arriving pumper consider?
+    - Drafting
+    - Parking on the street only
+    - Waiting for the chief
+    - **Laying a supply line as it goes in** (answer)
+  - Why: Blocking the access means later apparatus cannot help.
+- [ ] `ifsta-ch03-q-12` Question (p. 126)
+  - Where should attack apparatus park in relation to the fire, when possible?
+    - **On the same side of the street, so lines do not cross the road** (answer)
+    - Behind the building
+    - Across the street
+    - At the nearest intersection
+  - Why: Stay out of the collapse zone and away from smoke.
+- [ ] `ifsta-ch03-q-13` Question (p. 126)
+  - How wide should a collapse zone be?
+    - Equal to the building height
+    - Twice the building width
+    - 50 feet always
+    - **At least one and a half times the height of the structure** (answer)
+  - Why: Corners of a building are generally the safest positions.
+- [ ] `ifsta-ch03-q-14` Question (p. 126)
+  - Why are structure corners preferred for aerial master streams?
+    - They block less traffic
+    - They have hydrants
+    - **They are generally the safest place if a collapse happens** (answer)
+    - They have better lighting
+  - Why: Walls tend to fall outward from the faces of the building.
+- [ ] `ifsta-ch03-q-15` Question (p. 127)
+  - Which is a structural collapse indicator?
+    - **Bulging walls, traveling exterior cracks or falling bricks** (answer)
+    - A working sprinkler
+    - Open windows
+    - Smoke from the eaves
+  - Why: Lightweight materials and visible reinforcement rod ends are others.
+- [ ] `ifsta-ch03-q-16` Question (p. 127)
+  - Ornamental stars or bolt ends on an exterior wall may indicate:
+    - **Reinforcement rods, a sign of possible collapse risk** (answer)
+    - Solar panels
+    - A sprinkler system
+    - A standpipe
+  - Why: They show the wall has been braced.
+- [ ] `ifsta-ch03-q-17` Question (p. 128)
+  - Within what distance of a high-rise fire's base may apparatus need protection from falling glass and debris?
+    - 500 feet
+    - 100 feet
+    - **200 feet (60 m)** (answer)
+    - 50 feet
+  - Why: It depends on the incident.
+- [ ] `ifsta-ch03-q-18` Question (p. 128)
+  - Why are solar panels a hazard at a structure fire?
+    - They explode
+    - They block ventilation
+    - They block aerials
+    - **They are always energized** (answer)
+  - Why: Size-up may miss them.
+- [ ] `ifsta-ch03-q-19` Question (p. 128)
+  - In the inside/outside method, where does the attack pumper go for a building under five stories?
+    - Behind the aerial
+    - At the hydrant
+    - **On the side of the street closest to the structure, with the aerial outboard** (answer)
+    - Outside, away from the building
+  - Why: For five floors or more, the pumper takes the outside and the aerial the inside.
+- [ ] `ifsta-ch03-q-20` Question (p. 128)
+  - Why do many SOPs have pumpers leave spots near the structure for aerials?
+    - Pumpers block traffic
+    - Aerials are bigger
+    - Aerials carry more water
+    - **The aerial device has a fixed reach, while the pumper can extend its reach with more hose** (answer)
+  - Why: Blocking an aerial can harm the incident outcome.
+- [ ] `ifsta-ch03-q-21` Question (p. 129)
+  - When supporting an aerial's elevated master stream, where should the pumper be?
+    - Behind the building
+    - At the hydrant only
+    - **As close as possible to the aerial to reduce supply-line friction loss** (answer)
+    - As far away as possible
+  - Why: If that is not possible, a relay or water shuttle may be needed.
+- [ ] `ifsta-ch03-q-22` Question (p. 129)
+  - What is the best way to learn the right place to position for an FDC?
+    - Asking bystanders
+    - **Preincident planning** (answer)
+    - Following the first pumper
+    - Checking the hydrant color
+  - Why: Some departments keep a notebook or electronic record of FDC locations.
+- [ ] `ifsta-ch03-q-23` Question (p. 130)
+  - At a hazmat incident, how might a pumper help with decontamination?
+    - **By using a monitor or similar device to make a shower area** (answer)
+    - By flushing the hydrant
+    - By driving through the hot zone
+    - By draining the tank
+  - Why: Two pumpers can create a longer decon corridor for mass decon.
+- [ ] `ifsta-ch03-q-24` Question (p. 131)
+  - Which personal protection is required for anyone working near the edge of a body of water?
+    - SCBA
+    - Hearing protection
+    - **A personal flotation device (PFD)** (answer)
+    - A harness
+  - Why: Banks can give way under people and apparatus.
+- [ ] `ifsta-ch03-q-25` Question (p. 131)
+  - Why does a drafting site with a short lift matter?
+    - It prevents freezing
+    - It keeps the water clean
+    - It is required by law
+    - **It reduces hose needed and improves discharge capability** (answer)
+  - Why: Bridges and waterfront piers can make good drafting sites.
+- [ ] `ifsta-ch03-q-26` Question (p. 132)
+  - What is a dry hydrant?
+    - **A pipe with a strainer reaching into a static source and a hose connection on shore** (answer)
+    - A hydrant with no water pressure on a municipal main
+    - A hydrant used only for testing
+    - A hydrant that has been shut off
+  - Why: It lets a pumper connect hard intake hose quickly for drafting.
+- [ ] `ifsta-ch03-q-27` Question (p. 132)
+  - What is the preferred hose for connecting a pumper to a hydrant?
+    - Booster hose
+    - Hard suction only
+    - **Large-diameter intake hose** (answer)
+    - 1.75-inch attack line
+  - Why: Common in 100-foot lengths, with 10- to 50-foot sections for close hydrants.
+- [ ] `ifsta-ch03-q-28` Question (p. 132)
+  - Why place gate valves on a dry-barrel hydrant's small outlets before connecting the large outlet?
+    - To keep it from freezing
+    - To reduce pressure
+    - To test the hydrant
+    - **So more lines can be added later without shutting the hydrant down** (answer)
+  - Why: Many departments require this practice.
+- [ ] `ifsta-ch03-q-29` Question (p. 133)
+  - With a side intake, where should the pumper stop relative to the hydrant?
+    - **A few feet short of it, so the hose can curve slightly** (answer)
+    - Directly in line with it
+    - Across the street
+    - Well past it
+  - Why: The slight curve prevents kinks that cut flow.
+- [ ] `ifsta-ch03-q-30` Question (p. 133)
+  - What helps keep large intake hose from kinking at the hydrant?
+    - **Putting a counterclockwise twist in the hose** (answer)
+    - Laying it straight
+    - Charging it slowly
+    - Using a shorter hose
+  - Why: Practice teaches how many twists a given length needs.
+- [ ] `ifsta-ch03-q-31` Question (p. 133)
+  - Where should personnel stand when opening a hydrant?
+    - Next to the pumper
+    - In front of the outlet
+    - Across the street
+    - **Behind the hydrant** (answer)
+  - Why: A cap or coupling could blow off.
+- [ ] `ifsta-ch03-q-32` Question (p. 134)
+  - In tandem pumping, how far apart can the pumpers be positioned?
+    - Up to 1,000 feet
+    - **Up to 300 feet (90 m)** (answer)
+    - They must touch
+    - Up to 50 feet
+  - Why: Do not exceed the hose manufacturer's maximum operating pressure.
+- [ ] `ifsta-ch03-q-33` Question (p. 134)
+  - When is tandem pumping typically needed?
+    - For foam operations
+    - **When one engine cannot supply the high pressure needed, such as for a high-rise standpipe** (answer)
+    - When the hydrant is weak
+    - When drafting
+  - Why: It is a short relay close to the water source.
+- [ ] `ifsta-ch03-q-34` Question (p. 134)
+  - In dual pumping, what happens if the line between the two pumpers is too long?
+    - The hydrant shuts off
+    - Nothing
+    - The first pumper overheats
+    - **Friction loss can drop residual pressure and cause cavitation in the second pumper** (answer)
+  - Why: Use the shortest appropriate length of hose.
+- [ ] `ifsta-ch03-q-35` Question (p. 135)
+  - In Level I staging, where should ladder and rescue companies stop?
+    - Inside the hot zone
+    - At the hydrant
+    - **Before passing their last point of access** (answer)
+    - At the command post
+  - Why: Engines stop before passing their last water source, often near a hydrant.
+- [ ] `ifsta-ch03-q-36` Question (p. 135)
+  - Who usually designates Level II staging areas?
+    - **The Operations Section Chief** (answer)
+    - Dispatch
+    - The first-arriving driver/operator
+    - Law enforcement
+  - Why: It is used when many units, mutual aid or multiple alarms respond.
+- [ ] `ifsta-ch03-q-37` Question (p. 136)
+  - Apparatus in a staging area should:
+    - Keep warning lights on
+    - Shut down and leave crews free to roam
+    - Park in a line on the road
+    - **Turn off warning lights but stay ready to move quickly** (answer)
+  - Why: Crews stay on or near their apparatus.
+- [ ] `ifsta-ch03-q-38` Question (p. 136)
+  - Who may become the first staging area manager?
+    - A police officer
+    - **The driver/operator of the first unit in staging, if its officer gets assigned** (answer)
+    - The safety officer
+    - The Incident Commander
+  - Why: A company or chief officer may take over later.
+- [ ] `ifsta-ch03-q-39` Question (p. 136)
+  - Which hazard-control zone is also called the red, exclusion or restricted zone?
+    - **Hot zone** (answer)
+    - Cold zone
+    - Warm zone
+    - Staging area
+  - Why: The warm zone is the yellow or limited access zone, and the cold zone is the green or support zone.
+- [ ] `ifsta-ch03-q-40` Question (p. 137)
+  - At a roadway incident, how should the apparatus be angled?
+    - Parallel to the curb
+    - **So a striking vehicle would be deflected away from the scene, not into it or oncoming traffic** (answer)
+    - Away from the scene
+    - Facing oncoming traffic head-on
+  - Why: Also avoid exposing the pump panel to traffic when possible.
+- [ ] `ifsta-ch03-q-41` Question (p. 137)
+  - When laying supply hose at a scene, where should it go?
+    - **To the side of the street** (answer)
+    - Down the middle of the street
+    - Under parked cars
+    - Across lanes
+  - Why: Charged LDH is very hard to move, and other apparatus cannot drive over it without a hose bridge.
+- [ ] `ifsta-ch03-q-42` Question (p. 137)
+  - Which program covers best practices for traffic incident management?
+    - NFPA 1550
+    - OSHA 1910
+    - NIMS
+    - **TIMS, offered by the Federal Highway Administration** (answer)
+  - Why: Drivers should attend TIMS training.
 ## Chapter 4
 
 - [ ] `ifsta-ch04-card-01` Flashcard (p. 183)
@@ -167,6 +986,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Which direction water is moving
     - The residual pressure
   - Why: The exposed stem shows when the valve is open, so you can check its position at a glance.
+- [ ] `ifsta-ch04-q-05` Question (p. 162)
+  - For fire protection purposes, how much does a gallon of fresh water weigh?
+    - About 10 lb
+    - About 62.4 lb
+    - **About 8.3 lb** (answer)
+    - About 6.2 lb
+  - Why: A cubic foot weighs about 62.4 lb.
+- [ ] `ifsta-ch04-q-06` Question (p. 162)
+  - How much does water expand when it turns to steam at 212°F?
+    - About 17,000 times
+    - About 170 times
+    - About 17 times
+    - **About 1,700 times** (answer)
+  - Why: The expansion is even greater at higher temperatures.
+- [ ] `ifsta-ch04-q-07` Question (p. 162)
+  - A liquid with a specific gravity less than 1.0, such as gasoline, will:
+    - Mix completely with water
+    - Sink in water
+    - **Float on water** (answer)
+    - Turn to steam
+  - Why: Liquids heavier than water, like methylene chloride, sink.
+- [ ] `ifsta-ch04-q-08` Question (p. 162)
+  - How can a firefighter increase water's surface area to absorb heat faster?
+    - **Use a fog stream or deflect a solid stream** (answer)
+    - Lower pump pressure
+    - Use a smaller hose
+    - Use hot water
+  - Why: More surface area means faster heat absorption.
+- [ ] `ifsta-ch04-q-09` Question (p. 163)
+  - Which is a disadvantage of water as an extinguishing agent?
+    - **It has high surface tension and conducts electricity** (answer)
+    - It is expensive
+    - It is hard to find
+    - It absorbs too little heat
+  - Why: It can also react with some metals, freeze, and add weight that stresses structures.
+- [ ] `ifsta-ch04-q-10` Question (p. 163)
+  - Water can react dangerously with which fuels?
+    - **Combustible metals such as sodium** (answer)
+    - Cloth
+    - Wood
+    - Paper
+  - Why: Triethyl aluminum is another example.
+- [ ] `ifsta-ch04-q-11` Question (p. 163)
+  - What is the difference between pressure and force?
+    - **Force is weight; pressure is force per unit area** (answer)
+    - Pressure is weight; force is area
+    - They are the same
+    - Force is measured in psi
+  - Why: Stacking containers raises pressure without changing total force.
+- [ ] `ifsta-ch04-q-12` Question (p. 163)
+  - Three 1-cubic-foot containers of water are stacked. What pressure does the bottom exert?
+    - 62.4 psf
+    - **187.2 psf** (answer)
+    - 124.8 psf
+    - 8.3 psf
+  - Why: The same 187.2 lb now rests on 1 square foot.
+- [ ] `ifsta-ch04-q-13` Question (p. 164)
+  - How tall must a column of water be to exert 1 psi at its base?
+    - 1 ft
+    - 10 ft
+    - 0.434 ft
+    - **2.304 ft** (answer)
+  - Why: 1 foot divided by 0.434 psi per foot is 2.304 feet.
+- [ ] `ifsta-ch04-q-14` Question (p. 165)
+  - Which pressure principle says pressure on a surface acts at right angles to it?
+    - **Perpendicular exertion** (answer)
+    - Intensity
+    - Density
+    - Equal transmission
+  - Why: Six principles: perpendicular, intensity, equal transmission, density, depth and shape.
+- [ ] `ifsta-ch04-q-15` Question (p. 165)
+  - Which pressure principle explains hydrostatic hose testing?
+    - Depth
+    - Shape
+    - **Fluid at rest pushes with equal intensity in all directions** (answer)
+    - Density
+  - Why: This is the intensity principle.
+- [ ] `ifsta-ch04-q-16` Question (p. 165)
+  - A pumper applies 100 psi to a closed standpipe 100 feet tall. What does a gauge at the bottom read?
+    - **143.4 psi** (answer)
+    - 200 psi
+    - 100 psi
+    - 56.6 psi
+  - Why: Pressure is transmitted equally, plus the weight of the water column (about 43.4 psi).
+- [ ] `ifsta-ch04-q-17` Question (p. 166)
+  - Three open containers hold water 1, 2 and 3 feet deep. The pressure at the bottom of the 3-foot container is:
+    - The same as the others
+    - Half the 1-foot container
+    - **Three times the 1-foot container** (answer)
+    - Nine times the 1-foot container
+  - Why: Pressure in an open container is proportional to depth.
+- [ ] `ifsta-ch04-q-18` Question (p. 166)
+  - Why does 1 inch of mercury create the same bottom pressure as about 13.55 inches of water?
+    - The containers differ in shape
+    - **Mercury is 13.55 times denser** (answer)
+    - Mercury is colder
+    - Water evaporates
+  - Why: That is the density principle.
+- [ ] `ifsta-ch04-q-19` Question (p. 166)
+  - What is standard atmospheric pressure at sea level?
+    - 33.9 psi
+    - 29.9 psi
+    - 10 psi
+    - **14.7 psi (100 kPa)** (answer)
+  - Why: It is greatest at low altitude and least at high altitude.
+- [ ] `ifsta-ch04-q-20` Question (p. 167)
+  - Standard atmospheric pressure, measured with mercury, equals about:
+    - **29.9 in Hg** (answer)
+    - 33.9 in Hg
+    - 2.04 in Hg
+    - 14.7 in Hg
+  - Why: 1 psi raises mercury about 2.04 inches, times 14.7 psi.
+- [ ] `ifsta-ch04-q-21` Question (p. 167)
+  - A water tower is 100 feet above a hydrant. What is the head pressure?
+    - 23 psi
+    - **43.4 psi** (answer)
+    - 50 psi
+    - 100 psi
+  - Why: 0.434 x 100 feet = 43.4 psi.
+- [ ] `ifsta-ch04-q-22` Question (p. 168)
+  - Pressure in a water system before water flows from a hydrant is called:
+    - **Static pressure** (answer)
+    - Flow pressure
+    - Normal operating pressure
+    - Residual pressure
+  - Why: True static pressure is rare, since some water is always being used.
+- [ ] `ifsta-ch04-q-23` Question (p. 168)
+  - The pressure in a distribution system during normal usage is called:
+    - Vacuum
+    - Head pressure
+    - Static pressure
+    - **Normal operating pressure** (answer)
+  - Why: It changes as demand rises and falls.
+- [ ] `ifsta-ch04-q-24` Question (p. 169)
+  - When measuring flow pressure with a pitot tube, what kind of nozzle must be used?
+    - Any nozzle
+    - **Smooth bore nozzle** (answer)
+    - Piercing nozzle
+    - Fog nozzle
+  - Why: Knowing the opening size lets you calculate gpm.
+- [ ] `ifsta-ch04-q-25` Question (p. 169)
+  - A pump gauge reads 10 psig at sea level. What is the absolute pressure?
+    - 10 psia
+    - 14.7 psia
+    - 4.7 psia
+    - **24.7 psia** (answer)
+  - Why: Gauges are zeroed at atmospheric pressure, so add 14.7.
+- [ ] `ifsta-ch04-q-26` Question (p. 169)
+  - On a pumper's gauges, vacuum readings are shown in:
+    - Feet of water
+    - psi
+    - **Inches of mercury (in Hg)** (answer)
+    - gpm
+  - Why: They may be marked in Hg or VAC.
+- [ ] `ifsta-ch04-q-27` Question (p. 171)
+  - 100 feet of hose shows 10 psi friction loss at 200 gpm. What will 200 feet of the same hose show at the same flow?
+    - 5 psi
+    - 40 psi
+    - **20 psi** (answer)
+    - 10 psi
+  - Why: First friction loss principle: loss varies directly with length.
+- [ ] `ifsta-ch04-q-28` Question (p. 171)
+  - If flow velocity triples in the same hose, friction loss becomes about:
+    - 3 times greater
+    - 6 times greater
+    - **9 times greater** (answer)
+    - Unchanged
+  - Why: Friction loss varies with the square of velocity.
+- [ ] `ifsta-ch04-q-29` Question (p. 172)
+  - At the same flow, how does friction loss in 2.5-inch hose compare with 3-inch hose?
+    - About half
+    - About the same
+    - **About 2.5 times greater** (answer)
+    - About 10 times greater
+  - Why: Friction loss varies inversely with about the fifth power of diameter.
+- [ ] `ifsta-ch04-q-30` Question (p. 172)
+  - Which friction loss principle says loss is about the same regardless of water pressure at a given velocity?
+    - Velocity
+    - Diameter
+    - Length
+    - **Pressure** (answer)
+  - Why: That is the fourth principle.
+- [ ] `ifsta-ch04-q-31` Question (p. 172)
+  - When hose diameter doubles, the area of the opening becomes about:
+    - The same
+    - Eight times as large
+    - **Four times as large** (answer)
+    - Twice as large
+  - Why: That is why larger hose moves much more water.
+- [ ] `ifsta-ch04-q-32` Question (p. 173)
+  - How compressible is water?
+    - **Almost incompressible; 30,000 psi shrinks it only about 1 percent** (answer)
+    - Very compressible
+    - Compresses like air
+    - Compresses 10 percent at 100 psi
+  - Why: So water pumped into one end of a hose comes out the other.
+- [ ] `ifsta-ch04-q-33` Question (p. 174)
+  - What is critical velocity?
+    - The top speed of a pump
+    - The velocity needed to draft
+    - **The point where laminar flow turns turbulent and delivered flow starts to drop** (answer)
+    - The speed of a nozzle stream
+  - Why: Use larger, parallel or siamesed lines to move more water past that point.
+- [ ] `ifsta-ch04-q-34` Question (p. 174)
+  - What happens to effective hose diameter as turbulence increases?
+    - It doubles
+    - It increases
+    - **It decreases** (answer)
+    - It stays the same
+  - Why: Turbulent water near the walls narrows the clear flow path.
 ## Chapter 5
 
 - [ ] `ifsta-ch05-card-01` Flashcard (p. 200)
@@ -199,6 +1228,202 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Put out chimney fires with a fine mist
     - Supply a master stream
   - Why: It is a hardened hollow rod driven through a surface with a maul to reach a hidden fire.
+- [ ] `ifsta-ch05-q-04` Question (p. 187)
+  - What are the three basic fire streams?
+    - Foam, water and steam
+    - **Solid, fog and broken** (answer)
+    - Straight, wide and narrow
+    - Laminar, turbulent and critical
+  - Why: Each comes from a different nozzle type.
+- [ ] `ifsta-ch05-q-05` Question (p. 187)
+  - Flows above what rate are generally considered master streams?
+    - 500 gpm
+    - 250 gpm
+    - **350 gpm** (answer)
+    - 150 gpm
+  - Why: Handlines generally flow less than 350 gpm.
+- [ ] `ifsta-ch05-q-06` Question (p. 187)
+  - Which forces act on a fire stream after it leaves the nozzle?
+    - Only wind
+    - Only gravity
+    - **Velocity, gravity, wind and air friction** (answer)
+    - Pump pressure
+  - Why: These limit reach and shape.
+- [ ] `ifsta-ch05-q-07` Question (p. 188)
+  - Why can a solid stream reach the seat of a fire better than a fog stream?
+    - It uses foam
+    - It is hotter
+    - It has more water
+    - **It stays tight with little spray or shower** (answer)
+  - Why: The smooth bore keeps the stream compact.
+- [ ] `ifsta-ch05-q-08` Question (p. 188)
+  - Using R = ½P + 26, what is the approximate reach of a ¾-inch smooth bore tip at 50 psi?
+    - **51 feet** (answer)
+    - 61 feet
+    - 76 feet
+    - 26 feet
+  - Why: ½ x 50 + 26 = 51 feet.
+- [ ] `ifsta-ch05-q-09` Question (p. 188)
+  - For smooth bore tips larger than ¾ inch, what is added to the reach formula?
+    - Nothing
+    - 10 feet per inch
+    - **5 feet for each extra ⅛ inch** (answer)
+    - 1 foot per psi
+  - Why: A 1-inch tip at 50 psi reaches about 61 feet.
+- [ ] `ifsta-ch05-q-10` Question (p. 189)
+  - What is the customary formula for flow from a smooth bore nozzle?
+    - **GPM = 29.7 x d² x √NP** (answer)
+    - GPM = C x Q² x L
+    - GPM = NP + FL
+    - GPM = 0.5 x H
+  - Why: d is tip diameter in inches; NP is nozzle pressure in psi.
+- [ ] `ifsta-ch05-q-11` Question (p. 190)
+  - About how much does a 1-inch smooth bore tip flow at 50 psi?
+    - **210 gpm** (answer)
+    - 150 gpm
+    - 265 gpm
+    - 325 gpm
+  - Why: 29.7 x 1 x √50 is about 210 gpm.
+- [ ] `ifsta-ch05-q-12` Question (p. 190)
+  - In a periphery-deflected fog nozzle, what decides the stream pattern?
+    - The tip size
+    - The hose diameter
+    - The pump pressure
+    - **The relative position of the inner stem and outer barrel** (answer)
+  - Why: A wide deflection gives a wide fog; narrow gives a narrow pattern.
+- [ ] `ifsta-ch05-q-13` Question (p. 190)
+  - Impinging-jet fog nozzles mostly produce:
+    - A solid stream
+    - **A wide-angle fog pattern** (answer)
+    - Foam
+    - A broken stream
+  - Why: Some combine with a smooth bore tip in an over-and-under configuration.
+- [ ] `ifsta-ch05-q-14` Question (p. 191)
+  - What angle range does a narrow fog pattern cover?
+    - **15 to 45 degrees** (answer)
+    - 80 to 120 degrees
+    - 45 to 80 degrees
+    - 0 to 15 degrees
+  - Why: Wide fog is about 45 to 80 degrees.
+- [ ] `ifsta-ch05-q-15` Question (p. 192)
+  - A constant flow fog nozzle:
+    - Makes only a solid stream
+    - **Flows the same volume on every pattern at a set nozzle pressure** (answer)
+    - Needs no pressure
+    - Changes gpm with each pattern
+  - Why: Most operate at 100 psi, though some use 50 or 75 psi.
+- [ ] `ifsta-ch05-q-16` Question (p. 192)
+  - With a selectable gallonage nozzle, what happens if the driver/operator does not supply the needed pressure?
+    - The nozzle shuts off
+    - **The line will not deliver the gallonage selected** (answer)
+    - Nothing
+    - The flow increases
+  - Why: The D/O must know the gallonage setting to figure friction loss and PDP.
+- [ ] `ifsta-ch05-q-17` Question (p. 192)
+  - How does an automatic fog nozzle keep a steady nozzle pressure?
+    - It uses a pressure governor
+    - The firefighter turns a dial
+    - **A spring device opens or closes the space at the baffle as water pressure changes** (answer)
+    - It cannot
+  - Why: As pump pressure rises, the opening enlarges to pass more flow.
+- [ ] `ifsta-ch05-q-18` Question (p. 193)
+  - Why can an automatic nozzle's stream be misleading?
+    - It is noisy
+    - It is always too wide
+    - It changes color
+    - **It looks good even when flow is too low for suppression** (answer)
+  - Why: The D/O must still supply adequate discharge pressure.
+- [ ] `ifsta-ch05-q-19` Question (p. 193)
+  - High-pressure fog nozzles can operate up to about what pressure?
+    - 100 psi
+    - **800 psi** (answer)
+    - 200 psi
+    - 1,500 psi
+  - Why: They give fast, fine spray at low volume, useful for wildland fires.
+- [ ] `ifsta-ch05-q-20` Question (p. 193)
+  - At what nozzle pressure do most master stream fog appliances operate?
+    - 80 psi
+    - **100 psi** (answer)
+    - 150 psi
+    - 50 psi
+  - Why: Smooth bore master streams use 80 psi.
+- [ ] `ifsta-ch05-q-21` Question (p. 194)
+  - What are the three basic master stream device types?
+    - Fog, smooth and broken
+    - **Fixed, combination and portable** (answer)
+    - Handline, deck and aerial
+    - Front, rear and side
+  - Why: A fixed device is often called a deck gun.
+- [ ] `ifsta-ch05-q-22` Question (p. 194)
+  - What limits a detachable ladder pipe's movement?
+    - It moves only side to side
+    - **It moves only vertically, unless a firefighter at the tip or ropes control it** (answer)
+    - It cannot move
+    - It rotates fully
+  - Why: Pre-piped waterways can be moved up, down and side to side from the turntable.
+- [ ] `ifsta-ch05-q-23` Question (p. 194)
+  - Why might a combination master stream device have flow limits?
+    - It has no tip
+    - It uses smaller hose
+    - It is lighter
+    - **When removed and placed on the ground, it is less stable** (answer)
+  - Why: Ground monitors can move under high flow.
+- [ ] `ifsta-ch05-q-24` Question (p. 195)
+  - Cellar nozzles generally operate at what pressure?
+    - 80 psi
+    - 150 psi
+    - **100 psi** (answer)
+    - 50 psi
+  - Why: Distributor nozzles generally operate at 50 psi.
+- [ ] `ifsta-ch05-q-25` Question (p. 195)
+  - How do cellar and distributor nozzles spread water?
+    - **In 360 degrees from a rotating head** (answer)
+    - As foam
+    - In a straight line
+    - Only downward
+  - Why: They are lowered through openings into basements, attics or voids.
+- [ ] `ifsta-ch05-q-26` Question (p. 195)
+  - Why add an in-line shutoff valve when using a cellar or distributor nozzle?
+    - To prime the pump
+    - To raise pressure
+    - To add foam
+    - **They usually have no shutoff of their own** (answer)
+  - Why: Put the valve away from the nozzle for safety.
+- [ ] `ifsta-ch05-q-27` Question (p. 198)
+  - What is the customary formula for solid stream nozzle reaction?
+    - NR = ½P + 26
+    - NR = 29.7 x d² x √NP
+    - NR = 0.0505 x Q x √NP
+    - **NR = 1.57 x d² x NP** (answer)
+  - Why: d is tip diameter in inches and NP is nozzle pressure.
+- [ ] `ifsta-ch05-q-28` Question (p. 198)
+  - About how much reaction does a 1¼-inch solid stream tip have at 50 psi?
+    - About 60 lb
+    - About 300 lb
+    - **About 120 lb** (answer)
+    - About 200 lb
+  - Why: 1.57 x 1.25² x 50 is about 123 lb.
+- [ ] `ifsta-ch05-q-29` Question (p. 198)
+  - Which quick fireground estimate gives approximate solid stream nozzle reaction?
+    - NR = Q x 2
+    - **NR = Q/3** (answer)
+    - NR = NP/2
+    - NR = d x 10
+  - Why: Q is total flow in gpm.
+- [ ] `ifsta-ch05-q-30` Question (p. 198)
+  - Which formula estimates fog nozzle reaction?
+    - NR = 0.434 x H
+    - NR = 1.57 x d² x NP
+    - NR = Q/3
+    - **NR = 0.0505 x Q x √NP** (answer)
+  - Why: Q is gpm and NP is nozzle pressure.
+- [ ] `ifsta-ch05-q-31` Question (p. 197)
+  - Who determines the best preconnected attack line setups?
+    - **The department, though the D/O should know the nozzle reaction crews will face** (answer)
+    - The nozzle manufacturer
+    - The state
+    - The driver/operator alone
+  - Why: Knowing reaction helps safety and efficiency.
 ## Chapter 6
 
 - [ ] `ifsta-ch06-card-01` Flashcard (p. 204)
@@ -245,6 +1470,181 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - A valve that lowers standpipe pressure
     - A double-female adapter
   - Why: A manifold takes a large-diameter supply and feeds several smaller lines.
+- [ ] `ifsta-ch06-q-06` Question (p. 211)
+  - What is a simple hose layout?
+    - **A single line, or multiple lines of equal diameter and length** (answer)
+    - Any layout with a wye
+    - A layout with an elevated waterway
+    - Any layout with a siamese
+  - Why: Complex layouts mix diameters and lengths, so losses differ.
+- [ ] `ifsta-ch06-q-07` Question (p. 211)
+  - When several hoselines of different diameters come off one pumper, what sets the PDP?
+    - **The highest pressure needed, with the other discharges gated down** (answer)
+    - The average
+    - The lowest pressure needed
+    - The intake pressure
+  - Why: Partially close the valves on the lines that need less.
+- [ ] `ifsta-ch06-q-08` Question (p. 211)
+  - Why avoid wyed attack lines of unequal flow, size or length?
+    - **Wyes have no gauges, so crews must guess valve settings and may get too much or too little** (answer)
+    - Wyes add 25 psi
+    - They need a flowmeter
+    - Wyes are heavy
+  - Why: A valve moved by accident can also create dangerous conditions.
+- [ ] `ifsta-ch06-q-09` Question (p. 211)
+  - Attack lines off a wye typically range in size from:
+    - 1 to 1.5 inches
+    - **1.5 to 2.5 inches** (answer)
+    - 4 to 5 inches
+    - 3 to 4 inches
+  - Why: The supply line to the wye is often 2.5, 3, 4 or 5 inches.
+- [ ] `ifsta-ch06-q-10` Question (p. 212)
+  - In an equal wyed layout, what is TPL?
+    - Nozzle pressure only
+    - **FL of the supply line + FL of one attack line + wye loss if over 350 gpm + EP** (answer)
+    - FL of the supply line only
+    - FL of both attack lines plus the supply line
+  - Why: Only one of the equal attack lines is counted.
+- [ ] `ifsta-ch06-q-11` Question (p. 212)
+  - Two equal-length lines are siamesed. Their friction loss is about what share of one line flowing the same total?
+    - About 50 percent
+    - About the same
+    - **About 25 percent** (answer)
+    - About 10 percent
+  - Why: That is why siamesed lines move large flows efficiently.
+- [ ] `ifsta-ch06-q-12` Question (p. 213)
+  - For PDP to a master stream device, what appliance loss does this manual add?
+    - **25 psi** (answer)
+    - 10 psi
+    - 0 psi
+    - 50 psi
+  - Why: It is a set value for the master stream appliance.
+- [ ] `ifsta-ch06-q-13` Question (p. 213)
+  - When a detachable ladder pipe is used, what must be part of the TPL?
+    - **Friction loss of hose and ladder pipe, elevation, and any appliances** (answer)
+    - Only the hose
+    - Only elevation
+    - Only the nozzle
+  - Why: Aerial waterways have bends and swivels that add loss.
+- [ ] `ifsta-ch06-q-14` Question (p. 213)
+  - Where can a driver/operator find set pressures for FDCs in their area?
+    - On the hydrant
+    - On the pump panel
+    - From the water company
+    - **From department policy, preincident plans and FDC faceplate labels** (answer)
+  - Why: Elevation works the same in a standpipe as in hose.
+- [ ] `ifsta-ch06-q-15` Question (p. 214)
+  - Without flowmeters, how does a driver/operator find PDP for multiple different lines?
+    - Guess
+    - Set 150 psi
+    - Use the lowest
+    - **Estimate each line's gpm, calculate each friction loss, and pump to the highest** (answer)
+  - Why: Flowmeters make this much easier.
+- [ ] `ifsta-ch06-q-16` Question (p. 207)
+  - Using FL = CQ²L with C = 2, what is the loss in 300 feet of 2.5-inch hose flowing 250 gpm?
+    - 15 psi
+    - **37.5 psi** (answer)
+    - 25 psi
+    - 50 psi
+  - Why: Q = 2.5, Q² = 6.25, L = 3. 2 x 6.25 x 3 = 37.5 psi.
+- [ ] `ifsta-ch06-q-17` Question (p. 207)
+  - Using FL = CQ²L with C = 15.5, what is the loss in 200 feet of 1.75-inch hose flowing 150 gpm?
+    - about 140 psi
+    - about 46 psi
+    - about 35 psi
+    - **about 70 psi** (answer)
+  - Why: Q = 1.5, Q² = 2.25, L = 2. 15.5 x 2.25 x 2 = 69.75 psi.
+- [ ] `ifsta-ch06-q-18` Question (p. 207)
+  - In FL = CQ²L, what does L stand for?
+    - Loss
+    - Hose length in feet
+    - Lift
+    - **Hose length in feet divided by 100** (answer)
+  - Why: Q is gpm divided by 100 too.
+- [ ] `ifsta-ch06-q-19` Question (p. 207)
+  - A line flows 100 gpm with 10 psi friction loss. If flow rises to 200 gpm, the loss becomes about:
+    - 30 psi
+    - **40 psi** (answer)
+    - 20 psi
+    - 100 psi
+  - Why: Twice the flow means about four times the loss.
+- [ ] `ifsta-ch06-q-20` Question (p. 210)
+  - A nozzle is 40 feet above the pump. Using the rule of thumb, what is the elevation pressure?
+    - -20 psi
+    - +40 psi
+    - **+20 psi** (answer)
+    - +10 psi
+  - Why: 0.5 psi x 40 feet = 20 psi, added because the nozzle is above the pump.
+- [ ] `ifsta-ch06-q-21` Question (p. 210)
+  - A line runs 30 feet down to a basement-level garage. How does elevation affect PDP?
+    - Add 30 psi
+    - **Subtract 15 psi** (answer)
+    - Add 15 psi
+    - No effect
+  - Why: Below the pump, gravity helps, so it is a gain.
+- [ ] `ifsta-ch06-q-22` Question (p. 210)
+  - What is the true elevation constant that 0.5 psi per foot rounds?
+    - 1 psi per foot
+    - 0.5 psi per foot exactly
+    - **0.434 psi per foot** (answer)
+    - 2.304 psi per foot
+  - Why: 0.5 is used to make fireground math easier.
+- [ ] `ifsta-ch06-q-23` Question (p. 204)
+  - A fog nozzle needs 100 psi. The total pressure loss is 45 psi. What is the PDP?
+    - 100 psi
+    - **145 psi** (answer)
+    - 55 psi
+    - 200 psi
+  - Why: PDP = NP + TPL = 100 + 45.
+- [ ] `ifsta-ch06-q-24` Question (p. 204)
+  - A smooth bore handline at 50 psi has 30 psi friction loss and the nozzle is 20 feet above the pump. What is the PDP?
+    - **90 psi** (answer)
+    - 70 psi
+    - 100 psi
+    - 80 psi
+  - Why: 50 + 30 + 10 (elevation) = 90 psi.
+- [ ] `ifsta-ch06-q-25` Question (p. 209)
+  - A wye flows 300 gpm in total. What appliance loss applies?
+    - 25 psi
+    - 5 psi
+    - **0 psi** (answer)
+    - 10 psi
+  - Why: Appliances other than master streams add loss only at 350 gpm or more.
+- [ ] `ifsta-ch06-q-26` Question (p. 208)
+  - Which is NOT one of the methods for finding friction loss coefficients?
+    - **Guessing from hose color** (answer)
+    - Testing your own hose
+    - Published data
+    - Standard hydraulic calculations
+  - Why: Testing combined with published data is also an option.
+- [ ] `ifsta-ch06-q-27` Question (p. 208)
+  - When testing hose for friction loss, what should you use?
+    - Mixed hose from several makers
+    - Only pitot tubes
+    - **One diameter, construction and manufacturer at a time, with calibrated gauges** (answer)
+    - Only new hose
+  - Why: In-line gauges should be calibrated in steps of 5 psi or less.
+- [ ] `ifsta-ch06-q-28` Question (p. 207)
+  - Which formula finds a hose's coefficient from test results?
+    - C = NP / FL
+    - **C = FL / (Q² x L)** (answer)
+    - C = Q² x L
+    - C = FL x L
+  - Why: It is the friction loss formula solved for C.
+- [ ] `ifsta-ch06-q-29` Question (p. 218)
+  - What is net pump discharge pressure?
+    - The total pressure loss
+    - The intake pressure
+    - The nozzle pressure
+    - **The difference between the pump's intake and discharge pressures** (answer)
+  - Why: It is also called engine pressure.
+- [ ] `ifsta-ch06-q-30` Question (p. 207)
+  - Using FL = CQ²L with C = 2, what is the loss in 500 feet of 2.5-inch hose flowing 200 gpm?
+    - 100 psi
+    - **40 psi** (answer)
+    - 80 psi
+    - 20 psi
+  - Why: Q = 2, Q² = 4, L = 5. 2 x 4 x 5 = 40 psi.
 ## Chapter 7
 
 - [ ] `ifsta-ch07-card-01` Flashcard (p. 262)
@@ -277,6 +1677,202 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - It has no electronics
     - **It has only one moving part** (answer)
   - Why: The spring is the only moving part.
+- [ ] `ifsta-ch07-q-04` Question (p. 264)
+  - A kink or partly closed valve in a hoseline shows on a flowmeter as:
+    - No change
+    - A pressure increase only
+    - **A change (drop) in the flowmeter reading** (answer)
+    - A sudden jump in flow
+  - Why: A burst hose instead causes a sudden drop in volume at the nozzle while the flowmeter still shows the right gpm.
+- [ ] `ifsta-ch07-q-05` Question (p. 264)
+  - Which is a possible cause of falling flow readings while supplying a standpipe?
+    - A full water tank
+    - A new hose
+    - **Restrictor plates or discharge valves left open in the system** (answer)
+    - Too many firefighters
+  - Why: Collapsed structural members or loads falling on hose can also restrict flow.
+- [ ] `ifsta-ch07-q-06` Question (p. 264)
+  - Why are flowmeters especially useful with automatic nozzles?
+    - They are required by law
+    - They replace the nozzle
+    - **Automatic nozzles keep nozzle pressure steady and can hide low flow** (answer)
+    - They add foam
+  - Why: The flowmeter confirms real gpm out of the discharge.
+- [ ] `ifsta-ch07-q-07` Question (p. 264)
+  - In relay pumping, what is the minimum intake pressure the relay pumper should keep?
+    - 50 psi
+    - 100 psi
+    - 10 psi
+    - **20 psi** (answer)
+  - Why: Do not let intake pressure drop below 20 psi.
+- [ ] `ifsta-ch07-q-08` Question (p. 264)
+  - In a relay, which pumpers with electronic governors should run in rpm (throttle) mode?
+    - All of them
+    - **Relay pumpers other than the attack pumper** (answer)
+    - Only the attack pumper
+    - None
+  - Why: This avoids overpressurizing the next pumper in the relay.
+- [ ] `ifsta-ch07-q-09` Question (p. 265)
+  - When crews shut down a nozzle, what keeps the other lines from getting a pressure spike?
+    - The intake strainer
+    - **The pressure control device or governor in psi mode** (answer)
+    - The tank-to-pump valve
+    - The flowmeter
+  - Why: A governor in rpm mode does not compensate automatically.
+- [ ] `ifsta-ch07-q-10` Question (p. 265)
+  - Why can you not set flow on a charged standpipe before crews open nozzles?
+    - Flowmeters read only pressure
+    - **There is no flow until nozzles open** (answer)
+    - It is against SOP
+    - The pump is not engaged
+  - Why: Use the flowmeter and pressure gauge together once water flows.
+- [ ] `ifsta-ch07-q-11` Question (p. 265)
+  - Which is a variable that makes flowmeters hard to use with sprinkler systems?
+    - **Number of sprinklers activated** (answer)
+    - Apparatus age
+    - Nozzle type
+    - Hose color
+  - Why: Stationary fire pumps, hazard class, system design and water source strength also matter.
+- [ ] `ifsta-ch07-q-12` Question (p. 265)
+  - How does a manual hydraulic calculator work?
+    - It connects to the pump
+    - It measures pressure
+    - **A slide or dial reveals flows, hose sizes and lay lengths** (answer)
+    - It runs on batteries
+  - Why: Electronic versions use preprogrammed formulas.
+- [ ] `ifsta-ch07-q-13` Question (p. 266)
+  - What is the purpose of a pressure governor preset button?
+    - **To apply and hold a set pressure for a common preconnect** (answer)
+    - To shut down the engine
+    - To open the tank valve
+    - To prime the pump
+  - Why: Presets are worked out before an incident, not at the scene.
+- [ ] `ifsta-ch07-q-14` Question (p. 266)
+  - Which NFPA standard can be the source of some AHJ flow requirements, such as 300 gpm from two handlines?
+    - **NFPA 1710** (answer)
+    - NFPA 1901
+    - NFPA 1582
+    - NFPA 1550
+  - Why: It covers deployment of career fire departments.
+- [ ] `ifsta-ch07-q-15` Question (p. 266)
+  - Under the example residential fire requirement, how much uninterrupted water supply must be set up?
+    - 500 gpm for 20 minutes
+    - 1,000 gpm for 60 minutes
+    - **400 gpm for 30 minutes** (answer)
+    - 200 gpm for 10 minutes
+  - Why: Plus 300 gpm from two handlines of at least 100 gpm each.
+- [ ] `ifsta-ch07-q-16` Question (p. 266)
+  - What does a department pump chart usually contain?
+    - **PDPs for the apparatus's equipment and common hose layouts** (answer)
+    - Hydrant locations only
+    - Engine oil specs
+    - Driver schedules
+  - Why: Charts may also include TPLs, SOPs and target hazards like FDC locations.
+- [ ] `ifsta-ch07-q-17` Question (p. 267)
+  - When calculating PDP for a pump chart, what should you round to?
+    - The nearest 1 psi
+    - The nearest 10 psi
+    - **The nearest 5 psi** (answer)
+    - Do not round
+  - Why: Do not exceed the hose test pressure or department maximum.
+- [ ] `ifsta-ch07-q-18` Question (p. 267)
+  - For a wyed layout on a pump chart, what length is used?
+    - 100 feet
+    - **The distance between the pumper and the wye** (answer)
+    - Total of all hose
+    - Attack line length only
+  - Why: Keep the guideline in mind when building charts.
+- [ ] `ifsta-ch07-q-19` Question (p. 267)
+  - On the sample chart, a hydrant that drops 0 to 10 percent from static to residual can supply about:
+    - 2 more times the current flow
+    - None
+    - **3 more times the current flow** (answer)
+    - 1 more times the current flow
+  - Why: A drop of 11 to 15 percent allows about 2 more times; 16 to 20 percent about 1 more.
+- [ ] `ifsta-ch07-q-20` Question (p. 267)
+  - The sample pump chart lists elevation per floor as:
+    - 25 psi
+    - 2 psi
+    - **5 psi** (answer)
+    - 10 psi
+  - Why: Per foot it lists 0.5 psi.
+- [ ] `ifsta-ch07-q-21` Question (p. 270)
+  - What does a pressure governor control?
+    - Tank level
+    - Foam ratio
+    - **Engine speed, to keep pump pressure from becoming excessive** (answer)
+    - Water temperature
+  - Why: It responds to changes in discharge.
+- [ ] `ifsta-ch07-q-22` Question (p. 263)
+  - Which type of flowmeter is the earliest design?
+    - Spring probe
+    - Ultrasonic
+    - **Paddlewheel** (answer)
+    - Pitot
+  - Why: It sits on top of a straight section of pipe.
+- [ ] `ifsta-ch07-q-23` Question (p. 262)
+  - Do all discharges need a flowmeter under NFPA 1900?
+    - **No, but any discharge with one must also have a pressure gauge** (answer)
+    - Only intakes
+    - Yes
+    - Only preconnects
+  - Why: Flowmeters only read when water is flowing.
+- [ ] `ifsta-ch07-q-24` Question (p. 263)
+  - What can a flowmeter monitor show besides current flow on each discharge?
+    - Hydrant location
+    - Wind speed
+    - **Total flow during the incident and foam used** (answer)
+    - Engine oil level
+  - Why: It can also show total real-time flow.
+- [ ] `ifsta-ch07-q-25` Question (p. 261)
+  - Which are the three general categories of fireground calculations?
+    - Friction, elevation and appliances only
+    - **Instruments, pump charts and estimation methods** (answer)
+    - Hydrants, hose and nozzles
+    - Gauges, radios and maps
+  - Why: Any method used should be safe and effective.
+- [ ] `ifsta-ch07-q-26` Question (p. 261)
+  - NFPA 1010 says a D/O must be able to calculate friction loss and flow by:
+    - Asking the IC
+    - Exact laboratory testing
+    - **Estimation methods** (answer)
+    - Computer only
+  - Why: Appendix E covers estimation methods like the Condensed Q.
+- [ ] `ifsta-ch07-q-27` Question (p. 261)
+  - Why should departments run their own tests on their hose and appliances?
+    - To sell old hose
+    - To skip pump charts
+    - It is required daily
+    - **To get results that fit their own equipment** (answer)
+  - Why: Also follow the manufacturer's recommendations.
+- [ ] `ifsta-ch07-q-28` Question (p. 268)
+  - On the sample pump chart, what pressure is held for sprinkler systems?
+    - **150 psi** (answer)
+    - 250 psi
+    - 100 psi
+    - 200 psi
+  - Why: Charts list standard pressures for common layouts.
+- [ ] `ifsta-ch07-q-29` Question (p. 268)
+  - The sample pump chart allows computations rounded to the nearest:
+    - 50 psi
+    - 1 psi
+    - 25 psi
+    - **5 psi** (answer)
+  - Why: Table values are rounded to whole numbers.
+- [ ] `ifsta-ch07-q-30` Question (p. 269)
+  - In the NFA fire flow formula, fire flow equals:
+    - Height × width ÷ 2
+    - **Length × width ÷ 3** (answer)
+    - Area × 10
+    - Length + width
+  - Why: Length and width are of the involved floor, in feet.
+- [ ] `ifsta-ch07-q-31` Question (p. 269)
+  - The NFA fire flow formula is considered most reliable when how many floors are involved?
+    - Ten or fewer
+    - Only one
+    - **Four or fewer** (answer)
+    - Any number
+  - Why: Partly involved floors use a percentage.
 ## Chapter 8
 
 - [ ] `ifsta-ch08-card-01` Flashcard (p. 310)
@@ -316,6 +1912,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - **To keep hydrant pressure from flowing back and damaging the tank** (answer)
     - To prime the pump
   - Why: When the pump is on a pressurized source, the check valve keeps that pressure out of the tank.
+- [ ] `ifsta-ch08-q-05` Question (p. 274)
+  - Why is a centrifugal pump called a non-positive displacement pump?
+    - It moves a set amount of water per turn
+    - It uses pistons
+    - It needs no impeller
+    - **It does not pump a definite amount of water each revolution** (answer)
+  - Why: It builds pressure by speeding up the water.
+- [ ] `ifsta-ch08-q-06` Question (p. 274)
+  - Where does water enter a centrifugal impeller?
+    - The stripping edge
+    - The discharge
+    - The volute
+    - **The impeller eye at the center** (answer)
+  - Why: The spinning impeller throws water outward.
+- [ ] `ifsta-ch08-q-07` Question (p. 274)
+  - What decides how much pressure a centrifugal pump develops?
+    - **How fast the impeller turns** (answer)
+    - The size of the tank
+    - The nozzle type
+    - The hose length
+  - Why: Faster rotation overcomes more back pressure and elevation.
+- [ ] `ifsta-ch08-q-08` Question (p. 274)
+  - A larger impeller eye allows:
+    - **Greater flow** (answer)
+    - Higher pressure
+    - Less friction loss
+    - Self-priming
+  - Why: Impeller size sets the pump's volume capacity.
+- [ ] `ifsta-ch08-q-09` Question (p. 274)
+  - Typically, how much faster does the impeller turn than the engine?
+    - About the same
+    - Slower than the engine
+    - **About 1.5:1 to 2.5:1** (answer)
+    - About 10:1
+  - Why: The ratio depends on the powertrain setup.
+- [ ] `ifsta-ch08-q-10` Question (p. 275)
+  - If impeller speed doubles with all else equal, discharge pressure becomes about:
+    - Half
+    - The same
+    - Twice as much
+    - **Four times as much** (answer)
+  - Why: Pressure rises roughly with the square of the speed change.
+- [ ] `ifsta-ch08-q-11` Question (p. 275)
+  - What happens to a centrifugal pump's discharge pressure when it is fed by a hydrant?
+    - The pump must slow down
+    - It cannot be used
+    - **Incoming pressure adds to the pressure the pump builds** (answer)
+    - Incoming pressure is lost
+  - Why: Water flows through even when the impeller is not turning.
+- [ ] `ifsta-ch08-q-12` Question (p. 275)
+  - Which is true of a centrifugal pump?
+    - **It cannot pump air or self-prime** (answer)
+    - It needs no water source
+    - It only works at draft
+    - It can pump air and self-prime
+  - Why: Air lock can keep it from building pressure.
+- [ ] `ifsta-ch08-q-13` Question (p. 275)
+  - What are the three main factors affecting a centrifugal pump's discharge pressure?
+    - Tank size, hose color, nozzle type
+    - Elevation, wind, temperature
+    - Engine age, tire pressure, fuel
+    - **Water discharged, impeller speed, and incoming pressure** (answer)
+  - Why: Closing the discharge builds high pressure; a big opening keeps it low.
+- [ ] `ifsta-ch08-q-14` Question (p. 276)
+  - What are the three types of centrifugal pumps covered?
+    - Piston, gear and vane
+    - **Single-stage, two-stage and multistage** (answer)
+    - Low, medium and high
+    - Front, midship and rear
+  - Why: Single-stage pumps have become the mainstream fire pump.
+- [ ] `ifsta-ch08-q-15` Question (p. 276)
+  - In a double-suction impeller, how does water enter?
+    - Through the volute
+    - From the tank only
+    - **Through both eyes, canceling lateral thrust** (answer)
+    - Through one eye
+  - Why: Opposed flows balance each other (Newton's Third Law).
+- [ ] `ifsta-ch08-q-16` Question (p. 276)
+  - Why do two-stage pumps have identical impellers?
+    - To save cost
+    - They do not
+    - **So the stages can be linked in series for pressure or parallel for volume** (answer)
+    - To reduce weight
+  - Why: A transfer valve switches between the modes.
+- [ ] `ifsta-ch08-q-17` Question (p. 277)
+  - In the pressure (series) position of a two-stage pump, available volume is limited to about:
+    - All of the rated capacity
+    - **Half the rated capacity** (answer)
+    - A quarter
+    - Twice the capacity
+  - Why: Water passes through both impellers in turn.
+- [ ] `ifsta-ch08-q-18` Question (p. 277)
+  - A two-stage pump rated at 1,000 gpm at 150 psi is in volume mode. Each impeller supplies:
+    - 2,000 gpm
+    - 1,000 gpm
+    - **500 gpm** (answer)
+    - 250 gpm
+  - Why: The two impellers together give 1,000 gpm.
+- [ ] `ifsta-ch08-q-19` Question (p. 277)
+  - In the volume (parallel) position, the transfer valve is:
+    - Removed
+    - Closed, sending all water to the first impeller
+    - Locked
+    - **Open, so each impeller takes water from the source** (answer)
+  - Why: In the pressure position, the flap valve is closed.
+- [ ] `ifsta-ch08-q-20` Question (p. 278)
+  - What is changeover?
+    - Switching from tank to hydrant
+    - Changing hydrants
+    - **Switching a two-stage pump between pressure and volume** (answer)
+    - Switching apparatus drivers
+  - Why: Follow the manufacturer's recommended flow rate for the switch.
+- [ ] `ifsta-ch08-q-21` Question (p. 278)
+  - Why is switching from volume to pressure dangerous?
+    - It stops the pump
+    - It cools the engine
+    - It drains the tank
+    - **It can double discharge pressure suddenly** (answer)
+  - Why: It can hurt firefighters and damage hose and the pump.
+- [ ] `ifsta-ch08-q-22` Question (p. 278)
+  - During size-up, which transfer valve position should the D/O usually start in to supply enough water?
+    - Series (pressure)
+    - Either
+    - **Parallel (volume)** (answer)
+    - Neutral
+  - Why: Switch to series only if higher pressure is needed.
+- [ ] `ifsta-ch08-q-23` Question (p. 278)
+  - When making a changeover on a power-operated transfer valve, net pump discharge pressure should not exceed:
+    - 100 psi
+    - 200 psi
+    - **50 psi** (answer)
+    - 150 psi
+  - Why: Many power transfer valves can work up to 200 psi, which is a hazard.
+- [ ] `ifsta-ch08-q-24` Question (p. 278)
+  - What happens if a clapper valve sticks in a two-stage pump?
+    - The pump self-primes
+    - Nothing
+    - The pump runs cooler
+    - **The pump will not work properly in series** (answer)
+  - Why: Water churns back to the intake when the transfer valve operates.
+- [ ] `ifsta-ch08-q-25` Question (p. 278)
+  - How can you check a clapper valve?
+    - Run the pump dry
+    - Tap the pump casing
+    - Look at the gauge
+    - **Pull the strainer from a large intake and reach in with a long wooden dowel** (answer)
+  - Why: The clapper must swing freely.
+- [ ] `ifsta-ch08-q-26` Question (p. 280)
+  - Multistage pumps can use up to how many impellers in series?
+    - Eight
+    - Three
+    - Two
+    - **Four** (answer)
+  - Why: They are found where high pressure is needed, such as for tall high-rises.
+- [ ] `ifsta-ch08-q-27` Question (p. 280)
+  - What happens as wear rings wear and clearance grows?
+    - **More water slips back to the intake, so the pump loses capacity** (answer)
+    - Pressure rises
+    - The pump gets more efficient
+    - Nothing
+  - Why: Needing higher rpm to reach rated capacity during tests is an early sign.
+- [ ] `ifsta-ch08-q-28` Question (p. 280)
+  - What causes wear on impellers and wear rings?
+    - Cold water
+    - **Sediment and sand in the water** (answer)
+    - Low rpm
+    - Foam
+  - Why: Impellers can turn near 4,000 rpm at capacity.
+- [ ] `ifsta-ch08-q-29` Question (p. 280)
+  - Deadheading can cause:
+    - Better pressure
+    - **Steam in the pump, warped wear rings, and even rings welded to the impeller** (answer)
+    - Faster priming
+    - Lower engine temperature
+  - Why: Avoid running a pump with no water flowing.
+- [ ] `ifsta-ch08-q-30` Question (p. 281)
+  - Without a thermal relief valve, how do you prevent pump overheating?
+    - Close all discharges
+    - Increase rpm
+    - Turn off the engine immediately
+    - **Keep water moving through the pump** (answer)
+  - Why: Open a discharge, dump line, tank fill or circulator valve if the intake pipe feels warm.
+- [ ] `ifsta-ch08-q-31` Question (p. 281)
+  - What is the most common pump shaft packing material?
+    - Rubber
+    - Steel wool
+    - Plastic
+    - **Fibers impregnated with graphite or lead** (answer)
+  - Why: Mechanical seals are the other common type.
+- [ ] `ifsta-ch08-q-32` Question (p. 281)
+  - Why should packing rings allow a small water leak?
+    - To drain the pump
+    - To test pressure
+    - To prime the pump
+    - **To cool and lubricate the packing and shaft** (answer)
+  - Why: A lantern or slinger ring also helps cooling.
+- [ ] `ifsta-ch08-q-33` Question (p. 281)
+  - Too much leakage at the intake-side shaft seal can:
+    - Raise discharge pressure
+    - Cool the engine
+    - **Hinder drafting or pumping from the onboard tank** (answer)
+    - Nothing
+  - Why: Air can leak in on the intake side.
+- [ ] `ifsta-ch08-q-34` Question (p. 281)
+  - If water is not expected to flow for a long time, what should the D/O do?
+    - Shut off the engine while in gear
+    - Keep high rpm
+    - **Throttle down to idle and disengage the pump** (answer)
+    - Close the tank valve
+  - Why: This prevents overheating.
 ## Chapter 9
 
 - [ ] `ifsta-ch09-card-01` Flashcard (p. 341)
@@ -355,6 +2161,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - A defensive foam attack
     - An attack from an aerial device only
   - Why: It knocks down a fire fast from outside with a big stream.
+- [ ] `ifsta-ch09-q-05` Question (p. 319)
+  - What does NFPA 1900 require pumpers to have regarding the parking brake?
+    - **A feature that keeps the pump from throttling up unless the parking brake is set** (answer)
+    - An automatic brake release
+    - A second parking brake
+    - Nothing
+  - Why: Resetting the brake knob may fix an intermittent malfunction.
+- [ ] `ifsta-ch09-q-06` Question (p. 319)
+  - Why do some backup pump shift levers include a disconnect?
+    - **To prevent the apparatus jumping into road gear if the main system fails intermittently** (answer)
+    - To prime the pump
+    - To save fuel
+    - To cool the pump
+  - Why: The main system must be reengaged when normal operation resumes.
+- [ ] `ifsta-ch09-q-07` Question (p. 320)
+  - On most midship transfer cases, how can you tell the pump has engaged?
+    - The engine shuts off
+    - **The speedometer shows some speed at idle** (answer)
+    - The tank drains
+    - The lights flash
+  - Why: Four-wheel-drive, transmission and rear engine PTOs generally will not show this.
+- [ ] `ifsta-ch09-q-08` Question (p. 320)
+  - IFSTA recommends chocking the wheels:
+    - **Every time the D/O exits the cab** (answer)
+    - Never
+    - Only on hills
+    - Only when pumping at draft
+  - Why: In general, chock front and rear of a drive wheel.
+- [ ] `ifsta-ch09-q-09` Question (p. 320)
+  - NFPA 1900 requires the onboard tank to supply the pump's rated capacity for what share of its volume?
+    - **80 percent** (answer)
+    - 50 percent
+    - 100 percent
+    - 25 percent
+  - Why: After that, air can enter the piping and pressure may drop.
+- [ ] `ifsta-ch09-q-10` Question (p. 320)
+  - What causes cavitation when pumping from the tank?
+    - Too little pump speed
+    - A full tank
+    - Cold water
+    - **Overpumping: discharging more water than enters the pump** (answer)
+  - Why: Vapor bubbles collapse on the impeller and erode it.
+- [ ] `ifsta-ch09-q-11` Question (p. 321)
+  - Which is a sign of cavitation?
+    - Steady pressure
+    - **Intake pressure below zero and rocking discharge pressure** (answer)
+    - Cool intake valves
+    - Rising tank level
+  - Why: A gravel-like sound and collapsing intake lines are others.
+- [ ] `ifsta-ch09-q-12` Question (p. 321)
+  - Using a master stream from the tank for an initial attack is called:
+    - **A blitz attack** (answer)
+    - A defensive attack
+    - An indirect attack
+    - A transitional attack only
+  - Why: The D/O must know the tank's limits.
+- [ ] `ifsta-ch09-q-13` Question (p. 321)
+  - After engaging the pump, about what should the master discharge gauge read at idle?
+    - 150 psi
+    - **About 50 psi** (answer)
+    - 0 psi
+    - 100 psi
+  - Why: If it does not build pressure, the governor may return to idle.
+- [ ] `ifsta-ch09-q-14` Question (p. 321)
+  - Which could cause an engaged pump to fail to build pressure?
+    - The discharge is open
+    - The parking brake is set
+    - **The tank-to-pump valve is closed** (answer)
+    - The engine is warm
+  - Why: Others: pump not fully engaged, no water, air lock, empty tank, failed governor.
+- [ ] `ifsta-ch09-q-15` Question (p. 321)
+  - About what idle speed do most primer manufacturers recommend when priming?
+    - 600 rpm
+    - **1,000 rpm** (answer)
+    - 2,000 rpm
+    - 1,500 rpm
+  - Why: It gives electric primer motors enough alternator output.
+- [ ] `ifsta-ch09-q-16` Question (p. 322)
+  - Before the D/O opens a preconnect discharge, what must firefighters do?
+    - Open the nozzle
+    - **Pull the hose fully out of the bed** (answer)
+    - Call dispatch
+    - Close the wye
+  - Why: Folds left in the bed can pinch when charged.
+- [ ] `ifsta-ch09-q-17` Question (p. 322)
+  - Why should valves be opened and closed slowly?
+    - **To avoid water hammer** (answer)
+    - To raise pressure
+    - To save water
+    - To prime faster
+  - Why: Water hammer can injure firefighters and damage equipment.
+- [ ] `ifsta-ch09-q-18` Question (p. 322)
+  - Most discharge relief valves cannot control pressure below what level?
+    - 50 psi
+    - 200 psi
+    - **90 psi** (answer)
+    - 150 psi
+  - Why: With very low needed pressures, gate the valve back to hold the right pressure.
+- [ ] `ifsta-ch09-q-19` Question (p. 322)
+  - If a pump is deadheaded too long, what can the D/O open to keep water moving?
+    - The tank drain only
+    - **A circulator, bypass or booster cooling valve** (answer)
+    - The radiator
+    - The intake cap
+  - Why: The tank fill line can also circulate water.
+- [ ] `ifsta-ch09-q-20` Question (p. 323)
+  - When connecting a supply line to an intake, why open the intake bleeder valve?
+    - **To let air out ahead of the incoming water** (answer)
+    - To add foam
+    - To drain the tank
+    - To raise pressure
+  - Why: Close it once a steady stream of water flows.
+- [ ] `ifsta-ch09-q-21` Question (p. 324)
+  - Before opening the hydrant during a transition, most governor makers recommend the governor be in:
+    - Idle mode
+    - **Pressure mode** (answer)
+    - Off
+    - RPM mode
+  - Why: Without a governor, or in rpm mode, reduce the throttle first.
+- [ ] `ifsta-ch09-q-22` Question (p. 324)
+  - Generally, which transfer valve position do two-stage pumps start in?
+    - **Series (pressure)** (answer)
+    - Either
+    - Neutral
+    - Parallel (volume)
+  - Why: Switch to volume as more lines are added and more flow is needed.
+- [ ] `ifsta-ch09-q-23` Question (p. 325)
+  - What is the minimum residual pressure to keep on the master intake gauge when on a hydrant?
+    - 10 psi
+    - **20 psi** (answer)
+    - 5 psi
+    - 50 psi
+  - Why: This protects the water system and keeps a buffer.
+- [ ] `ifsta-ch09-q-24` Question (p. 325)
+  - Why must water systems keep at least 20 psi residual pressure?
+    - To fill tanks faster
+    - To meet NFPA 1900 testing
+    - **To avoid main collapse and contamination, and serve other pumpers** (answer)
+    - To cool pumps
+  - Why: Overtaxing the system can stir up sediment or pull a vacuum.
+- [ ] `ifsta-ch09-q-25` Question (p. 325)
+  - What does NFPA 1900 say is the most common way to stop backflow into the tank?
+    - A strainer
+    - **A check valve in the tank-to-pump line** (answer)
+    - A relief valve
+    - Closing the tank fill
+  - Why: Some older pumpers do not have one.
+- [ ] `ifsta-ch09-q-26` Question (p. 326)
+  - In NFPA 291 hydrant markings, a light blue top means:
+    - Class A, 1,000 to 1,499 gpm
+    - Class C, under 500 gpm
+    - Class B, 500 to 999 gpm
+    - **Class AA, 1,500 gpm or more** (answer)
+  - Why: Green is Class A, orange is Class B and red is Class C.
+- [ ] `ifsta-ch09-q-27` Question (p. 326)
+  - What color are the top and caps of a Class C hydrant (500 gpm or less)?
+    - Green
+    - Orange
+    - Light blue
+    - **Red** (answer)
+  - Why: The barrel is chrome yellow on all classes.
+- [ ] `ifsta-ch09-q-28` Question (p. 326)
+  - Which hydrants are usually the least desirable?
+    - New hydrants
+    - Those nearest the fire
+    - Those on large grid mains
+    - **Those on dead-end mains** (answer)
+  - Why: Dead-end mains have more sediment and lower capacity.
+- [ ] `ifsta-ch09-q-29` Question (p. 326)
+  - About how far apart are hydrants commonly placed in residential areas?
+    - **500 feet** (answer)
+    - 1,000 feet
+    - 100 feet
+    - 300 feet
+  - Why: In high-value commercial and industrial areas, about 300 feet.
+- [ ] `ifsta-ch09-q-30` Question (p. 323)
+  - To partly open the tank fill without causing cavitation, what tip does the book describe?
+    - Never open it
+    - Open it one full turn
+    - **Open it about the distance of your thumb, with your hand on the valve control** (answer)
+    - Open it fully
+  - Why: The tank fill comes off the discharge side and can flow a lot.
+- [ ] `ifsta-ch09-q-31` Question (p. 325)
+  - Once on a hydrant, why might the D/O open the tank fill valve?
+    - **To refill the onboard tank** (answer)
+    - To drain the pump
+    - To prime
+    - To test pressure
+  - Why: Watch the tank's maximum pressure and reset the throttle when full.
+- [ ] `ifsta-ch09-q-32` Question (p. 323)
+  - Why can a hydrant still fail in extreme cold?
+    - **Freezing below the frost line** (answer)
+    - Too much pressure
+    - Wrong cap color
+    - Low traffic
+  - Why: Cold weather can freeze water inside the hydrant.
+- [ ] `ifsta-ch09-q-33` Question (p. 324)
+  - As discharge flow increases while on a hydrant, intake pressure:
+    - Rises
+    - **Falls because of friction loss in the water system** (answer)
+    - Stays the same
+    - Doubles
+  - Why: If it falls too far, it can damage the pump or water system.
+- [ ] `ifsta-ch09-q-34` Question (p. 325)
+  - When testing a hydrant, where should residual pressure be measured?
+    - **At the location where the hydrant is tested, not at the flow hydrant** (answer)
+    - At the flowing hydrant
+    - At the water tower
+    - At the pump
+  - Why: Static and residual pressures are read on the test hydrant.
 ## Chapter 10
 
 - [ ] `ifsta-ch10-card-01` Flashcard (p. 381)
@@ -362,7 +2378,7 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
   - Back: 33.9 feet. It goes down as elevation goes up.
 - [ ] `ifsta-ch10-card-02` Flashcard (p. 381)
   - Front: Dependable lift
-  - Back: The height a pump can reliably draft, usually about 14.7 feet once losses are counted.
+  - Back: The height a pump can reliably draft, about 15 feet for a pump in good working order, after hose friction and pressure losses.
 - [ ] `ifsta-ch10-card-03` Flashcard (p. 381)
   - Front: Maximum lift formula (customary)
   - Back: 1.13 x the vacuum the pump creates, in inches of mercury.
@@ -387,6 +2403,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Running the pump dry
     - Priming the pump
   - Why: Reversing the flow pushes out debris.
+- [ ] `ifsta-ch10-q-04` Question (p. 359)
+  - When is a water source considered static?
+    - Only if the water is still
+    - Only if it is underground
+    - **Whenever it does not supply pressure to the pump intake, even a moving river** (answer)
+    - Only if it is a pond
+  - Why: The pump must draft from any source that gives no pressure.
+- [ ] `ifsta-ch10-q-05` Question (p. 359)
+  - When should a static source designated for firefighting be checked?
+    - During the fire
+    - **Ahead of time, before it is needed** (answer)
+    - Only after a drought
+    - Never
+  - Why: Analyze its adequacy and access in advance.
+- [ ] `ifsta-ch10-q-06` Question (p. 360)
+  - During drafting, what does the priming pump do?
+    - Cools the engine
+    - **Removes air from the hard suction hose and pump** (answer)
+    - Raises discharge pressure
+    - Pushes water into the tank
+  - Why: This creates a pressure difference so atmospheric pressure pushes water up.
+- [ ] `ifsta-ch10-q-07` Question (p. 360)
+  - What vacuum must a fire pump be able to develop, at a minimum?
+    - 15 in Hg
+    - 30 in Hg
+    - 10 in Hg
+    - **22 in Hg** (answer)
+  - Why: Most will develop about 25 in Hg at peak.
+- [ ] `ifsta-ch10-q-08` Question (p. 360)
+  - A perfect vacuum is about:
+    - 33.9 in Hg
+    - 14.7 in Hg
+    - 22 in Hg
+    - **30 in Hg** (answer)
+  - Why: It cannot be created, though equipment can approach it.
+- [ ] `ifsta-ch10-q-09` Question (p. 360)
+  - Atmospheric pressure at a city 5,000 feet above sea level is about:
+    - 15.5 psi
+    - 14.7 psi
+    - **12.2 psi** (answer)
+    - 10 psi
+  - Why: It drops about 0.5 psi per 1,000 feet.
+- [ ] `ifsta-ch10-q-10` Question (p. 360)
+  - Why can a compound gauge mislead you near the pump's capacity at draft?
+    - It reads backward
+    - It only reads in psi
+    - **It may not read precisely on the vacuum side** (answer)
+    - It freezes
+  - Why: Discharging more past that point can cause cavitation.
+- [ ] `ifsta-ch10-q-11` Question (p. 360)
+  - Which suction hose type is flexible PVC, helix-wrapped and translucent?
+    - Booster hose
+    - **Flexible PVC suction hose** (answer)
+    - Hard sleeve rubber hose
+    - Large-diameter supply hose
+  - Why: It shows the water and air leaks, but should not be used on a hydrant.
+- [ ] `ifsta-ch10-q-12` Question (p. 361)
+  - Generally, about how high can apparatus in good repair draft water?
+    - 40 feet
+    - **20 feet** (answer)
+    - 10 feet
+    - 33 feet
+  - Why: Theoretical lift at sea level is about 33.8 feet.
+- [ ] `ifsta-ch10-q-13` Question (p. 361)
+  - Maximum lift in most cases reaches about:
+    - 15 feet
+    - 20 feet
+    - **25 feet** (answer)
+    - 33.8 feet
+  - Why: This is based on a minimum 22 in Hg vacuum.
+- [ ] `ifsta-ch10-q-14` Question (p. 362)
+  - The intake gauge reads 14 in Hg. What is the maximum lift?
+    - About 25 feet
+    - About 20 feet
+    - **About 15.8 feet** (answer)
+    - About 12.4 feet
+  - Why: 1.13 x 14 = 15.82 feet.
+- [ ] `ifsta-ch10-q-15` Question (p. 362)
+  - At a 20-foot lift, about what share of rated capacity can a pump deliver?
+    - **60 percent** (answer)
+    - 100 percent
+    - 30 percent
+    - 70 percent
+  - Why: At 15 feet it is about 70 percent.
+- [ ] `ifsta-ch10-q-16` Question (p. 362)
+  - Beyond what lift is expected capacity considered too low for drafting?
+    - 20 feet
+    - 15 feet
+    - 10 feet
+    - **25 feet** (answer)
+  - Why: Losses become too great past 25 feet.
+- [ ] `ifsta-ch10-q-17` Question (p. 362)
+  - What dependable lift should every fully working fire pump have?
+    - **At least 15 feet** (answer)
+    - At least 33.8 feet
+    - At least 10 feet
+    - At least 25 feet
+  - Why: That allows for pressure and friction loss in the intake hose.
+- [ ] `ifsta-ch10-q-18` Question (p. 364)
+  - What must every firefighter working near a body of water wear, whatever the depth?
+    - A helmet only
+    - SCBA
+    - Turnout gear only
+    - **A personal flotation device and use safety lines** (answer)
+  - Why: Swift water makes drafting especially dangerous.
+- [ ] `ifsta-ch10-q-19` Question (p. 364)
+  - Why is drafting from swift-moving water hard?
+    - The water is warmer
+    - There is too much lift
+    - **Strong currents make it hard to keep the strainer submerged** (answer)
+    - It needs foam
+  - Why: Someone who falls in may not be able to self-rescue.
+- [ ] `ifsta-ch10-q-20` Question (p. 364)
+  - Which is a problem that can block access to a static water source?
+    - Paved parking pads
+    - A boat ramp
+    - A dry hydrant
+    - **Soft or wet ground approaches** (answer)
+  - Why: Freezing weather, debris and inadequate depth are others.
+- [ ] `ifsta-ch10-q-21` Question (p. 365)
+  - If no pumper can reach the water, what may be used?
+    - **A portable or floating pump to supply a pumper** (answer)
+    - A longer hydrant wrench
+    - Nothing
+    - A smaller strainer
+  - Why: They supply much lower flow than a pumper.
+- [ ] `ifsta-ch10-q-22` Question (p. 365)
+  - How does a water eductor get water from a static source?
+    - It uses a vacuum pump
+    - It freezes the water
+    - **A hoseline creates a Venturi effect that pushes water toward the pumper** (answer)
+    - It uses gravity alone
+  - Why: It is limited by lift and hard suction friction loss.
+- [ ] `ifsta-ch10-q-23` Question (p. 366)
+  - What is generally the minimum depth around a barrel-type strainer?
+    - 6 inches
+    - 4 feet
+    - 1 foot
+    - **2 feet** (answer)
+  - Why: Floating strainers can work in about 1 foot of water.
+- [ ] `ifsta-ch10-q-24` Question (p. 366)
+  - Which strainer is commonly used in a portable folding tank?
+    - **Low-level strainer** (answer)
+    - Floating strainer
+    - Barrel strainer
+    - No strainer
+  - Why: It does not suck the tank's bottom liner into itself.
+- [ ] `ifsta-ch10-q-25` Question (p. 366)
+  - In a small, fast stream, how can crews raise the water level to draft?
+    - Use a smaller hose
+    - **Build a dam with a ladder and salvage cover** (answer)
+    - Drive the pumper into the stream
+    - Add foam
+  - Why: The same method can divert or recycle water.
+- [ ] `ifsta-ch10-q-26` Question (p. 367)
+  - Which is a problem silt and debris can cause during drafting?
+    - Better flow
+    - **Clogged fog nozzles and strainers, and damaged pumps** (answer)
+    - Colder water
+    - Higher pressure
+  - Why: Keep the strainer off the bottom.
+- [ ] `ifsta-ch10-q-27` Question (p. 367)
+  - How can a ground ladder help when drafting from a natural source?
+    - It is a bridge for hose
+    - It holds the pumper level
+    - It replaces the strainer
+    - **It keeps the strainer from resting on or near the bottom** (answer)
+  - Why: Run the hose and strainer through the ladder rungs near the bottom.
+- [ ] `ifsta-ch10-q-28` Question (p. 367)
+  - If debris clogs the strainer, what can dislodge it?
+    - **Back flushing with tank water** (answer)
+    - Adding foam
+    - Running the pump faster
+    - Closing the intake
+  - Why: After the operation, drain and flush the tank.
+- [ ] `ifsta-ch10-q-29` Question (p. 367)
+  - After drafting salt or dirty water, what should be done?
+    - Drain only the tank
+    - **Flush the pump with clean, fresh water** (answer)
+    - Nothing
+    - Run it dry
+  - Why: This prevents corrosion and clogs.
+- [ ] `ifsta-ch10-q-30` Question (p. 367)
+  - Why should local departments inspect dry hydrants regularly?
+    - They change color
+    - **Many rural dry hydrants are subject to vandalism** (answer)
+    - They expire
+    - They need oil
+  - Why: Regular checks make sure they are usable.
+- [ ] `ifsta-ch10-q-31` Question (p. 365)
+  - Fireboats can help land-based pumpers by:
+    - Replacing hydrants permanently
+    - Towing them
+    - **Supplying them from fresh or salt water** (answer)
+    - Lighting the scene
+  - Why: Some departments use fireboats to improve ISO ratings.
+- [ ] `ifsta-ch10-q-32` Question (p. 360)
+  - Raising the lift from 10 to 16 feet requires vacuum to rise from about 9 to 14 in Hg. What is left for friction loss?
+    - Nothing
+    - About 10 in Hg
+    - About 1 in Hg
+    - **About 5 in Hg** (answer)
+  - Why: Higher lift means more of the vacuum is used just to raise the water.
+- [ ] `ifsta-ch10-q-33` Question (p. 361)
+  - What is the constant 1.13 in the maximum lift formula?
+    - A friction coefficient
+    - psi per foot
+    - gpm per psi
+    - **Feet of water raised per inch of mercury vacuum** (answer)
+  - Why: 29.9 in Hg x 1.13 gives about 33.8 feet.
 ## Chapter 11
 
 - [ ] `ifsta-ch11-card-01` Flashcard (p. 414)
@@ -426,6 +2652,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Protects exposures only
     - Puts water directly on the burning fuel
   - Why: A combination attack uses both direct and indirect methods.
+- [ ] `ifsta-ch11-q-05` Question (p. 388)
+  - According to NFPA standards, how do the terms mode and strategy relate?
+    - Mode is for EMS
+    - **They mean the same thing** (answer)
+    - Mode is broader
+    - Strategy applies only to wildland
+  - Why: This manual uses strategy.
+- [ ] `ifsta-ch11-q-06` Question (p. 388)
+  - Which is NOT one of the other modes some jurisdictions use?
+    - Investigative mode
+    - **Salvage mode** (answer)
+    - Command mode
+    - Fast attack mode
+  - Why: AHJ SOPs say when to call each mode.
+- [ ] `ifsta-ch11-q-07` Question (p. 388)
+  - In extreme situations where a victim is trapped, what takes priority?
+    - Exposure protection
+    - Property conservation
+    - Ventilation
+    - **Rescue, with fire attack done only to protect human life** (answer)
+  - Why: Use other tactics if rescuers cannot be protected.
+- [ ] `ifsta-ch11-q-08` Question (p. 388)
+  - A defensive strategy aims to:
+    - Ventilate the roof
+    - Search for victims
+    - **Protect exposures, control spread and confine the fire without entering** (answer)
+    - Attack the seat of the fire
+  - Why: It may mean letting the building burn to save adjacent ones.
+- [ ] `ifsta-ch11-q-09` Question (p. 389)
+  - When is a defensive strategy most appropriate?
+    - On every fire
+    - When victims are confirmed inside
+    - **When saving lives is very unlikely and the risk outweighs the gain** (answer)
+    - When water is plentiful
+  - Why: The IC weighs risk and benefit.
+- [ ] `ifsta-ch11-q-10` Question (p. 389)
+  - What is a downside of an indirect attack?
+    - It needs a master stream
+    - **It makes a lot of steam and must be coordinated with ventilation** (answer)
+    - It uses foam
+    - It cannot be done from outside
+  - Why: It fills the space with smoke and steam.
+- [ ] `ifsta-ch11-q-11` Question (p. 390)
+  - Why should firefighters not be inside the compartment during an indirect attack from inside?
+    - **The large volume of steam created** (answer)
+    - The noise
+    - The water is too cold
+    - The hose may burst
+  - Why: The room may need ventilation before it is safe to enter.
+- [ ] `ifsta-ch11-q-12` Question (p. 390)
+  - What happens if water is applied too long during an indirect attack?
+    - Nothing
+    - **Thermal layering is upset and heat and smoke drop to the floor** (answer)
+    - The fire grows
+    - The pump cavitates
+  - Why: Thermal layering is also called thermal balance.
+- [ ] `ifsta-ch11-q-13` Question (p. 391)
+  - In a combination attack, how is the nozzle moved?
+    - In a fixed position
+    - Straight up and down only
+    - **In a T, Z or rotational pattern from the overhead to the floor** (answer)
+    - Side to side at the floor only
+  - Why: Too much water can upset thermal layering and cause water damage.
+- [ ] `ifsta-ch11-q-14` Question (p. 391)
+  - A transitional attack helps a fire change from:
+    - Class B to Class A
+    - **Ventilation-limited to fuel-limited** (answer)
+    - Fuel-limited to ventilation-limited
+    - Smoldering to free-burning
+  - Why: It reduces the chance of flashover.
+- [ ] `ifsta-ch11-q-15` Question (p. 391)
+  - During a transitional attack, how long is a typical short application of water?
+    - **About 30 seconds** (answer)
+    - About 5 seconds
+    - About 2 minutes
+    - About 5 minutes
+  - Why: Side-to-side, into the superheated gases overhead.
+- [ ] `ifsta-ch11-q-16` Question (p. 391)
+  - Which nozzle pattern may be best for well-involved, unventilated interior fires during a transitional attack?
+    - Wide fog
+    - Broken stream
+    - Narrow fog
+    - **Straight stream** (answer)
+  - Why: It disturbs thermal layering less and reaches farther.
+- [ ] `ifsta-ch11-q-17` Question (p. 392)
+  - If a transitional attack is done wrong, what risk do interior crews face?
+    - Better visibility
+    - Lower temperatures
+    - None
+    - **Danger from steam and heat; when in doubt, wait until exterior water stops** (answer)
+  - Why: Done right, crews can enter while water is applied outside.
+- [ ] `ifsta-ch11-q-18` Question (p. 393)
+  - What is the design area of a sprinkler system?
+    - **The most remote area from the riser, used for hydraulic design** (answer)
+    - The whole building
+    - The FDC location
+    - The area nearest the riser
+  - Why: If the system supports that area, it should support others.
+- [ ] `ifsta-ch11-q-19` Question (p. 393)
+  - Why should the D/O think hard before supplying a sprinkler system from a static source?
+    - **Dirt and rocks can clog the system, and untreated water could backflow into the municipal supply** (answer)
+    - It needs foam
+    - It is illegal
+    - Static water is too cold
+  - Why: Backflow preventers and check valves are not fully reliable.
+- [ ] `ifsta-ch11-q-20` Question (p. 393)
+  - When should the FDC be charged with water?
+    - Immediately on arrival
+    - After overhaul
+    - Never
+    - **Only when the IC directs** (answer)
+  - Why: Meanwhile the D/O can engage the pump and circulate to the tank.
+- [ ] `ifsta-ch11-q-21` Question (p. 393)
+  - When pumping into a siamese FDC, why use equal hose on both inlets?
+    - **To keep pressure and volume equal so the clapper does not close one side** (answer)
+    - To reduce noise
+    - To save hose
+    - It does not matter
+  - Why: Uneven pressure can restrict flow and damage the FDC.
+- [ ] `ifsta-ch11-q-22` Question (p. 394)
+  - When flowing into a commercial sprinkler system with a multistage pump, which position should the transfer valve be in?
+    - Series (pressure)
+    - Either
+    - **Parallel (volume)** (answer)
+    - Neutral
+  - Why: Open discharges slowly to avoid a surge.
+- [ ] `ifsta-ch11-q-23` Question (p. 394)
+  - Under NFPA 13E, unless posted otherwise, what pressure should be supplied to a sprinkler FDC?
+    - 100 psi
+    - 125 psi
+    - 200 psi
+    - **150 psi** (answer)
+  - Why: Check plates on or near the FDC and preplans first.
+- [ ] `ifsta-ch11-q-24` Question (p. 394)
+  - A residential sprinkler system should not be pressurized above:
+    - 250 psi
+    - 150 psi
+    - 200 psi
+    - **Water main pressure** (answer)
+  - Why: Its piping is not tested to commercial standards.
+- [ ] `ifsta-ch11-q-25` Question (p. 395)
+  - Why are standpipes valuable in large one-story buildings?
+    - **They shorten long hose advances** (answer)
+    - They add sprinklers
+    - They are required on roofs
+    - They store foam
+  - Why: Horizontal standpipes cut hose stretches of several hundred feet.
+- [ ] `ifsta-ch11-q-26` Question (p. 395)
+  - Why should firefighters not rely on house hose in a standpipe cabinet?
+    - It is too heavy
+    - **It is not made or tested to fire department hose standards** (answer)
+    - It is too long
+    - It has foam in it
+  - Why: Bring department hose and check adapter needs in preplans.
+- [ ] `ifsta-ch11-q-27` Question (p. 395)
+  - A dry standpipe system must be:
+    - **Charged with water from an FDC by a pumper or other source** (answer)
+    - Opened only by the owner
+    - Used without water
+    - Drained first
+  - Why: Wet systems hold water under pressure already.
+- [ ] `ifsta-ch11-q-28` Question (p. 395)
+  - What standpipe loss is used for flows over 350 gpm?
+    - **25 psi** (answer)
+    - 50 psi
+    - 0 psi
+    - 10 psi
+  - Why: Add it to hose friction loss, nozzle pressure and elevation.
+- [ ] `ifsta-ch11-q-29` Question (p. 395)
+  - Why must combined FDCs be clearly marked?
+    - To meet ISO
+    - **So the D/O does not confuse which system is being supplied** (answer)
+    - For decoration
+    - For insurance
+  - Why: A building may have both sprinkler and standpipe FDCs.
+- [ ] `ifsta-ch11-q-30` Question (p. 393)
+  - Before flowing water to an FDC, what should be confirmed?
+    - The hydrant color
+    - The occupancy class
+    - **That actual fire conditions exist** (answer)
+    - The pump test date
+  - Why: A sprinkler may have activated from damage or tampering.
+- [ ] `ifsta-ch11-q-31` Question (p. 392)
+  - Which standard covers fire department operations in buildings with sprinklers and standpipes?
+    - NFPA 13D
+    - NFPA 13R
+    - **NFPA 13E** (answer)
+    - NFPA 13
+  - Why: NFPA 13, 13D and 13R are installation standards.
+- [ ] `ifsta-ch11-q-32` Question (p. 395)
+  - Standpipe attack lines usually connect to which outlet sizes?
+    - **2½-inch or 1½-inch** (answer)
+    - 4-inch
+    - 1-inch
+    - 5-inch
+  - Why: Attack teams connect at strategic points on each floor.
+- [ ] `ifsta-ch11-q-33` Question (p. 395)
+  - Most commonly, where are standpipes found?
+    - **High-rises and large one-story buildings like warehouses and malls** (answer)
+    - Barns
+    - Garages
+    - Single-family homes
+  - Why: Buildings over four stories have vertical standpipes.
+- [ ] `ifsta-ch11-q-34` Question (p. 394)
+  - When an interior crew operates from a combination sprinkler/standpipe system, FDC pressure should be based on:
+    - The sprinkler demand only
+    - **A safe operating pressure for the interior crews** (answer)
+    - 150 psi always
+    - The pump's max
+  - Why: Crew safety governs.
 ## Chapter 12
 
 - [ ] `ifsta-ch12-card-01` Flashcard (p. 450)
@@ -458,6 +2894,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - **Nurse unit** (answer)
     - Attack pumper
   - Why: It serves as a portable reservoir rather than running the shuttle.
+- [ ] `ifsta-ch12-q-04` Question (p. 427)
+  - In a water shuttle, what do mobile water supply apparatus do?
+    - Pump at draft only
+    - Fight the fire directly
+    - Lay supply lines only
+    - **Deliver water to the scene, unload it, refill at a fill site and return** (answer)
+  - Why: Several units may make many round trips.
+- [ ] `ifsta-ch12-q-05` Question (p. 428)
+  - What is the focus of pumpers in a water shuttle operation?
+    - Traffic control
+    - Hauling water long distances
+    - **Building pressure on hoselines or drafting to supply attack engines** (answer)
+    - Dumping water
+  - Why: Pumpers can also connect to shuttle apparatus at the fill site.
+- [ ] `ifsta-ch12-q-06` Question (p. 428)
+  - What is the first step in deciding the amount and types of shuttle apparatus needed?
+    - **Identifying the fire flow needs of the incident** (answer)
+    - Counting hydrants
+    - Choosing a dump site
+    - Calling mutual aid
+  - Why: Knowing the requirements drives the plan.
+- [ ] `ifsta-ch12-q-07` Question (p. 428)
+  - Under NFPA 1900, what is the minimum tank size for a mobile water supply apparatus?
+    - 750 gallons
+    - 2,000 gallons
+    - **1,000 gallons** (answer)
+    - 500 gallons
+  - Why: A pump is not required.
+- [ ] `ifsta-ch12-q-08` Question (p. 428)
+  - Without a pump, how does a mobile water supply apparatus unload into a portable tank?
+    - It cannot
+    - **By dump chutes using gravity** (answer)
+    - By a hydrant
+    - By draft
+  - Why: A pump makes the unit more versatile.
+- [ ] `ifsta-ch12-q-09` Question (p. 429)
+  - Units with large tanks and pumps of about 750 gpm or more are often called:
+    - **Pumper/water supply combination units** (answer)
+    - Quints
+    - Brush trucks
+    - Nurse units only
+  - Why: They can serve as shuttle, attack, or relay pumpers.
+- [ ] `ifsta-ch12-q-10` Question (p. 429)
+  - Which part of a shuttle operation is usually controllable to improve efficiency?
+    - Response distance
+    - Travel time
+    - Weather
+    - **Filling and dumping times** (answer)
+  - Why: Driving faster to make up time can cause crashes and deaths.
+- [ ] `ifsta-ch12-q-11` Question (p. 429)
+  - Is the closest fill site always the best?
+    - Yes
+    - Only at night
+    - Only in winter
+    - **No; the best site meets travel safety and flow needs** (answer)
+  - Why: Review and test sites for each incident.
+- [ ] `ifsta-ch12-q-12` Question (p. 430)
+  - For planning, what flow can 2,000 to 2,500 gallon units deliver on a 2 to 3 mile route?
+    - **About 200 gpm** (answer)
+    - About 50 gpm
+    - About 1,000 gpm
+    - About 500 gpm
+  - Why: Actual results vary; this is a starting point.
+- [ ] `ifsta-ch12-q-13` Question (p. 430)
+  - Which shuttle route is the optimum arrangement?
+    - A route through town
+    - **A circular route** (answer)
+    - A dead-end route
+    - Same road in and out
+  - Why: Full and empty units never need to pass each other.
+- [ ] `ifsta-ch12-q-14` Question (p. 430)
+  - With a steep grade on a circular route, how should it be set up?
+    - **Loaded units travel downgrade and empty units return uphill** (answer)
+    - Full units drive uphill
+    - Avoid all grades
+    - It does not matter
+  - Why: Heavy loads go downhill when possible.
+- [ ] `ifsta-ch12-q-15` Question (p. 430)
+  - What is a traffic plan?
+    - **A preplanned route of travel and traffic flow for an area or target hazard** (answer)
+    - A map of hydrants
+    - A list of drivers
+    - A speed limit
+  - Why: Traffic flow is the direction the apparatus moves.
+- [ ] `ifsta-ch12-q-16` Question (p. 432)
+  - What makes the best fill or dump site?
+    - One on a hill
+    - One where units back in
+    - The closest one
+    - **One where the driver can drive straight in and straight out** (answer)
+  - Why: If backing is unavoidable, use enough spotters.
+- [ ] `ifsta-ch12-q-17` Question (p. 432)
+  - Why are narrow roads a concern on a shuttle route?
+    - **Passing may be hard and wheels can leave the road, risking a rollover** (answer)
+    - They are faster
+    - They are paved
+    - They have hydrants
+  - Why: Long, narrow driveways may require turnarounds too.
+- [ ] `ifsta-ch12-q-18` Question (p. 432)
+  - What should be arranged at blind intersections along a shuttle route?
+    - A second dump site
+    - **Police or fire police to control traffic** (answer)
+    - Nothing
+    - Extra hose
+  - Why: Other drivers may not see the apparatus.
+- [ ] `ifsta-ch12-q-19` Question (p. 432)
+  - Why can freezing water be a hazard during shuttle operations?
+    - Tanks burst
+    - **Spills and overflow near fill and dump sites can freeze** (answer)
+    - Pumps lock
+    - Hoses shrink
+  - Why: Salt and sand may require help from public works.
+- [ ] `ifsta-ch12-q-20` Question (p. 433)
+  - Where should the dump site be?
+    - As far from the fire as possible
+    - On the highway
+    - **Close to the scene but not so close it hampers operations or is endangered** (answer)
+    - At the fill site
+  - Why: It can grow as needed.
+- [ ] `ifsta-ch12-q-21` Question (p. 433)
+  - On a dead-end street, where may the dump site work best?
+    - On the sidewalk
+    - In the backyard
+    - **At the nearest intersection, with a dump site pumper relaying to the attack pumper** (answer)
+    - At the end of the street
+  - Why: This keeps the access open.
+- [ ] `ifsta-ch12-q-22` Question (p. 433)
+  - The fill site's capacity should:
+    - Be at least 5,000 gpm
+    - Not matter
+    - Be half of the demand
+    - **Match the water demand at the fire scene** (answer)
+  - Why: Several fill sites may be needed.
+- [ ] `ifsta-ch12-q-23` Question (p. 434)
+  - Where should a traffic cone be placed at a fill spot?
+    - In the road center
+    - Behind the apparatus
+    - **Next to the driver's door, marking the stopping point** (answer)
+    - On the hydrant
+  - Why: This puts the fill hose near the rear of the apparatus.
+- [ ] `ifsta-ch12-q-24` Question (p. 434)
+  - What fill rate does NFPA 1900 recommend for mobile water supply apparatus?
+    - 2,000 gpm
+    - **At least 1,000 gpm** (answer)
+    - 500 gpm
+    - 250 gpm
+  - Why: Choose a water source that can supply that.
+- [ ] `ifsta-ch12-q-25` Question (p. 434)
+  - Vacuum-type units can fill from:
+    - Only other apparatus
+    - Only hydrants
+    - Only ponds
+    - **Places that would not otherwise work, like aboveground pools** (answer)
+  - Why: They improve shuttle efficiency.
+- [ ] `ifsta-ch12-q-26` Question (p. 434)
+  - Under NIMS-ICS, how is a water shuttle normally organized?
+    - Under Logistics
+    - Under Finance
+    - **As a Water Supply Group under the Operations Section** (answer)
+    - Outside the ICS
+  - Why: The IC makes the designations.
+- [ ] `ifsta-ch12-q-27` Question (p. 431)
+  - What information does a shuttle preplan usually include?
+    - **Fill sites, unloading sites, travel direction, and unit tank and pump capacities** (answer)
+    - Weather reports
+    - Only the address
+    - Only hydrant colors
+  - Why: Preplans speed up water supply during an incident.
+- [ ] `ifsta-ch12-q-28` Question (p. 435)
+  - Who does the Water Supply Group Supervisor report to?
+    - The Safety Officer
+    - Dispatch
+    - **The Operations Section Chief** (answer)
+    - The Logistics Chief
+  - Why: If the incident exceeds span of control, the IC may create a Water Supply Branch.
+- [ ] `ifsta-ch12-q-29` Question (p. 435)
+  - What should the Group Supervisor do if demand outpaces supply?
+    - **Call for more mobile water supply units** (answer)
+    - Shut down the fill site
+    - Slow the attack
+    - Nothing
+  - Why: The IC or Operations Chief keeps them informed of fire flow changes.
+- [ ] `ifsta-ch12-q-30` Question (p. 435)
+  - Why give water supply operations a dedicated radio channel when possible?
+    - To talk to the public
+    - To reach dispatch faster
+    - It is required by NFPA 1900
+    - **To reduce traffic on the main incident channel** (answer)
+  - Why: This improves communication within the group.
+- [ ] `ifsta-ch12-q-31` Question (p. 436)
+  - Should the D/O rely on cell phones during emergency response?
+    - **No, coverage can be inconsistent** (answer)
+    - Only at night
+    - Only for shuttles
+    - Yes, always
+  - Why: Use radio.
+- [ ] `ifsta-ch12-q-32` Question (p. 436)
+  - Why are mobile water supply units hard to handle?
+    - They have small tanks
+    - They have no brakes
+    - **Their weight and high center of gravity** (answer)
+    - They are light
+  - Why: Save time at the fill and dump sites, not by speeding.
+- [ ] `ifsta-ch12-q-33` Question (p. 436)
+  - How many external fill connections should a unit using medium-diameter hose have?
+    - One
+    - None
+    - Four
+    - **At least two piped directly to the tank** (answer)
+  - Why: With LDH, one fill connection meets the need.
 ## Chapter 13
 
 - [ ] `ifsta-ch13-card-01` Flashcard (p. 486)
@@ -497,6 +3143,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - **Lowering water's surface tension so it soaks in** (answer)
     - Smothering metal fires
   - Why: It acts as a wetting agent on ordinary combustibles.
+- [ ] `ifsta-ch13-q-05` Question (p. 464)
+  - Which standard covers foam chemicals for Class A fires?
+    - NFPA 1900
+    - **NFPA 1150** (answer)
+    - NFPA 1550
+    - NFPA 11
+  - Why: Manufacturers' Safety Data Sheets also give hazard information.
+- [ ] `ifsta-ch13-q-06` Question (p. 464)
+  - During foam decon, what should firefighters keep wearing?
+    - Nothing special
+    - Only gloves
+    - **SCBA** (answer)
+    - A PFD
+  - Why: Decontaminate PPE while still on air.
+- [ ] `ifsta-ch13-q-07` Question (p. 464)
+  - After a foam operation, how soon should firefighters shower once back at the station?
+    - Next shift
+    - Within 4 hours
+    - **Within 1 hour** (answer)
+    - Within 24 hours
+  - Why: Also bag and seal contaminated gear for transport.
+- [ ] `ifsta-ch13-q-08` Question (p. 465)
+  - Why must pumps, eductors and hose be flushed after foam use?
+    - To cool them
+    - To prime them
+    - **Most foam concentrates are corrosive** (answer)
+    - It is not needed
+  - Why: Residue can damage equipment.
+- [ ] `ifsta-ch13-q-09` Question (p. 465)
+  - What are fluorosurfactants?
+    - Class A wetting agents
+    - Natural proteins
+    - Water additives for freezing
+    - **Synthetic compounds that are key ingredients in AFFF** (answer)
+  - Why: They help make heat-resistant foam blankets.
+- [ ] `ifsta-ch13-q-10` Question (p. 465)
+  - Limited studies link PFOS in AFFF to which effects?
+    - **Developmental delays, lower fertility, and certain cancers** (answer)
+    - No effects
+    - Better lung capacity
+    - Stronger bones
+  - Why: Flush affected skin or eyes with water.
+- [ ] `ifsta-ch13-q-11` Question (p. 466)
+  - How is a foam's biodegradability rated?
+    - By its color
+    - By its expansion ratio
+    - By its price
+    - **By how fast environmental bacteria break down finished foam** (answer)
+  - Why: Less oxygen used means more environmentally friendly.
+- [ ] `ifsta-ch13-q-12` Question (p. 466)
+  - What did U.S. Forest Service studies find about Class A foam concentrate in water bodies?
+    - It freezes the water
+    - It is harmless
+    - It cleans the water
+    - **It can be lethal to fish** (answer)
+  - Why: No foam product should be discharged into a body of water.
+- [ ] `ifsta-ch13-q-13` Question (p. 466)
+  - Why do PFC-containing foams persist in the environment?
+    - They are natural
+    - They evaporate
+    - They are mixed with salt
+    - **The fluorine-carbon bond is very strong** (answer)
+  - Why: They build up in animals and the environment.
+- [ ] `ifsta-ch13-q-14` Question (p. 467)
+  - How does an encapsulator work?
+    - It creates high-expansion foam
+    - **It absorbs much more heat than plain water and releases warm vapor instead of steam** (answer)
+    - It freezes fuel
+    - It smothers metal fires
+  - Why: It also interrupts the chain reaction.
+- [ ] `ifsta-ch13-q-15` Question (p. 467)
+  - How do durable agents (gels) differ from Class A foam?
+    - They are only for Class B
+    - They are made from protein
+    - **Their bubbles hold water instead of air** (answer)
+    - They are cheaper
+  - Why: Coated surfaces become very slippery.
+- [ ] `ifsta-ch13-q-16` Question (p. 467)
+  - For structure protection, what ratio are durable agents applied at?
+    - 1 percent
+    - 6 percent
+    - **2 to 3 percent** (answer)
+    - 1½ to 2 percent
+  - Why: They can stick to vertical surfaces for up to 24 hours.
+- [ ] `ifsta-ch13-q-17` Question (p. 467)
+  - What is proportioning?
+    - Choosing a nozzle
+    - **Mixing water with concentrate at the right percentage** (answer)
+    - Measuring fire flow
+    - Setting hose length
+  - Why: More air gives a higher expansion ratio.
+- [ ] `ifsta-ch13-q-18` Question (p. 468)
+  - What does a compressed air foam system (CAFS) do?
+    - **Adds large amounts of compressed air to a small amount of water and concentrate** (answer)
+    - Removes air from foam
+    - Uses Class B only
+    - Uses only water
+  - Why: Class A foam with CAFS has excellent insulating qualities.
+- [ ] `ifsta-ch13-q-19` Question (p. 469)
+  - Properly stored Class A foam concentrate can last up to about:
+    - 10 years
+    - **20 years** (answer)
+    - 5 years
+    - 2 years
+  - Why: That makes it an economical purchase.
+- [ ] `ifsta-ch13-q-20` Question (p. 469)
+  - Which Class A concentration is used for fire attack and overhaul with standard fog nozzles?
+    - **0.2 to 0.5 percent** (answer)
+    - 3 to 6 percent
+    - 0.5 to 1.0 percent
+    - 1 to 3 percent
+  - Why: Exposure protection with fog nozzles uses 0.5 to 1.0 percent.
+- [ ] `ifsta-ch13-q-21` Question (p. 469)
+  - What Class A concentration is used with CAFS?
+    - **0.2 to 0.5 percent** (answer)
+    - 3 percent
+    - 0.5 to 1.0 percent
+    - 0.3 to 0.7 percent
+  - Why: Air-aspirating foam nozzles use 0.3 to 0.7 percent.
+- [ ] `ifsta-ch13-q-22` Question (p. 469)
+  - Under NFPA 11, low-expansion foam has an expansion ratio of up to:
+    - 2:1
+    - 1,000:1
+    - 200:1
+    - **20:1** (answer)
+  - Why: Medium is 20:1 to 200:1, high is 200:1 to 1,000:1.
+- [ ] `ifsta-ch13-q-23` Question (p. 469)
+  - What is drain time?
+    - Time to flush the pump
+    - Time to empty the tank
+    - **Time for water to drain out of foam bubbles** (answer)
+    - Time to proportion foam
+  - Why: It increases as the concentration increases.
+- [ ] `ifsta-ch13-q-24` Question (p. 470)
+  - Which Class A foam consistency is best for vertical surfaces?
+    - Wet foam
+    - Plain water
+    - Foam solution only
+    - **Dry foam that clings like shaving cream** (answer)
+  - Why: Wet foam is best for maximum penetration.
+- [ ] `ifsta-ch13-q-25` Question (p. 470)
+  - About how long is the shelf life of protein-based Class B foam?
+    - 2 years
+    - 50 years
+    - 20 to 25 years
+    - **About 10 years** (answer)
+  - Why: Synthetic foams last 20 to 25 years.
+- [ ] `ifsta-ch13-q-26` Question (p. 470)
+  - Why should different brands of foam not be mixed in apparatus tanks?
+    - It changes the color
+    - **The chemicals may be incompatible, gel and clog the system** (answer)
+    - It voids the warranty
+    - It raises the expansion ratio
+  - Why: Mil-Spec concentrates of the same type can be mixed right before use.
+- [ ] `ifsta-ch13-q-27` Question (p. 470)
+  - At a minimum, how often should departments test their foam?
+    - Every 5 years
+    - **Annually** (answer)
+    - Monthly
+    - Never
+  - Why: Follow the manufacturer's recommendations.
+- [ ] `ifsta-ch13-q-28` Question (p. 471)
+  - Class B foam concentrations generally range from:
+    - 6 to 10 percent
+    - 10 to 20 percent
+    - 0.1 to 1 percent
+    - **1 to 6 percent** (answer)
+  - Why: Hydrocarbons typically use 1 or 3 percent; polar solvents 3 or 6 percent.
+- [ ] `ifsta-ch13-q-29` Question (p. 471)
+  - What does an ATC or AR label on a concentrate mean?
+    - It is for Class A fires
+    - **It can make foam for polar solvent fires** (answer)
+    - It is protein-based
+    - It is high expansion
+  - Why: ATC stands for alcohol type concentrate; AR for alcohol resistant.
+- [ ] `ifsta-ch13-q-30` Question (p. 471)
+  - Which factor does NOT affect the Class B foam application rate?
+    - Whether the fuel is burning
+    - Whether the fuel is contained
+    - **The color of the apparatus** (answer)
+    - Type of concentrate
+  - Why: NFPA 11 gives minimum rates for many scenarios.
+- [ ] `ifsta-ch13-q-31` Question (p. 471)
+  - Stored foam looks chunky in its pail. What should the D/O do if quality is in doubt?
+    - **Request testing per the manufacturer's specifications** (answer)
+    - Dilute it
+    - Throw it out
+    - Use it anyway
+  - Why: Some chunkiness is normal after long storage.
+- [ ] `ifsta-ch13-q-32` Question (p. 469)
+  - Which is NOT a factor in foam expansion?
+    - Type of concentrate
+    - Accurate proportioning
+    - **Size of the water tank** (answer)
+    - Method of aeration
+  - Why: Concentrate quality also matters.
+- [ ] `ifsta-ch13-q-33` Question (p. 469)
+  - Why use a higher Class A percentage than 0.5 percent with a standard fog nozzle?
+    - It greatly improves performance
+    - **It may not improve fire fighting much** (answer)
+    - It is required
+    - It lowers cost
+  - Why: Most foam nozzles make more stable foam at 1.0 percent.
+- [ ] `ifsta-ch13-q-34` Question (p. 470)
+  - Medium-expansion foam is useful because it:
+    - **Penetrates and forms a protective blanket** (answer)
+    - Freezes fuel
+    - Is only for metals
+    - Needs no water
+  - Why: Breakdown rate measures foam stability.
 ## Chapter 14
 
 - [ ] `ifsta-ch14-card-01` Flashcard (p. 496)
@@ -536,6 +3392,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Flow test
     - **Acceptance test** (answer)
   - Why: Acceptance testing happens at the factory or after delivery.
+- [ ] `ifsta-ch14-q-05` Question (p. 493)
+  - Which standard covers in-service testing and maintenance of fire apparatus?
+    - NFPA 1500
+    - NFPA 1900
+    - **NFPA 1910** (answer)
+    - NFPA 1002
+  - Why: NFPA 1900 covers building and preservice tests; NFPA 1910 covers in-service care and tests.
+- [ ] `ifsta-ch14-q-06` Question (p. 493)
+  - In some departments, who documents the test while the D/O runs the pump controls?
+    - The fire chief
+    - The apparatus salesperson
+    - **A certified emergency vehicle technician (EVT)** (answer)
+    - The incident commander
+  - Why: The D/O supports the EVT, who performs the measurements.
+- [ ] `ifsta-ch14-q-07` Question (p. 493)
+  - What is the purpose of preservice testing?
+    - To check the radio
+    - To train new D/Os
+    - **To make sure the pump and powertrain will perform as specified, even in extreme conditions** (answer)
+    - To set insurance rates
+  - Why: It happens before the apparatus goes into service.
+- [ ] `ifsta-ch14-q-08` Question (p. 493)
+  - What can happen when a new apparatus fails to meet its bid specifications?
+    - The D/O fixes it on scene
+    - **The purchaser usually rejects it** (answer)
+    - It is sent to another department
+    - Nothing; it is accepted anyway
+  - Why: Specs often require the apparatus to meet NFPA 1900 testing standards.
+- [ ] `ifsta-ch14-q-09` Question (p. 494)
+  - Who normally performs the UL-standard certification tests?
+    - **Independent organizations such as UL Solutions** (answer)
+    - The local water utility
+    - Fire department crews
+    - The state DMV
+  - Why: Fire department members are more often involved in acceptance testing.
+- [ ] `ifsta-ch14-q-10` Question (p. 494)
+  - During the road test, the loaded apparatus must reach 35 mph from a stop within:
+    - **25 seconds** (answer)
+    - 15 seconds
+    - 40 seconds
+    - 60 seconds
+  - Why: The run is done twice, in opposite directions over the same course.
+- [ ] `ifsta-ch14-q-11` Question (p. 494)
+  - What top speed must the apparatus reach during the road test?
+    - **50 mph** (answer)
+    - 35 mph
+    - 65 mph
+    - 80 mph
+  - Why: This can be waived for vehicles not meant for public roads.
+- [ ] `ifsta-ch14-q-12` Question (p. 494)
+  - In the road test, the apparatus must stop from 20 mph within about:
+    - 100 feet
+    - **35 feet** (answer)
+    - 15 feet
+    - 60 feet
+  - Why: The surface must be flat, paved, dry and in good condition.
+- [ ] `ifsta-ch14-q-13` Question (p. 494)
+  - What hydrostatic pressure must the pump body and discharge piping withstand for 10 minutes?
+    - 250 psi
+    - 150 psi
+    - 350 psi
+    - **500 psi** (answer)
+  - Why: Tank fill and tank-to-pump lines on the tank side of the valves are excluded.
+- [ ] `ifsta-ch14-q-14` Question (p. 494)
+  - In the manufacturer's predelivery hydrostatic test, how much gauge pressure is applied and for how long?
+    - **250 psi for 3 minutes** (answer)
+    - 150 psi for 20 minutes
+    - 100 psi for 1 minute
+    - 500 psi for 10 minutes
+  - Why: It follows completion of the apparatus assembly.
+- [ ] `ifsta-ch14-q-15` Question (p. 495)
+  - Which item belongs on the pump panel test label?
+    - The purchase price
+    - The D/O's name
+    - **The rated pressures and discharges with engine speeds** (answer)
+    - The tire pressure
+  - Why: It also lists the parallel/series position and governed engine speed.
+- [ ] `ifsta-ch14-q-16` Question (p. 495)
+  - Pump certification testing applies to apparatus with pumps rated from:
+    - 250 to 500 gpm
+    - 500 to 1,000 gpm
+    - **750 to 3,000 gpm** (answer)
+    - Any size
+  - Why: NFPA 1900 lists the required certification tests.
+- [ ] `ifsta-ch14-q-17` Question (p. 497)
+  - Within what water temperature range should pump tests be run?
+    - 50°F to 110°F
+    - Any temperature
+    - **35°F to 90°F** (answer)
+    - 32°F to 60°F
+  - Why: Air temperature should be 0°F to 110°F.
+- [ ] `ifsta-ch14-q-18` Question (p. 497)
+  - What minimum hoseline diameter is used to discharge water during a pump test?
+    - 2 inch
+    - 1¾ inch
+    - **2½ inch** (answer)
+    - 5 inch
+  - Why: Hose must be tested to withstand the test pressures.
+- [ ] `ifsta-ch14-q-19` Question (p. 498)
+  - What is net pump discharge pressure (NPDP)?
+    - Nozzle pressure
+    - Intake pressure only
+    - **The difference between intake and discharge pressure** (answer)
+    - Friction loss in the supply line
+  - Why: At draft, NPDP is higher than the discharge gauge reading.
+- [ ] `ifsta-ch14-q-20` Question (p. 498)
+  - How often must gauges used for service testing be calibrated under NFPA 1910?
+    - Only when new
+    - Every 5 years
+    - Monthly
+    - **At least annually** (answer)
+  - Why: Calibration follows ASME standards.
+- [ ] `ifsta-ch14-q-21` Question (p. 499)
+  - Flowmeters used in testing must be accurate within:
+    - 1 percent
+    - **5 percent** (answer)
+    - 10 percent
+    - 25 percent
+  - Why: They let the test run without shutting down to change nozzles.
+- [ ] `ifsta-ch14-q-22` Question (p. 499)
+  - Why wear hearing protection during service testing?
+    - **Noise can reach or exceed 90 dB** (answer)
+    - It keeps water out
+    - It is part of SCBA
+    - It blocks radio traffic
+  - Why: Headgear, eyewear and gloves are also needed.
+- [ ] `ifsta-ch14-q-23` Question (p. 499)
+  - Why open and close valves and nozzles slowly during testing?
+    - **To prevent water hammer** (answer)
+    - To keep the pump primed
+    - To save fuel
+    - To cool the engine
+  - Why: Throttle changes should also be slow.
+- [ ] `ifsta-ch14-q-24` Question (p. 500)
+  - If the engine speed check is off by more than about how much, the apparatus should go to a mechanic?
+    - **± 50 rpm** (answer)
+    - ± 5 rpm
+    - ± 1,000 rpm
+    - ± 500 rpm
+  - Why: Check fluids first, then test under no-load conditions.
+- [ ] `ifsta-ch14-q-25` Question (p. 500)
+  - If the pump cannot reach about 22 in Hg in the vacuum test, what should happen?
+    - Continue the test
+    - Increase throttle
+    - Add more intake hose
+    - **Remove the apparatus from service for repairs** (answer)
+  - Why: Many departments run the vacuum test first.
+- [ ] `ifsta-ch14-q-26` Question (p. 500)
+  - When preparing for draft during a performance test, the strainer should have at least how much water around it?
+    - **24 inches** (answer)
+    - 48 inches
+    - 12 inches
+    - 6 inches
+  - Why: That clearance applies below the surface and around the sides and bottom.
+- [ ] `ifsta-ch14-q-27` Question (p. 501)
+  - A pump rated at 1,250 gpm should prime within:
+    - 45 seconds
+    - 2 minutes
+    - **30 seconds** (answer)
+    - 10 seconds
+  - Why: Pumps of 1,500 gpm or more get 45 seconds.
+- [ ] `ifsta-ch14-q-28` Question (p. 502)
+  - During the 20-minute test at 100% capacity, readings are taken at least:
+    - Twice
+    - Ten times
+    - **Five times** (answer)
+    - Once
+  - Why: Fewer readings are taken in the shorter tests.
+- [ ] `ifsta-ch14-q-29` Question (p. 502)
+  - The overload test runs the pump at rated capacity and 165 psi NPDP for at least:
+    - 20 minutes
+    - 1 hour
+    - **5 minutes** (answer)
+    - 1 minute
+  - Why: It is done right after the rated capacity test.
+- [ ] `ifsta-ch14-q-30` Question (p. 502)
+  - Where should a handheld pitot blade be held in the stream?
+    - Touching the nozzle tip
+    - Several feet downstream
+    - At the edge of the stream
+    - **At the center, about half the nozzle diameter from the tip** (answer)
+  - Why: Too close reads higher than the actual pressure.
+- [ ] `ifsta-ch14-q-31` Question (p. 502)
+  - How large a difference between flowmeter and pitot readings requires repair or replacement?
+    - **More than 10 percent** (answer)
+    - More than 2 percent
+    - More than 25 percent
+    - Any difference
+  - Why: Bad gauges can give crews dangerously wrong pressures.
+- [ ] `ifsta-ch14-q-32` Question (p. 503)
+  - A pumper with a 500-gallon or larger tank must flow at least how much from its tank?
+    - **500 gpm** (answer)
+    - 750 gpm
+    - 1,000 gpm
+    - 250 gpm
+  - Why: Tanks under 500 gallons must flow 250 gpm.
+- [ ] `ifsta-ch14-q-33` Question (p. 503)
+  - How is the internal intake relief valve tested?
+    - Run the pump dry
+    - Use only tank water
+    - Close every discharge
+    - **Supply it from a second pumper and raise pressure until it opens** (answer)
+  - Why: Record the opening pressure and compare it to past results.
+- [ ] `ifsta-ch14-q-34` Question (p. 504)
+  - Which is a possible cause when a pump fails its service test?
+    - A full fuel tank
+    - New paint
+    - **Lift higher than 10 feet** (answer)
+    - Too many crew members
+  - Why: Others include clogged strainers, air leaks and worn clearance rings.
 ## Chapter 15
 
 - [ ] `ifsta-ch15-card-01` Flashcard (p. 560)
@@ -582,6 +3648,202 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - To chock the wheels
     - To level the turntable
   - Why: The pad goes under the stabilizer shoe.
+- [ ] `ifsta-ch15-q-06` Question (p. 517)
+  - NFPA 1900 groups aerial devices into which three categories?
+    - Straight, tiller, mid-mount
+    - Quints, pumpers, rescues
+    - Steel, aluminum, composite
+    - **Aerial ladders, elevating platforms, water towers** (answer)
+  - Why: Elevating platforms include aerial ladder, telescoping and articulating platforms.
+- [ ] `ifsta-ch15-q-07` Question (p. 517)
+  - Which component provides continuous rotation on a horizontal plane?
+    - The bed section
+    - The torque box
+    - **The turntable** (answer)
+    - The fly section
+  - Why: Its decking is where the operator stands.
+- [ ] `ifsta-ch15-q-08` Question (p. 517)
+  - On most aerial apparatus, where is the lower control station (pedestal)?
+    - At the tip
+    - **On the turntable** (answer)
+    - In the cab
+    - Under the rear bumper
+  - Why: The turntable is the aerial's rotational base.
+- [ ] `ifsta-ch15-q-09` Question (p. 518)
+  - What is the torque box?
+    - A tool compartment
+    - **The rigid frame of heavy members running from the stabilizers to the turntable bearing** (answer)
+    - The platform control box
+    - The hydraulic reservoir
+  - Why: Turntable bearing bolts secure the turntable to it.
+- [ ] `ifsta-ch15-q-10` Question (p. 518)
+  - What are the two most common materials for aerial ladders?
+    - Titanium and carbon fiber
+    - Cast iron and brass
+    - **Heat-treated steel and aluminum alloys** (answer)
+    - Wood and fiberglass
+  - Why: Ladders use welded steel or heliarced aluminum trusses.
+- [ ] `ifsta-ch15-q-11` Question (p. 518)
+  - When is an aerial ladder weakest?
+    - When rotated over the cab
+    - **Fully extended at a low elevation angle** (answer)
+    - Fully retracted and bedded
+    - At a high elevation angle
+  - Why: Strength and capacity increase as the ladder is raised.
+- [ ] `ifsta-ch15-q-12` Question (p. 519)
+  - What is the most common type of aerial fire apparatus in North America?
+    - Water tower
+    - Articulating platform
+    - **Aerial ladder apparatus** (answer)
+    - Telescoping platform
+  - Why: It is often called the truck or the aerial.
+- [ ] `ifsta-ch15-q-13` Question (p. 519)
+  - Sections that extend beyond the base of an aerial ladder are called:
+    - Base rails
+    - Bed sections
+    - Torque sections
+    - **Fly sections** (answer)
+  - Why: The bottom section is the bed (base) section.
+- [ ] `ifsta-ch15-q-14` Question (p. 519)
+  - Why are aerial ladders built as trusses instead of solid beams?
+    - **A solid beam would be too heavy; trusses give strength with less weight** (answer)
+    - Trusses are cheaper to paint
+    - It is only for looks
+    - Trusses bend more easily
+  - Why: Triangles spread tension and compression loads along the ladder.
+- [ ] `ifsta-ch15-q-15` Question (p. 519)
+  - What does K-bracing do on an aerial ladder?
+    - Supports the waterway
+    - Holds tools
+    - **Links beam to beam, adding overall strength and handling torsional loads** (answer)
+    - Locks the ladder in bed
+  - Why: Newer K-braced designs are stronger than older designs.
+- [ ] `ifsta-ch15-q-16` Question (p. 519)
+  - On an aerial ladder, the top rails are also called:
+    - Base rails
+    - **Handrails** (answer)
+    - Chords
+    - Rungs
+  - Why: The rungs serve as steps between the base rails.
+- [ ] `ifsta-ch15-q-17` Question (p. 524)
+  - What must the protective fog curtain nozzle under a platform flow?
+    - **At least 75 gpm** (answer)
+    - At least 25 gpm
+    - At least 500 gpm
+    - At least 250 gpm
+  - Why: It protects the platform from high heat.
+- [ ] `ifsta-ch15-q-18` Question (p. 524)
+  - What minimum load must an elevating platform carry when fully extended with a dry waterway?
+    - 250 lb
+    - **750 lb** (answer)
+    - 1,000 lb
+    - 500 lb
+  - Why: This drops to 500 lb with a charged waterway.
+- [ ] `ifsta-ch15-q-19` Question (p. 524)
+  - A platform's water system must deliver at least how much at 100 psi nozzle pressure?
+    - 750 gpm
+    - 2,000 gpm
+    - 500 gpm
+    - **1,000 gpm** (answer)
+  - Why: This applies with the device in any position.
+- [ ] `ifsta-ch15-q-20` Question (p. 524)
+  - Platforms of 110 feet or less must go from bedded to full elevation, extension and 90° rotation within:
+    - 5 minutes
+    - **150 seconds** (answer)
+    - No time limit
+    - 60 seconds
+  - Why: Taller platforms have no time requirement.
+- [ ] `ifsta-ch15-q-21` Question (p. 525)
+  - How does an aerial ladder platform differ from a telescoping aerial platform?
+    - It cannot flow water
+    - It is always mid-mounted
+    - **The ladder platform has a fully climbable ladder** (answer)
+    - It has no platform
+  - Why: Telescoping platforms only have a small escape ladder.
+- [ ] `ifsta-ch15-q-22` Question (p. 525)
+  - What is the escape ladder on a telescoping platform meant for?
+    - **Firefighters working in the platform** (answer)
+    - Ventilation
+    - Removing victims
+    - Ground ladder storage
+  - Why: It is not designed for victim removal.
+- [ ] `ifsta-ch15-q-23` Question (p. 526)
+  - Box-beam construction uses:
+    - Cables only
+    - Wooden rails
+    - A single round tube
+    - **Four sides welded into a hollow box** (answer)
+  - Why: Lines and waterways can run inside or outside the box.
+- [ ] `ifsta-ch15-q-24` Question (p. 526)
+  - What advantage does an articulating platform have?
+    - **It can go "up and over" to reach areas a straight aerial cannot** (answer)
+    - It needs no stabilizers
+    - It is always taller
+    - It never needs maintenance
+  - Why: Its booms fold and unfold at a hinge like an elbow.
+- [ ] `ifsta-ch15-q-25` Question (p. 526)
+  - Traditional articulating aerial platforms usually range from:
+    - **55 to 85 feet** (answer)
+    - 150 to 200 feet
+    - 20 to 40 feet
+    - 100 to 135 feet
+  - Why: Combination telescoping and articulating devices reach higher.
+- [ ] `ifsta-ch15-q-26` Question (p. 559)
+  - The bedded position means:
+    - Stabilizers are deployed
+    - The device is fully raised
+    - The platform is at the tip
+    - **The fly sections are fully retracted and the device is stowed** (answer)
+  - Why: Operations start from the bedded position.
+- [ ] `ifsta-ch15-q-27` Question (p. 559)
+  - Why must the deadman switch be held down?
+    - To set the brakes
+    - To charge the waterway
+    - **So aerial controls operate only while the operator is present** (answer)
+    - To start the engine
+  - Why: It is a foot pedal at the pedestal.
+- [ ] `ifsta-ch15-q-28` Question (p. 559)
+  - What does a counterbalance valve do?
+    - Raises the platform
+    - Controls the pump
+    - Fills the tank
+    - **Prevents unintended motion of the aerial** (answer)
+  - Why: It holds hydraulic cylinders in place.
+- [ ] `ifsta-ch15-q-29` Question (p. 560)
+  - A slope level indicator shows:
+    - Front-to-back angle
+    - Hydraulic pressure
+    - Wind speed
+    - **Side-to-side angle** (answer)
+  - Why: The grade level indicator shows front-to-back angle.
+- [ ] `ifsta-ch15-q-30` Question (p. 560)
+  - What is a quint?
+    - A rescue truck
+    - A five-section ladder
+    - A five-person engine
+    - **An aerial with pump, water tank, ground ladders, hose bed and aerial device** (answer)
+  - Why: It combines five functions in one apparatus.
+- [ ] `ifsta-ch15-q-31` Question (p. 560)
+  - Rescue mode on an aerial means:
+    - The platform is removed
+    - All water is shut off
+    - The ladder is bedded
+    - **The master stream is placed away from the tip so the ladder can be climbed** (answer)
+  - Why: Waterway mode puts the stream at the tip.
+- [ ] `ifsta-ch15-q-32` Question (p. 560)
+  - A tiller operator steers:
+    - **The rear trailer wheels of a tractor-drawn aerial** (answer)
+    - The turntable
+    - The platform
+    - The front of the tractor
+  - Why: Also called the tillerman.
+- [ ] `ifsta-ch15-q-33` Question (p. 560)
+  - Torque seals on cable nuts help the crew:
+    - **See if a nut has loosened** (answer)
+    - Lubricate cables
+    - Measure load
+    - Tighten cables automatically
+  - Why: A broken seal line shows movement.
 ## Chapter 16
 
 - [ ] `ifsta-ch16-card-01` Flashcard (p. 588)
@@ -614,6 +3876,223 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - To tow it
     - To check the brakes
   - Why: Angling the tractor from the trailer widens the base.
+- [ ] `ifsta-ch16-q-04` Question (p. 563)
+  - Who usually has final say on where an aerial is positioned at a fire?
+    - The utility company
+    - The police
+    - **The Incident Commander, truck officer or D/O** (answer)
+    - The building owner
+  - Why: SOPs guide placement, but scene conditions decide it.
+- [ ] `ifsta-ch16-q-05` Question (p. 563)
+  - Why is aerial placement more critical than pumper placement?
+    - **Aerials have a fixed maximum length, while hose can be extended** (answer)
+    - Aerials are slower
+    - Aerials carry more water
+    - Pumpers need no positioning
+  - Why: Getting the optimal spot first matters more for aerials.
+- [ ] `ifsta-ch16-q-06` Question (p. 563)
+  - During preincident planning for high-rise and hospital targets, crews should study:
+    - Only the address
+    - Staff schedules
+    - The building's paint color
+    - **Aerial access, overhead obstructions and other factors affecting aerial use** (answer)
+  - Why: This lets the D/O pick the best positions ahead of time.
+- [ ] `ifsta-ch16-q-07` Question (p. 564)
+  - Why should the D/O avoid long extensions at low angles?
+    - **They put the most stress on the aerial and reduce load capacity** (answer)
+    - They block traffic
+    - They are slower to set up
+    - They waste fuel
+  - Why: Get as close to the objective as is safely possible.
+- [ ] `ifsta-ch16-q-08` Question (p. 564)
+  - Older aerial trucks, typically built before 1991:
+    - Have no load charts
+    - **Were not designed for below-grade use or long extensions** (answer)
+    - Were designed for below-grade use
+    - Have unlimited tip loads
+  - Why: Pay close attention to the load chart.
+- [ ] `ifsta-ch16-q-09` Question (p. 565)
+  - Which preplanning factor could lead the IC to withdraw crews and apparatus?
+    - **Bulging walls or traveling cracks in an old building** (answer)
+    - Wide streets
+    - A new roof
+    - A nearby hydrant
+  - Why: Preplans should mark collapse zones in advance.
+- [ ] `ifsta-ch16-q-10` Question (p. 566)
+  - When setting up on a grade, what should the D/O look for first?
+    - Grass
+    - **The flattest available piece of solid pavement** (answer)
+    - The steepest spot
+    - The highest point on the block
+  - Why: Grades can put compartments or the cab out of reach.
+- [ ] `ifsta-ch16-q-11` Question (p. 566)
+  - Facing downhill with only two rear stabilizers may result in:
+    - Faster setup
+    - Better stability
+    - No effect
+    - **Being unable to level the apparatus** (answer)
+  - Why: Two-jack trucks usually need to face uphill.
+- [ ] `ifsta-ch16-q-12` Question (p. 567)
+  - In the sample building-height SOP, if a building is under five stories (60 feet or less), the aerial parks:
+    - Next to the building, inside the engines
+    - A block away
+    - **Outside the engines, farther from the building** (answer)
+    - Behind the building
+  - Why: The low building can still be reached from the outside position.
+- [ ] `ifsta-ch16-q-13` Question (p. 567)
+  - What is the scrub area?
+    - **The part of a building the aerial tip can reach** (answer)
+    - The area washed after an incident
+    - The apparatus bay
+    - The rehab area
+  - Why: Maximizing scrub area can drive positioning decisions.
+- [ ] `ifsta-ch16-q-14` Question (p. 568)
+  - When removing people from a smoky building, position the aerial:
+    - Downwind of the smoke
+    - It does not matter
+    - **Upwind of the smoke** (answer)
+    - Directly in the smoke
+  - Why: Elevated master streams should discharge with the wind.
+- [ ] `ifsta-ch16-q-15` Question (p. 568)
+  - In high wind, the aerial should preferably be set up:
+    - **Over the front or rear, parallel to the wind** (answer)
+    - Over the side, across the wind
+    - Fully extended
+    - On a slope
+  - Why: Wind is a dynamic load; minimize extension too.
+- [ ] `ifsta-ch16-q-16` Question (p. 568)
+  - What can show that asphalt has been weakened by heat?
+    - **It 'bleeds' and looks shiny and glassy** (answer)
+    - It smells like smoke
+    - It cracks into squares
+    - It turns white
+  - Why: Softened asphalt may not support stabilizers.
+- [ ] `ifsta-ch16-q-17` Question (p. 568)
+  - Why can frozen soil become unstable during a fire?
+    - **Exhaust and warm fire runoff can thaw it** (answer)
+    - Snow adds weight
+    - Freezing makes it weak
+    - It cannot become unstable
+  - Why: Watch icy and snowy surfaces as they melt.
+- [ ] `ifsta-ch16-q-18` Question (p. 569)
+  - Stabilizer pads are also called:
+    - Kick plates
+    - **Jack plates or landing pads** (answer)
+    - Torque boxes
+    - Base rails
+  - Why: They spread the stabilizer's load over a larger area.
+- [ ] `ifsta-ch16-q-19` Question (p. 570)
+  - Why can a parking lot be as dangerous as soft soil?
+    - It is too hard
+    - It has too many lines
+    - It is always sloped
+    - **Its thin paving may let stabilizers punch through** (answer)
+  - Why: Preincident plans should flag these lots.
+- [ ] `ifsta-ch16-q-20` Question (p. 570)
+  - With the front of the apparatus uphill, what should be chocked?
+    - Both rear wheels
+    - **Both front wheels** (answer)
+    - No wheels
+    - Only the steer axle
+  - Why: With rear wheels off the ground, there is less resistance to sliding.
+- [ ] `ifsta-ch16-q-21` Question (p. 571)
+  - What does 'Look up and Live' remind the D/O to do?
+    - Watch the gauges
+    - Check the weather
+    - Look for victims
+    - **Check for overhead hazards before and during setup** (answer)
+  - Why: Treat all overhead wires as energized.
+- [ ] `ifsta-ch16-q-22` Question (p. 571)
+  - OSHA's construction rule requires how much clearance from lines under 350 kV?
+    - 5 feet
+    - 10 feet
+    - **20 feet** (answer)
+    - 50 feet
+  - Why: Lines above 350 kV need 50 feet.
+- [ ] `ifsta-ch16-q-23` Question (p. 571)
+  - Why is stepping off a charged vehicle dangerous?
+    - It is not dangerous
+    - The ladder may fall
+    - **Touching the vehicle while on the ground can complete a circuit through you** (answer)
+    - The steps are slippery
+  - Why: Electricity can arc across gaps up to about 20 feet.
+- [ ] `ifsta-ch16-q-24` Question (p. 572)
+  - Near a downed power line, how should you move away from charged ground?
+    - Crawl
+    - Jump
+    - **Shuffle with both feet on the ground** (answer)
+    - Run with long strides
+  - Why: Straddling voltage bands can cause serious injury or death.
+- [ ] `ifsta-ch16-q-25` Question (p. 572)
+  - Why are sewer grates and vault hatches a concern for aerial setup?
+    - They are slippery
+    - They mark hydrant locations
+    - **They may hide voids that a stabilizer could punch through** (answer)
+    - They block hose
+  - Why: These are vaulted surfaces.
+- [ ] `ifsta-ch16-q-26` Question (p. 572)
+  - What is a main advantage of a rear-mount aerial?
+    - **Reach from the rear, making backing into a scene effective** (answer)
+    - Smaller turning radius
+    - Lower travel height
+    - No tail swing
+  - Why: Reach is lost when operating over the front.
+- [ ] `ifsta-ch16-q-27` Question (p. 573)
+  - What is a common advantage of mid-mount aerial apparatus?
+    - Larger scrub area
+    - No stabilizers needed
+    - **Lower overall travel height and center of gravity** (answer)
+    - More reach over the front
+  - Why: Lower center of gravity also improves handling.
+- [ ] `ifsta-ch16-q-28` Question (p. 573)
+  - How can a mid-mount D/O reduce the cab's effect on scrub area?
+    - Lower the cab
+    - Use a longer ladder
+    - **Turn the cab about 15 degrees out from parallel to the target** (answer)
+    - Park on the sidewalk
+  - Why: This moves the cab out of the way.
+- [ ] `ifsta-ch16-q-29` Question (p. 573)
+  - An aerial is most stable when operated:
+    - Over the cab only
+    - Perpendicular to the truck
+    - At 45 degrees to the side
+    - **In line with the truck's longitudinal axis, over the front or rear** (answer)
+  - Why: Perpendicular operation is the least stable.
+- [ ] `ifsta-ch16-q-30` Question (p. 577)
+  - When approaching uphill on a slope, one tactic is to:
+    - Stay at the bottom of the hill
+    - Stop short and operate over the cab
+    - **Park past the building and operate over the rear** (answer)
+    - Park sideways
+  - Why: From downhill, stop short and operate over the cab.
+- [ ] `ifsta-ch16-q-31` Question (p. 579)
+  - At a large fire, how should the aerial be positioned?
+    - In the building's courtyard
+    - As close as possible with no way out
+    - Directly downwind
+    - **Outside the collapse zone with an escape route** (answer)
+  - Why: Do not let the apparatus become an exposure.
+- [ ] `ifsta-ch16-q-32` Question (p. 581)
+  - At a highway incident, why angle the apparatus?
+    - To save space
+    - To aim lights at drivers
+    - **To shield the crew from traffic** (answer)
+    - To block the median
+  - Why: Turn the front wheels away from working firefighters.
+- [ ] `ifsta-ch16-q-33` Question (p. 582)
+  - How far from railroad tracks must the apparatus park?
+    - At least 100 feet
+    - At least 10 feet
+    - Any distance is fine
+    - **At least 25 feet** (answer)
+  - Why: Always treat a track as active.
+- [ ] `ifsta-ch16-q-34` Question (p. 582)
+  - If the aerial must cross over railroad tracks, it should be kept at least how high above the rails?
+    - 5 feet
+    - 50 feet
+    - **25 feet** (answer)
+    - 15 feet
+  - Why: Confirm with the railroad that traffic is halted first.
 ## Chapter 17
 
 - [ ] `ifsta-ch17-card-01` Flashcard (p. 619)
@@ -639,6 +4118,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Under the cab
     - **In a recess under the gooseneck of the trailer** (answer)
   - Why: Pins hold it in place until it is swung out.
+- [ ] `ifsta-ch17-q-03` Question (p. 597)
+  - Why must stabilizers be deployed before extending the aerial to the side?
+    - To raise the cab
+    - **The wheel span and suspension cannot handle the weight and twisting force** (answer)
+    - To save fuel
+    - To prime the pump
+  - Why: Stabilizers widen the base beyond the wheels.
+- [ ] `ifsta-ch17-q-04` Question (p. 597)
+  - Before stabilizers are set, the base of stability is limited to:
+    - **The rectangle formed by the tires** (answer)
+    - The stabilizer pads
+    - The cab
+    - The turntable
+  - Why: Raising the aerial on its tires alone is hazardous.
+- [ ] `ifsta-ch17-q-05` Question (p. 598)
+  - Why do manufacturers call for stabilizers even when the aerial lifts only a few feet?
+    - To charge the waterway
+    - For appearance
+    - To level the pump
+    - **To keep stress off the suspension** (answer)
+  - Why: Even lifting it to inspect or clean underneath counts.
+- [ ] `ifsta-ch17-q-06` Question (p. 598)
+  - IFSTA recommends leveling the turntable on which planes during every setup?
+    - Lateral only
+    - Longitudinal only
+    - **Both lateral and longitudinal** (answer)
+    - Neither
+  - Why: This gives the safest working surface.
+- [ ] `ifsta-ch17-q-07` Question (p. 598)
+  - Why should the ladder never be unbedded before the stabilizers are firmly down?
+    - It voids the warranty
+    - It drains hydraulic oil
+    - **It could damage the turntable or overturn the vehicle** (answer)
+    - It sets off the alarm
+  - Why: Deploy stabilizers first, every time.
+- [ ] `ifsta-ch17-q-08` Question (p. 598)
+  - Extending the aerial straight over the front shifts the center of gravity:
+    - Sideways
+    - Backward
+    - **Forward** (answer)
+    - Not at all
+  - Why: Rotating it shifts the center toward that side.
+- [ ] `ifsta-ch17-q-09` Question (p. 599)
+  - Short-jacking causes the gravity circle to:
+    - Disappear
+    - **Extend past the base of stability on the short-jacked side** (answer)
+    - Shrink
+    - Move to the cab
+  - Why: Rotational interlocks may help, but don't rely on them.
+- [ ] `ifsta-ch17-q-10` Question (p. 599)
+  - On a lateral grade, the gravity circle shifts toward:
+    - The front
+    - The higher side
+    - The rear
+    - **The lower side** (answer)
+  - Why: Raising the aerial on the low side may exceed the base of stability.
+- [ ] `ifsta-ch17-q-11` Question (p. 599)
+  - Which standard sets minimum tip loads for aerial devices?
+    - **NFPA 1900** (answer)
+    - NFPA 1500
+    - NFPA 1910
+    - NFPA 1002
+  - Why: Manufacturers may exceed these minimums.
+- [ ] `ifsta-ch17-q-12` Question (p. 599)
+  - What expands the gravity circle even on level ground with stabilizers set?
+    - **Overloading the aerial device** (answer)
+    - Bedding the ladder
+    - Turning off the PTO
+    - Chocking wheels
+  - Why: Older devices at low angles and full extension are a classic example.
+- [ ] `ifsta-ch17-q-13` Question (p. 600)
+  - How are the aerial's stabilizers and hydraulics usually powered?
+    - A separate generator
+    - Compressed air tanks
+    - **The power take-off (PTO) driving a hydraulic pump** (answer)
+    - Batteries only
+  - Why: Engage the PTO only after positioning the apparatus.
+- [ ] `ifsta-ch17-q-14` Question (p. 600)
+  - Why must the D/O make sure the apparatus can't be driven once the aerial leaves its bed?
+    - It wastes fuel
+    - It voids insurance
+    - **Some PTOs let the vehicle move while engaged, risking rollover or damage** (answer)
+    - The radio stops working
+  - Why: Secure the vehicle before operating the aerial.
+- [ ] `ifsta-ch17-q-15` Question (p. 601)
+  - Where is the PTO switch usually found?
+    - In a rear compartment
+    - **In the cab between the seats or in the switch panel above the driver** (answer)
+    - On the turntable
+    - At the tip
+  - Why: Activation may be pneumatic, electric, hydraulic or a combination.
+- [ ] `ifsta-ch17-q-16` Question (p. 601)
+  - If the pump is already flowing and the hydraulic PTO must be engaged later, what should the D/O do?
+    - Engage at full throttle
+    - **Lower engine speed to near idle first and warn crews on the lines** (answer)
+    - Shut down the pump permanently
+    - Nothing special
+  - Why: Water supply to the nozzles will drop briefly.
+- [ ] `ifsta-ch17-q-17` Question (p. 601)
+  - Which systems may need to be shut off before engaging the PTO?
+    - **Engine brakes or retarders** (answer)
+    - Headlights
+    - Radios
+    - Air conditioning
+  - Why: Follow the manufacturer's recommendations.
+- [ ] `ifsta-ch17-q-18` Question (p. 606)
+  - What is the goal for aerial setup?
+    - Several tries until it is right
+    - Setting up before size-up
+    - **One move and one setup without repositioning** (answer)
+    - Setting up as far away as possible
+  - Why: Teamwork helps make that happen.
+- [ ] `ifsta-ch17-q-19` Question (p. 606)
+  - Some manufacturers call for which stabilizers to be set first?
+    - Front only
+    - Low-side
+    - Rear only
+    - **High-side** (answer)
+  - Why: Follow your apparatus manual.
+- [ ] `ifsta-ch17-q-20` Question (p. 606)
+  - Which is a preliminary check before deploying stabilizers?
+    - Extend the ladder
+    - Remove the pads
+    - **Make sure the PTO engagement light is lit before leaving the cab** (answer)
+    - Turn off all scene lights
+  - Why: Also set the front brake lock and chock the wheels.
+- [ ] `ifsta-ch17-q-21` Question (p. 606)
+  - Where should stabilizers NOT be placed?
+    - On stabilizer pads
+    - On level concrete
+    - **Over drainage areas, underground tanks, vaults and utility access** (answer)
+    - On firm asphalt
+  - Why: These surfaces may give way.
+- [ ] `ifsta-ch17-q-22` Question (p. 607)
+  - How much extra space should be left between a tire and its wheel chocks?
+    - About a foot
+    - None
+    - **About an inch** (answer)
+    - About 3 feet
+  - Why: This keeps the chock from getting stuck under the tire.
+- [ ] `ifsta-ch17-q-23` Question (p. 607)
+  - How can the D/O check whether a stabilizer has room to deploy?
+    - Guess
+    - **Use a pike pole or arm span to gauge its travel path** (answer)
+    - Ask a bystander
+    - Extend it and see
+  - Why: A spotter can also help.
+- [ ] `ifsta-ch17-q-24` Question (p. 607)
+  - According to this manual, cribbing under stabilizers should be used:
+    - **Only as a last resort by trained personnel** (answer)
+    - Never
+    - Only in rain
+    - Every time
+  - Why: Cribbing must be strong enough and placed so it won't slip.
+- [ ] `ifsta-ch17-q-25` Question (p. 608)
+  - Many lever-type stabilizer valves travel about:
+    - **90 degrees** (answer)
+    - 45 degrees
+    - 180 degrees
+    - 15 degrees
+  - Why: Avoid rough or jerky operation.
+- [ ] `ifsta-ch17-q-26` Question (p. 608)
+  - Before moving to another station that has its own fast-idle control, the D/O should:
+    - **Shut off the fast idle** (answer)
+    - Engage the pump
+    - Leave the fast idle on
+    - Turn off the engine
+  - Why: This is best practice for multiple control locations.
+- [ ] `ifsta-ch17-q-27` Question (p. 608)
+  - Where should the stabilizer pad sit before the jack lowers?
+    - Behind the apparatus
+    - **Centered under the stabilizer shoe** (answer)
+    - Under the tire
+    - Next to the shoe
+  - Why: Some apparatus have a laser guide for placement.
+- [ ] `ifsta-ch17-q-28` Question (p. 609)
+  - Why should the D/O watch the jacks while they lower?
+    - **To ensure no damage or injury as the beam or jack moves** (answer)
+    - To time the process
+    - To check the paint
+    - It is not needed
+  - Why: Remote-control boxes make it easier to watch.
+- [ ] `ifsta-ch17-q-29` Question (p. 610)
+  - When short-jacking, extend the stabilizer on the opposite side:
+    - Not at all
+    - **As far as possible** (answer)
+    - Only after the aerial is raised
+    - Partially
+  - Why: Load and range of motion drop sharply when arms aren't fully extended.
+- [ ] `ifsta-ch17-q-30` Question (p. 610)
+  - Why avoid waterway operations when short-jacked?
+    - The nozzle may freeze
+    - It wastes water
+    - **Nozzle reaction may shift weight and roll the apparatus** (answer)
+    - It is too loud
+  - Why: A safety officer should watch short-jacked operations.
+- [ ] `ifsta-ch17-q-31` Question (p. 610)
+  - Near-level pavement means the gauge shows about how much before stabilizers are set?
+    - Within 10 degrees
+    - Within 15 degrees
+    - Within 5 degrees
+    - **Within 2 degrees** (answer)
+  - Why: That is the ideal place to stabilize.
+- [ ] `ifsta-ch17-q-32` Question (p. 610)
+  - Why should one stabilizer never be activated alone?
+    - It is slower
+    - It is noisy
+    - **It can damage the chassis and torque box** (answer)
+    - It wastes oil
+  - Why: Lower stabilizers in a multi-step, side-to-side or front-to-back process.
 ## Chapter 18
 
 - [ ] `ifsta-ch18-card-01` Flashcard (p. 668)
@@ -678,6 +4367,216 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Tillering
     - Rotating fast
   - Why: It lets the operator move the aerial device in an emergency.
+- [ ] `ifsta-ch18-q-05` Question (p. 627)
+  - For tillered apparatus, how should the tiller operator and tractor driver be trained?
+    - Only in the classroom
+    - No training is needed
+    - Only in their own seat
+    - **Cross-trained in both positions** (answer)
+  - Why: IFSTA strongly recommends regular training and drills.
+- [ ] `ifsta-ch18-q-06` Question (p. 627)
+  - Before a D/O is considered qualified, they should be able to operate the aerial in:
+    - Only open parking lots
+    - Only training grounds
+    - Only daylight
+    - **Difficult locations like hills, tight spaces and uneven ground** (answer)
+  - Why: Start with simple exercises and build up.
+- [ ] `ifsta-ch18-q-07` Question (p. 628)
+  - What is the hand signal for 'raise boom'?
+    - Arms crossed
+    - Thumb down
+    - Fist closed
+    - **Thumb up** (answer)
+  - Why: Thumb down means lower boom.
+- [ ] `ifsta-ch18-q-08` Question (p. 628)
+  - What does crossing the arms in front of the body signal to the aerial operator?
+    - Raise boom
+    - Extend boom
+    - **Stop all actions** (answer)
+    - Rotate left
+  - Why: It is the universal stop command.
+- [ ] `ifsta-ch18-q-09` Question (p. 628)
+  - Why can 'rotate right' cause confusion?
+    - Aerials only rotate left
+    - It is not a real command
+    - **Right means different things to the signaler and the operator** (answer)
+    - It is too long to say
+  - Why: Signals should be given from the operator's perspective.
+- [ ] `ifsta-ch18-q-10` Question (p. 629)
+  - When the D/O can't see the area around the aerial, who should help?
+    - No one; proceed slowly
+    - A bystander
+    - **A spotter using standard verbal commands and signals** (answer)
+    - The IC by radio
+  - Why: Only one spotter at a time should give directions.
+- [ ] `ifsta-ch18-q-11` Question (p. 629)
+  - What is the primary control position for most aerials?
+    - The cab
+    - **The lower controls, usually at the turntable** (answer)
+    - The platform
+    - The tip
+  - Why: It must be staffed whenever the aerial is operating.
+- [ ] `ifsta-ch18-q-12` Question (p. 629)
+  - How do electric-over-hydraulic controls differ from hydraulic controls?
+    - **Switches energize a solenoid that operates the hydraulic valve** (answer)
+    - They are manual cranks
+    - They are only at the tip
+    - They use no hydraulics
+  - Why: This lets controls be placed in more locations.
+- [ ] `ifsta-ch18-q-13` Question (p. 629)
+  - Which is a duty of the operator at the primary control position?
+    - Operate the pump
+    - **Monitor wind, ice load and water flow against the load chart** (answer)
+    - Command the incident
+    - Drive the apparatus
+  - Why: Also keep people on the ground clear of the device.
+- [ ] `ifsta-ch18-q-14` Question (p. 629)
+  - Why might the primary operator lower the aerial the last 5 to 10 feet into the cradle?
+    - The platform controls are disabled
+    - It is faster
+    - It saves fuel
+    - **They may have a better view than the platform operator** (answer)
+  - Why: Blind spots from equipment can hide the cradle.
+- [ ] `ifsta-ch18-q-15` Question (p. 629)
+  - Firefighters running platform controls must always:
+    - **Be belted in** (answer)
+    - Stand on the rail
+    - Keep one foot outside
+    - Remove their helmets
+  - Why: This protects against sudden movement.
+- [ ] `ifsta-ch18-q-16` Question (p. 630)
+  - Whenever the secondary position is in use, what must be true at the primary station?
+    - It is locked
+    - No one is there
+    - It is turned off
+    - **A trained, authorized operator is present** (answer)
+  - Why: The primary operator can override the secondary controls.
+- [ ] `ifsta-ch18-q-17` Question (p. 630)
+  - What are tip controls on an aerial ladder meant for?
+    - Pump control
+    - Raising the stabilizers
+    - Moving through the full range of motion
+    - **Fine-tuning position close to the objective** (answer)
+  - Why: The primary operator does the big moves.
+- [ ] `ifsta-ch18-q-18` Question (p. 631)
+  - When using tip controls, where should the firefighter's feet be?
+    - On any rung
+    - Outside the rails
+    - On the base rails
+    - **On the steps at the tip** (answer)
+  - Why: Moving sections can crush feet.
+- [ ] `ifsta-ch18-q-19` Question (p. 631)
+  - When must firefighters lock in with a ladder belt?
+    - Only at the tip
+    - Only while the ladder is moving
+    - **Any time they are working on the ladder** (answer)
+    - Never
+  - Why: This applies whether or not the aerial is in motion.
+- [ ] `ifsta-ch18-q-20` Question (p. 631)
+  - What weight should be estimated per firefighter with gear when using a load chart?
+    - 200 lb
+    - 350 lb
+    - 150 lb
+    - **250 lb** (answer)
+  - Why: Load limit indicators are more accurate than estimates.
+- [ ] `ifsta-ch18-q-21` Question (p. 631)
+  - Aerial devices often have higher tip capacity when:
+    - Flowing water
+    - Fully extended at low angles
+    - Covered in ice
+    - **Elevation increases or the ladder is not fully extended** (answer)
+  - Why: Ratings are set for many operating positions.
+- [ ] `ifsta-ch18-q-22` Question (p. 632)
+  - On a level chart, the yellow range usually means:
+    - 100% tip load
+    - Double tip load
+    - **50% tip load capacity** (answer)
+    - No operation allowed
+  - Why: Green is 100% capacity.
+- [ ] `ifsta-ch18-q-23` Question (p. 632)
+  - Since 1991, aerial devices must be designed to have:
+    - Lower capacity at high angles
+    - No load limits
+    - Only one rated position
+    - **The same tip load at every extension and elevation** (answer)
+  - Why: Know the limits with and without water flowing.
+- [ ] `ifsta-ch18-q-24` Question (p. 632)
+  - What should the D/O do if an envelope control system fails?
+    - Leave the pedestal
+    - Ignore it
+    - Extend faster
+    - **Keep watching all factors and act immediately on anything unsafe** (answer)
+  - Why: These systems can fail like any other.
+- [ ] `ifsta-ch18-q-25` Question (p. 634)
+  - After stowing the aerial, what is typically the final step before road travel?
+    - Extend the ladder
+    - **Raise stabilizers, disengage the PTO and pump, then ready the truck** (answer)
+    - Charge the waterway
+    - Remove the pads first
+  - Why: Lowering is generally setup in reverse.
+- [ ] `ifsta-ch18-q-26` Question (p. 634)
+  - What does a water tower lack compared with an aerial platform?
+    - Booms
+    - **A platform for people or equipment** (answer)
+    - A master stream
+    - Hydraulics
+  - Why: A water tower is not designed to lift firefighters.
+- [ ] `ifsta-ch18-q-27` Question (p. 634)
+  - With hydraulic controls, operating speed is:
+    - **Proportional to how far the lever is moved** (answer)
+    - Fixed
+    - Controlled from the tip
+    - Set by the engine only
+  - Why: New operators should avoid full-speed moves.
+- [ ] `ifsta-ch18-q-28` Question (p. 634)
+  - At low elevations, which part of an articulating device is a particular concern?
+    - The cab
+    - The turntable
+    - **The knuckle** (answer)
+    - The tires
+  - Why: It can be behind, above or below the operator.
+- [ ] `ifsta-ch18-q-29` Question (p. 636)
+  - How should valves and nozzles on an aerial waterway be operated?
+    - **Slowly and under control** (answer)
+    - Quickly
+    - Only fully open
+    - Only by the pump operator
+  - Why: This reduces shock loading.
+- [ ] `ifsta-ch18-q-30` Question (p. 636)
+  - What must be checked before charging a pre-piped ladder waterway?
+    - **That the monitor is locked in position** (answer)
+    - That the PTO is off
+    - That the tip is in a window
+    - That the stabilizers are up
+  - Why: Confirm the pin or mechanical locks.
+- [ ] `ifsta-ch18-q-31` Question (p. 636)
+  - When can the monitor be moved between rescue and waterway mode?
+    - Any time
+    - At full extension
+    - While flowing
+    - **With the ladder bedded or at 0 degrees elevation** (answer)
+  - Why: Double-check that it is locked before charging.
+- [ ] `ifsta-ch18-q-32` Question (p. 668)
+  - What is ice shrugging?
+    - Rotating quickly
+    - Spraying salt on the ladder
+    - Heating the rungs
+    - **Slowly extending and retracting to shed ice** (answer)
+  - Why: Ice adds weight to the aerial.
+- [ ] `ifsta-ch18-q-33` Question (p. 668)
+  - In a tractor-drawn aerial, the pinch effect is:
+    - **The gap between tractor and trailer shrinking in tight turns** (answer)
+    - A brake problem
+    - A cable failure
+    - A hydraulic leak
+  - Why: The tiller operator must watch for it.
+- [ ] `ifsta-ch18-q-34` Question (p. 668)
+  - Nondestructive testing of an aerial is used to:
+    - Clean the waterway
+    - Load the aerial to failure
+    - Paint the ladder
+    - **Find hidden flaws without damaging parts** (answer)
+  - Why: It is part of aerial maintenance and certification.
 ## Chapter 19
 
 - [ ] `ifsta-ch19-card-01` Flashcard (p. 687)
@@ -717,3 +4616,213 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Compression only
     - **A twisting effect that causes shear stress** (answer)
   - Why: The load is offset from the member's center.
+- [ ] `ifsta-ch19-q-05` Question (p. 689)
+  - In an offensive strategy at a structure fire, aerial companies usually:
+    - **Rescue victims and ventilate in support of interior crews** (answer)
+    - Supply water only
+    - Stay staged
+    - Protect exposures only
+  - Why: Ventilation must be coordinated with the fire attack.
+- [ ] `ifsta-ch19-q-06` Question (p. 689)
+  - What can happen if ventilation is not coordinated with extinguishment?
+    - Less smoke
+    - **A dramatic change in fire conditions** (answer)
+    - Nothing
+    - Faster knockdown
+  - Why: Ventilation must directly support the attack.
+- [ ] `ifsta-ch19-q-07` Question (p. 689)
+  - Why keep an aerial ready during an offensive attack even with no immediate task?
+    - For photos
+    - **To be ready for a shift to a defensive attack** (answer)
+    - To store hose
+    - To block traffic
+  - Why: Transitions can happen quickly.
+- [ ] `ifsta-ch19-q-08` Question (p. 689)
+  - What is investigative mode?
+    - **Working out the needed strategy when there is no obvious fire on arrival** (answer)
+    - A fire cause investigation
+    - A training mode on the aerial
+    - A police function
+  - Why: The first-arriving company officer usually decides.
+- [ ] `ifsta-ch19-q-09` Question (p. 690)
+  - In investigative mode, the D/O might position near:
+    - A neighboring block
+    - **The main entrance, lock box or annunciator panel** (answer)
+    - The farthest hydrant
+    - The rear alley only
+  - Why: Or stage away until the IC assigns a spot.
+- [ ] `ifsta-ch19-q-10` Question (p. 690)
+  - Why position at building corners for elevated master streams?
+    - It is closer to hydrants
+    - It allows faster rotation
+    - **It reduces the risk of damage and injury if the building collapses** (answer)
+    - It looks better
+  - Why: It also cuts radiant heat exposure.
+- [ ] `ifsta-ch19-q-11` Question (p. 690)
+  - What is the seat of fire?
+    - The aerial operator's seat
+    - The cab
+    - The first floor
+    - **The main body of the fire** (answer)
+  - Why: The stream must reach it to be effective.
+- [ ] `ifsta-ch19-q-12` Question (p. 691)
+  - Why should exterior master streams never be used while crews work inside?
+    - **They can disturb thermal layers, create steam and injure crews** (answer)
+    - They are too quiet
+    - They waste water
+    - They need more pressure
+  - Why: Added water weight can also cause collapse.
+- [ ] `ifsta-ch19-q-13` Question (p. 691)
+  - What creates a torsional load on an aerial waterway?
+    - Bedding the ladder
+    - A full fuel tank
+    - Chocking wheels
+    - **A nozzle that is not positioned properly** (answer)
+  - Why: Know the load chart for empty and full waterways.
+- [ ] `ifsta-ch19-q-14` Question (p. 691)
+  - When using the aerial as a near-ground-level master stream, the turntable should be:
+    - Perpendicular to the target
+    - **Directly in line with the target opening** (answer)
+    - Under the cab
+    - Facing away
+  - Why: This lets the stream reach deep into the fire area.
+- [ ] `ifsta-ch19-q-15` Question (p. 691)
+  - In a transitional attack, how long is an elevated master stream usually applied?
+    - **About 30 seconds** (answer)
+    - About 10 minutes
+    - About 1 hour
+    - Until the fire is out
+  - Why: A side-to-side sweep at the overhead gases slows flashover.
+- [ ] `ifsta-ch19-q-16` Question (p. 691)
+  - For a transitional attack into a well-involved, unvented room, which stream is often best?
+    - Foam only
+    - Mist
+    - **Straight or solid** (answer)
+    - Wide fog
+  - Why: It disturbs the thermal layer less and reaches farther.
+- [ ] `ifsta-ch19-q-17` Question (p. 692)
+  - In a transitional attack, where should the stream be aimed?
+    - At the floor
+    - At the windows below
+    - At the roof
+    - **At the ceiling of the fire area** (answer)
+  - Why: The stream breaks into droplets that turn to steam.
+- [ ] `ifsta-ch19-q-18` Question (p. 692)
+  - Water adds weight to a structure at about how much for every 250 gpm?
+    - 500 lb
+    - 10,000 lb
+    - 200 lb
+    - **2,000 lb** (answer)
+  - Why: Added weight can help collapse a weakened building.
+- [ ] `ifsta-ch19-q-19` Question (p. 692)
+  - What is the goal of a defensive attack?
+    - To ventilate the roof
+    - **To contain the fire to its area of origin** (answer)
+    - To rescue victims inside
+    - To save the fire building
+  - Why: It focuses on exposure protection.
+- [ ] `ifsta-ch19-q-20` Question (p. 692)
+  - Which is an indicator of a likely defensive attack?
+    - A trash can fire
+    - A car fire
+    - **Conditions that prevent safe advance of handlines** (answer)
+    - A small room fire
+  - Why: So are large hidden spaces like common attics.
+- [ ] `ifsta-ch19-q-21` Question (p. 692)
+  - Why is a solid stream common in defensive operations?
+    - **Heat keeps the apparatus far away and could turn fog to steam before it reaches the fire** (answer)
+    - It is quieter
+    - Fog is not allowed
+    - It uses less water
+  - Why: The stream must reach the hottest area.
+- [ ] `ifsta-ch19-q-22` Question (p. 693)
+  - If possible, during a defensive attack the apparatus should be on which side of the building?
+    - The burning side
+    - The downwind side
+    - **The unburned side** (answer)
+    - Any side
+  - Why: The stream can push fire and heat away from the unburned part.
+- [ ] `ifsta-ch19-q-23` Question (p. 693)
+  - Why take care with multiple elevated streams at one fire?
+    - They freeze
+    - **They can hit other aerial devices and injure firefighters** (answer)
+    - They block radios
+    - They use too much fuel
+  - Why: Careless streams can damage other aerials.
+- [ ] `ifsta-ch19-q-24` Question (p. 693)
+  - Fire spreads to exposures by:
+    - **Conduction, convection, radiation or direct flame contact** (answer)
+    - Only wind
+    - Only radiation
+    - Only embers
+  - Why: Weather, fuel and spacing affect exposure hazards.
+- [ ] `ifsta-ch19-q-25` Question (p. 694)
+  - How does wind blowing toward an exposure affect it?
+    - It has no effect
+    - **It raises the chance of spread** (answer)
+    - It reduces the risk
+    - It stops embers
+  - Why: Wind blowing away reduces, but does not remove, the risk.
+- [ ] `ifsta-ch19-q-26` Question (p. 694)
+  - What is an effective way to protect an exposure from radiant heat?
+    - Spray water into the air between buildings
+    - Turn off the lights
+    - **Spray water directly onto the exposure** (answer)
+    - Open its windows
+  - Why: Water between the buildings does little to stop radiant heat.
+- [ ] `ifsta-ch19-q-27` Question (p. 694)
+  - How can convective fire spread to exposures be reduced?
+    - Use only handlines
+    - Close the street
+    - Raise the stabilizers
+    - **Apply large fog streams into the thermal column** (answer)
+  - Why: This reduces burning embers in the air.
+- [ ] `ifsta-ch19-q-28` Question (p. 694)
+  - With only one master stream nozzle available, what should the D/O do?
+    - **Alternate the stream between the fire and the exposure** (answer)
+    - Only fight the fire
+    - Only protect the exposure
+    - Shut it off
+  - Why: Some platforms have two nozzles to do both at once.
+- [ ] `ifsta-ch19-q-29` Question (p. 696)
+  - When protecting exposures with sweeping streams, why avoid breaking windows in the exposure?
+    - It slows the pump
+    - **It can cause water damage and help fire spread inside** (answer)
+    - Windows are expensive
+    - It blocks the stream
+  - Why: Falling glass can also hurt people below.
+- [ ] `ifsta-ch19-q-30` Question (p. 696)
+  - When might a fog pattern NOT work for exposure protection?
+    - In light rain
+    - **In high wind or when the nozzle is far from the exposure** (answer)
+    - At night
+    - On small buildings
+  - Why: Extreme heat can also evaporate the stream.
+- [ ] `ifsta-ch19-q-31` Question (p. 696)
+  - An aerial used as an elevated standpipe is useful for fires in:
+    - **Parking garages, roofs, bridges and buildings under construction** (answer)
+    - Vehicles on the street
+    - Grass fields
+    - Basements only
+  - Why: It can save time over laying hose up stairs.
+- [ ] `ifsta-ch19-q-32` Question (p. 696)
+  - What is a downside of using the aerial as an elevated standpipe?
+    - It needs no pump
+    - It cannot supply water
+    - It is always faster
+    - **It commits the aerial and may keep it from rescue or ventilation** (answer)
+  - Why: Weigh incident priorities first.
+- [ ] `ifsta-ch19-q-33` Question (p. 697)
+  - Why lower the aerial toward a victim rather than extending to them?
+    - It is faster
+    - It uses less fuel
+    - It avoids the load chart
+    - **It is less likely to cause a dynamic load from a victim jumping** (answer)
+  - Why: A victim jumping onto the device can cause catastrophic failure.
+- [ ] `ifsta-ch19-q-34` Question (p. 697)
+  - Which is an advantage of positioning the aerial at a building corner for rescue?
+    - No stabilizers
+    - Better radio reception
+    - **Reaching victims on two sides of the building** (answer)
+    - Shorter ladder needed
+  - Why: Corners are also safer if the structure collapses.

@@ -32,6 +32,13 @@ export default function TabsLayout() {
           tabBarIcon: ({ color }) => <Icon name={{ ios: 'rectangle.stack.fill', android: 'style', web: 'style' }} color={color} size={24} />,
         }}
       />
+      <Tabs.Screen
+        name="go"
+        options={{
+          title: 'Go Mode',
+          tabBarIcon: ({ color }) => <Icon name={{ ios: 'headphones', android: 'headphones', web: 'headphones' }} color={color} size={24} />,
+        }}
+      />
     </Tabs>
   );
 }

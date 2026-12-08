@@ -50,6 +50,7 @@ function AppStack() {
       <Stack.Screen name="session/quiz" options={{ title: 'Quiz' }} />
       <Stack.Screen name="session/results" options={{ title: 'Quiz Results' }} />
       <Stack.Screen name="test-date" options={{ title: 'Test Date & Reminders' }} />
+      <Stack.Screen name="go-mode" options={{ title: 'Go Mode', gestureEnabled: false }} />
     </Stack>
   );
 }

@@ -11582,5 +11582,1381 @@
     ],
     "answerId": "d",
     "explanation": "Ensure the rope and anchor can hold the weight, knots are tight with safeties, attachments are secure, and personnel are clear."
+  },
+  {
+    "id": "ff1-ch09-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 335"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the bed section of an extension ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The hooks at the top"
+      },
+      {
+        "id": "b",
+        "text": "The rope used to raise the fly"
+      },
+      {
+        "id": "c",
+        "text": "The lowest and widest section, always in contact with the ground"
+      },
+      {
+        "id": "d",
+        "text": "The upper section that moves"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The bed (base or main) section is the lowest and widest section and always stays in contact with the ground or supporting surface."
+  },
+  {
+    "id": "ff1-ch09-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 335"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the fly section of an extension ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The butt spurs"
+      },
+      {
+        "id": "b",
+        "text": "The halyard"
+      },
+      {
+        "id": "c",
+        "text": "The bottom section"
+      },
+      {
+        "id": "d",
+        "text": "The upper section(s) that move"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The fly is the upper section(s) of extension or combination ladders, the section that moves."
+  },
+  {
+    "id": "ff1-ch09-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 336"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of the heat sensor label on a ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Showing the manufacturer"
+      },
+      {
+        "id": "b",
+        "text": "Marking the balance point"
+      },
+      {
+        "id": "c",
+        "text": "Showing ladder length"
+      },
+      {
+        "id": "d",
+        "text": "Changing color to indicate the ladder was exposed to enough heat that it must be tested"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The heat sensor label changes color when the ladder has been exposed to sufficient heat, and the ladder must then be tested."
+  },
+  {
+    "id": "ff1-ch09-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 336"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are pawls (dogs or ladder locks)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wheels at the butt"
+      },
+      {
+        "id": "b",
+        "text": "Rope for hoisting"
+      },
+      {
+        "id": "c",
+        "text": "Plates at chafing points"
+      },
+      {
+        "id": "d",
+        "text": "Devices on the fly that secure it once extended"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Pawls are devices attached inside the fly beams that hold the fly section in place after it has been extended."
+  },
+  {
+    "id": "ff1-ch09-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 337"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do stops on an extension ladder do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Prevent the fly section from being extended too far"
+      },
+      {
+        "id": "b",
+        "text": "Protect chafing points"
+      },
+      {
+        "id": "c",
+        "text": "Lock the hooks"
+      },
+      {
+        "id": "d",
+        "text": "Hold the halyard"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Stops are wooden or metal pieces that prevent the fly section from extending too far."
+  },
+  {
+    "id": "ff1-ch09-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 338"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How many types of ground ladders does the fire service typically use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Seven"
+      },
+      {
+        "id": "b",
+        "text": "Ten"
+      },
+      {
+        "id": "c",
+        "text": "Three"
+      },
+      {
+        "id": "d",
+        "text": "Five"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The fire service typically uses five types: single, roof, folding, extension and combination."
+  },
+  {
+    "id": "ff1-ch09-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 338"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What defines a roof ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A ladder with a staypole"
+      },
+      {
+        "id": "b",
+        "text": "A ladder that folds in half"
+      },
+      {
+        "id": "c",
+        "text": "A ladder with no rungs"
+      },
+      {
+        "id": "d",
+        "text": "A single ladder with folding hooks that anchor over a roof ridge"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Roof ladders are single ladders equipped with folding hooks that anchor over the ridge of a pitched roof."
+  },
+  {
+    "id": "ff1-ch09-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 338"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Folding ladders are commonly used to access:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fourth-story windows"
+      },
+      {
+        "id": "b",
+        "text": "Aerial platforms"
+      },
+      {
+        "id": "c",
+        "text": "Attics or crawl spaces"
+      },
+      {
+        "id": "d",
+        "text": "High-rise roofs"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Folding ladders are lightweight and used to access attics or crawl spaces; their compact size helps in narrow hallways."
+  },
+  {
+    "id": "ff1-ch09-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 340"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Combination ladders are commonly how long?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "24 feet"
+      },
+      {
+        "id": "b",
+        "text": "35 feet"
+      },
+      {
+        "id": "c",
+        "text": "10 feet"
+      },
+      {
+        "id": "d",
+        "text": "4 feet"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Combination ladders range from 8 to 16 feet, with 10 feet the most common."
+  },
+  {
+    "id": "ff1-ch09-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 340"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard covers use, maintenance and service testing of in-service ground ladders?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1932"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1851"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1550"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1960"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA 1932 covers use, maintenance and service testing of in-service ground ladders."
+  },
+  {
+    "id": "ff1-ch09-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 340"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When must ground ladders be inspected according to NFPA 1932?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After each use and on a monthly basis"
+      },
+      {
+        "id": "b",
+        "text": "Once a year"
+      },
+      {
+        "id": "c",
+        "text": "Every five years"
+      },
+      {
+        "id": "d",
+        "text": "Only after fires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Ground ladders must be inspected after each use and monthly."
+  },
+  {
+    "id": "ff1-ch09-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must happen to a ladder whose heat sensor label has changed color?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use it only for training"
+      },
+      {
+        "id": "b",
+        "text": "Remove it from service for testing"
+      },
+      {
+        "id": "c",
+        "text": "Nothing"
+      },
+      {
+        "id": "d",
+        "text": "Repaint it"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Any ladder exposed to direct flame, high heat or a changed heat label is unsafe and must be removed from service for testing."
+  },
+  {
+    "id": "ff1-ch09-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 341"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why shouldn't wooden ladders be painted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Paint can conceal damage to the wood"
+      },
+      {
+        "id": "b",
+        "text": "It's too expensive"
+      },
+      {
+        "id": "c",
+        "text": "It reduces grip"
+      },
+      {
+        "id": "d",
+        "text": "Paint is flammable"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Wooden ladders should not be painted because paint can hide damage."
+  },
+  {
+    "id": "ff1-ch09-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 342"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to NFPA 1960, where must the designated ladder length be marked?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the halyard"
+      },
+      {
+        "id": "b",
+        "text": "On the fly only"
+      },
+      {
+        "id": "c",
+        "text": "On each beam within 12 inches of the butt plate"
+      },
+      {
+        "id": "d",
+        "text": "On the top rung"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The designated length must be marked on each beam within 12 inches (300 mm) of the butt plate."
+  },
+  {
+    "id": "ff1-ch09-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 342"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what temperature are ladder heat-sensor labels preset?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "212°F"
+      },
+      {
+        "id": "b",
+        "text": "500°F"
+      },
+      {
+        "id": "c",
+        "text": "1,000°F"
+      },
+      {
+        "id": "d",
+        "text": "300°F (149°C)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Heat sensor labels are preset to 300°F (149°C) and have an expiration date."
+  },
+  {
+    "id": "ff1-ch09-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 343"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When inspecting an extension ladder halyard cable, it should be taut when the ladder is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fully extended"
+      },
+      {
+        "id": "b",
+        "text": "Raised to 75 degrees"
+      },
+      {
+        "id": "c",
+        "text": "Laid flat"
+      },
+      {
+        "id": "d",
+        "text": "In the bedded position"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Check that the halyard cable is taut when the ladder is bedded, ensuring proper synchronization of the upper sections."
+  },
+  {
+    "id": "ff1-ch09-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 344"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When must ground ladders be service tested?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every ten years"
+      },
+      {
+        "id": "b",
+        "text": "Before service, annually and after exposure to high heat or rough use"
+      },
+      {
+        "id": "c",
+        "text": "Never"
+      },
+      {
+        "id": "d",
+        "text": "Only when new"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Service test before placing in service, annually and after high heat or rough treatment, among other reasons."
+  },
+  {
+    "id": "ff1-ch09-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 344"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the recommended way to clean a ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "High-pressure washer and bleach"
+      },
+      {
+        "id": "b",
+        "text": "Gasoline"
+      },
+      {
+        "id": "c",
+        "text": "A soft bristle brush and running water, with mild soap for oil"
+      },
+      {
+        "id": "d",
+        "text": "Sandpaper"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use a soft bristle brush and running water; remove tar, oil or grease with mild soap or approved solvents."
+  },
+  {
+    "id": "ff1-ch09-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 345"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Painting a ladder is permitted only:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the rungs"
+      },
+      {
+        "id": "b",
+        "text": "Anywhere on the beams"
+      },
+      {
+        "id": "c",
+        "text": "Within 18 inches of the tip and butt for identification or visibility"
+      },
+      {
+        "id": "d",
+        "text": "Never at all"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Paint ladders only for identification or visibility, and only within 18 inches (450 mm) of the tip and butt."
+  },
+  {
+    "id": "ff1-ch09-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 345"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum safe distance for raising a ladder near electrical wires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 feet"
+      },
+      {
+        "id": "b",
+        "text": "10 feet (3 m)"
+      },
+      {
+        "id": "c",
+        "text": "3 feet"
+      },
+      {
+        "id": "d",
+        "text": "25 feet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Do not raise any ladder within 10 feet (3 m) of electrical wires."
+  },
+  {
+    "id": "ff1-ch09-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 346"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should you lift a ladder to avoid injury?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lift with your back"
+      },
+      {
+        "id": "b",
+        "text": "Bend your knees, keep your back straight and lift with your legs"
+      },
+      {
+        "id": "c",
+        "text": "Lift with arms only"
+      },
+      {
+        "id": "d",
+        "text": "Twist while lifting"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Bend your knees, keep your back straight and lift with your legs, not your back or arms."
+  },
+  {
+    "id": "ff1-ch09-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 346"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must you never slide down a ladder feet first or head first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is unsafe and may cause serious injury or death"
+      },
+      {
+        "id": "b",
+        "text": "It's against fire code only"
+      },
+      {
+        "id": "c",
+        "text": "It's slower"
+      },
+      {
+        "id": "d",
+        "text": "It damages rungs"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sliding down a ladder either feet first or head first, even in an emergency, is unsafe and may result in serious injury or death."
+  },
+  {
+    "id": "ff1-ch09-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 347"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must ladders always be treated as conductive near power lines?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only metal ladders conduct"
+      },
+      {
+        "id": "b",
+        "text": "Wood is an insulator"
+      },
+      {
+        "id": "c",
+        "text": "All ladders conduct electricity, especially when wet"
+      },
+      {
+        "id": "d",
+        "text": "Fiberglass never conducts"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "All ladders conduct electricity, especially when wet, regardless of construction material."
+  },
+  {
+    "id": "ff1-ch09-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 348"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Metal and fiberglass extension ladders are generally designed to be used with the fly:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Out, away from the structure"
+      },
+      {
+        "id": "b",
+        "text": "Removed"
+      },
+      {
+        "id": "c",
+        "text": "Down"
+      },
+      {
+        "id": "d",
+        "text": "In"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Modern metal and fiberglass ladders are designed with the fly out; wooden ladders with rungs in the truss rail are used fly in."
+  },
+  {
+    "id": "ff1-ch09-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 349"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A residential story averages about how high from floor to floor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 feet"
+      },
+      {
+        "id": "b",
+        "text": "10 feet (3 m)"
+      },
+      {
+        "id": "c",
+        "text": "15 feet"
+      },
+      {
+        "id": "d",
+        "text": "20 feet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A residential story averages about 10 feet (3 m) floor to floor, with about 3 feet to the windowsill."
+  },
+  {
+    "id": "ff1-ch09-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 349"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 9.1, what ladder length is generally appropriate for a second-story roof?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20 to 28 feet"
+      },
+      {
+        "id": "b",
+        "text": "28 to 35 feet"
+      },
+      {
+        "id": "c",
+        "text": "Over 50 feet"
+      },
+      {
+        "id": "d",
+        "text": "16 to 20 feet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A second-story roof calls for a 28 to 35 foot ladder per the selection guide."
+  },
+  {
+    "id": "ff1-ch09-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 349"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far should a ladder extend above a roof edge for footing and a handhold?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One rung"
+      },
+      {
+        "id": "b",
+        "text": "Ten rungs"
+      },
+      {
+        "id": "c",
+        "text": "It should be flush"
+      },
+      {
+        "id": "d",
+        "text": "At least three to five rungs"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Extend the ladder a minimum of three to five rungs beyond the roof edge to provide a footing and handhold."
+  },
+  {
+    "id": "ff1-ch09-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 349"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Is a ladder's reach the same as its designated length?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, reach is less because ladders are set at an angle"
+      },
+      {
+        "id": "b",
+        "text": "Yes, always"
+      },
+      {
+        "id": "c",
+        "text": "Only for single ladders"
+      },
+      {
+        "id": "d",
+        "text": "Reach is greater"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Reach is less than designated length because ladders are set at about 75 degrees; extension ladders may be as much as 6 inches shorter."
+  },
+  {
+    "id": "ff1-ch09-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 350"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For ladders 35 feet or less, reach is approximately how much less than designated length?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 feet"
+      },
+      {
+        "id": "b",
+        "text": "1 foot (300 mm)"
+      },
+      {
+        "id": "c",
+        "text": "6 inches"
+      },
+      {
+        "id": "d",
+        "text": "5 feet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "For lengths of 35 feet or less, reach is about 1 foot less; over 35 feet, about 2 feet less."
+  },
+  {
+    "id": "ff1-ch09-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 352"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When multiple firefighters work on a roof, how many means of egress are required?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "None if a ladder is present"
+      },
+      {
+        "id": "b",
+        "text": "Three"
+      },
+      {
+        "id": "c",
+        "text": "At least two"
+      },
+      {
+        "id": "d",
+        "text": "One"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "At least two means of egress are required, so at least two ground ladders should be raised in separate locations."
+  },
+  {
+    "id": "ff1-ch09-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 352"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should roof ladders be carried?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hooks pointing up"
+      },
+      {
+        "id": "b",
+        "text": "With hooks open"
+      },
+      {
+        "id": "c",
+        "text": "Hooks first"
+      },
+      {
+        "id": "d",
+        "text": "With hooks closed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Carry roof ladders with the hooks closed."
+  },
+  {
+    "id": "ff1-ch09-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 353"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When two firefighters place a ladder, who usually determines the butt placement?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The firefighter nearest the butt"
+      },
+      {
+        "id": "b",
+        "text": "The driver"
+      },
+      {
+        "id": "c",
+        "text": "The officer"
+      },
+      {
+        "id": "d",
+        "text": "The firefighter at the tip"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Usually the firefighter at the butt makes the decision, typically the one on the right side when two are at the butt."
+  },
+  {
+    "id": "ff1-ch09-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 354"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the recommended angle of inclination for most ground ladder situations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "45 degrees"
+      },
+      {
+        "id": "b",
+        "text": "60 degrees"
+      },
+      {
+        "id": "c",
+        "text": "Approximately 75 degrees"
+      },
+      {
+        "id": "d",
+        "text": "90 degrees"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The desired angle is approximately 75 degrees, giving stability, less stress and an optimal climbing angle."
+  },
+  {
+    "id": "ff1-ch09-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 354"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should the ladder tip be placed to support a smoke ejector at a window?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To the upwind side"
+      },
+      {
+        "id": "b",
+        "text": "Directly in front of the window with the tip on the wall above"
+      },
+      {
+        "id": "c",
+        "text": "Inside the window"
+      },
+      {
+        "id": "d",
+        "text": "Above the window"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Position the ladder directly in front of the window with the tip placed on the wall above the opening to support a smoke ejector."
+  },
+  {
+    "id": "ff1-ch09-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 355"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a method for securing a ground ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heeling it or tying it in"
+      },
+      {
+        "id": "b",
+        "text": "Removing the halyard"
+      },
+      {
+        "id": "c",
+        "text": "Leaning it at 45 degrees"
+      },
+      {
+        "id": "d",
+        "text": "Wrapping it in hose"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Ladders are secured by locking the fly, tying the halyard, and heeling or tying in the ladder."
+  },
+  {
+    "id": "ff1-ch09-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 355"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When heeling a ladder from beneath, where should you look when someone is climbing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Straight up"
+      },
+      {
+        "id": "b",
+        "text": "Forward, not up"
+      },
+      {
+        "id": "c",
+        "text": "At the truck"
+      },
+      {
+        "id": "d",
+        "text": "At the ground"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Look forward, not up, while someone climbs, to avoid debris falling into your face."
+  },
+  {
+    "id": "ff1-ch09-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 356"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is tying in a ladder strongly recommended?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is faster than heeling"
+      },
+      {
+        "id": "b",
+        "text": "It prevents slipping or pulling away and frees personnel"
+      },
+      {
+        "id": "c",
+        "text": "It increases reach"
+      },
+      {
+        "id": "d",
+        "text": "It adds weight"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Tying in is simple, quick, prevents slipping or pulling away, and frees personnel from heeling."
+  },
+  {
+    "id": "ff1-ch09-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 357"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During a two-firefighter raise, who is the heeler?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The firefighter at the tip"
+      },
+      {
+        "id": "b",
+        "text": "The officer"
+      },
+      {
+        "id": "c",
+        "text": "The driver"
+      },
+      {
+        "id": "d",
+        "text": "The firefighter at the butt end, who places it and gives commands"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The firefighter at the butt (the heeler) places the ladder, determines parallel or perpendicular, and gives commands."
+  },
+  {
+    "id": "ff1-ch09-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 358"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About what length of ladder typically requires at least three firefighters to raise?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "24 feet"
+      },
+      {
+        "id": "b",
+        "text": "16 feet"
+      },
+      {
+        "id": "c",
+        "text": "10 feet"
+      },
+      {
+        "id": "d",
+        "text": "35 feet or longer"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Typically, at least three firefighters should raise ladders of 35 feet (11 m) or longer."
+  },
+  {
+    "id": "ff1-ch09-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 359"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Ground ladders shifted by one firefighter while vertical should be no longer than:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "35 feet"
+      },
+      {
+        "id": "b",
+        "text": "10 feet"
+      },
+      {
+        "id": "c",
+        "text": "20 feet (6 m)"
+      },
+      {
+        "id": "d",
+        "text": "50 feet"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "One firefighter can safely shift a ladder 20 feet (6 m) or shorter."
+  },
+  {
+    "id": "ff1-ch09-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 360"
+    },
+    "reviewStatus": "draft",
+    "prompt": "While climbing a ladder, where should your eyes be focused?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Behind you"
+      },
+      {
+        "id": "b",
+        "text": "Forward, with occasional glances at the tip"
+      },
+      {
+        "id": "c",
+        "text": "Down at the heeler"
+      },
+      {
+        "id": "d",
+        "text": "On your feet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Focus your eyes forward with an occasional glance at the tip."
+  },
+  {
+    "id": "ff1-ch09-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 360"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When climbing, why should arms be kept straight?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To hold tools"
+      },
+      {
+        "id": "b",
+        "text": "To reduce weight"
+      },
+      {
+        "id": "c",
+        "text": "To climb faster"
+      },
+      {
+        "id": "d",
+        "text": "It keeps your body away from the ladder and permits free knee movement"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Keeping arms straight holds your body away from the ladder and lets knees move freely."
+  },
+  {
+    "id": "ff1-ch09-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 360"
+    },
+    "reviewStatus": "draft",
+    "prompt": "May a leg lock be used on an aerial ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "Only when extended"
+      },
+      {
+        "id": "c",
+        "text": "Only with a belt"
+      },
+      {
+        "id": "d",
+        "text": "No, only on ground ladders"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Use a leg lock only on a ground ladder, never on an aerial ladder; extending or retracting could cause serious injury."
   }
 ]

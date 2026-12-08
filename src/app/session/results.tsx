@@ -6,7 +6,7 @@ import { describeFilter, practiceItems } from '@/lib/practice';
 import { buildSession, resolveItems } from '@/lib/session';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, EmptyState, Eyebrow, Heading, ProgressBar, Screen, SectionHeader, shared } from '@/ui/components';
-import { BookmarkButton, sourceRefLabel } from '@/ui/practice-parts';
+import { BookmarkButton, MemoryAid, sourceRefLabel } from '@/ui/practice-parts';
 import { colors } from '@/ui/theme';
 
 export default function ResultsScreen() {
@@ -58,6 +58,7 @@ export default function ResultsScreen() {
                 <Body style={{ color: colors.redText }}>Your answer: {yours ?? 'Not answered'}</Body>
                 <Body style={{ color: colors.success }}>Correct answer: {right}</Body>
                 {q.explanation ? <Body muted>{q.explanation}</Body> : null}
+                <MemoryAid itemId={q.id} />
                 <View style={[shared.row, { justifyContent: 'space-between' }]}>
                   <Body muted style={[shared.small, { flex: 1 }]}>
                     {sourceRefLabel(q)}

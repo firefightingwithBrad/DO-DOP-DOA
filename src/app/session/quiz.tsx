@@ -6,7 +6,7 @@ import { describeFilter, practiceItems } from '@/lib/practice';
 import { buildAttempt, resolveItems } from '@/lib/session';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, EmptyState, Eyebrow, Heading, Icon, ProgressBar, Screen, shared } from '@/ui/components';
-import { BookmarkButton, sourceRefLabel } from '@/ui/practice-parts';
+import { BookmarkButton, MemoryAid, sourceRefLabel } from '@/ui/practice-parts';
 import { colors, radius, spacing } from '@/ui/theme';
 
 export default function QuizScreen() {
@@ -82,6 +82,7 @@ export default function QuizScreen() {
           </Text>
           {!correct ? <Body>Answer: {q.choices.find((c) => c.id === q.answerId)?.text}</Body> : null}
           {q.explanation ? <Body muted>{q.explanation}</Body> : null}
+          <MemoryAid itemId={q.id} />
         </Card>
       ) : null}
 

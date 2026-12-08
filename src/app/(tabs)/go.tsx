@@ -188,6 +188,7 @@ export default function GoModeSetupScreen() {
       <Card style={shared.gapMd}>
         <ToggleRow testID="go-read-choices" label="Read answer choices" detail="Hear A, B, C and D before the pause." value={settings.readChoices} onChange={(v) => set({ readChoices: v })} />
         <ToggleRow testID="go-read-explanation" label="Read explanations" detail="Adds the why after the answer, when there is one." value={settings.readExplanation} onChange={(v) => set({ readExplanation: v })} />
+        <ToggleRow testID="go-read-memory-aid" label="Read memory aids" detail="Ends each answer with a quick way to remember it." value={settings.readMemoryAid} onChange={(v) => set({ readMemoryAid: v })} />
         <ToggleRow testID="go-flashcards" label="Include flashcards" value={settings.includeFlashcards} onChange={(v) => set({ includeFlashcards: v })} />
         <ToggleRow testID="go-keep-screen-on" label="Keep screen on" detail="For a phone mount. Turn off to lock the phone and keep listening." value={settings.keepScreenOn} onChange={(v) => set({ keepScreenOn: v })} />
       </Card>

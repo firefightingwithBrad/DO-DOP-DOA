@@ -6,6 +6,7 @@ import { useEffect } from 'react';
 
 import { ReminderSync } from '@/state/ReminderSync';
 import { StudyProvider, useStudy } from '@/state/StudyProvider';
+import { HeaderLogo } from '@/ui/HeaderLogo';
 import { colors, fonts } from '@/ui/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
@@ -41,6 +42,7 @@ function AppStack() {
         headerTintColor: colors.text,
         headerTitleStyle: { fontFamily: fonts.headingMedium },
         headerBackButtonDisplayMode: 'minimal',
+        headerRight: () => <HeaderLogo />,
         contentStyle: { backgroundColor: colors.background },
       }}>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />

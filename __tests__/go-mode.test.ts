@@ -278,6 +278,26 @@ describe('Go Mode voices', () => {
     expect(ranked[ranked.length - 1].label).toBe('Samantha');
   });
 
+  test('shows each voice once when the device lists it twice', () => {
+    const doubled = [
+      { identifier: 'com.apple.voice.compact.en-US.Samantha', name: 'Samantha', quality: 'Default', language: 'en-US' },
+      { identifier: 'com.apple.voice.enhanced.en-US.Samantha', name: 'Samantha', quality: 'Enhanced', language: 'en-US' },
+      { identifier: 'Daniel', name: 'Daniel', quality: 'Default', language: 'en-GB' },
+      { identifier: 'Daniel-2', name: 'Daniel', quality: 'Default', language: 'en_GB' },
+      { identifier: 'Rishi', name: 'Rishi', quality: 'Default', language: 'en-IN' },
+      { identifier: 'Rishi', name: 'Rishi', quality: 'Default', language: 'en-IN' },
+      { identifier: 'en-us-x-iol-local', name: 'en-us-x-iol-local', quality: 'Default', language: 'en-US' },
+      { identifier: 'en-us-x-iom-local', name: 'en-us-x-iom-local', quality: 'Default', language: 'en-US' },
+    ];
+    const ranked = rankVoices(doubled);
+    expect(ranked.map((v) => v.label).filter((l) => !/^Voice/.test(l))).toEqual(['Samantha', 'Daniel', 'Rishi']);
+    expect(ranked).toHaveLength(5);
+    // The better copy is kept, and the old saved id still selects the merged row.
+    expect(ranked[0]).toMatchObject({ id: 'com.apple.voice.enhanced.en-US.Samantha', detail: 'Enhanced · US' });
+    expect(pickVoice(ranked, 'com.apple.voice.compact.en-US.Samantha')).toBe('com.apple.voice.enhanced.en-US.Samantha');
+    expect(pickVoice(ranked, 'Daniel-2')).toBe('Daniel');
+  });
+
   test('keeps the saved voice while installed, otherwise picks the best natural one', () => {
     const ranked = rankVoices(voices);
     expect(pickVoice(ranked, 'com.apple.voice.compact.en-US.Samantha')).toBe('com.apple.voice.compact.en-US.Samantha');

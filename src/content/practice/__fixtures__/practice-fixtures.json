@@ -93,7 +93,7 @@
   {
     "id": "fixture-card-retired",
     "kind": "flashcard",
-    "readingId": "co-cdl-2023-sec11",
+    "readingId": "co-cdl-2023-sec11m",
     "sourceRef": { "sourceId": "co-cdl-2023", "unit": 11 },
     "reviewStatus": "retired",
     "front": "[TEST FIXTURE] Retired card front",

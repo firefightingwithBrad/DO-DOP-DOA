@@ -47,6 +47,8 @@ function parseArgs(argv) {
 
 const UNIT_LABELS = { 'co-cdl-2023': 'CDL Manual Section' };
 const unitLabel = (it) => UNIT_LABELS[it.sourceRef.sourceId] ?? 'Chapter';
+// Show "11M" for CDL Section 11M (reading id ends in "-sec11m").
+const unitName = (it) => it.readingId.match(/-sec(\d+[a-z]?)$/)?.[1].replace(/^0/, '').toUpperCase() ?? String(it.sourceRef.unit);
 const inScope = (it, { chapter, source }) =>
   (!source || it.sourceRef.sourceId === source) && (!chapter || it.sourceRef.unit === chapter);
 
@@ -66,7 +68,7 @@ function list({ chapter, source }) {
     );
     let current = null;
     for (const it of items) {
-      const unit = `${unitLabel(it)} ${it.sourceRef.unit}`;
+      const unit = `${unitLabel(it)} ${unitName(it)}`;
       counts.set(unit, (counts.get(unit) ?? 0) + 1);
       if (unit !== current) {
         current = unit;

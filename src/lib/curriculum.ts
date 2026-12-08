@@ -69,10 +69,15 @@ export function getNextUnread(track: Track, completedIds: ReadonlySet<string>): 
   return undefined;
 }
 
+/** The unit as printed in the source: "5", or "11M" for CDL Manual Section 11M. */
+export function unitNumber(reading: Pick<Reading, 'unit' | 'unitSuffix'>): string {
+  return `${reading.unit}${reading.unitSuffix ?? ''}`;
+}
+
 /** "Chapter 4" or "Section 5: Air Brakes". Chapter titles are shown only once verified. */
 export function formatReadingLabel(reading: Reading): string {
   const source = getSource(reading.sourceId);
-  const base = `${source?.unitLabel ?? 'Unit'} ${reading.unit}`;
+  const base = `${source?.unitLabel ?? 'Unit'} ${unitNumber(reading)}`;
   return reading.title ? `${base}: ${reading.title}` : base;
 }
 

@@ -2,7 +2,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import { formatReadingLabel, getReading, getSource, getTrack, getTrackReadings, getTracks } from '@/lib/curriculum';
+import { formatReadingLabel, getReading, getSource, getTrack, getTrackReadings, getTracks, unitNumber } from '@/lib/curriculum';
 import { describeFilter, filterPracticeItems, itemsForMode, practiceItems, type PracticeFilter, type PracticeMode } from '@/lib/practice';
 import { buildSession } from '@/lib/session';
 import { nowIso, useStudy } from '@/state/StudyProvider';
@@ -84,7 +84,7 @@ export default function PracticeScreen() {
               return (
                 <Chip
                   key={r.id}
-                  label={`${s?.shortName === 'IFSTA' ? 'IFSTA' : 'CDL'} ${s?.unitLabel === 'Chapter' ? 'Ch.' : 'Sec.'} ${r.unit}`}
+                  label={`${s?.shortName === 'IFSTA' ? 'IFSTA' : 'CDL'} ${s?.unitLabel === 'Chapter' ? 'Ch.' : 'Sec.'} ${unitNumber(r)}`}
                   selected={readingId === r.id}
                   onPress={() => setReadingId(r.id)}
                 />

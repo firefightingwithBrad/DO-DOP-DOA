@@ -223,15 +223,16 @@ date. Only those items appear for learners.
 
 ## Colorado CDL Manual sections and draft practice questions
 
-The CDL readings (Section 2 Driving Safely, Section 5 Air Brakes, Section 11 Vehicle
-Inspection) carry titles, page ranges and subsection headings checked against the June 2023
+The CDL readings (Section 2 Driving Safely, Section 5 Air Brakes, Section 11M Vehicle
+Inspection Test) carry titles, page ranges and subsection headings checked against the June 2023
 printing of the Colorado Commercial Driver License Manual (DR 2251), the free PDF on the
 Colorado DMV website. The reading screen lists them under "In this section".
 
 `src/content/practice/drafts/co-cdl-2023.json` holds original multiple-choice questions for
-those three sections (30+ each), each with a section and page reference. They are drafts and
-follow the same review workflow. CDL sections share numbers with IFSTA chapters 2, 5 and 11,
-so add `--source co-cdl-2023` when approving by section:
+those three sections (30+ each), each with a section and page reference. New items start as
+drafts and follow the same review workflow. Section 11M is stored as unit 11 with
+`"unitSuffix": "M"`. CDL sections share numbers with IFSTA chapters 2, 5 and 11, so add
+`--source co-cdl-2023` when approving by section (use `--chapter 11` for 11M):
 
 ```bash
 npm run review -- approve --by "Your Name" --source co-cdl-2023 --chapter 5

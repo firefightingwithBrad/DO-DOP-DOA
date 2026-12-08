@@ -718,31 +718,36 @@
       "studyMaterials": []
     },
     {
-      "id": "co-cdl-2023-sec11",
+      "id": "co-cdl-2023-sec11m",
       "sourceId": "co-cdl-2023",
       "unit": 11,
-      "title": "Vehicle Inspection",
-      "pages": "pp. 119-126",
+      "unitSuffix": "M",
+      "title": "Vehicle Inspection Test",
+      "pages": "pp. 134-146",
       "sections": [
         {
-          "title": "All Vehicles",
-          "page": 119
+          "title": "Internal Inspection (All Vehicles)",
+          "page": 134
         },
         {
-          "title": "External Inspection (All Vehicles)",
-          "page": 121
+          "title": "Passenger and School Bus Only",
+          "page": 136
         },
         {
           "title": "School Bus Only",
-          "page": 123
+          "page": 137
         },
         {
-          "title": "Trailer",
-          "page": 124
+          "title": "Lights Operations Check (All Vehicles)",
+          "page": 138
         },
         {
-          "title": "Coach/Transit Bus",
-          "page": 125
+          "title": "External Inspection (All Vehicles)",
+          "page": 138
+        },
+        {
+          "title": "Combination Vehicles",
+          "page": 141
         }
       ],
       "links": [],
@@ -759,7 +764,7 @@
         "ifsta-paad-4e-ch02",
         "ifsta-paad-4e-ch03",
         "co-cdl-2023-sec02",
-        "co-cdl-2023-sec11"
+        "co-cdl-2023-sec11m"
       ]
     },
     {
@@ -782,7 +787,7 @@
         "ifsta-paad-4e-ch14",
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec05",
-        "co-cdl-2023-sec11"
+        "co-cdl-2023-sec11m"
       ]
     },
     {
@@ -797,7 +802,7 @@
         "ifsta-paad-4e-ch19",
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec05",
-        "co-cdl-2023-sec11"
+        "co-cdl-2023-sec11m"
       ]
     }
   ]

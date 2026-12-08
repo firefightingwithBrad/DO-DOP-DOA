@@ -2,7 +2,7 @@ import cdlDrafts from '@/content/practice/drafts/co-cdl-2023.json';
 import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewedContent from '@/content/practice/reviewed.json';
 import { validatePracticeItems, type MultipleChoiceQuestion, type PracticeItem } from '@/content/schema';
-import { curriculum, getTrack } from '@/lib/curriculum';
+import { curriculum, getTrack, unitNumber } from '@/lib/curriculum';
 
 export interface LoadOptions {
   /**
@@ -101,7 +101,7 @@ export function describeFilter(filter: PracticeFilter): string {
   if (filter.readingId) {
     const reading = curriculum.readings.find((r) => r.id === filter.readingId);
     const source = curriculum.sources.find((s) => s.id === reading?.sourceId);
-    if (reading && source) parts.push(`${source.shortName} ${source.unitLabel} ${reading.unit}`);
+    if (reading && source) parts.push(`${source.shortName} ${source.unitLabel} ${unitNumber(reading)}`);
   }
   return parts.length ? parts.join(' · ') : 'All tracks';
 }

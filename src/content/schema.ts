@@ -48,6 +48,8 @@ export interface Reading {
   sourceId: string;
   /** Chapter or section number. */
   unit: number;
+  /** Letter printed after the number in the source, e.g. "M" for CDL Manual Section 11M. */
+  unitSuffix?: string;
   /** Only set once verified against the source. Null means "show the number only". */
   title: string | null;
   /** Page range in the source, e.g. "pp. 8-41". Only set once verified against the source. */
@@ -174,6 +176,9 @@ export function validateCurriculum(raw: unknown): Curriculum {
     checkId(r.id, where, problems);
     if (!sourceIds.has(r.sourceId as string)) problems.push(`${where}: unknown sourceId ${String(r.sourceId)}`);
     if (!isPositiveInt(r.unit)) problems.push(`${where}: unit must be a positive integer`);
+    if (r.unitSuffix !== undefined && (typeof r.unitSuffix !== 'string' || !/^[A-Z]$/.test(r.unitSuffix))) {
+      problems.push(`${where}: unitSuffix must be one capital letter`);
+    }
     if (r.title !== null && !isNonEmptyString(r.title)) problems.push(`${where}: title must be null or text`);
     if (r.pages !== undefined && !isNonEmptyString(r.pages)) problems.push(`${where}: pages must be text when present`);
     if (r.sections !== undefined) {
@@ -205,7 +210,7 @@ export function validateCurriculum(raw: unknown): Curriculum {
   });
   const readingObjs = readings.filter(isObj);
   checkUnique(readingObjs.map((r) => r.id as string), 'readings', problems);
-  const sourceUnitKeys = readingObjs.map((r) => `${String(r.sourceId)}#${String(r.unit)}`);
+  const sourceUnitKeys = readingObjs.map((r) => `${String(r.sourceId)}#${String(r.unit)}${String(r.unitSuffix ?? '')}`);
   checkUnique(sourceUnitKeys, 'readings (source + unit)', problems);
   const readingIds = new Set(readingObjs.map((r) => r.id as string));
 

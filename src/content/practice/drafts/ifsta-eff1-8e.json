@@ -4958,5 +4958,2149 @@
     ],
     "answerId": "c",
     "explanation": "Security bars can prevent escape and slow access, so they should be removed or disabled when interior operations begin."
+  },
+  {
+    "id": "ff1-ch05-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 133"
+    },
+    "reviewStatus": "draft",
+    "prompt": "All fires involve a heat-producing chemical reaction between a fuel and:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An oxidizer, most commonly oxygen in the air"
+      },
+      {
+        "id": "b",
+        "text": "Water"
+      },
+      {
+        "id": "c",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "d",
+        "text": "Carbon dioxide"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fire is a reaction between some type of fuel and an oxidizer, most commonly oxygen in the air."
+  },
+  {
+    "id": "ff1-ch05-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 133"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which statement about oxidizers is correct?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are highly combustible"
+      },
+      {
+        "id": "b",
+        "text": "They always put fires out"
+      },
+      {
+        "id": "c",
+        "text": "They are only found in laboratories"
+      },
+      {
+        "id": "d",
+        "text": "They are not combustible but support combustion"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Oxidizers are not combustible themselves, but they support or enhance combustion."
+  },
+  {
+    "id": "ff1-ch05-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 134"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Water boiling into steam is an example of a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Oxidation reaction"
+      },
+      {
+        "id": "b",
+        "text": "Physical change"
+      },
+      {
+        "id": "c",
+        "text": "Chemical reaction"
+      },
+      {
+        "id": "d",
+        "text": "Exothermic reaction"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A physical change alters size, shape or appearance without changing the substance's chemical makeup, like water freezing or boiling."
+  },
+  {
+    "id": "ff1-ch05-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 135"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which unit is defined as the heat needed to raise the temperature of 1 pound of water by 1 degree Fahrenheit?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "British thermal unit (Btu)"
+      },
+      {
+        "id": "b",
+        "text": "Joule"
+      },
+      {
+        "id": "c",
+        "text": "Kilowatt"
+      },
+      {
+        "id": "d",
+        "text": "Watt"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A Btu is the heat required to raise 1 pound of water 1 degree Fahrenheit; 1,055 joules equal 1 Btu."
+  },
+  {
+    "id": "ff1-ch05-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 136"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Converting water to steam is what kind of reaction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pyrolytic"
+      },
+      {
+        "id": "b",
+        "text": "Oxidizing"
+      },
+      {
+        "id": "c",
+        "text": "Endothermic"
+      },
+      {
+        "id": "d",
+        "text": "Exothermic"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Endothermic reactions absorb energy; turning water into steam absorbs heat, which is why it is used to control fires."
+  },
+  {
+    "id": "ff1-ch05-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 136"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the fire tetrahedron add to the fire triangle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An uninhibited chemical chain reaction"
+      },
+      {
+        "id": "b",
+        "text": "Smoke"
+      },
+      {
+        "id": "c",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "d",
+        "text": "Water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The tetrahedron adds the uninhibited chemical chain reaction needed for flaming combustion."
+  },
+  {
+    "id": "ff1-ch05-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 136"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The chemical decomposition of a solid fuel by heat, releasing flammable vapors, is called:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Conduction"
+      },
+      {
+        "id": "b",
+        "text": "Vaporization"
+      },
+      {
+        "id": "c",
+        "text": "Pyrolysis"
+      },
+      {
+        "id": "d",
+        "text": "Condensation"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "In solids, off-gassing is a chemical change called pyrolysis; in liquids, it is a physical change called vaporization."
+  },
+  {
+    "id": "ff1-ch05-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 137"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common form of ignition?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Piloted ignition"
+      },
+      {
+        "id": "b",
+        "text": "Autoignition"
+      },
+      {
+        "id": "c",
+        "text": "Spontaneous ignition"
+      },
+      {
+        "id": "d",
+        "text": "Chemical flame inhibition"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Piloted ignition occurs when a fuel-air mixture meets an external heat source such as a spark or flame."
+  },
+  {
+    "id": "ff1-ch05-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 137"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a substance's autoignition temperature compare with its piloted ignition temperature?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is always lower"
+      },
+      {
+        "id": "b",
+        "text": "It is always higher"
+      },
+      {
+        "id": "c",
+        "text": "There is no relationship"
+      },
+      {
+        "id": "d",
+        "text": "They are the same"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The AIT is always higher than the piloted ignition temperature because there is no outside spark or flame."
+  },
+  {
+    "id": "ff1-ch05-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 139"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which are the three components of smoke?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Oxygen, nitrogen and argon"
+      },
+      {
+        "id": "b",
+        "text": "Heat, light and sound"
+      },
+      {
+        "id": "c",
+        "text": "Water, steam and ash"
+      },
+      {
+        "id": "d",
+        "text": "Gases, vapor and solid particulates"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Smoke is an aerosol of gases, vapor and solid particulates."
+  },
+  {
+    "id": "ff1-ch05-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 139"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is combustion in a structure fire usually incomplete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Structures are always sprinklered"
+      },
+      {
+        "id": "b",
+        "text": "There is too much oxygen"
+      },
+      {
+        "id": "c",
+        "text": "Fuel is mixed with limited air and is not all consumed"
+      },
+      {
+        "id": "d",
+        "text": "Wood cannot burn completely"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "In structure fires, limited air means not all fuel is consumed; unburned fuel rises as smoke that can still burn."
+  },
+  {
+    "id": "ff1-ch05-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 141"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Carbon monoxide combines with hemoglobin roughly how much more effectively than oxygen?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20 times"
+      },
+      {
+        "id": "b",
+        "text": "2 times"
+      },
+      {
+        "id": "c",
+        "text": "200 times"
+      },
+      {
+        "id": "d",
+        "text": "2,000 times"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "CO combines with the blood's hemoglobin about 200 times more effectively than oxygen does."
+  },
+  {
+    "id": "ff1-ch05-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 141"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How much more toxic is hydrogen cyanide (HCN) than carbon monoxide?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "35 times"
+      },
+      {
+        "id": "b",
+        "text": "100 times"
+      },
+      {
+        "id": "c",
+        "text": "Twice as toxic"
+      },
+      {
+        "id": "d",
+        "text": "10 times"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "HCN is 35 times more toxic than CO and prevents the body from using oxygen at the cellular level."
+  },
+  {
+    "id": "ff1-ch05-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 141"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which common household material produces a significant amount of HCN when it burns?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Glass"
+      },
+      {
+        "id": "b",
+        "text": "Concrete"
+      },
+      {
+        "id": "c",
+        "text": "Steel"
+      },
+      {
+        "id": "d",
+        "text": "Polyurethane foam"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Burning polyurethane foam, found in many furnishings, produces significant HCN."
+  },
+  {
+    "id": "ff1-ch05-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 142"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does carbon dioxide (CO2) affect a person in a fire atmosphere?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It displaces oxygen and increases the respiratory rate"
+      },
+      {
+        "id": "b",
+        "text": "It improves breathing"
+      },
+      {
+        "id": "c",
+        "text": "It is highly toxic like HCN"
+      },
+      {
+        "id": "d",
+        "text": "It has no effect"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "CO2 displaces oxygen, and as a respiratory stimulant it increases breathing rate, so victims take in more toxic gases."
+  },
+  {
+    "id": "ff1-ch05-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 142"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Firefighters should treat smoke with the same respect as any other flammable gas because:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smoke contains no oxygen"
+      },
+      {
+        "id": "b",
+        "text": "Smoke cannot ignite"
+      },
+      {
+        "id": "c",
+        "text": "Smoke is always cool"
+      },
+      {
+        "id": "d",
+        "text": "Smoke is fuel and can burn or explode"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Smoke contains unburned fuel in solid and gaseous form, so it can burn or explode."
+  },
+  {
+    "id": "ff1-ch05-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 142"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Gases flow from areas of:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cold to hot only"
+      },
+      {
+        "id": "b",
+        "text": "Low pressure to high pressure"
+      },
+      {
+        "id": "c",
+        "text": "Top to bottom only"
+      },
+      {
+        "id": "d",
+        "text": "High pressure to low pressure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Gases always flow from higher pressure to lower pressure areas."
+  },
+  {
+    "id": "ff1-ch05-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 143"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the standard SI unit of power?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Btu"
+      },
+      {
+        "id": "b",
+        "text": "Joule"
+      },
+      {
+        "id": "c",
+        "text": "Calorie"
+      },
+      {
+        "id": "d",
+        "text": "Watt"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Power is measured in watts; one watt equals one joule per second."
+  },
+  {
+    "id": "ff1-ch05-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 143"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Heat release rate (HRR) describes:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The speed of smoke"
+      },
+      {
+        "id": "b",
+        "text": "The temperature of a fire"
+      },
+      {
+        "id": "c",
+        "text": "The energy released per unit of time as a fuel burns"
+      },
+      {
+        "id": "d",
+        "text": "The size of a room"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "HRR is the energy released per unit of time and depends on the type, quantity and orientation of fuel."
+  },
+  {
+    "id": "ff1-ch05-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 144"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Ten candles burning together versus one candle at the same temperature have:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One-tenth the HRR"
+      },
+      {
+        "id": "b",
+        "text": "No HRR"
+      },
+      {
+        "id": "c",
+        "text": "Ten times the HRR"
+      },
+      {
+        "id": "d",
+        "text": "The same HRR"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Ten candles burn at the same temperature as one, but their combined HRR is ten times greater."
+  },
+  {
+    "id": "ff1-ch05-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 144"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common source of heat in combustion reactions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Electrical energy"
+      },
+      {
+        "id": "b",
+        "text": "Mechanical energy"
+      },
+      {
+        "id": "c",
+        "text": "Nuclear energy"
+      },
+      {
+        "id": "d",
+        "text": "Chemical energy"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Chemical energy is the most common source of heat in combustion reactions."
+  },
+  {
+    "id": "ff1-ch05-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Linseed oil-soaked rags thrown in a pile can ignite through:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Self-heating leading to spontaneous ignition"
+      },
+      {
+        "id": "b",
+        "text": "Friction"
+      },
+      {
+        "id": "c",
+        "text": "Arcing"
+      },
+      {
+        "id": "d",
+        "text": "Radiation from the sun"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The oil oxidizes and generates heat in the rag pile; without airflow, heat builds until the cloth reaches its autoignition temperature."
+  },
+  {
+    "id": "ff1-ch05-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does a CO2 extinguisher cylinder feel cool when discharged?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Expanding gas absorbs heat"
+      },
+      {
+        "id": "b",
+        "text": "The handle is insulated"
+      },
+      {
+        "id": "c",
+        "text": "The gas is refrigerated"
+      },
+      {
+        "id": "d",
+        "text": "It contains ice"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "When compressed gas expands, it absorbs heat, cooling the cylinder."
+  },
+  {
+    "id": "ff1-ch05-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Heat transfer through direct contact between solid objects is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Conduction"
+      },
+      {
+        "id": "b",
+        "text": "Radiation"
+      },
+      {
+        "id": "c",
+        "text": "Convection"
+      },
+      {
+        "id": "d",
+        "text": "Entrainment"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Conduction transfers heat through and between solids by direct contact."
+  },
+  {
+    "id": "ff1-ch05-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which material is the poorest conductor of heat, making it a good insulator?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Concrete"
+      },
+      {
+        "id": "b",
+        "text": "Air"
+      },
+      {
+        "id": "c",
+        "text": "Copper"
+      },
+      {
+        "id": "d",
+        "text": "Steel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Air conducts the least heat of these substances, so it serves as a very good insulator."
+  },
+  {
+    "id": "ff1-ch05-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Heat transfer by the movement of hot smoke and fire gases is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Convection"
+      },
+      {
+        "id": "b",
+        "text": "Conduction"
+      },
+      {
+        "id": "c",
+        "text": "Radiation"
+      },
+      {
+        "id": "d",
+        "text": "Pyrolysis"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Convection is heat transfer through the circulation of a fluid, liquid or gas."
+  },
+  {
+    "id": "ff1-ch05-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which heat transfer method needs no intervening medium?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Convection"
+      },
+      {
+        "id": "b",
+        "text": "Radiation"
+      },
+      {
+        "id": "c",
+        "text": "Conduction"
+      },
+      {
+        "id": "d",
+        "text": "Entrainment"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Radiation is energy transmitted as electromagnetic waves without an intervening medium, like the sun's heat through space."
+  },
+  {
+    "id": "ff1-ch05-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do dark, rough surfaces respond to radiant heat compared to light, smooth ones?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are unaffected"
+      },
+      {
+        "id": "b",
+        "text": "They cool faster"
+      },
+      {
+        "id": "c",
+        "text": "They absorb more heat"
+      },
+      {
+        "id": "d",
+        "text": "They reflect more heat"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Dark materials absorb and emit heat more effectively; smooth, polished surfaces reflect more."
+  },
+  {
+    "id": "ff1-ch05-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Radiant heat can damage which SCBA component, according to NIST testing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Harness"
+      },
+      {
+        "id": "b",
+        "text": "Cylinder valve"
+      },
+      {
+        "id": "c",
+        "text": "Backplate"
+      },
+      {
+        "id": "d",
+        "text": "Facepiece lens"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Radiant heat can damage PPE; SCBA facepiece lenses are susceptible to failure from radiated heat."
+  },
+  {
+    "id": "ff1-ch05-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what temperature does human skin begin to feel pain?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "111°F"
+      },
+      {
+        "id": "b",
+        "text": "162°F"
+      },
+      {
+        "id": "c",
+        "text": "98.6°F"
+      },
+      {
+        "id": "d",
+        "text": "212°F"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Skin begins to feel pain at about 111°F (44°C)."
+  },
+  {
+    "id": "ff1-ch05-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Compared with wood, synthetic materials from petroleum products generally:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Do not burn"
+      },
+      {
+        "id": "b",
+        "text": "Release less heat"
+      },
+      {
+        "id": "c",
+        "text": "Burn only when wet"
+      },
+      {
+        "id": "d",
+        "text": "Have higher heats of combustion and HRR per mass"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Synthetics have higher heats of combustion and generate higher heat release rates than wood on a per-mass basis."
+  },
+  {
+    "id": "ff1-ch05-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A gas with a vapor density greater than 1, such as propane, will:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rise"
+      },
+      {
+        "id": "b",
+        "text": "Stay perfectly mixed"
+      },
+      {
+        "id": "c",
+        "text": "Sink and collect in low areas"
+      },
+      {
+        "id": "d",
+        "text": "Disappear instantly"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Air has a vapor density of 1; gases heavier than 1 sink, gases lighter than 1 rise."
+  },
+  {
+    "id": "ff1-ch05-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A liquid with a specific gravity less than 1, such as gasoline, will:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Evaporate instantly"
+      },
+      {
+        "id": "b",
+        "text": "Mix completely with water"
+      },
+      {
+        "id": "c",
+        "text": "Float on water"
+      },
+      {
+        "id": "d",
+        "text": "Sink in water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Water has a specific gravity of 1; liquids less than 1 float on water."
+  },
+  {
+    "id": "ff1-ch05-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the flash point of a liquid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The temperature at which it boils"
+      },
+      {
+        "id": "b",
+        "text": "The minimum temperature at which it gives off enough vapor to ignite but not sustain combustion"
+      },
+      {
+        "id": "c",
+        "text": "The temperature at which it sustains combustion"
+      },
+      {
+        "id": "d",
+        "text": "The temperature at which it freezes"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "At the flash point, vapors ignite briefly but do not sustain combustion; the fire point is where burning continues."
+  },
+  {
+    "id": "ff1-ch05-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are polar solvents such as alcohols a challenge for firefighters?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They cannot burn"
+      },
+      {
+        "id": "b",
+        "text": "They are always cold"
+      },
+      {
+        "id": "c",
+        "text": "They mix with water and can break down regular foam blankets"
+      },
+      {
+        "id": "d",
+        "text": "They float on water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Polar solvents mix readily with water and degrade many foams, so alcohol-resistant foam should be used."
+  },
+  {
+    "id": "ff1-ch05-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which form of wood ignites most easily?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A whole tree"
+      },
+      {
+        "id": "b",
+        "text": "Boards"
+      },
+      {
+        "id": "c",
+        "text": "A log"
+      },
+      {
+        "id": "d",
+        "text": "Sawdust"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The higher the surface-to-mass ratio, the easier ignition becomes; sawdust has the highest."
+  },
+  {
+    "id": "ff1-ch05-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does fuel orientation affect fire spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Vertical fuel spreads fire faster than horizontal fuel"
+      },
+      {
+        "id": "b",
+        "text": "Orientation has no effect"
+      },
+      {
+        "id": "c",
+        "text": "Horizontal fuel spreads fire fastest"
+      },
+      {
+        "id": "d",
+        "text": "Fire cannot spread on vertical surfaces"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fire spreads faster on vertically oriented fuel because heat rises and preheats the material above."
+  },
+  {
+    "id": "ff1-ch05-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what oxygen concentration is an atmosphere considered oxygen deficient, requiring SCBA?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Below 19.5 percent"
+      },
+      {
+        "id": "b",
+        "text": "Below 23.5 percent"
+      },
+      {
+        "id": "c",
+        "text": "Below 21 percent"
+      },
+      {
+        "id": "d",
+        "text": "Below 10 percent"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Atmospheres below 19.5 percent oxygen are oxygen deficient and require respiratory protection such as SCBA."
+  },
+  {
+    "id": "ff1-ch05-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what oxygen concentration is an atmosphere considered oxygen-enriched?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Above 50 percent"
+      },
+      {
+        "id": "b",
+        "text": "Above 19.5 percent"
+      },
+      {
+        "id": "c",
+        "text": "Above 23.5 percent"
+      },
+      {
+        "id": "d",
+        "text": "Above 21 percent"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Above 23.5 percent oxygen, the atmosphere is enriched and presents an increased fire risk."
+  },
+  {
+    "id": "ff1-ch05-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The range between the lower and upper flammable limits is called the:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flammable range"
+      },
+      {
+        "id": "b",
+        "text": "Specific gravity"
+      },
+      {
+        "id": "c",
+        "text": "Flash point"
+      },
+      {
+        "id": "d",
+        "text": "Fire point"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A mixture burns only within its flammable range; below the LFL it is too lean, above the UFL too rich."
+  },
+  {
+    "id": "ff1-ch05-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which substance has the widest flammable range of those listed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Propane, 2.1-9.5 percent"
+      },
+      {
+        "id": "b",
+        "text": "Gasoline, 1.4-7.4 percent"
+      },
+      {
+        "id": "c",
+        "text": "Carbon monoxide, 12-75 percent"
+      },
+      {
+        "id": "d",
+        "text": "Methane, 5-15 percent"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Carbon monoxide's flammable range of 12 to 75 percent is far wider than these other fuels."
+  },
+  {
+    "id": "ff1-ch05-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 159"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In which condition do all compartment fires begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fully developed"
+      },
+      {
+        "id": "b",
+        "text": "Fuel-limited"
+      },
+      {
+        "id": "c",
+        "text": "Decay"
+      },
+      {
+        "id": "d",
+        "text": "Ventilation-limited"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "All compartment fires begin in the incipient stage as fuel-limited fires."
+  },
+  {
+    "id": "ff1-ch05-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the four stages of fire development in order?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smoldering, flaming, rollover, flashover"
+      },
+      {
+        "id": "b",
+        "text": "Growth, incipient, decay, fully developed"
+      },
+      {
+        "id": "c",
+        "text": "Ignition, flashover, backdraft, decay"
+      },
+      {
+        "id": "d",
+        "text": "Incipient, growth, fully developed, decay"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fires progress through incipient, growth, fully developed and decay stages."
+  },
+  {
+    "id": "ff1-ch05-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During the incipient stage, which is generally true?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire has entered decay"
+      },
+      {
+        "id": "b",
+        "text": "Occupants cannot escape"
+      },
+      {
+        "id": "c",
+        "text": "Occupants may escape and the fire may be extinguished with a portable extinguisher"
+      },
+      {
+        "id": "d",
+        "text": "The room has flashed over"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "In the incipient stage the fire has not greatly affected the environment, so occupants can escape and small fires can be handled with an extinguisher or small hoseline."
+  },
+  {
+    "id": "ff1-ch05-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 162"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A fire burning in the corner of a room can entrain air from how many sides?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two"
+      },
+      {
+        "id": "b",
+        "text": "Four"
+      },
+      {
+        "id": "c",
+        "text": "One"
+      },
+      {
+        "id": "d",
+        "text": "Three"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A fire in the middle of a room entrains air from all sides, near a wall from three, and in a corner from only two, producing taller flames and faster spread."
+  },
+  {
+    "id": "ff1-ch05-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The space between an air intake and an exhaust outlet that hot gases and air move through is the:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flow path"
+      },
+      {
+        "id": "b",
+        "text": "Neutral plane"
+      },
+      {
+        "id": "c",
+        "text": "Ceiling jet"
+      },
+      {
+        "id": "d",
+        "text": "Thermal layer"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A flow path is the volume between an inlet and an exhaust that lets heat and smoke move."
+  },
+  {
+    "id": "ff1-ch05-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Isolated flames moving through the hot gas layer are an indicator of:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Decay"
+      },
+      {
+        "id": "b",
+        "text": "Incipient fire"
+      },
+      {
+        "id": "c",
+        "text": "Flashover"
+      },
+      {
+        "id": "d",
+        "text": "Fuel-limited conditions"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Isolated flames in the hot gas layer are sometimes an immediate indicator of flashover."
+  },
+  {
+    "id": "ff1-ch05-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the neutral plane?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The interface between the hot gas layer and cooler air"
+      },
+      {
+        "id": "b",
+        "text": "The roof"
+      },
+      {
+        "id": "c",
+        "text": "The location of the fire"
+      },
+      {
+        "id": "d",
+        "text": "The floor of the compartment"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The interface between hot gases and cooler air is the neutral plane, where pressure is neither higher nor lower."
+  },
+  {
+    "id": "ff1-ch05-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen when firefighters suddenly open a door to a ventilation-limited fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire always goes out"
+      },
+      {
+        "id": "b",
+        "text": "Nothing happens"
+      },
+      {
+        "id": "c",
+        "text": "Smoke turns white"
+      },
+      {
+        "id": "d",
+        "text": "The HRR increases rapidly with the new oxygen"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Introducing a new source of oxygen to a ventilation-limited fire can cause a rapid increase in fire growth and HRR."
+  },
+  {
+    "id": "ff1-ch05-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About what gas temperature is reached in a room at flashover?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2,000°F (1,093°C)"
+      },
+      {
+        "id": "b",
+        "text": "600°F (316°C)"
+      },
+      {
+        "id": "c",
+        "text": "212°F (100°C)"
+      },
+      {
+        "id": "d",
+        "text": "1,100°F (593°C)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "As flashover occurs, gas temperatures in the room reach about 1,100°F (593°C)."
+  },
+  {
+    "id": "ff1-ch05-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Rollover is best described as:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A backdraft"
+      },
+      {
+        "id": "b",
+        "text": "Unburned fire gases at the ceiling igniting and propagating through the hot gas layer"
+      },
+      {
+        "id": "c",
+        "text": "A firefighter rolling out a hoseline"
+      },
+      {
+        "id": "d",
+        "text": "Water turning to steam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Rollover is the ignition of unburned fire gases accumulated at the ceiling; it often precedes flashover."
+  },
+  {
+    "id": "ff1-ch05-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 168"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A very low neutral plane, viewed from outside, may indicate:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Conditions approaching backdraft, or a fire below you"
+      },
+      {
+        "id": "b",
+        "text": "Early fire development"
+      },
+      {
+        "id": "c",
+        "text": "A fuel-limited fire"
+      },
+      {
+        "id": "d",
+        "text": "The fire is out"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A very low neutral plane may indicate backdraft conditions or that the fire is below you."
+  },
+  {
+    "id": "ff1-ch05-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 169"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an air flow indicator of a potential backdraft?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "High velocity air intake"
+      },
+      {
+        "id": "b",
+        "text": "Low velocity smoke"
+      },
+      {
+        "id": "c",
+        "text": "Bright visible flames"
+      },
+      {
+        "id": "d",
+        "text": "Clear windows"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Backdraft indicators include high velocity air intake, pulsing smoke, smoke-stained windows, high heat and little visible flame."
+  },
+  {
+    "id": "ff1-ch05-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 170"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A smoke explosion differs from a backdraft because it:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only happens outdoors"
+      },
+      {
+        "id": "b",
+        "text": "Requires water"
+      },
+      {
+        "id": "c",
+        "text": "Never causes damage"
+      },
+      {
+        "id": "d",
+        "text": "Involves premixed fuel and air igniting, possibly away from the fire"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A smoke explosion occurs when smoke and air are already mixed in the flammable range and meet an ignition source, possibly in an area away from the fire."
+  },
+  {
+    "id": "ff1-ch05-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 171"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to the text, what is the only way to transition a ventilation-limited fully developed fire to fuel-limited?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wait for decay"
+      },
+      {
+        "id": "b",
+        "text": "Extinguish the burning fuel"
+      },
+      {
+        "id": "c",
+        "text": "Open more windows"
+      },
+      {
+        "id": "d",
+        "text": "Close all doors"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Additional ventilation alone will not make the fire fuel-limited; extinguishing the burning fuel is the only mechanism."
+  },
+  {
+    "id": "ff1-ch05-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 173"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before further ventilation of a ventilation-limited decay fire, firefighters should:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cut a roof hole immediately"
+      },
+      {
+        "id": "b",
+        "text": "Leave the building"
+      },
+      {
+        "id": "c",
+        "text": "Cool the hot fire gases"
+      },
+      {
+        "id": "d",
+        "text": "Open every window"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Firefighters should cool hot gases before ventilating or immediately after forcible entry to avoid igniting gases with fresh air."
+  },
+  {
+    "id": "ff1-ch05-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 174"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor influences how ambient air moves toward the seat of a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The time of day"
+      },
+      {
+        "id": "b",
+        "text": "Size of the ventilation opening"
+      },
+      {
+        "id": "c",
+        "text": "Color of the walls"
+      },
+      {
+        "id": "d",
+        "text": "The type of apparatus"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Factors include the size of the opening, the length of the flow path, obstructions and elevation differences."
+  },
+  {
+    "id": "ff1-ch05-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 175"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is it dangerous for firefighters to be in the exhaust portion of a flow path?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is too cold"
+      },
+      {
+        "id": "b",
+        "text": "Visibility is perfect"
+      },
+      {
+        "id": "c",
+        "text": "Hot gases flowing there create intense convective heat transfer"
+      },
+      {
+        "id": "d",
+        "text": "Radios don't work there"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "In the exhaust flow, increased velocity and turbulence of hot gases raise convective heat transfer, which may not be survivable even in PPE."
+  },
+  {
+    "id": "ff1-ch05-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Wind-driven fire conditions can occur at wind speeds as low as:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "25 mph"
+      },
+      {
+        "id": "b",
+        "text": "10 mph"
+      },
+      {
+        "id": "c",
+        "text": "50 mph"
+      },
+      {
+        "id": "d",
+        "text": "5 mph"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Wind-driven conditions can occur in any type of structure with wind as low as 10 mph (16 km/h)."
+  },
+  {
+    "id": "ff1-ch05-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Using door control to limit air to the fire is an example of:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chemical flame inhibition"
+      },
+      {
+        "id": "b",
+        "text": "Fuel removal"
+      },
+      {
+        "id": "c",
+        "text": "Temperature reduction"
+      },
+      {
+        "id": "d",
+        "text": "Oxygen exclusion"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Oxygen exclusion, such as door control, reduces the air available to the fire."
+  },
+  {
+    "id": "ff1-ch05-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Compared with legacy construction, modern single-family homes often have:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "More operable windows"
+      },
+      {
+        "id": "b",
+        "text": "Smaller compartments"
+      },
+      {
+        "id": "c",
+        "text": "Open floor plans, high ceilings and synthetic insulation"
+      },
+      {
+        "id": "d",
+        "text": "No lightweight components"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Modern homes feature open floor plans, high ceilings, lightweight components, sealed windows and synthetic materials."
+  },
+  {
+    "id": "ff1-ch05-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a large compartment volume affect fire development?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire normally develops more slowly than in a small compartment"
+      },
+      {
+        "id": "b",
+        "text": "No effect"
+      },
+      {
+        "id": "c",
+        "text": "Fire cannot develop"
+      },
+      {
+        "id": "d",
+        "text": "Fire develops faster"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A larger volume of air and greater distance radiated heat must travel slow development, though more air supports a larger fire."
+  },
+  {
+    "id": "ff1-ch05-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Unprotected steel trusses can fail after how much fire exposure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 to 10 minutes"
+      },
+      {
+        "id": "b",
+        "text": "1 hour"
+      },
+      {
+        "id": "c",
+        "text": "30 seconds"
+      },
+      {
+        "id": "d",
+        "text": "Several hours"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Engineered steel and wooden trusses can fail after 5 to 10 minutes of exposure."
+  },
+  {
+    "id": "ff1-ch05-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About what is the critical temperature for steel trusses?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2,000°F (1,093°C)"
+      },
+      {
+        "id": "b",
+        "text": "1,000°F (538°C)"
+      },
+      {
+        "id": "c",
+        "text": "1,500°F (816°C)"
+      },
+      {
+        "id": "d",
+        "text": "400°F (204°C)"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "For steel trusses, about 1,000°F (538°C) is the critical temperature at which they begin to weaken."
+  },
+  {
+    "id": "ff1-ch05-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are floors above basement fires especially dangerous with engineered joists?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They always sag first"
+      },
+      {
+        "id": "b",
+        "text": "They are easy to see from below"
+      },
+      {
+        "id": "c",
+        "text": "They may fail with no visible indication from above"
+      },
+      {
+        "id": "d",
+        "text": "They never burn"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Engineered joists burn faster and may fail with no indication on the floor surface above."
+  },
+  {
+    "id": "ff1-ch05-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What common code deficiency exists in bowstring truss roofs built before the late 1960s?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Too much tensile strength"
+      },
+      {
+        "id": "b",
+        "text": "No top chord"
+      },
+      {
+        "id": "c",
+        "text": "They are made of concrete"
+      },
+      {
+        "id": "d",
+        "text": "Bottom chord members with inadequate tensile strength"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Bowstring truss roofs built before the late 1960s commonly have bottom chords with inadequate tensile strength under current codes."
+  },
+  {
+    "id": "ff1-ch05-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are buildings under construction subject to rapid fire spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are made of steel"
+      },
+      {
+        "id": "b",
+        "text": "They have sprinklers"
+      },
+      {
+        "id": "c",
+        "text": "They are always vacant"
+      },
+      {
+        "id": "d",
+        "text": "Protective features such as gypsum board and suppression systems are not yet in place"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Partially completed buildings lack protective features, and exposed wood framing acts like a vertical lumberyard."
   }
 ]

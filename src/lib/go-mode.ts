@@ -138,6 +138,17 @@ const SPOKEN_REPLACEMENTS: [RegExp, string][] = [
   [/√\s*/g, 'the square root of '],
   [/²/g, ' squared'],
   [/\s*(→|↔)\s*/g, ' to '],
+  // Math and ranges the way people say them: "120-140" -> "120 to 140", "4 - 1" -> "4 minus 1",
+  // "2 x 4 = 8" -> "2 times 4 equals 8".
+  [/(\d)[-–](\d)/g, '$1 to $2'],
+  [/([\d)])\s[-–]\s(?=[\d(])/g, '$1 minus '],
+  [/([\d)a-z])\s[x×]\s(?=[\d(√])/gi, '$1 times '],
+  [/\s=\s/g, ' equals '],
+  [/\bvs\.?(?=\s)/gi, 'versus'],
+  [/\bapprox\.\s?/gi, 'about '],
+  [/(\d)\s?°\s?F\b/g, '$1 degrees Fahrenheit'],
+  [/(\d)\s?°\s?C\b/g, '$1 degrees Celsius'],
+  [/(\d)\s?°/g, '$1 degrees'],
   [/\s+/g, ' '],
 ];
 
@@ -151,10 +162,16 @@ export function toSpoken(text: string): string {
 const endSentence = (text: string) => (/[.?!:]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
 
 export interface GoScript {
-  /** Read first: the question, plus its choices. */
+  /** Read first: the question, plus its choices (all parts joined). */
   question: string;
-  /** Read after the think time. */
+  /** Read after the think time (all parts joined). */
   answer: string;
+  /**
+   * The same text split where a person would pause: the prompt, then each choice; the answer,
+   * then the explanation and memory aid. The player speaks them one at a time with short gaps.
+   */
+  questionParts: string[];
+  answerParts: string[];
   /** Short text for the screen during the answer. */
   answerDisplay: string;
   /** Memory aid shown under the answer, when Go Mode reads one. */
@@ -163,33 +180,60 @@ export interface GoScript {
 
 type ScriptSettings = Pick<GoModeSettings, 'readChoices' | 'readExplanation'> & Partial<Pick<GoModeSettings, 'readMemoryAid'>>;
 
-function memoryAidPart(item: PracticeItem, settings: ScriptSettings) {
-  const aid = settings.readMemoryAid ? memoryAidFor(item.id) : undefined;
-  return aid ? { spoken: ` Remember it: ${endSentence(aid)}`, display: aid } : { spoken: '', display: undefined };
+/** Gaps the player leaves between parts, so the voice doesn't rush. */
+export const PAUSE_AFTER_PROMPT_MS = 700;
+export const PAUSE_BETWEEN_CHOICES_MS = 350;
+export const PAUSE_IN_ANSWER_MS = 500;
+
+/** Ways to say the answer, so it doesn't sound like the same recording every time. */
+const ANSWER_WITH_LETTER = [
+  (l: string, t: string) => `The answer is ${l}. ${t}`,
+  (l: string, t: string) => `It's ${l}. ${t}`,
+  (l: string, t: string) => `That's ${l}. ${t}`,
+  (l: string, t: string) => `The right answer is ${l}. ${t}`,
+];
+const ANSWER_TEXT_ONLY = [(t: string) => `The answer is: ${t}`, (t: string) => `It's: ${t}`, (t: string) => `Here's the answer. ${t}`];
+const FLASHCARD_ANSWER = [(t: string) => `Answer: ${t}`, (t: string) => `Here's the answer. ${t}`, (t: string) => `The answer: ${t}`];
+
+/** Said before each question after the first. `pick` is 0..1 (a random number). */
+export function leadInFor(count: number, pick: number): string {
+  const options = ['Next one.', "Here's another.", 'Next question.', 'Okay, next.', 'Try this one.', `Question ${count}.`];
+  return options[Math.min(options.length - 1, Math.floor(pick * options.length))];
 }
 
-export function scriptFor(item: PracticeItem, settings: ScriptSettings): GoScript {
+const choose = <T,>(list: readonly T[], phrase: number) => list[Math.abs(Math.floor(phrase)) % list.length];
+
+function memoryAidPart(item: PracticeItem, settings: ScriptSettings) {
+  const aid = settings.readMemoryAid ? memoryAidFor(item.id) : undefined;
+  return aid ? { spoken: `Remember it: ${endSentence(aid)}`, display: aid } : { spoken: '', display: undefined };
+}
+
+function finish(questionParts: string[], answerParts: string[], answerDisplay: string, memoryAidDisplay?: string): GoScript {
+  const q = questionParts.filter(Boolean).map(toSpoken);
+  const a = answerParts.filter(Boolean).map(toSpoken);
+  return { question: q.join(' '), answer: a.join(' '), questionParts: q, answerParts: a, answerDisplay, memoryAidDisplay };
+}
+
+/** `phrase` picks the wording of the answer; 0 is the plain "The answer is B." form. */
+export function scriptFor(item: PracticeItem, settings: ScriptSettings, phrase = 0): GoScript {
   const aid = memoryAidPart(item, settings);
   if (item.kind === 'flashcard') {
-    return {
-      question: toSpoken(endSentence(item.front)),
-      answer: toSpoken(`Answer: ${endSentence(item.back)}${aid.spoken}`),
-      answerDisplay: item.back,
-      memoryAidDisplay: aid.display,
-    };
+    return finish([endSentence(item.front)], [choose(FLASHCARD_ANSWER, phrase)(endSentence(item.back)), aid.spoken], item.back, aid.display);
   }
   const index = item.choices.findIndex((c) => c.id === item.answerId);
   const correct = item.choices[index];
   const letter = choiceLetter(index);
-  const choices = settings.readChoices ? item.choices.map((c, i) => `${choiceLetter(i)}. ${endSentence(c.text)}`).join(' ') : '';
-  const answerText = settings.readChoices ? `The answer is ${letter}. ${endSentence(correct.text)}` : `The answer is: ${endSentence(correct.text)}`;
-  const explanation = settings.readExplanation && item.explanation ? ` ${endSentence(item.explanation)}` : '';
-  return {
-    question: toSpoken(`${endSentence(item.prompt)} ${choices}`),
-    answer: toSpoken(`${answerText}${explanation}${aid.spoken}`),
-    answerDisplay: settings.readChoices ? `${letter}. ${correct.text}` : correct.text,
-    memoryAidDisplay: aid.display,
-  };
+  const choices = settings.readChoices ? item.choices.map((c, i) => `${choiceLetter(i)}. ${endSentence(c.text)}`) : [];
+  const answerText = settings.readChoices
+    ? choose(ANSWER_WITH_LETTER, phrase)(letter, endSentence(correct.text))
+    : choose(ANSWER_TEXT_ONLY, phrase)(endSentence(correct.text));
+  const explanation = settings.readExplanation && item.explanation ? endSentence(item.explanation) : '';
+  return finish(
+    [endSentence(item.prompt), ...choices],
+    [answerText, explanation, aid.spoken],
+    settings.readChoices ? `${letter}. ${correct.text}` : correct.text,
+    aid.display,
+  );
 }
 
 /** Track choices shown on the Go Mode screen. */

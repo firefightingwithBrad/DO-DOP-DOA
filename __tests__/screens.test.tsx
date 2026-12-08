@@ -145,3 +145,15 @@ test('Go Mode plays random reviewed questions from the chosen test path', async 
   expect(screen.getByTestId('go-phase')).toHaveTextContent('Answer');
   expect(screen.getByTestId('go-answer')).toBeTruthy();
 });
+
+test('Go Mode explains how to get natural voices when only basic ones are installed', async () => {
+  const Speech = jest.requireMock('expo-speech') as { getAvailableVoicesAsync: jest.Mock };
+  Speech.getAvailableVoicesAsync.mockResolvedValueOnce([
+    { identifier: 'com.apple.voice.compact.en-US.Samantha', name: 'Samantha', quality: 'Default', language: 'en-US' },
+  ]);
+  await openApp('/go', 'Pick a test path to start.');
+  expect(await screen.findByText('Make Go Mode sound more human')).toBeTruthy();
+  expect(screen.getByText(/Spoken Content > Voices > English/)).toBeTruthy();
+  await act(async () => fireEvent.press(screen.getByText('Hide tip')));
+  expect(screen.getByTestId('voice-tip-open')).toBeTruthy();
+});

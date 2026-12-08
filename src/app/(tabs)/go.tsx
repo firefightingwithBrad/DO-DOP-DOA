@@ -9,6 +9,7 @@ import { practiceItems } from '@/lib/practice';
 import { useDeviceVoices } from '@/lib/use-device-voices';
 import { VOICE_SAMPLE } from '@/lib/voices';
 import { useStudy } from '@/state/StudyProvider';
+import { VoiceTip } from '@/ui/VoiceTip';
 import { Body, Button, Card, Chip, EmptyState, Eyebrow, Heading, Screen, SectionHeader, shared } from '@/ui/components';
 import { colors, radius, spacing } from '@/ui/theme';
 
@@ -35,12 +36,6 @@ function ToggleRow({ label, detail, value, onChange, testID }: { label: string; 
     </View>
   );
 }
-
-const VOICE_HELP = Platform.select({
-  ios: 'Want a more natural voice? Download a free Premium or Enhanced voice in Settings > General > Read & Speak > Voices > English (on older iOS: Settings > Accessibility > Spoken Content > Voices). Ava, Zoe, Evan and Nathan (Premium) sound the most human. Then come back here and pick it.',
-  android: 'Want a more natural voice? In Settings, search for "Text-to-speech", choose Speech Services by Google, then install English voice data. Voices marked "Needs internet" sound the most natural but use data.',
-  default: 'Voices come from your browser. Edge and Chrome include natural-sounding online voices. The iPhone and Android apps can use the phone\'s Premium voices offline.',
-});
 
 export default function GoModeSetupScreen() {
   const { state, dispatch } = useStudy();
@@ -171,9 +166,7 @@ export default function GoModeSetupScreen() {
           </Card>
         )}
         <Button label="Play sample" variant="secondary" icon={{ ios: 'speaker.wave.2.fill', android: 'volume_up', web: 'volume_up' }} onPress={() => preview(voices.voice)} />
-        <Body muted style={shared.small}>
-          {VOICE_HELP}
-        </Body>
+        {voices.loaded ? <VoiceTip hasNaturalVoice={voices.choices.some((v) => v.natural)} /> : null}
       </View>
 
       <View style={shared.gapSm}>

@@ -20,6 +20,8 @@ export interface VoiceChoice {
   detail: string;
   /** Sounds natural (high-quality / neural voice). */
   natural: boolean;
+  /** Other identifiers for the same voice that were merged into this row. */
+  aliases: string[];
 }
 
 // Apple's novelty and legacy voices (Bells, Bubbles, Zarvox, Eloquence...) sound robotic.
@@ -64,16 +66,32 @@ export function rankVoices(voices: readonly DeviceVoice[]): VoiceChoice[] {
   const sorted = english
     .map((v) => ({ v, tier: tierOf(v), us: /^en[-_]us/i.test(v.language) ? 0 : 1 }))
     .sort((a, b) => a.tier.rank - b.tier.rank || a.us - b.us || a.v.name.localeCompare(b.v.name));
-  return sorted.map(({ v, tier }, i) => {
+  // iOS (Safari and the app) can list the same voice more than once, e.g. a compact and a
+  // higher-quality copy of "Samantha". Show one row per name and region, keeping the best copy
+  // (the list is already sorted best first) and remembering the others as aliases.
+  const byKey = new Map<string, VoiceChoice>();
+  const choices: VoiceChoice[] = [];
+  sorted.forEach(({ v, tier }) => {
     const online = /network|online/i.test(`${v.identifier} ${v.name}`);
     const detail = [tier.tag, online ? 'Needs internet' : undefined, regionOf(v.language)].filter(Boolean).join(' · ');
-    return { id: v.identifier, label: displayName(v, i), detail, natural: tier.rank === 0 || (tier.rank === 1 && tier.tag !== 'Siri') };
+    const label = displayName(v, choices.length);
+    const key = /^Voice \d+$/.test(label) ? v.identifier : `${label.toLowerCase()}|${regionOf(v.language)}|${online}`;
+    const existing = byKey.get(key);
+    if (existing) {
+      existing.aliases.push(v.identifier);
+      return;
+    }
+    const choice = { id: v.identifier, label, detail, natural: tier.rank === 0 || (tier.rank === 1 && tier.tag !== 'Siri'), aliases: [] as string[] };
+    byKey.set(key, choice);
+    choices.push(choice);
   });
+  return choices;
 }
 
 /** The saved voice if it is still installed, otherwise the best natural one, otherwise the system default. */
 export function pickVoice(choices: readonly VoiceChoice[], savedId: string | null): string | undefined {
-  if (savedId && choices.some((c) => c.id === savedId)) return savedId;
+  const saved = savedId ? choices.find((c) => c.id === savedId || c.aliases.includes(savedId)) : undefined;
+  if (saved) return saved.id;
   return choices.find((c) => c.natural)?.id;
 }
 

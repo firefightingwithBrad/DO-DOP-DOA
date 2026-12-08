@@ -1,6 +1,6 @@
 # Driver Operator Study
 
-An iOS-first study app for the IFSTA Driver Operator reading list (July 2026). Learners can see
+An iOS-first study app for the IFSTA Driver Operator reading list. Learners can see
 what they need to read for each track, track their progress, keep private notes, and practice
 with reviewed flashcards and quizzes as that material is approved.
 
@@ -89,7 +89,7 @@ new icon.
 
 `src/content/curriculum.json` is the source of truth for the reading list. It defines:
 
-- `curriculumVersion`: shown on every track (currently "IFSTA reading list, July 2026").
+- `curriculumVersion`: shown on every track (currently "IFSTA reading list").
 - `sources`: the IFSTA *Pumping and Aerial Apparatus Driver/Operator Handbook*, 4th Edition,
   and the *Colorado Commercial Driver's License Manual*, 2023 Printing.
 - `readings`: one entry per chapter or section, with a stable, edition-specific ID such as

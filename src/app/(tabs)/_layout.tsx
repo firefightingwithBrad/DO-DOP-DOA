@@ -2,6 +2,7 @@ import { Tabs } from 'expo-router';
 
 import { APP_NAME } from '@/config/brand';
 import { Icon } from '@/ui/components';
+import { HeaderLogo } from '@/ui/HeaderLogo';
 import { colors, fonts } from '@/ui/theme';
 
 export default function TabsLayout() {
@@ -10,6 +11,7 @@ export default function TabsLayout() {
       screenOptions={{
         headerStyle: { backgroundColor: colors.background },
         headerTintColor: colors.text,
+        headerRight: () => <HeaderLogo />,
         headerTitleStyle: { fontFamily: fonts.heading, textTransform: 'uppercase', letterSpacing: 0.5 },
         tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
         tabBarActiveTintColor: colors.gold,

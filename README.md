@@ -39,6 +39,25 @@ npx expo export --platform web
 node e2e/web-smoke.mjs dist e2e/screenshots
 ```
 
+## Web version (GitHub Pages)
+
+Every push to `main` runs `.github/workflows/deploy-web.yml`: it runs `npm run check`, exports
+the web app with `EXPO_BASE_URL=/DO-DOP-DOA` (the repo's Pages path), and deploys `dist` to
+https://firefightingwithbrad.github.io/DO-DOP-DOA/. The repo's Pages source must be set to
+"GitHub Actions" (Settings > Pages).
+
+`scripts/prepare-web.mjs` runs after the export. It adds `manifest.json`, the iOS
+home-screen tags and icons (`assets/branding/web/`, made by `npm run icons`), and a `404.html`
+copy of the app so links and refreshes on any screen work. To build it locally:
+
+```bash
+EXPO_BASE_URL=/DO-DOP-DOA npm run build:web
+```
+
+On an iPhone, open the URL in Safari, tap Share, then Add to Home Screen. It opens full screen
+like an app. Progress is saved in the browser's storage on that phone; the home-screen app keeps
+its own copy, separate from Safari tabs.
+
 ## Change the app name
 
 The display name lives in one place: `brand.json` (`displayName`). `app.config.ts` and the

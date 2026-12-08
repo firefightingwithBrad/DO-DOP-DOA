@@ -40,13 +40,17 @@ describe('memory aids in Go Mode', () => {
   const q = reviewedItems.find((i) => i.id === 'ifsta-ch06-q-23')!;
   const card = reviewedItems.find((i) => i.id === 'ifsta-ch01-card-02')!;
 
-  it('reads the aid after the answer when the setting is on (the default)', () => {
-    expect(DEFAULT_GO_MODE_SETTINGS.readMemoryAid).toBe(true);
-    const s = scriptFor(q, { ...DEFAULT_GO_MODE_SETTINGS, readExplanation: true });
+  it('starts with the setting off', () => {
+    expect(DEFAULT_GO_MODE_SETTINGS.readMemoryAid).toBe(false);
+    expect(scriptFor(q, DEFAULT_GO_MODE_SETTINGS).answer).not.toContain('Remember it');
+  });
+
+  it('reads the aid after the answer when the setting is on', () => {
+    const s = scriptFor(q, { ...DEFAULT_GO_MODE_SETTINGS, readExplanation: true, readMemoryAid: true });
     expect(s.answer).toContain('Remember it:');
     expect(s.answer.indexOf('Remember it:')).toBeGreaterThan(s.answer.indexOf('PDP'));
     expect(s.memoryAidDisplay).toBe(memoryAidFor(q.id));
-    expect(scriptFor(card, DEFAULT_GO_MODE_SETTINGS).answer).toContain('Remember it: Curb weight');
+    expect(scriptFor(card, { ...DEFAULT_GO_MODE_SETTINGS, readMemoryAid: true }).answer).toContain('Remember it: Curb weight');
   });
 
   it('leaves the aid out when the setting is off', () => {

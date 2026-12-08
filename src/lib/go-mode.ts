@@ -45,7 +45,7 @@ export const DEFAULT_GO_MODE_SETTINGS: GoModeSettings = {
   thinkSeconds: 10,
   readChoices: true,
   readExplanation: false,
-  readMemoryAid: true,
+  readMemoryAid: false,
   includeFlashcards: true,
   rate: 1,
   keepScreenOn: true,

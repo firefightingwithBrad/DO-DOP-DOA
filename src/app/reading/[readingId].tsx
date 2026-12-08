@@ -3,7 +3,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { useEffect, useState } from 'react';
 import { StyleSheet, TextInput, View } from 'react-native';
 
-import { curriculum, formatReadingLabel, getReading, getSource, getTracksForReading } from '@/lib/curriculum';
+import { curriculum, formatReadingLabel, getReading, getSource, getTracksForReading, unitNumber } from '@/lib/curriculum';
 import { filterPracticeItems, practiceItems } from '@/lib/practice';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, EmptyState, Eyebrow, Heading, Screen, SectionHeader, shared, Tag } from '@/ui/components';
@@ -71,7 +71,7 @@ export default function ReadingScreen() {
 
   return (
     <Screen>
-      <Stack.Screen options={{ title: `${source.shortName} ${source.unitLabel} ${reading.unit}` }} />
+      <Stack.Screen options={{ title: `${source.shortName} ${source.unitLabel} ${unitNumber(reading)}` }} />
 
       <View style={shared.gapSm}>
         <Eyebrow>{source.shortName}</Eyebrow>
@@ -82,7 +82,7 @@ export default function ReadingScreen() {
         <Eyebrow color={colors.textMuted}>Assigned source</Eyebrow>
         <Body style={{ fontWeight: '700' }}>{source.title}</Body>
         <Body muted>
-          {source.edition} · {source.unitLabel} {reading.unit}
+          {source.edition} · {source.unitLabel} {unitNumber(reading)}
           {reading.pages ? ` · ${reading.pages}` : ''}
         </Body>
         {reading.title === null ? (
@@ -97,7 +97,7 @@ export default function ReadingScreen() {
 
       {reading.sections?.length ? (
         <View style={shared.gapSm}>
-          <SectionHeader title="In this chapter" />
+          <SectionHeader title={`In this ${source.unitLabel.toLowerCase()}`} />
           <Card>
             {reading.sections.map((sec) => (
               <View key={sec.title} style={[shared.row, { justifyContent: 'space-between', gap: spacing.md }]}>

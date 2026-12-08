@@ -3,10 +3,11 @@ import path from 'node:path';
 
 import rawCurriculum from '@/content/curriculum.json';
 import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
+import cdlDrafts from '@/content/practice/drafts/co-cdl-2023.json';
 import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewed from '@/content/practice/reviewed.json';
 import { ContentValidationError, validateCurriculum, validatePracticeItems } from '@/content/schema';
-import { curriculum, getTrack, getTracks, groupReadingsBySource } from '@/lib/curriculum';
+import { curriculum, formatReadingLabel, getReading, getTrack, getTracks, groupReadingsBySource } from '@/lib/curriculum';
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 
@@ -26,8 +27,8 @@ describe('curriculum (IFSTA)', () => {
   it('assigns the exact chapters and sections from the reading list', () => {
     const ch = (n: number) => `ifsta-paad-4e-ch${String(n).padStart(2, '0')}`;
     const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => ch(a + i));
-    const cdl = ['co-cdl-2023-sec02', 'co-cdl-2023-sec05', 'co-cdl-2023-sec11'];
-    expect(getTrack('driver-operator')!.readingIds).toEqual([...range(1, 3), 'co-cdl-2023-sec02', 'co-cdl-2023-sec11']);
+    const cdl = ['co-cdl-2023-sec02', 'co-cdl-2023-sec05', 'co-cdl-2023-sec11m'];
+    expect(getTrack('driver-operator')!.readingIds).toEqual([...range(1, 3), 'co-cdl-2023-sec02', 'co-cdl-2023-sec11m']);
     expect(getTrack('driver-operator-pumper')!.readingIds).toEqual([...range(2, 14), ...cdl]);
     expect(getTrack('driver-operator-aerial')!.readingIds).toEqual([...range(15, 19), ...cdl]);
   });
@@ -37,13 +38,18 @@ describe('curriculum (IFSTA)', () => {
     expect(ifsta).toMatchObject({ title: 'Pumping and Aerial Apparatus Driver/Operator Handbook', edition: '4th Edition' });
     expect(cdl).toMatchObject({ title: 'Colorado Commercial Driver’s License Manual', edition: '2023 Printing' });
     const titles = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.title]));
-    expect(titles).toEqual({ 2: 'Driver Safety', 5: 'Air Brakes', 11: 'Vehicle Inspection Test' });
+    expect(titles).toEqual({ 2: 'Driving Safely', 5: 'Air Brakes', 11: 'Vehicle Inspection Test' });
+    expect(getReading('co-cdl-2023-sec11m')).toMatchObject({ unit: 11, unitSuffix: 'M' });
+    expect(formatReadingLabel(getReading('co-cdl-2023-sec11m')!)).toBe('Section 11M: Vehicle Inspection Test');
+    // Verified against the June 2023 printing of the Colorado CDL Manual.
+    const cdlPages = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.pages]));
+    expect(cdlPages).toEqual({ 2: 'pp. 16-55', 5: 'pp. 62-70', 11: 'pp. 134-146' });
     const ifstaReadings = curriculum.readings.filter((r) => r.sourceId === 'ifsta-paad-4e');
     expect(ifstaReadings).toHaveLength(19);
     // Verified against the 4th Edition table of contents.
     expect(ifstaReadings.find((r) => r.unit === 1)).toMatchObject({ title: 'General Apparatus Visual/Operational Checks', pages: 'pp. 7-50' });
     expect(ifstaReadings.find((r) => r.unit === 19)).toMatchObject({ title: 'Aerial Apparatus Strategies and Tactics', pages: 'pp. 685-720' });
-    for (const r of ifstaReadings) {
+    for (const r of curriculum.readings) {
       expect(r.title).toBeTruthy();
       expect(r.sections?.length).toBeGreaterThan(0);
     }
@@ -55,7 +61,7 @@ describe('curriculum (IFSTA)', () => {
     // review tool rather than being hand-marked; approval moves items out of the drafts file.
     const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice');
     expect(approved.every((i) => i.reviewStatus === 'reviewed' && i.reviewedBy && i.reviewedOn)).toBe(true);
-    const draftIds = new Set((ifstaDrafts as { id: string }[]).map((i) => i.id));
+    const draftIds = new Set([...ifstaDrafts, ...cdlDrafts].map((i) => (i as { id: string }).id));
     expect(approved.filter((i) => draftIds.has(i.id))).toEqual([]);
   });
 
@@ -65,6 +71,20 @@ describe('curriculum (IFSTA)', () => {
       expect(item.reviewStatus).not.toBe('reviewed');
       expect(item.sourceRef.sourceId).toBe('ifsta-paad-4e');
       expect(item.sourceRef.pages).toMatch(/^pp?\. \d+/);
+    }
+  });
+
+  it('ships Colorado CDL practice items with page references inside each section', () => {
+    const drafts = validatePracticeItems(cdlDrafts, curriculum, 'CDL drafts');
+    expect(drafts.every((i) => i.reviewStatus !== 'reviewed' && i.sourceRef.sourceId === 'co-cdl-2023')).toBe(true);
+    const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice').filter((i) => i.sourceRef.sourceId === 'co-cdl-2023');
+    const items = [...drafts, ...approved];
+    const ranges: Record<number, [number, number]> = { 2: [16, 55], 5: [62, 70], 11: [134, 146] };
+    for (const unit of [2, 5, 11]) expect(items.filter((i) => i.sourceRef.unit === unit).length).toBeGreaterThanOrEqual(30);
+    for (const item of items) {
+      const page = Number(item.sourceRef.pages?.match(/^p\. (\d+)$/)?.[1]);
+      const [first, last] = ranges[item.sourceRef.unit];
+      expect([item.id, page >= first && page <= last]).toEqual([item.id, true]);
     }
   });
 

@@ -1,5 +1,5 @@
 {
-  "$comment": "IFSTA Driver Operator reading list. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07).",
+  "$comment": "IFSTA Driver Operator reading list. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07). Colorado CDL Manual section titles, page ranges and subsection headings verified against the June 2023 printing (DR 2251) from the Colorado DMV website, 2026-12-08.",
   "curriculumVersion": {
     "id": "ifsta",
     "organization": "IFSTA",
@@ -587,7 +587,106 @@
       "id": "co-cdl-2023-sec02",
       "sourceId": "co-cdl-2023",
       "unit": 2,
-      "title": "Driver Safety",
+      "title": "Driving Safely",
+      "pages": "pp. 16-55",
+      "sections": [
+        {
+          "title": "Vehicle Inspection",
+          "page": 16
+        },
+        {
+          "title": "Basic Control of Your Vehicle",
+          "page": 23
+        },
+        {
+          "title": "Shifting Gears",
+          "page": 23
+        },
+        {
+          "title": "Seeing",
+          "page": 25
+        },
+        {
+          "title": "Communicating",
+          "page": 26
+        },
+        {
+          "title": "Controlling Speed",
+          "page": 27
+        },
+        {
+          "title": "Managing Space",
+          "page": 30
+        },
+        {
+          "title": "Seeing Hazards",
+          "page": 32
+        },
+        {
+          "title": "Distracted Driving",
+          "page": 34
+        },
+        {
+          "title": "Aggressive Drivers/Road Rage",
+          "page": 36
+        },
+        {
+          "title": "Driving at Night",
+          "page": 37
+        },
+        {
+          "title": "Driving in Fog",
+          "page": 40
+        },
+        {
+          "title": "Driving in Winter",
+          "page": 40
+        },
+        {
+          "title": "Driving in Very Hot Weather",
+          "page": 41
+        },
+        {
+          "title": "Railroad-highway Crossings",
+          "page": 42
+        },
+        {
+          "title": "Mountain Driving",
+          "page": 44
+        },
+        {
+          "title": "Driving Emergencies",
+          "page": 45
+        },
+        {
+          "title": "Anti-lock Braking Systems (ABS)",
+          "page": 47
+        },
+        {
+          "title": "Skid Control and Recovery",
+          "page": 48
+        },
+        {
+          "title": "Accident Procedures",
+          "page": 49
+        },
+        {
+          "title": "Fires",
+          "page": 49
+        },
+        {
+          "title": "Alcohol, Other Drugs, and Driving",
+          "page": 51
+        },
+        {
+          "title": "Hazardous Materials Rules for All Commercial Drivers",
+          "page": 53
+        },
+        {
+          "title": "School Buses",
+          "page": 54
+        }
+      ],
       "links": [],
       "studyMaterials": []
     },
@@ -596,14 +695,61 @@
       "sourceId": "co-cdl-2023",
       "unit": 5,
       "title": "Air Brakes",
+      "pages": "pp. 62-70",
+      "sections": [
+        {
+          "title": "The Parts of an Air Brake System",
+          "page": 62
+        },
+        {
+          "title": "Dual Air Brake",
+          "page": 66
+        },
+        {
+          "title": "Inspecting Air Brake Systems",
+          "page": 66
+        },
+        {
+          "title": "Using Air Brakes",
+          "page": 68
+        }
+      ],
       "links": [],
       "studyMaterials": []
     },
     {
-      "id": "co-cdl-2023-sec11",
+      "id": "co-cdl-2023-sec11m",
       "sourceId": "co-cdl-2023",
       "unit": 11,
+      "unitSuffix": "M",
       "title": "Vehicle Inspection Test",
+      "pages": "pp. 134-146",
+      "sections": [
+        {
+          "title": "Internal Inspection (All Vehicles)",
+          "page": 134
+        },
+        {
+          "title": "Passenger and School Bus Only",
+          "page": 136
+        },
+        {
+          "title": "School Bus Only",
+          "page": 137
+        },
+        {
+          "title": "Lights Operations Check (All Vehicles)",
+          "page": 138
+        },
+        {
+          "title": "External Inspection (All Vehicles)",
+          "page": 138
+        },
+        {
+          "title": "Combination Vehicles",
+          "page": 141
+        }
+      ],
       "links": [],
       "studyMaterials": []
     }
@@ -618,7 +764,7 @@
         "ifsta-paad-4e-ch02",
         "ifsta-paad-4e-ch03",
         "co-cdl-2023-sec02",
-        "co-cdl-2023-sec11"
+        "co-cdl-2023-sec11m"
       ]
     },
     {
@@ -641,7 +787,7 @@
         "ifsta-paad-4e-ch14",
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec05",
-        "co-cdl-2023-sec11"
+        "co-cdl-2023-sec11m"
       ]
     },
     {
@@ -656,7 +802,7 @@
         "ifsta-paad-4e-ch19",
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec05",
-        "co-cdl-2023-sec11"
+        "co-cdl-2023-sec11m"
       ]
     }
   ]

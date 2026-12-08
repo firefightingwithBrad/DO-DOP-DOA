@@ -43,13 +43,13 @@ describe('shared reading completion', () => {
   });
 
   it('unmarking a reading updates every applicable total', () => {
-    let s = studyReducer(initialState, { type: 'setReadingComplete', readingId: 'co-cdl-2023-sec11', complete: true, at: AT });
+    let s = studyReducer(initialState, { type: 'setReadingComplete', readingId: 'co-cdl-2023-sec11m', complete: true, at: AT });
     expect(totals(new Set(Object.keys(s.completedReadings)))).toEqual({
       'driver-operator': 1,
       'driver-operator-pumper': 1,
       'driver-operator-aerial': 1,
     });
-    s = studyReducer(s, { type: 'setReadingComplete', readingId: 'co-cdl-2023-sec11', complete: false, at: AT });
+    s = studyReducer(s, { type: 'setReadingComplete', readingId: 'co-cdl-2023-sec11m', complete: false, at: AT });
     expect(totals(new Set(Object.keys(s.completedReadings)))).toEqual({
       'driver-operator': 0,
       'driver-operator-pumper': 0,

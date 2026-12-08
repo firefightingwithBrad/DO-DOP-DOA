@@ -1,14 +1,16 @@
 import { Pressable, StyleSheet, Text } from 'react-native';
 
 import type { PracticeItem } from '@/content/schema';
-import { getSource } from '@/lib/curriculum';
+import { getReading, getSource, unitNumber } from '@/lib/curriculum';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Icon } from '@/ui/components';
 import { colors, spacing } from '@/ui/theme';
 
 export function sourceRefLabel(item: PracticeItem): string {
   const source = getSource(item.sourceRef.sourceId);
-  const base = `${source?.shortName ?? item.sourceRef.sourceId} ${source?.unitLabel ?? ''} ${item.sourceRef.unit}`.replace(/\s+/g, ' ');
+  const reading = getReading(item.readingId);
+  const unit = reading ? unitNumber(reading) : String(item.sourceRef.unit);
+  const base = `${source?.shortName ?? item.sourceRef.sourceId} ${source?.unitLabel ?? ''} ${unit}`.replace(/\s+/g, ' ');
   const label = item.sourceRef.pages ? `${base} · ${item.sourceRef.pages}` : base;
   // Only visible in review mode (dev builds); production never loads unreviewed items.
   return item.reviewStatus === 'reviewed' ? label : `${label} · DRAFT, not yet reviewed`;

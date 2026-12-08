@@ -1,1 +1,4962 @@
-[]
+[
+  {
+    "id": "ff1-ch01-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who usually sets the fire service mission for a community through a law or ordinance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The state fire marshal's office alone"
+      },
+      {
+        "id": "b",
+        "text": "The National Fire Protection Association"
+      },
+      {
+        "id": "c",
+        "text": "The local firefighters' union"
+      },
+      {
+        "id": "d",
+        "text": "The authority having jurisdiction (AHJ)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The AHJ decides which services its citizens need and creates the fire service to meet that need."
+  },
+  {
+    "id": "ff1-ch01-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A department that responds to fires, EMS calls, hazmat spills, technical rescues and disasters is using what approach?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A unified command approach"
+      },
+      {
+        "id": "b",
+        "text": "A single-mission approach"
+      },
+      {
+        "id": "c",
+        "text": "An all-hazard concept"
+      },
+      {
+        "id": "d",
+        "text": "A mutual-aid approach"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Many modern departments take an all-hazard approach and provide a wide range of services."
+  },
+  {
+    "id": "ff1-ch01-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common organizational structure in fire departments?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Matrix, with two bosses for every member"
+      },
+      {
+        "id": "b",
+        "text": "Flat, with no ranks"
+      },
+      {
+        "id": "c",
+        "text": "Scalar, an unbroken series of steps from top to bottom"
+      },
+      {
+        "id": "d",
+        "text": "Circular, with rotating leadership"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A scalar structure runs in an uninterrupted series of steps, with the chief at the top and firefighters at the base."
+  },
+  {
+    "id": "ff1-ch01-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the chain of command describe?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The list of mutual-aid companies"
+      },
+      {
+        "id": "b",
+        "text": "The sequence of steps in an SOP"
+      },
+      {
+        "id": "c",
+        "text": "The order in which apparatus leave the station"
+      },
+      {
+        "id": "d",
+        "text": "The formal line of authority, responsibility and communication"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Chain of command is the formal line of authority, responsibility and communication within an organization."
+  },
+  {
+    "id": "ff1-ch01-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Unity of command means that each firefighter:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Reports directly to just one supervisor"
+      },
+      {
+        "id": "b",
+        "text": "Reports to every officer on scene"
+      },
+      {
+        "id": "c",
+        "text": "Reports only to the fire chief"
+      },
+      {
+        "id": "d",
+        "text": "Can choose which officer to follow"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Under unity of command, every employee reports to one supervisor, and the line ultimately ends at the fire chief."
+  },
+  {
+    "id": "ff1-ch01-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What span of control is generally considered optimum?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two"
+      },
+      {
+        "id": "b",
+        "text": "Ten"
+      },
+      {
+        "id": "c",
+        "text": "Five"
+      },
+      {
+        "id": "d",
+        "text": "Twelve"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Span of control typically runs from three to seven, with five considered optimum."
+  },
+  {
+    "id": "ff1-ch01-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which reason for division of labor is given for the fire service?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To prevent duplication of effort"
+      },
+      {
+        "id": "b",
+        "text": "To let members skip training"
+      },
+      {
+        "id": "c",
+        "text": "To reduce the number of officers"
+      },
+      {
+        "id": "d",
+        "text": "To increase span of control"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Division of labor is used to assign responsibility, give specific clear-cut tasks and prevent duplication of effort."
+  },
+  {
+    "id": "ff1-ch01-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the main staffing difference between a career department and a volunteer department?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Career departments never respond to EMS calls"
+      },
+      {
+        "id": "b",
+        "text": "Volunteer departments always have more apparatus"
+      },
+      {
+        "id": "c",
+        "text": "Volunteer departments cannot be publicly funded"
+      },
+      {
+        "id": "d",
+        "text": "Career departments are continuously staffed; volunteer departments are not"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Career departments are typically staffed around the clock, while volunteer departments are not continuously staffed and respond when needed."
+  },
+  {
+    "id": "ff1-ch01-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In Canada, a department staffed by both career and volunteer firefighters is called a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hybrid department"
+      },
+      {
+        "id": "b",
+        "text": "Composite department"
+      },
+      {
+        "id": "c",
+        "text": "Mutual-aid department"
+      },
+      {
+        "id": "d",
+        "text": "Auxiliary department"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A combination department is known as a composite department in Canada."
+  },
+  {
+    "id": "ff1-ch01-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the basic unit of fire fighting operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A battalion"
+      },
+      {
+        "id": "b",
+        "text": "A district"
+      },
+      {
+        "id": "c",
+        "text": "A shift"
+      },
+      {
+        "id": "d",
+        "text": "A company"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A company is an apparatus and its firefighters, led by a company officer."
+  },
+  {
+    "id": "ff1-ch01-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which company's duties include forcible entry, ventilation, salvage, overhaul and providing access to upper levels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hazardous materials company"
+      },
+      {
+        "id": "b",
+        "text": "Engine company"
+      },
+      {
+        "id": "c",
+        "text": "Mobile water supply company"
+      },
+      {
+        "id": "d",
+        "text": "Truck (ladder) company"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Truck or ladder companies handle forcible entry, search and rescue, ventilation, salvage, overhaul, utilities and upper-level access."
+  },
+  {
+    "id": "ff1-ch01-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which company type may also serve as the rapid intervention crew (RIC)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mobile water supply company"
+      },
+      {
+        "id": "b",
+        "text": "ARFF company"
+      },
+      {
+        "id": "c",
+        "text": "Rescue company"
+      },
+      {
+        "id": "d",
+        "text": "Wildland company"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Rescue companies search for and remove victims, may handle specialized rescue, and may serve as the RIC."
+  },
+  {
+    "id": "ff1-ch01-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Firefighters who provide administrative and logistical support, such as finance or training, are called:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Line personnel"
+      },
+      {
+        "id": "b",
+        "text": "Mutual-aid personnel"
+      },
+      {
+        "id": "c",
+        "text": "Auxiliary personnel"
+      },
+      {
+        "id": "d",
+        "text": "Staff personnel"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Line personnel deliver services to the public; staff personnel support them in areas such as finance, maintenance and training."
+  },
+  {
+    "id": "ff1-ch01-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard sets the professional qualifications for Firefighter I and Firefighter II?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1021"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1550"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1010"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1582"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "NFPA 1010, Standard on Professional Qualifications for Firefighters, sets the criteria for both levels."
+  },
+  {
+    "id": "ff1-ch01-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which standard sets the medical requirements for fire department candidates?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1041"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1033"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1006"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1582"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Medical requirements come from NFPA 1582, Standard on Comprehensive Occupational Medical Program for Fire Departments."
+  },
+  {
+    "id": "ff1-ch01-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fire inspectors, plans examiners and public information officers are covered by which standard?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1140"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1021"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1030"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 470"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fire prevention positions, including inspectors, plans examiners, educators, marshals and PIOs, fall under NFPA 1030."
+  },
+  {
+    "id": "ff1-ch01-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Besides NFPA 1010, firefighters must meet the hazardous materials requirements of which standard?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 470"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1550"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 101"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1582"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA 1010 also requires firefighters to meet the hazmat requirements of NFPA 470."
+  },
+  {
+    "id": "ff1-ch01-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary difference between a Firefighter I and a Firefighter II?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A Firefighter I may assume command of an incident"
+      },
+      {
+        "id": "b",
+        "text": "A Firefighter I works under the direct supervision of a Firefighter II or company officer"
+      },
+      {
+        "id": "c",
+        "text": "A Firefighter II only works on wildland fires"
+      },
+      {
+        "id": "d",
+        "text": "A Firefighter II does not need hazmat training"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Firefighter I works under direct supervision; Firefighter II can coordinate other firefighters and may assume and transfer command within ICS."
+  },
+  {
+    "id": "ff1-ch01-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who monitors operational safety at emergency incidents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire marshal"
+      },
+      {
+        "id": "b",
+        "text": "The plans examiner"
+      },
+      {
+        "id": "c",
+        "text": "The incident safety officer"
+      },
+      {
+        "id": "d",
+        "text": "The health and safety officer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The incident safety officer watches operational safety at incidents; the health and safety officer runs the department's health and safety program."
+  },
+  {
+    "id": "ff1-ch01-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which officer is responsible for all operations within the department?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire chief"
+      },
+      {
+        "id": "b",
+        "text": "The fire marshal"
+      },
+      {
+        "id": "c",
+        "text": "The battalion chief"
+      },
+      {
+        "id": "d",
+        "text": "The training officer"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The fire chief is responsible for every operation in the department."
+  },
+  {
+    "id": "ff1-ch01-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do SOGs differ from SOPs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "SOPs are optional, SOGs are mandatory"
+      },
+      {
+        "id": "b",
+        "text": "There is no difference"
+      },
+      {
+        "id": "c",
+        "text": "SOGs are only for EMS calls"
+      },
+      {
+        "id": "d",
+        "text": "SOGs allow some leeway, while SOPs are hard and fast"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Standard operating guidelines give firefighters some flexibility in certain situations; standard operating procedures are firm."
+  },
+  {
+    "id": "ff1-ch01-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are unwritten policies, also called organizational norms, a concern?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They cannot be changed"
+      },
+      {
+        "id": "b",
+        "text": "They are always illegal"
+      },
+      {
+        "id": "c",
+        "text": "They only apply to officers"
+      },
+      {
+        "id": "d",
+        "text": "They can lead to dangerous outcomes and legal liability"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If clear written policies are not created, unwritten practices can produce dangerous consequences and legal liability."
+  },
+  {
+    "id": "ff1-ch01-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 20"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three incident priorities a Firefighter I helps the team meet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Life safety, incident stabilization, property conservation"
+      },
+      {
+        "id": "b",
+        "text": "Rescue, ventilation, overhaul"
+      },
+      {
+        "id": "c",
+        "text": "Command, control, communication"
+      },
+      {
+        "id": "d",
+        "text": "Speed, accuracy, cost"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Firefighters work toward life safety, incident stabilization and property conservation, in that order."
+  },
+  {
+    "id": "ff1-ch01-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the highest risk factor firefighters face?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Falls from ladders"
+      },
+      {
+        "id": "b",
+        "text": "Sudden cardiac arrest"
+      },
+      {
+        "id": "c",
+        "text": "Burns"
+      },
+      {
+        "id": "d",
+        "text": "Vehicle collisions"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Sudden cardiac arrest from overexertion, poor health habits or stress is the highest risk factor."
+  },
+  {
+    "id": "ff1-ch01-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The 16 Firefighter Life Safety Initiatives are also known as:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two In, Two Out"
+      },
+      {
+        "id": "b",
+        "text": "Safety First"
+      },
+      {
+        "id": "c",
+        "text": "Everyone Goes Home"
+      },
+      {
+        "id": "d",
+        "text": "Fire Is Everyone's Fight"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The National Fallen Firefighters Foundation developed the initiatives in 2004; they are also known as Everyone Goes Home."
+  },
+  {
+    "id": "ff1-ch01-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which organization started the annual Fire Fighter Safety Stand Down?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "OSHA"
+      },
+      {
+        "id": "b",
+        "text": "USFA"
+      },
+      {
+        "id": "c",
+        "text": "IAFC"
+      },
+      {
+        "id": "d",
+        "text": "NFPA"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The International Association of Fire Chiefs started the Safety Stand Down in 2005; it is usually held the third week in June."
+  },
+  {
+    "id": "ff1-ch01-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to NFPA 1550, which practice applies in the apparatus cab during movement?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Firefighters must wear SCBA"
+      },
+      {
+        "id": "b",
+        "text": "Firefighters must not wear helmets"
+      },
+      {
+        "id": "c",
+        "text": "Firefighters may stand if belted"
+      },
+      {
+        "id": "d",
+        "text": "Firefighters may ride on the tailboard"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "All occupants wear seat belts and firefighters must not wear helmets in the cab while the apparatus is moving."
+  },
+  {
+    "id": "ff1-ch01-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When does NFPA 1550 require full PPE including SCBA?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only during training"
+      },
+      {
+        "id": "b",
+        "text": "Only during overhaul"
+      },
+      {
+        "id": "c",
+        "text": "Any time a firefighter is on duty"
+      },
+      {
+        "id": "d",
+        "text": "When operating in an IDLH or hazardous atmosphere"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Everyone operating in an immediately dangerous to life and health (IDLH) atmosphere must be in full PPE with SCBA."
+  },
+  {
+    "id": "ff1-ch01-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Skin absorption of contaminants rises by what amount for every 5-degree rise in temperature?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "400 percent"
+      },
+      {
+        "id": "b",
+        "text": "10 percent"
+      },
+      {
+        "id": "c",
+        "text": "100 percent"
+      },
+      {
+        "id": "d",
+        "text": "50 percent"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Absorption rates go up 400 percent for every 5-degree increase in temperature."
+  },
+  {
+    "id": "ff1-ch01-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a recommended practice to limit chemical exposure after a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wear contaminated gear in the rehab area"
+      },
+      {
+        "id": "b",
+        "text": "Wait until the next shift to shower"
+      },
+      {
+        "id": "c",
+        "text": "Remove contaminated gear before entering rehab and wash hands and neck promptly"
+      },
+      {
+        "id": "d",
+        "text": "Store turnouts in your personal vehicle"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Recommendations include doffing contaminated gear before rehab, keeping turnouts out of the cab and living areas, and washing hands and neck right after the fire."
+  },
+  {
+    "id": "ff1-ch02-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 41"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who initiates the incident management system that responders operate under at an emergency?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The first arriving engine company"
+      },
+      {
+        "id": "b",
+        "text": "The authority having jurisdiction (AHJ)"
+      },
+      {
+        "id": "c",
+        "text": "The local police department"
+      },
+      {
+        "id": "d",
+        "text": "The state emergency management office"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Responders initiate and operate under the IMS that the AHJ has adopted whenever they respond."
+  },
+  {
+    "id": "ff1-ch02-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 41"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is part of maintaining situational awareness on the fireground?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Staying observant about changing conditions on the scene"
+      },
+      {
+        "id": "b",
+        "text": "Following orders without watching conditions"
+      },
+      {
+        "id": "c",
+        "text": "Focusing only on your assigned tool"
+      },
+      {
+        "id": "d",
+        "text": "Leaving hazard reporting to the IC"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Situational awareness means recognizing hazards, staying observant of changing conditions and evaluating changes against safety practices."
+  },
+  {
+    "id": "ff1-ch02-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When mounting or dismounting an apparatus, how many points of contact should you keep?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Four"
+      },
+      {
+        "id": "b",
+        "text": "Two"
+      },
+      {
+        "id": "c",
+        "text": "Three"
+      },
+      {
+        "id": "d",
+        "text": "One"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Maintain three points of contact while mounting and dismounting, face the apparatus and grip handholds."
+  },
+  {
+    "id": "ff1-ch02-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the correct way to exit an apparatus cab?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Exit on whichever side is closest to the scene"
+      },
+      {
+        "id": "b",
+        "text": "Slide down the side panel"
+      },
+      {
+        "id": "c",
+        "text": "Jump down face first"
+      },
+      {
+        "id": "d",
+        "text": "Back out using the handholds and steps"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Back out of the cab using the handholds and steps; exiting face first creates a serious trip or fall hazard."
+  },
+  {
+    "id": "ff1-ch02-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If possible, on which side of the apparatus should you dismount at a roadway incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The side not exposed to oncoming traffic"
+      },
+      {
+        "id": "b",
+        "text": "The side facing oncoming traffic"
+      },
+      {
+        "id": "c",
+        "text": "Whichever side has the shortest step"
+      },
+      {
+        "id": "d",
+        "text": "The rear of the vehicle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Whenever possible, mount and dismount on the side of the vehicle that is not exposed to traffic."
+  },
+  {
+    "id": "ff1-ch02-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a safe practice for riding in an apparatus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leaving the cab door unlatched for a quick exit"
+      },
+      {
+        "id": "b",
+        "text": "Being seated and belted before the apparatus moves"
+      },
+      {
+        "id": "c",
+        "text": "Standing on the tailboard for short trips"
+      },
+      {
+        "id": "d",
+        "text": "Wearing your helmet in the cab"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Be seated and belted before the apparatus moves, wear hearing protection, secure loose items and close doors and safety gates."
+  },
+  {
+    "id": "ff1-ch02-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should scene control tape or rope not be tied to a vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tape can damage the paint"
+      },
+      {
+        "id": "b",
+        "text": "Vehicles conduct electricity"
+      },
+      {
+        "id": "c",
+        "text": "Vehicles often have to be moved as the incident progresses"
+      },
+      {
+        "id": "d",
+        "text": "Vehicles are too low to the ground"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tie control lines to a stationary object, because vehicles frequently need to move during the incident."
+  },
+  {
+    "id": "ff1-ch02-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which control zone is limited to personnel directly tasked with mitigating the problem?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hot zone"
+      },
+      {
+        "id": "b",
+        "text": "Warm zone"
+      },
+      {
+        "id": "c",
+        "text": "Cold zone"
+      },
+      {
+        "id": "d",
+        "text": "Staging zone"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Only personnel directly mitigating the problem may enter the hot (restricted) zone, the most critical area of the scene."
+  },
+  {
+    "id": "ff1-ch02-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Personnel who provide lighting and fire protection directly supporting the crews in the hot zone work in the:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Warm zone"
+      },
+      {
+        "id": "b",
+        "text": "Cold zone"
+      },
+      {
+        "id": "c",
+        "text": "Crowd-control zone"
+      },
+      {
+        "id": "d",
+        "text": "Rehab zone"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The warm (limited access) zone sits just outside the hot zone and directly supports the work inside it."
+  },
+  {
+    "id": "ff1-ch02-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which would you expect to find in the cold zone?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The crews actively fighting the fire"
+      },
+      {
+        "id": "b",
+        "text": "The incident command post and rehab area"
+      },
+      {
+        "id": "c",
+        "text": "The hazardous materials spill"
+      },
+      {
+        "id": "d",
+        "text": "The decontamination corridor only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The cold (support) zone may hold the ICP, RICs, PIO, rehab and staging areas."
+  },
+  {
+    "id": "ff1-ch02-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the outer boundary of the cold zone serve as?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The hot zone entry point"
+      },
+      {
+        "id": "b",
+        "text": "The decontamination line"
+      },
+      {
+        "id": "c",
+        "text": "The location of the RIC"
+      },
+      {
+        "id": "d",
+        "text": "The crowd-control line for the public"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The outer edge of the cold zone is the control line that keeps the general public back."
+  },
+  {
+    "id": "ff1-ch02-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which lights are wired directly to an apparatus generator and often mounted on telescoping poles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fixed lights"
+      },
+      {
+        "id": "b",
+        "text": "Junction lights"
+      },
+      {
+        "id": "c",
+        "text": "Battery-powered hand lights"
+      },
+      {
+        "id": "d",
+        "text": "Portable lights"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fixed lights are mounted on the vehicle, wired to its generator or electrical system, and often raised on telescoping poles."
+  },
+  {
+    "id": "ff1-ch02-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On many battery-powered LED lights, what happens when you use a higher brightness setting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Run time goes down"
+      },
+      {
+        "id": "b",
+        "text": "The battery recharges faster"
+      },
+      {
+        "id": "c",
+        "text": "Run time goes up"
+      },
+      {
+        "id": "d",
+        "text": "Nothing changes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Higher illumination settings reduce how long the battery lasts."
+  },
+  {
+    "id": "ff1-ch02-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does an inverter do on an apparatus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Raises the light tower"
+      },
+      {
+        "id": "b",
+        "text": "Converts 12- or 24-volt DC into 110- or 220-volt AC"
+      },
+      {
+        "id": "c",
+        "text": "Starts the vehicle generator"
+      },
+      {
+        "id": "d",
+        "text": "Converts AC into DC for the radio"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "An inverter changes the vehicle's 12- or 24-volt DC into 110- or 220-volt AC for small loads."
+  },
+  {
+    "id": "ff1-ch02-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of powering lights through an apparatus inverter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Limited power supply and constant apparatus exhaust"
+      },
+      {
+        "id": "b",
+        "text": "It cannot power any tools"
+      },
+      {
+        "id": "c",
+        "text": "Very loud operation"
+      },
+      {
+        "id": "d",
+        "text": "Poor fuel efficiency"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Inverters are fuel efficient and quiet, but they require constant apparatus exhaust and give limited power and mobility."
+  },
+  {
+    "id": "ff1-ch02-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common power source used by emergency services personnel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hydraulic pumps"
+      },
+      {
+        "id": "b",
+        "text": "Generators"
+      },
+      {
+        "id": "c",
+        "text": "Solar panels"
+      },
+      {
+        "id": "d",
+        "text": "Inverters"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Generators are the most common power source in emergency services."
+  },
+  {
+    "id": "ff1-ch02-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which device provides several outlets fed from a single power inlet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An adapter"
+      },
+      {
+        "id": "b",
+        "text": "A junction box"
+      },
+      {
+        "id": "c",
+        "text": "An inverter"
+      },
+      {
+        "id": "d",
+        "text": "A GFCI"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Junction boxes supply multiple outlets or connections from one inlet from the power source."
+  },
+  {
+    "id": "ff1-ch02-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should portable generators not be run inside enclosed spaces?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They use too much fuel indoors"
+      },
+      {
+        "id": "b",
+        "text": "They cannot be grounded indoors"
+      },
+      {
+        "id": "c",
+        "text": "They overheat the lights"
+      },
+      {
+        "id": "d",
+        "text": "They can create an ignition hazard and a hazardous atmosphere"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Running a generator in an enclosed space can create an ignition hazard, a hazardous atmosphere, and can contaminate a fire scene under investigation."
+  },
+  {
+    "id": "ff1-ch02-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if you connect more lights than a power source can support?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The lights get brighter"
+      },
+      {
+        "id": "b",
+        "text": "The generator automatically adds power"
+      },
+      {
+        "id": "c",
+        "text": "Nothing, the generator limits itself"
+      },
+      {
+        "id": "d",
+        "text": "Breakers may trip, shutting off power, and equipment can be damaged"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Overtaxing a power source gives poor lighting, can damage lights or the generator, and may trip breakers."
+  },
+  {
+    "id": "ff1-ch02-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a reason an accountability system can save your life?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It tells the IC who may be missing if your SCBA fails or you become trapped"
+      },
+      {
+        "id": "b",
+        "text": "It assigns your apparatus for the shift"
+      },
+      {
+        "id": "c",
+        "text": "It tracks your overtime hours"
+      },
+      {
+        "id": "d",
+        "text": "It records your training certifications"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "If the IC does not know who is inside, there is no way to know if someone is trapped or missing until it is too late."
+  },
+  {
+    "id": "ff1-ch02-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a passport system, where do firefighters' passports go when they enter the hazard area?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the dashboard of their apparatus"
+      },
+      {
+        "id": "b",
+        "text": "In their coat pocket"
+      },
+      {
+        "id": "c",
+        "text": "To their supervisor or an Accountability Officer, who attaches them to a control board"
+      },
+      {
+        "id": "d",
+        "text": "To the PIO"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Firefighters hand their passports to a supervisor or Accountability Officer, who attaches them to a control board, and collect them on leaving the IDLH."
+  },
+  {
+    "id": "ff1-ch02-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 49"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In an SCBA tag system, the expected exit time is based on what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The time the fire was reported"
+      },
+      {
+        "id": "b",
+        "text": "The IC's estimate"
+      },
+      {
+        "id": "c",
+        "text": "The air pressure in the lowest-reading SCBA on the team"
+      },
+      {
+        "id": "d",
+        "text": "The largest cylinder on the team"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The Accountability Officer records entry time and an expected exit time based on the lowest-reading SCBA in the team."
+  },
+  {
+    "id": "ff1-ch02-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 49"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must happen for any accountability system to be effective?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It must be electronic"
+      },
+      {
+        "id": "b",
+        "text": "It must be used only at large fires"
+      },
+      {
+        "id": "c",
+        "text": "It must be properly implemented and used by everyone at the incident"
+      },
+      {
+        "id": "d",
+        "text": "It must be used only by officers"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Accountability systems only work when they are properly implemented and used by all personnel at the incident."
+  },
+  {
+    "id": "ff1-ch02-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 49"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At a night roadway incident, what is a recommended practice for apparatus headlights?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leave all headlights on high beam"
+      },
+      {
+        "id": "b",
+        "text": "Point headlights at oncoming traffic"
+      },
+      {
+        "id": "c",
+        "text": "Turn off headlights unless they are lighting the work area or warning motorists"
+      },
+      {
+        "id": "d",
+        "text": "Flash headlights continuously"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Turn off lights that face approaching traffic, and headlights unless they illuminate the work area or warn drivers of an unexpected vehicle."
+  },
+  {
+    "id": "ff1-ch02-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 50"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At a vehicle crash with a fuel spill, firefighters standing by with a charged handline should wear:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Full PPE and SCBA"
+      },
+      {
+        "id": "b",
+        "text": "Station uniform and a vest"
+      },
+      {
+        "id": "c",
+        "text": "Wildland PPE"
+      },
+      {
+        "id": "d",
+        "text": "Turnout coat only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Firefighters standing by with a charged handline at a fuel spill should be in full PPE and SCBA."
+  },
+  {
+    "id": "ff1-ch02-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the first priority when a vehicle strikes a pole and brings down a high-voltage line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Move the line with a pike pole"
+      },
+      {
+        "id": "b",
+        "text": "Secure the scene"
+      },
+      {
+        "id": "c",
+        "text": "Begin extrication immediately"
+      },
+      {
+        "id": "d",
+        "text": "Cut the line"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The first priority is to secure the scene; the electric company shuts off power, and only then does it become an extrication."
+  },
+  {
+    "id": "ff1-ch02-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The energized area around a downed power line, where voltage drops as it spreads outward, is called the:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hot zone"
+      },
+      {
+        "id": "b",
+        "text": "Flow path"
+      },
+      {
+        "id": "c",
+        "text": "Arc zone"
+      },
+      {
+        "id": "d",
+        "text": "Ground gradient"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Current flows outward from the point of contact, dropping voltage progressively; this area is the ground gradient."
+  },
+  {
+    "id": "ff1-ch02-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which guidelines describe the minimum requirements for establishing traffic control zones?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NIMS-ICS"
+      },
+      {
+        "id": "b",
+        "text": "TIMS"
+      },
+      {
+        "id": "c",
+        "text": "NIOSH"
+      },
+      {
+        "id": "d",
+        "text": "CISM"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The Traffic Incident Management System (TIMS) guidelines set the minimum requirements for traffic control zones."
+  },
+  {
+    "id": "ff1-ch02-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When using apparatus to protect a roadway scene, responders should close at least:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No lanes, to keep traffic moving"
+      },
+      {
+        "id": "b",
+        "text": "One lane next to the scene"
+      },
+      {
+        "id": "c",
+        "text": "All lanes in both directions"
+      },
+      {
+        "id": "d",
+        "text": "Only the shoulder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Apparatus, signs and cones are deployed to close at least one lane next to the scene."
+  },
+  {
+    "id": "ff1-ch02-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 52"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is one of the six major organizational functions of NIMS-ICS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ventilation"
+      },
+      {
+        "id": "b",
+        "text": "Logistics"
+      },
+      {
+        "id": "c",
+        "text": "Rescue"
+      },
+      {
+        "id": "d",
+        "text": "Extrication"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The six functions are Command, Operations, Planning, Logistics, Finance/Administration and Intelligence/Investigations."
+  },
+  {
+    "id": "ff1-ch02-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 53"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NIMS-ICS courses are listed for entry-level responders?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "IS-800 only"
+      },
+      {
+        "id": "b",
+        "text": "ICS-200 only"
+      },
+      {
+        "id": "c",
+        "text": "ICS-300 and ICS-400"
+      },
+      {
+        "id": "d",
+        "text": "IS-700 and ICS-100"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Entry-level responders take FEMA IS-700 and ICS-100."
+  },
+  {
+    "id": "ff1-ch02-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Command Staff, who report directly to the Incident Commander, include the:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Public information officer, safety officer and liaison officer"
+      },
+      {
+        "id": "b",
+        "text": "Operations Section Chief"
+      },
+      {
+        "id": "c",
+        "text": "Division supervisors"
+      },
+      {
+        "id": "d",
+        "text": "Logistics Section Chief"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The PIO, safety officer and liaison officer make up the Command Staff and report directly to the IC."
+  },
+  {
+    "id": "ff1-ch02-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the difference between a division and a group?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A division is functional; a group is geographic"
+      },
+      {
+        "id": "b",
+        "text": "A division is geographic; a group is functional"
+      },
+      {
+        "id": "c",
+        "text": "They are the same"
+      },
+      {
+        "id": "d",
+        "text": "Groups are only used for EMS"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A division covers a geographic area; a group covers a functional assignment, such as ventilation, regardless of location."
+  },
+  {
+    "id": "ff1-ch02-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which level of command describes the specific tasks assigned to companies or individuals?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Strategic level"
+      },
+      {
+        "id": "b",
+        "text": "Task level"
+      },
+      {
+        "id": "c",
+        "text": "Tactical level"
+      },
+      {
+        "id": "d",
+        "text": "Branch level"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The task level describes the specific tasks needed to meet tactical-level requirements and assigns them."
+  },
+  {
+    "id": "ff1-ch02-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 55"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who is responsible for establishing the incident command post and the incident action plan?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The Logistics Section Chief"
+      },
+      {
+        "id": "b",
+        "text": "The PIO"
+      },
+      {
+        "id": "c",
+        "text": "The ISO"
+      },
+      {
+        "id": "d",
+        "text": "The Incident Commander"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The IC establishes the ICP and formulates the IAP, among other duties; anything not delegated stays with the IC."
+  },
+  {
+    "id": "ff1-ch02-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 55"
+    },
+    "reviewStatus": "draft",
+    "prompt": "OSHA requires the appointment of a Safety Officer at which type of incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "EMS calls"
+      },
+      {
+        "id": "b",
+        "text": "Vehicle fires"
+      },
+      {
+        "id": "c",
+        "text": "Hazardous materials incidents"
+      },
+      {
+        "id": "d",
+        "text": "All structure fires"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "OSHA requires a Safety Officer to be appointed at hazmat incidents."
+  },
+  {
+    "id": "ff1-ch02-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 56"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a duty of the Incident Safety Officer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Talking to the media"
+      },
+      {
+        "id": "b",
+        "text": "Altering, suspending or terminating unsafe activity"
+      },
+      {
+        "id": "c",
+        "text": "Tracking incident costs"
+      },
+      {
+        "id": "d",
+        "text": "Ordering supplies"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The ISO can alter, suspend or terminate unsafe activities and conducts safety briefings, among other duties."
+  },
+  {
+    "id": "ff1-ch02-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 57"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should the incident command post be located if possible?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Inside the hot zone"
+      },
+      {
+        "id": "b",
+        "text": "Downhill, downwind and downstream"
+      },
+      {
+        "id": "c",
+        "text": "Uphill, upwind and upstream"
+      },
+      {
+        "id": "d",
+        "text": "On the crowd-control line"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The ICP should be in a safe location, uphill, upwind and upstream if possible, and easy to identify."
+  },
+  {
+    "id": "ff1-ch02-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 58"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who manages the Staging Area at an incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The Liaison Officer"
+      },
+      {
+        "id": "b",
+        "text": "The Staging Area manager, reporting to the Operations Section Chief"
+      },
+      {
+        "id": "c",
+        "text": "The Planning Section Chief"
+      },
+      {
+        "id": "d",
+        "text": "The PIO"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The Staging Area manager reports to the Operations Section Chief and keeps responders and equipment ready nearby."
+  },
+  {
+    "id": "ff1-ch02-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 58"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which section gathers and analyzes information and helps develop the incident action plan for the next operational period?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Operations"
+      },
+      {
+        "id": "b",
+        "text": "Logistics"
+      },
+      {
+        "id": "c",
+        "text": "Finance/Administration"
+      },
+      {
+        "id": "d",
+        "text": "Planning"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The Planning Section gathers, assimilates, analyzes and processes information and helps write the IAP."
+  },
+  {
+    "id": "ff1-ch02-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under IMS, who assumes Command of an incident initially?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire chief, always"
+      },
+      {
+        "id": "b",
+        "text": "The police officer on scene"
+      },
+      {
+        "id": "c",
+        "text": "The first person on scene or ranking individual of the first company"
+      },
+      {
+        "id": "d",
+        "text": "The dispatcher"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The first person on scene, or the ranking person of the first company, assumes Command until someone higher-ranking or more qualified takes it."
+  },
+  {
+    "id": "ff1-ch02-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When Command is transferred, what must the former IC do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Announce the change to all responders"
+      },
+      {
+        "id": "b",
+        "text": "Leave the scene immediately"
+      },
+      {
+        "id": "c",
+        "text": "Nothing, the new IC handles it"
+      },
+      {
+        "id": "d",
+        "text": "Transfer only by written memo"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The change of command should be announced over the radio so everyone knows who is issuing orders."
+  },
+  {
+    "id": "ff1-ch02-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Unified Command is used when:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The IC is off duty"
+      },
+      {
+        "id": "b",
+        "text": "Multiple agencies or jurisdictions share authority and responsibility at an incident"
+      },
+      {
+        "id": "c",
+        "text": "There are no injuries"
+      },
+      {
+        "id": "d",
+        "text": "Only one company is on scene"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Unified Command lets agencies with overlapping authority and responsibility manage a multijurisdictional incident together."
+  },
+  {
+    "id": "ff1-ch03-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where are nonemergency calls to a fire department generally routed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always to the 9-1-1 center"
+      },
+      {
+        "id": "b",
+        "text": "To law enforcement"
+      },
+      {
+        "id": "c",
+        "text": "To the nearest engine company"
+      },
+      {
+        "id": "d",
+        "text": "To the department division best able to handle them, such as fire prevention"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Nonemergency calls come in on conventional or business lines and go to the division that can best handle them."
+  },
+  {
+    "id": "ff1-ch03-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A central location that takes all emergency calls and routes each one to fire, EMS or law enforcement dispatchers is a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Public Safety Answering Point (PSAP)"
+      },
+      {
+        "id": "b",
+        "text": "Mobile data terminal"
+      },
+      {
+        "id": "c",
+        "text": "Base station"
+      },
+      {
+        "id": "d",
+        "text": "Fire station watch room"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A PSAP is a central answering point that routes calls to the right fire, emergency medical or law enforcement dispatcher."
+  },
+  {
+    "id": "ff1-ch03-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does Enhanced 9-1-1 give the dispatcher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A video feed of the scene"
+      },
+      {
+        "id": "b",
+        "text": "The caller's medical history"
+      },
+      {
+        "id": "c",
+        "text": "The caller's location"
+      },
+      {
+        "id": "d",
+        "text": "The caller's insurance information"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Enhanced 9-1-1 provides the caller's location; landline routers use a database tied to the phone number."
+  },
+  {
+    "id": "ff1-ch03-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Next Generation 911 (NG911) moves 9-1-1 from landline infrastructure to:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Satellite radio"
+      },
+      {
+        "id": "b",
+        "text": "Internet-protocol infrastructure"
+      },
+      {
+        "id": "c",
+        "text": "Citizens band radio"
+      },
+      {
+        "id": "d",
+        "text": "Pager networks"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "NG911 transfers the system to internet-protocol infrastructure so it can handle texts, photos, video and better mobile location."
+  },
+  {
+    "id": "ff1-ch03-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is FirstNet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A public website for reporting fires"
+      },
+      {
+        "id": "b",
+        "text": "A training program for dispatchers"
+      },
+      {
+        "id": "c",
+        "text": "A brand of portable radio"
+      },
+      {
+        "id": "d",
+        "text": "A nationwide wireless network dedicated to emergency response"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "FirstNet is a protected nationwide wireless network for first responders that keeps them connected even when regular networks are down."
+  },
+  {
+    "id": "ff1-ch03-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a known weakness of wired telegraph circuit fire alarm boxes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They require a password"
+      },
+      {
+        "id": "b",
+        "text": "They cannot be used by citizens"
+      },
+      {
+        "id": "c",
+        "text": "They send only location, not the nature of the emergency, and are known for false alarms"
+      },
+      {
+        "id": "d",
+        "text": "They only work during the day"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Telegraph boxes transmit a location code only, not what is happening, and are notorious for false alarms."
+  },
+  {
+    "id": "ff1-ch03-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which communications center equipment helps receive calls from individuals with hearing impairments?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "AVL receivers"
+      },
+      {
+        "id": "b",
+        "text": "Tone generators"
+      },
+      {
+        "id": "c",
+        "text": "TDD, TTY and text phones"
+      },
+      {
+        "id": "d",
+        "text": "Base station radios"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Telecommunications Devices for the Deaf, teletypes and text phones let centers take calls from people with hearing impairments."
+  },
+  {
+    "id": "ff1-ch03-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do automatic vehicle location (AVL) systems help dispatchers do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Track hydrant pressure"
+      },
+      {
+        "id": "b",
+        "text": "Translate languages"
+      },
+      {
+        "id": "c",
+        "text": "Record phone calls"
+      },
+      {
+        "id": "d",
+        "text": "Send the closest available unit"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "AVL receivers track department vehicles so dispatch can send the closest available unit."
+  },
+  {
+    "id": "ff1-ch03-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard outlines minimum requirements for receiving, processing and dispatching emergency calls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1550"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1225"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1010"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1582"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "NFPA 1225, Standard for Emergency Services Communications, covers how calls are received, processed and dispatched."
+  },
+  {
+    "id": "ff1-ch03-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is one of the pieces of information a dispatcher should gather from an emergency caller?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The caller's insurance company"
+      },
+      {
+        "id": "b",
+        "text": "The caller's date of birth"
+      },
+      {
+        "id": "c",
+        "text": "The type and location of the emergency"
+      },
+      {
+        "id": "d",
+        "text": "The caller's employer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Dispatchers collect the type and location of the emergency, the number and location of people involved, and the caller's name, location and callback number."
+  },
+  {
+    "id": "ff1-ch03-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should the dispatcher provide if a caller is at immediate risk?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The incident number"
+      },
+      {
+        "id": "b",
+        "text": "A callback number"
+      },
+      {
+        "id": "c",
+        "text": "The fire chief's name"
+      },
+      {
+        "id": "d",
+        "text": "Life safety directions"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the caller is in immediate danger, the dispatcher gives life safety directions."
+  },
+  {
+    "id": "ff1-ch03-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does dispatch speed matter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is required for billing"
+      },
+      {
+        "id": "b",
+        "text": "It lowers dispatch costs"
+      },
+      {
+        "id": "c",
+        "text": "It reduces radio traffic"
+      },
+      {
+        "id": "d",
+        "text": "Delay increases the potential severity of injuries and damage"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The longer an emergency goes unmitigated, the worse injuries and damage can become, so prompt dispatch improves outcomes."
+  },
+  {
+    "id": "ff1-ch03-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Mobile Data Terminals (MDTs) are an example of which type of alarm notification?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Manual"
+      },
+      {
+        "id": "b",
+        "text": "Electronic"
+      },
+      {
+        "id": "c",
+        "text": "Audible"
+      },
+      {
+        "id": "d",
+        "text": "Visual"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Electronic notifications include computer screens, radios with tone alerts, pagers, mobile apps and MDTs or MCTs."
+  },
+  {
+    "id": "ff1-ch03-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When departments share a dispatch frequency, how should firefighters ideally set their pagers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To monitor all traffic"
+      },
+      {
+        "id": "b",
+        "text": "Turned off until called"
+      },
+      {
+        "id": "c",
+        "text": "To the alert setting, to avoid hearing unwanted radio traffic"
+      },
+      {
+        "id": "d",
+        "text": "To vibrate only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Setting pagers to alert mode means they only sound for your own department's codes."
+  },
+  {
+    "id": "ff1-ch03-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where are community sirens and air horns commonly mounted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On water towers, radio towers and tall buildings"
+      },
+      {
+        "id": "b",
+        "text": "On fire apparatus only"
+      },
+      {
+        "id": "c",
+        "text": "In the PSAP"
+      },
+      {
+        "id": "d",
+        "text": "Inside each home"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sirens, whistles and air horns are mounted high on water towers, radio towers and tall buildings so everyone can hear them."
+  },
+  {
+    "id": "ff1-ch03-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Once the dispatch transmission ends, what do assigned units do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Switch to a nonemergency channel"
+      },
+      {
+        "id": "b",
+        "text": "Wait for a second dispatch"
+      },
+      {
+        "id": "c",
+        "text": "Call the caller back"
+      },
+      {
+        "id": "d",
+        "text": "Confirm receipt according to local protocol"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Assigned units confirm receipt of the information, and the telecommunications center then confirms notification and assignment."
+  },
+  {
+    "id": "ff1-ch03-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which agency regulates all radio communication in the United States?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The NFPA"
+      },
+      {
+        "id": "b",
+        "text": "The FCC"
+      },
+      {
+        "id": "c",
+        "text": "OSHA"
+      },
+      {
+        "id": "d",
+        "text": "The USFA"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The Federal Communications Commission regulates U.S. radio communication and issues radio licenses to fire departments."
+  },
+  {
+    "id": "ff1-ch03-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does NIMS require for radio communication?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10-codes"
+      },
+      {
+        "id": "b",
+        "text": "Clear text (plain English)"
+      },
+      {
+        "id": "c",
+        "text": "Morse code"
+      },
+      {
+        "id": "d",
+        "text": "Department-specific signals only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "NIMS requires clear text, plain English, rather than agency-specific codes such as 10-codes."
+  },
+  {
+    "id": "ff1-ch03-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Sending personal or unauthorized messages over a fire department radio channel is:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Allowed if brief"
+      },
+      {
+        "id": "b",
+        "text": "Acceptable during slow shifts"
+      },
+      {
+        "id": "c",
+        "text": "Only a department policy issue"
+      },
+      {
+        "id": "d",
+        "text": "A federal offense"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "It is a federal offense to send personal or other unauthorized messages over a designated fire department radio channel."
+  },
+  {
+    "id": "ff1-ch03-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Radios used in fixed locations such as fire stations and telecommunications centers are called:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Repeaters"
+      },
+      {
+        "id": "b",
+        "text": "Portable radios"
+      },
+      {
+        "id": "c",
+        "text": "Base station radios"
+      },
+      {
+        "id": "d",
+        "text": "Mobile radios"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fixed-location radios are base station radios, with stable powerful transmitters and interference-resistant receivers."
+  },
+  {
+    "id": "ff1-ch03-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do mobile radios compare with other radio types?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Better than portables but less powerful than fixed-location radios"
+      },
+      {
+        "id": "b",
+        "text": "The weakest of all radios"
+      },
+      {
+        "id": "c",
+        "text": "Identical to portable radios"
+      },
+      {
+        "id": "d",
+        "text": "More powerful than base stations"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Mobile radios, mounted in vehicles, outperform portables but are less powerful than base stations."
+  },
+  {
+    "id": "ff1-ch03-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Portable radios used in combustible atmospheres must be:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Set to high power"
+      },
+      {
+        "id": "b",
+        "text": "Waterproof only"
+      },
+      {
+        "id": "c",
+        "text": "Kept in a pocket"
+      },
+      {
+        "id": "d",
+        "text": "Intrinsically safe"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Radios used in combustible atmospheres must be intrinsically safe so they cannot ignite the atmosphere."
+  },
+  {
+    "id": "ff1-ch03-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is direct (simplex) communication?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Straight-line travel of radio signals from one radio to another"
+      },
+      {
+        "id": "b",
+        "text": "Radio signals relayed through a tower"
+      },
+      {
+        "id": "c",
+        "text": "Text messaging through an MDT"
+      },
+      {
+        "id": "d",
+        "text": "Communication through a telephone line"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Direct communication is the straight-line travel of a signal between radios; the same channel can be used by distant groups."
+  },
+  {
+    "id": "ff1-ch03-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a radio not let you talk immediately after you key it on a repeated system?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Your microphone is broken"
+      },
+      {
+        "id": "b",
+        "text": "The battery is low"
+      },
+      {
+        "id": "c",
+        "text": "Repeaters only work at night"
+      },
+      {
+        "id": "d",
+        "text": "The repeater system may need a moment before the radio is ready"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "With more users on a repeated system, keying the microphone may not allow immediate talk; the radio may tone until it is ready."
+  },
+  {
+    "id": "ff1-ch03-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is listed as a barrier to radio transmissions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clear weather"
+      },
+      {
+        "id": "b",
+        "text": "Fresh batteries"
+      },
+      {
+        "id": "c",
+        "text": "Dead zones"
+      },
+      {
+        "id": "d",
+        "text": "Short distances"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Main limitations include distance, physical barriers, dead zones, interference and ambient noise."
+  },
+  {
+    "id": "ff1-ch03-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can static and broken messages indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A new channel has been assigned"
+      },
+      {
+        "id": "b",
+        "text": "The repeater is working perfectly"
+      },
+      {
+        "id": "c",
+        "text": "The receiver is near the limit of the transmission range"
+      },
+      {
+        "id": "d",
+        "text": "The radio is set too loud"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Static and broken messages indicate the receiver is near the limit of the transmission range."
+  },
+  {
+    "id": "ff1-ch03-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where can a firefighter often improve reception inside a dead zone?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In an elevator"
+      },
+      {
+        "id": "b",
+        "text": "Near an outside wall, roof, window or doorway"
+      },
+      {
+        "id": "c",
+        "text": "Deep in a basement"
+      },
+      {
+        "id": "d",
+        "text": "Behind a concrete column"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Moving toward an outside wall, roof, window or doorway can improve reception in a dead zone."
+  },
+  {
+    "id": "ff1-ch03-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a way to overcome ambient noise when transmitting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shout louder into the microphone"
+      },
+      {
+        "id": "b",
+        "text": "Move away from noise-emitting equipment"
+      },
+      {
+        "id": "c",
+        "text": "Remove your facepiece"
+      },
+      {
+        "id": "d",
+        "text": "Turn up apparatus sirens"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Turn off unneeded warning devices, move away from noise sources, use amplification devices and shield the microphone from wind."
+  },
+  {
+    "id": "ff1-ch03-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 80"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the Standard Communication Model, what is the reaction of the receiver to the message and its tone called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Encoding"
+      },
+      {
+        "id": "b",
+        "text": "The medium"
+      },
+      {
+        "id": "c",
+        "text": "Feedback to the sender"
+      },
+      {
+        "id": "d",
+        "text": "Interference"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Feedback to the sender is the receiver's reaction, which lets the sender confirm the message was understood."
+  },
+  {
+    "id": "ff1-ch03-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 80"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should you wait a second or two after keying the microphone before speaking?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Because it is required by the FCC"
+      },
+      {
+        "id": "b",
+        "text": "So the signal can establish a connection and the start of your message isn't cut off"
+      },
+      {
+        "id": "c",
+        "text": "To save battery"
+      },
+      {
+        "id": "d",
+        "text": "To let the IC talk first"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Speaking immediately after keying often cuts off the start of the message, forcing a repeat."
+  },
+  {
+    "id": "ff1-ch03-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the ABCs of good radio communication?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always Be Calm"
+      },
+      {
+        "id": "b",
+        "text": "Alert, Broadcast, Confirm"
+      },
+      {
+        "id": "c",
+        "text": "Accurate, Brief and Concise"
+      },
+      {
+        "id": "d",
+        "text": "Ask, Brief, Check"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Transmissions should be accurate, brief and concise."
+  },
+  {
+    "id": "ff1-ch03-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When in an IDLH atmosphere, what should you never do to talk on the radio?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use clear text"
+      },
+      {
+        "id": "b",
+        "text": "Use the lapel microphone"
+      },
+      {
+        "id": "c",
+        "text": "Speak slowly"
+      },
+      {
+        "id": "d",
+        "text": "Remove your SCBA facepiece"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Never remove your SCBA facepiece to talk into the microphone."
+  },
+  {
+    "id": "ff1-ch03-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How would the word 'HOSE' be spelled using the phonetic alphabet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Henry Ocean Sugar Easy"
+      },
+      {
+        "id": "b",
+        "text": "Hawk Oscar Sam Edward"
+      },
+      {
+        "id": "c",
+        "text": "Hotel Oscar Sierra Echo"
+      },
+      {
+        "id": "d",
+        "text": "Hotel Ocean Sierra Echo"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The phonetic alphabet uses Hotel for H, Oscar for O, Sierra for S and Echo for E."
+  },
+  {
+    "id": "ff1-ch03-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does an emergency traffic broadcast begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With a 10-code"
+      },
+      {
+        "id": "b",
+        "text": "With the unit's location"
+      },
+      {
+        "id": "c",
+        "text": "With a clear statement such as 'Dispatch, Engine One, Emergency Traffic!'"
+      },
+      {
+        "id": "d",
+        "text": "With a long tone from the portable"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Emergency traffic starts with a clear statement so all listeners pay attention and stay off the air."
+  },
+  {
+    "id": "ff1-ch04-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 89"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Locally adopted building codes regulate a building's construction type based on which factors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Its age, color and height"
+      },
+      {
+        "id": "b",
+        "text": "The owner's insurance carrier"
+      },
+      {
+        "id": "c",
+        "text": "The number of doors and windows"
+      },
+      {
+        "id": "d",
+        "text": "Its intended use (occupancy), size and whether it has automatic sprinklers"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Codes set the construction type based on occupancy classification, structure size and whether there is automatic fire suppression."
+  },
+  {
+    "id": "ff1-ch04-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 90"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which two model building codes do most U.S. jurisdictions follow?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1010 and NFPA 1550"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 70 and NFPA 101"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 5000 and the ICC International Building Code"
+      },
+      {
+        "id": "d",
+        "text": "The HUD code and the NBC"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Most U.S. jurisdictions follow NFPA 5000, Building Construction and Safety Code, or the ICC International Building Code."
+  },
+  {
+    "id": "ff1-ch04-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 90"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can a renovated older building be more dangerous during a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Renovations always add sprinklers"
+      },
+      {
+        "id": "b",
+        "text": "Renovated buildings never change occupancy"
+      },
+      {
+        "id": "c",
+        "text": "It may hide large voids, removed structural members or extra loads it was not designed for"
+      },
+      {
+        "id": "d",
+        "text": "Renovations make roofs easier to cut"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Renovations may create hidden voids, remove load-carrying members, add loads from new uses or roof structures, and make buildings tighter so they become ventilation-limited faster."
+  },
+  {
+    "id": "ff1-ch04-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which construction type is considered the most collapse resistant?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type III (ordinary)"
+      },
+      {
+        "id": "b",
+        "text": "Type V (wood frame)"
+      },
+      {
+        "id": "c",
+        "text": "Type I (fire-resistive)"
+      },
+      {
+        "id": "d",
+        "text": "Type II (noncombustible)"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Type I construction gives the highest level of protection from fire spread and structural collapse."
+  },
+  {
+    "id": "ff1-ch04-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which statement about Type I buildings is accurate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They have no compartments"
+      },
+      {
+        "id": "b",
+        "text": "Their roofs are easy to penetrate"
+      },
+      {
+        "id": "c",
+        "text": "They are fireproof"
+      },
+      {
+        "id": "d",
+        "text": "They are fire resistant, but contents and finishes can still produce enough heat to weaken the structure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Type I structures are fire resistant, not fireproof; combustible contents can generate enough heat over time to weaken them."
+  },
+  {
+    "id": "ff1-ch04-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which condition might firefighters face during a fire in a Type I building?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wood framing that burns through quickly"
+      },
+      {
+        "id": "b",
+        "text": "Balloon-frame channels"
+      },
+      {
+        "id": "c",
+        "text": "Roofs that are quick to open"
+      },
+      {
+        "id": "d",
+        "text": "Heat held in compartments, roofs hard to penetrate and windows that don't open"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "In Type I buildings, compartments retain heat, roofs are hard to penetrate and nonoperating windows make ventilation difficult."
+  },
+  {
+    "id": "ff1-ch04-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 92"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do Type II buildings compare with Type I?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type II is always wood frame"
+      },
+      {
+        "id": "b",
+        "text": "Type II is more fire resistant"
+      },
+      {
+        "id": "c",
+        "text": "Type II is made of heavy timber"
+      },
+      {
+        "id": "d",
+        "text": "Type II materials don't add to the fuel load, but they have lower fire-resistance ratings and fail sooner"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Type II materials do not contribute to the fuel load, but steel components have lower fire-resistance ratings and fail sooner, so Type II is more prone to collapse."
+  },
+  {
+    "id": "ff1-ch04-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 92"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Type III (ordinary) construction is defined by:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Noncombustible or limited-combustible exterior walls with interior members fully or partly of wood"
+      },
+      {
+        "id": "b",
+        "text": "Wood exterior walls"
+      },
+      {
+        "id": "c",
+        "text": "Large-dimension laminated timber"
+      },
+      {
+        "id": "d",
+        "text": "Steel framing throughout"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Type III has noncombustible exterior walls while interior walls, columns, beams, floors and roofs are wholly or partly wood."
+  },
+  {
+    "id": "ff1-ch04-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 92"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In Type III construction, what slows fire spread through the void spaces in wooden channels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire stops installed in the void"
+      },
+      {
+        "id": "b",
+        "text": "Open web joists"
+      },
+      {
+        "id": "c",
+        "text": "Drywall on the roof"
+      },
+      {
+        "id": "d",
+        "text": "Vinyl siding"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fire stops installed in the voids slow fire spread through the concealed channels."
+  },
+  {
+    "id": "ff1-ch04-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 93"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In Type IV (heavy timber) construction, what reduces heat penetration into the beams?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel plates"
+      },
+      {
+        "id": "b",
+        "text": "The char layer on the timber"
+      },
+      {
+        "id": "c",
+        "text": "Gypsum board"
+      },
+      {
+        "id": "d",
+        "text": "Paint"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "When heavy timber burns, its char layer slows heat from reaching the inside of the beam."
+  },
+  {
+    "id": "ff1-ch04-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 94"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does Type IV construction help prevent unseen fire travel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It has many concealed voids"
+      },
+      {
+        "id": "b",
+        "text": "It uses wood I-beams"
+      },
+      {
+        "id": "c",
+        "text": "Its interior elements are solid or laminated wood with no concealed spaces"
+      },
+      {
+        "id": "d",
+        "text": "It has vinyl siding"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Interior floors, walls and roofs are solid or laminated wood with no concealed spaces, so fire has no hidden paths."
+  },
+  {
+    "id": "ff1-ch04-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 94"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a Type V building with a brick veneer, what supports the structural load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A steel skeleton"
+      },
+      {
+        "id": "b",
+        "text": "Concrete columns"
+      },
+      {
+        "id": "c",
+        "text": "The wood framing"
+      },
+      {
+        "id": "d",
+        "text": "The brick veneer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "In Type V, exterior load-bearing walls are wood; a veneer of brick or stucco adds little fire protection or structural support."
+  },
+  {
+    "id": "ff1-ch04-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 95"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A nominal 2 x 4 board actually measures about:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 x 3 inches"
+      },
+      {
+        "id": "b",
+        "text": "2 x 4 inches"
+      },
+      {
+        "id": "c",
+        "text": "2 1/2 x 4 1/2 inches"
+      },
+      {
+        "id": "d",
+        "text": "1 1/2 x 3 1/2 inches"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lumber is named by nominal size; a 2 x 4 actually measures about 1 1/2 by 3 1/2 inches."
+  },
+  {
+    "id": "ff1-ch04-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 95"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is vinyl siding a concern during a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is fire resistant"
+      },
+      {
+        "id": "b",
+        "text": "It prevents ventilation"
+      },
+      {
+        "id": "c",
+        "text": "It conducts electricity"
+      },
+      {
+        "id": "d",
+        "text": "It adds petroleum-based fuel, gives off toxic smoke and melts to expose combustible sheathing"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Vinyl siding is another petroleum-based fuel; it gives off dense toxic smoke and melts away, exposing combustible insulation or sheathing."
+  },
+  {
+    "id": "ff1-ch04-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 97"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do plywood I-beams behave under fire conditions compared with solid lumber?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They do not burn"
+      },
+      {
+        "id": "b",
+        "text": "They last much longer"
+      },
+      {
+        "id": "c",
+        "text": "They behave identically"
+      },
+      {
+        "id": "d",
+        "text": "They fail and burn more rapidly"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Plywood I-beams fail and burn more rapidly than solid lumber."
+  },
+  {
+    "id": "ff1-ch04-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 97"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In balloon frame construction, why can a basement fire suddenly appear in the attic?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Floors are poured concrete"
+      },
+      {
+        "id": "b",
+        "text": "Exterior wall studs run continuously from foundation to roof, creating open vertical channels"
+      },
+      {
+        "id": "c",
+        "text": "Balloon frames have no attic"
+      },
+      {
+        "id": "d",
+        "text": "The walls are filled with concrete"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Studs run continuously from the foundation to the roof, so fire can travel unchecked up the wall channels."
+  },
+  {
+    "id": "ff1-ch04-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 97"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In platform framing, how is each floor built?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Studs run continuously to the roof"
+      },
+      {
+        "id": "b",
+        "text": "It has no floors"
+      },
+      {
+        "id": "c",
+        "text": "Floors are hung from the roof"
+      },
+      {
+        "id": "d",
+        "text": "Each floor is built as a platform that the next level's walls are erected on"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Platform (Western) framing builds each story on a platform, with the next floor's walls erected on top."
+  },
+  {
+    "id": "ff1-ch04-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 98"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Manufactured (mobile) homes are built to which code instead of the model building codes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The HUD code"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 5000"
+      },
+      {
+        "id": "c",
+        "text": "The IBC"
+      },
+      {
+        "id": "d",
+        "text": "The National Building Code of Canada"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Manufactured homes are built to the U.S. Department of Housing and Urban Development (HUD) code, which preempts local codes."
+  },
+  {
+    "id": "ff1-ch04-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 98"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a manufactured home built before 1976 be more dangerous during a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It has no windows"
+      },
+      {
+        "id": "b",
+        "text": "It has less fire resistance than newer homes"
+      },
+      {
+        "id": "c",
+        "text": "It is fully sprinklered"
+      },
+      {
+        "id": "d",
+        "text": "It is made of concrete"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Factory-built homes built before 1976 have less fire resistance than those built after."
+  },
+  {
+    "id": "ff1-ch04-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 99"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does the National Building Code of Canada classify construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wood, steel and concrete"
+      },
+      {
+        "id": "b",
+        "text": "Light, medium and heavy"
+      },
+      {
+        "id": "c",
+        "text": "Combustible, noncombustible and heavy timber"
+      },
+      {
+        "id": "d",
+        "text": "Type I through Type V"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The NBC uses three types: combustible, noncombustible and heavy timber construction."
+  },
+  {
+    "id": "ff1-ch04-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 100"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A load-bearing wall shared by two adjacent structures is a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Curtain wall"
+      },
+      {
+        "id": "b",
+        "text": "Partition wall"
+      },
+      {
+        "id": "c",
+        "text": "Fire wall"
+      },
+      {
+        "id": "d",
+        "text": "Party wall"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A party wall is a load-bearing wall shared by two adjacent structures."
+  },
+  {
+    "id": "ff1-ch04-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 101"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of a fire wall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To support the roof only"
+      },
+      {
+        "id": "b",
+        "text": "To hold insulation"
+      },
+      {
+        "id": "c",
+        "text": "To separate adjoining structures or occupancy classifications and slow fire spread between them"
+      },
+      {
+        "id": "d",
+        "text": "To provide a means of egress"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fire walls separate two adjoining structures or occupancy classifications to slow fire spread from one to the other."
+  },
+  {
+    "id": "ff1-ch04-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 102"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which walls are generally the most difficult to penetrate during forcible entry?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Exterior walls and fire walls"
+      },
+      {
+        "id": "b",
+        "text": "Hollow-core walls"
+      },
+      {
+        "id": "c",
+        "text": "Interior partition walls"
+      },
+      {
+        "id": "d",
+        "text": "Drywall closets"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Exterior walls and fire walls are the most difficult to penetrate when forcing entry or escaping."
+  },
+  {
+    "id": "ff1-ch04-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 103"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For basement access, an opening is generally defined as one that would allow:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A child to fit through"
+      },
+      {
+        "id": "b",
+        "text": "Light to enter"
+      },
+      {
+        "id": "c",
+        "text": "An average-size firefighter in full PPE to enter or remove a victim"
+      },
+      {
+        "id": "d",
+        "text": "Smoke to escape"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Access means a window, door or vent that would allow an average-size firefighter in full PPE to enter the basement or remove a victim."
+  },
+  {
+    "id": "ff1-ch04-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 103"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With a basement that has no exterior access, how might suppression be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From an aerial ladder"
+      },
+      {
+        "id": "b",
+        "text": "From the top of the interior stairs, or by punching a hole through the floor or band board"
+      },
+      {
+        "id": "c",
+        "text": "Through large ground-level doors"
+      },
+      {
+        "id": "d",
+        "text": "Only by flooding with foam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "With no exterior access, attack from the top of the stairs or punch through the floor or band board."
+  },
+  {
+    "id": "ff1-ch04-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 104"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters avoid leaving pressurized stairwell doors open?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is a code violation only"
+      },
+      {
+        "id": "b",
+        "text": "Open doors trigger sprinklers"
+      },
+      {
+        "id": "c",
+        "text": "The doors will lock behind them"
+      },
+      {
+        "id": "d",
+        "text": "Pressurization systems become ineffective if doors are left open"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "High-rise stairwell pressurization systems keep smoke out but are rendered ineffective if stairwell doors are left open."
+  },
+  {
+    "id": "ff1-ch04-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the best policy regarding old exterior fire escapes during operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never use ladders"
+      },
+      {
+        "id": "b",
+        "text": "Use interior stairs if available, then ground ladders and aerials"
+      },
+      {
+        "id": "c",
+        "text": "Load them with hoselines"
+      },
+      {
+        "id": "d",
+        "text": "Use them first for all evacuations"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Old fire escapes may not support the load; use interior stairs, then ground ladders and aerial devices, to reach upper floors."
+  },
+  {
+    "id": "ff1-ch04-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary function of a roof?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To support HVAC equipment"
+      },
+      {
+        "id": "b",
+        "text": "To protect the structure and contents from weather"
+      },
+      {
+        "id": "c",
+        "text": "To provide ventilation openings"
+      },
+      {
+        "id": "d",
+        "text": "To hold solar panels"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A roof's primary function is to protect the structure and its contents from the effects of weather."
+  },
+  {
+    "id": "ff1-ch04-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 109"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Gusset plates in a wood truss penetrate the wood only about:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3/8 inch"
+      },
+      {
+        "id": "b",
+        "text": "2 inches"
+      },
+      {
+        "id": "c",
+        "text": "4 inches"
+      },
+      {
+        "id": "d",
+        "text": "All the way through"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Gusset plates (gang nails) penetrate about 3/8 inch; as the wood burns, they fall out and the truss loses support."
+  },
+  {
+    "id": "ff1-ch04-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 110"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can lightweight steel trusses be protected from fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Enclosing them in gypsum wallboard or spraying on fire-resistant material"
+      },
+      {
+        "id": "b",
+        "text": "Covering them in vinyl"
+      },
+      {
+        "id": "c",
+        "text": "Adding more gusset plates"
+      },
+      {
+        "id": "d",
+        "text": "Painting them red"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Lightweight steel trusses can be protected by enclosing them in gypsum board or coating each one with spray-on fire-resistant material."
+  },
+  {
+    "id": "ff1-ch04-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 111"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are lightweight concrete roofs difficult during vertical ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are very thin"
+      },
+      {
+        "id": "b",
+        "text": "They are always pitched"
+      },
+      {
+        "id": "c",
+        "text": "They melt quickly"
+      },
+      {
+        "id": "d",
+        "text": "They are extremely difficult to penetrate"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lightweight concrete roofs are usually finished with felt and tar and are extremely difficult to penetrate when ventilating."
+  },
+  {
+    "id": "ff1-ch04-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 113"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What load does a green (living) roof add to a structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No added load"
+      },
+      {
+        "id": "b",
+        "text": "Only wind load"
+      },
+      {
+        "id": "c",
+        "text": "A live load that moves"
+      },
+      {
+        "id": "d",
+        "text": "A dead load from the soil, which may be 10 to 150 pounds per square foot"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A rooftop garden adds a dead load; the soil can weigh from about 10 to 150 pounds per square foot."
+  },
+  {
+    "id": "ff1-ch04-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 113"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Even with building power shut off, photovoltaic panels can still:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Drain the building's battery"
+      },
+      {
+        "id": "b",
+        "text": "Cool the roof"
+      },
+      {
+        "id": "c",
+        "text": "Produce electricity whenever light reaches them"
+      },
+      {
+        "id": "d",
+        "text": "Shut themselves off"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "PV panels keep producing electricity whenever light is available, even from apparatus lights."
+  },
+  {
+    "id": "ff1-ch04-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 114"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to UL research on PV systems, what can reduce panel output to near zero?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire fighting foam"
+      },
+      {
+        "id": "b",
+        "text": "Water spray"
+      },
+      {
+        "id": "c",
+        "text": "Light-colored tarps"
+      },
+      {
+        "id": "d",
+        "text": "Heavy, densely woven fabric and dark plastic films"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Heavy densely woven fabric and dark plastic films reduce PV output to near zero; foam should not be relied on to block light."
+  },
+  {
+    "id": "ff1-ch04-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 115"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters not enter the void space of a rain roof to cut through the original roof?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The void is too cold"
+      },
+      {
+        "id": "b",
+        "text": "They can become trapped, overcome by trapped smoke or fall through the weakened original roof"
+      },
+      {
+        "id": "c",
+        "text": "It is illegal"
+      },
+      {
+        "id": "d",
+        "text": "It wastes saw fuel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In the void, firefighters can be trapped, overcome by heat and smoke, fall through the weakened roof or be caught in an extreme fire event."
+  },
+  {
+    "id": "ff1-ch04-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 117"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are sliding doors no longer allowed as part of a means of egress?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They cannot be locked"
+      },
+      {
+        "id": "b",
+        "text": "They slow the travel of people through the opening"
+      },
+      {
+        "id": "c",
+        "text": "They are too heavy"
+      },
+      {
+        "id": "d",
+        "text": "They are made of glass"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Sliding doors are no longer allowed as egress because they slow people passing through."
+  },
+  {
+    "id": "ff1-ch04-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 117"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should happen before responders pass under a vertical door whose counterbalance may be damaged?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It should be painted"
+      },
+      {
+        "id": "b",
+        "text": "Nothing, they are safe"
+      },
+      {
+        "id": "c",
+        "text": "It should be blocked"
+      },
+      {
+        "id": "d",
+        "text": "It should be closed"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Vertical doors are heavy; if the counterbalance or lift system is damaged, block the door before anyone passes under it."
+  },
+  {
+    "id": "ff1-ch04-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 118"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are modern revolving doors designed to help in an emergency?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Their wings collapse under pressure to a book-fold position"
+      },
+      {
+        "id": "b",
+        "text": "They lock automatically"
+      },
+      {
+        "id": "c",
+        "text": "They are removed by the fire department"
+      },
+      {
+        "id": "d",
+        "text": "They spin faster"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Most revolving doors use a collapsing mechanism that lets the wings fold open like a book when pushed in opposite directions."
+  },
+  {
+    "id": "ff1-ch04-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which wood door is the best fire barrier?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Solid-core door"
+      },
+      {
+        "id": "b",
+        "text": "Panel door"
+      },
+      {
+        "id": "c",
+        "text": "Louvered door"
+      },
+      {
+        "id": "d",
+        "text": "Hollow-core door"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Solid-core doors are better fire barriers than panel or hollow-core doors."
+  },
+  {
+    "id": "ff1-ch04-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Building codes require glass doors to be made of:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tempered glass"
+      },
+      {
+        "id": "b",
+        "text": "Stained glass"
+      },
+      {
+        "id": "c",
+        "text": "Plate glass"
+      },
+      {
+        "id": "d",
+        "text": "Wired glass"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Glass doors must be tempered glass, which resists breakage."
+  },
+  {
+    "id": "ff1-ch04-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does an overhead rolling steel fire door usually close?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Manually by occupants only"
+      },
+      {
+        "id": "b",
+        "text": "By a hydraulic pump"
+      },
+      {
+        "id": "c",
+        "text": "It never closes on its own"
+      },
+      {
+        "id": "d",
+        "text": "By gravity when a fusible link melts"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Overhead rolling steel fire doors ordinarily close by gravity when a fusible link melts."
+  },
+  {
+    "id": "ff1-ch04-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What common occupant behavior makes fire doors inoperable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Painting them"
+      },
+      {
+        "id": "b",
+        "text": "Wedging them open"
+      },
+      {
+        "id": "c",
+        "text": "Locking them"
+      },
+      {
+        "id": "d",
+        "text": "Adding signs"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fire doors are often rendered inoperable because occupants wedge them open."
+  },
+  {
+    "id": "ff1-ch04-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A horizontal sliding fire door made of metal sheets over a wood core is commonly called a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Solid-core door"
+      },
+      {
+        "id": "b",
+        "text": "Tin-clad door"
+      },
+      {
+        "id": "c",
+        "text": "Pocket door"
+      },
+      {
+        "id": "d",
+        "text": "Flush door"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fire doors of terneplate over wood are commonly called tin-clad doors, although the metal is not pure tin."
+  },
+  {
+    "id": "ff1-ch04-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an advantage of fusible links over smoke detectors for closing fire doors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They detect smoke"
+      },
+      {
+        "id": "b",
+        "text": "They react faster"
+      },
+      {
+        "id": "c",
+        "text": "They need no heat to operate"
+      },
+      {
+        "id": "d",
+        "text": "They are inexpensive, rugged and easy to maintain"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fusible links are inexpensive, rugged and easy to maintain, but they respond to heat more slowly than smoke detectors."
+  },
+  {
+    "id": "ff1-ch04-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 123"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which part of a window frame is its lowest horizontal member?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The sash"
+      },
+      {
+        "id": "b",
+        "text": "The sill"
+      },
+      {
+        "id": "c",
+        "text": "The side jamb"
+      },
+      {
+        "id": "d",
+        "text": "The head jamb"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The sill is the lowest horizontal member of the window frame and supports the hardware and sash."
+  },
+  {
+    "id": "ff1-ch04-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 124"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A window with two sashes that can each move vertically is a:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Double-hung window"
+      },
+      {
+        "id": "b",
+        "text": "Jalousie window"
+      },
+      {
+        "id": "c",
+        "text": "Single-hung window"
+      },
+      {
+        "id": "d",
+        "text": "Casement window"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A double-hung window has two sashes that move past each other vertically."
+  },
+  {
+    "id": "ff1-ch04-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 125"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which window type has many narrow, overlapping glass sections that swing outward?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Jalousie"
+      },
+      {
+        "id": "b",
+        "text": "Pivoting"
+      },
+      {
+        "id": "c",
+        "text": "Awning"
+      },
+      {
+        "id": "d",
+        "text": "Projecting"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Jalousie windows have many narrow glass sections, about 4 inches wide, that open outward together."
+  },
+  {
+    "id": "ff1-ch04-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 125"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must security bars or grilles be removed early during interior operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are expensive"
+      },
+      {
+        "id": "b",
+        "text": "They set off alarms"
+      },
+      {
+        "id": "c",
+        "text": "They can prevent escape of trapped occupants and firefighters needing rapid egress"
+      },
+      {
+        "id": "d",
+        "text": "They block light"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Security bars can prevent escape and slow access, so they should be removed or disabled when interior operations begin."
+  }
+]

@@ -30,7 +30,7 @@ test('home shows the three tracks with their own totals', async () => {
 
 test('marking a shared reading on one track updates the others, and unmarking reverts them', async () => {
   await openApp('/track/driver-operator', '0 of 5 readings complete');
-  expect(screen.getByText('CBFPD reading list, July 2026')).toBeTruthy();
+  expect(screen.getByText('IFSTA reading list, July 2026')).toBeTruthy();
   expect(screen.getByText('Pumping and Aerial Apparatus Driver/Operator Handbook · 4th Edition')).toBeTruthy();
   expect(screen.getByText('Colorado Commercial Driver’s License Manual · 2023 Printing')).toBeTruthy();
 

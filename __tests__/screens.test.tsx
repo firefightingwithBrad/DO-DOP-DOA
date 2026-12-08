@@ -110,9 +110,20 @@ test('Go Mode plays random reviewed questions from the chosen test path', async 
   // Fixtures: 2 reviewed questions and 2 reviewed flashcards on the Pumper track (drafts excluded).
   expect(screen.getByTestId('go-mode-counts')).toHaveTextContent('2 questions · 2 flashcards in random order');
 
+  // Device voices: the Premium voice is picked by default, novelty voices are hidden.
+  expect(await screen.findByLabelText('Ava, Premium · US')).toHaveProp('accessibilityState', { checked: true });
+  expect(screen.queryByText('Bubbles')).toBeNull();
+  await act(async () => fireEvent.press(screen.getByTestId('voice-com.apple.voice.compact.en-US.Samantha')));
+  expect(Speech.speak).toHaveBeenLastCalledWith(expect.stringContaining('Go Mode voice'), expect.objectContaining({ voice: 'com.apple.voice.compact.en-US.Samantha' }));
+  Speech.speak.mockClear();
+
   await act(async () => fireEvent.press(screen.getByTestId('go-mode-start')));
   await screen.findByTestId('go-phase');
-  expect(Speech.speak).toHaveBeenCalledWith('Go Mode. Driver Operator Pumper. Here is your first question.', expect.anything());
+  await waitFor(() => expect(Speech.speak).toHaveBeenCalled());
+  expect(Speech.speak).toHaveBeenCalledWith(
+    'Go Mode. Driver Operator Pumper. Here is your first question.',
+    expect.objectContaining({ voice: 'com.apple.voice.compact.en-US.Samantha' }),
+  );
 
   // Finish the intro: the first question is read aloud and shown in large type.
   await act(async () => Speech.speak.mock.calls[0][1].onDone());

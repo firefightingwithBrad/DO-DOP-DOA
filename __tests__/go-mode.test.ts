@@ -254,3 +254,47 @@ describe('Go Mode engine', () => {
     expect(engine.getState().phase).toBe('idle');
   });
 });
+
+describe('Go Mode voices', () => {
+  const { pickVoice, rankVoices } = jest.requireActual('@/lib/voices') as typeof import('@/lib/voices');
+  const voices = [
+    { identifier: 'com.apple.voice.compact.en-US.Samantha', name: 'Samantha', quality: 'Default', language: 'en-US' },
+    { identifier: 'com.apple.voice.enhanced.en-GB.Serena', name: 'Serena (Enhanced)', quality: 'Enhanced', language: 'en-GB' },
+    { identifier: 'com.apple.voice.premium.en-US.Ava', name: 'Ava (Premium)', quality: 'Default', language: 'en-US' },
+    { identifier: 'com.apple.speech.synthesis.voice.Bubbles', name: 'Bubbles', quality: 'Default', language: 'en-US' },
+    { identifier: 'com.apple.voice.compact.es-MX.Paulina', name: 'Paulina', quality: 'Default', language: 'es-MX' },
+    { identifier: 'en-us-x-iol-network', name: 'en-us-x-iol-network', quality: 'Enhanced', language: 'en-US' },
+    { identifier: 'Microsoft Aria Online (Natural) - English (United States)', name: 'Microsoft Aria Online (Natural) - English (United States)', quality: 'Default', language: 'en-US' },
+  ];
+
+  test('lists English voices, most natural first, without novelty voices', () => {
+    const ranked = rankVoices(voices);
+    expect(ranked.map((v) => v.id)).not.toContain('com.apple.speech.synthesis.voice.Bubbles');
+    expect(ranked.map((v) => v.id)).not.toContain('com.apple.voice.compact.es-MX.Paulina');
+    expect(ranked[0]).toMatchObject({ label: 'Ava', detail: 'Premium · US', natural: true });
+    expect(ranked.find((v) => v.id === 'en-us-x-iol-network')?.detail).toBe('Enhanced · Needs internet · US');
+    expect(ranked.find((v) => v.id.startsWith('Microsoft'))).toMatchObject({ label: 'Aria', natural: true });
+    expect(ranked.find((v) => v.id === 'en-us-x-iol-network')?.label).toMatch(/^Voice \d+$/);
+    expect(ranked[ranked.length - 1].label).toBe('Samantha');
+  });
+
+  test('keeps the saved voice while installed, otherwise picks the best natural one', () => {
+    const ranked = rankVoices(voices);
+    expect(pickVoice(ranked, 'com.apple.voice.compact.en-US.Samantha')).toBe('com.apple.voice.compact.en-US.Samantha');
+    expect(pickVoice(ranked, 'gone')).toBe('com.apple.voice.premium.en-US.Ava');
+    expect(pickVoice(rankVoices([voices[0]]), null)).toBeUndefined();
+  });
+
+  test('the engine speaks with the chosen voice', () => {
+    const calls: SpeakOptions[] = [];
+    const engine = new GoModeEngine({
+      speak: (_t, o) => calls.push(o),
+      stopSpeaking: async () => undefined,
+      createSession: () => ({ start: async () => undefined, setNowPlaying: () => undefined, setPaused: () => undefined, stop: async () => undefined }),
+    });
+    engine.setInput({ pool: goModePool(items, settings()), settings: settings(), introText: 'Hi', voice: 'v1' });
+    engine.start();
+    expect(calls[0].voice).toBe('v1');
+    engine.stop();
+  });
+});

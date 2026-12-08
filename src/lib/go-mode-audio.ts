@@ -3,6 +3,7 @@ import * as Speech from 'expo-speech';
 import { Platform } from 'react-native';
 
 import type { GoAudioSession, SpeakOptions } from '@/lib/go-mode-audio.types';
+import type { DeviceVoice } from '@/lib/voices';
 
 export type { GoAudioSession, SpeakOptions } from '@/lib/go-mode-audio.types';
 
@@ -89,6 +90,7 @@ export function createGoAudioSession(appName: string): GoAudioSession {
 export function speak(text: string, options: SpeakOptions): void {
   Speech.speak(text, {
     rate: options.rate,
+    voice: options.voice,
     language: 'en-US',
     // iOS: let the system duck other audio only while the voice is speaking.
     useApplicationAudioSession: false,
@@ -104,3 +106,12 @@ export function stopSpeaking(): Promise<void> {
 
 /** Nothing to unlock on native; see the web version. */
 export function primeSpeech(): void {}
+
+/** Voices installed on this device (or browser). */
+export async function getDeviceVoices(): Promise<DeviceVoice[]> {
+  try {
+    return await Speech.getAvailableVoicesAsync();
+  } catch {
+    return [];
+  }
+}

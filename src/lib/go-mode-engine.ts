@@ -29,6 +29,8 @@ export interface GoEngineInput {
   pool: readonly PracticeItem[];
   settings: GoModeSettings;
   introText: string;
+  /** Resolved device voice to speak with. */
+  voice?: string;
   /** Called each time a new question starts (marks today as a study day). */
   onListened?: () => void;
 }
@@ -156,6 +158,7 @@ export class GoModeEngine {
   private say(run: number, text: string, then: () => void) {
     this.deps.speak(text, {
       rate: this.input.settings.rate,
+      voice: this.input.voice,
       onDone: () => {
         if (run === this.token) then();
       },

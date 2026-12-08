@@ -1,4 +1,13 @@
 import type { PracticeFilter, PracticeMode } from '@/lib/practice';
+import {
+  DEFAULT_REMINDER_TIME,
+  isDateKey,
+  isTimeOfDay,
+  toDateKey,
+  type DateKey,
+  type ReminderSettings,
+  type TestDate,
+} from '@/lib/test-date';
 
 /** Everything the learner creates is stored on the device under one versioned key. */
 export const STORAGE_KEY = 'driver-operator-study/state';
@@ -40,6 +49,12 @@ export interface StudyState {
   quizHistory: QuizAttempt[];
   activeSession: PracticeSession | null;
   lastActivity: LastActivity | null;
+  /** Optional test date for the countdown. */
+  testDate: TestDate | null;
+  /** Daily study reminder (in-app on every platform, plus notifications on native builds). */
+  reminder: ReminderSettings;
+  /** Local days with any study activity, used to quiet the reminder once today's study is done. */
+  studyDays: Record<DateKey, true>;
 }
 
 export const initialState: StudyState = {
@@ -50,6 +65,9 @@ export const initialState: StudyState = {
   quizHistory: [],
   activeSession: null,
   lastActivity: null,
+  testDate: null,
+  reminder: { enabled: false, time: DEFAULT_REMINDER_TIME },
+  studyDays: {},
 };
 
 export type StudyAction =
@@ -64,9 +82,32 @@ export type StudyAction =
   | { type: 'answerQuestion'; itemId: string; choiceId: string }
   | { type: 'finishQuiz'; attempt: QuizAttempt }
   | { type: 'endSession' }
+  | { type: 'setTestDate'; testDate: TestDate | null }
+  | { type: 'setReminder'; reminder: ReminderSettings }
   | { type: 'reset' };
 
+/** Actions that count as studying for the daily reminder. */
+const STUDY_ACTIONS = new Set<StudyAction['type']>(['setReadingComplete', 'openReading', 'saveNote', 'startSession', 'resumeSession', 'answerQuestion', 'finishQuiz']);
+
+const MAX_STUDY_DAYS = 400;
+
+function markStudyDay(state: StudyState, at: string): StudyState {
+  const day = toDateKey(new Date(at));
+  if (state.studyDays[day]) return state;
+  const days = [...Object.keys(state.studyDays), day].sort().slice(-MAX_STUDY_DAYS);
+  return { ...state, studyDays: Object.fromEntries(days.map((d) => [d, true as const])) };
+}
+
 export function studyReducer(state: StudyState, action: StudyAction): StudyState {
+  const next = applyAction(state, action);
+  if (next !== state && STUDY_ACTIONS.has(action.type)) {
+    const at = 'at' in action ? action.at : action.type === 'finishQuiz' ? action.attempt.finishedAt : new Date().toISOString();
+    return markStudyDay(next, at);
+  }
+  return next;
+}
+
+function applyAction(state: StudyState, action: StudyAction): StudyState {
   switch (action.type) {
     case 'hydrate':
       return action.state;
@@ -135,6 +176,10 @@ export function studyReducer(state: StudyState, action: StudyAction): StudyState
         activeSession: null,
         lastActivity: state.lastActivity?.kind === 'practice' ? null : state.lastActivity,
       };
+    case 'setTestDate':
+      return { ...state, testDate: action.testDate };
+    case 'setReminder':
+      return { ...state, reminder: action.reminder };
     case 'reset':
       return initialState;
   }
@@ -156,10 +201,25 @@ export function deserializeState(json: string | null): StudyState {
       quizHistory: Array.isArray(parsed.quizHistory) ? (parsed.quizHistory as QuizAttempt[]) : [],
       activeSession: isRecord(parsed.activeSession) ? (parsed.activeSession as unknown as PracticeSession) : null,
       lastActivity: isRecord(parsed.lastActivity) ? (parsed.lastActivity as unknown as LastActivity) : null,
+      testDate: parseTestDate(parsed.testDate),
+      reminder: parseReminder(parsed.reminder),
+      studyDays: isRecord(parsed.studyDays)
+        ? Object.fromEntries(Object.keys(parsed.studyDays).filter(isDateKey).map((d) => [d, true as const]))
+        : {},
     };
   } catch {
     return initialState;
   }
+}
+
+function parseTestDate(v: unknown): TestDate | null {
+  if (!isRecord(v) || !isDateKey(v.date) || !isTimeOfDay(v.time)) return null;
+  return { date: v.date, time: v.time };
+}
+
+function parseReminder(v: unknown): ReminderSettings {
+  if (!isRecord(v)) return initialState.reminder;
+  return { enabled: v.enabled === true, time: isTimeOfDay(v.time) ? v.time : DEFAULT_REMINDER_TIME };
 }
 
 export function serializeState(state: StudyState): string {

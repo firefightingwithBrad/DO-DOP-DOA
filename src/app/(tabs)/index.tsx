@@ -4,6 +4,7 @@ import { View } from 'react-native';
 import { curriculum, formatReadingLabel, getNextUnread, getReading, getSource, getTrack, getTrackProgress, getTracks } from '@/lib/curriculum';
 import { describeFilter } from '@/lib/practice';
 import { nowIso, useStudy } from '@/state/StudyProvider';
+import { TestCountdown } from '@/ui/TestCountdown';
 import { Body, Button, Eyebrow, Heading, Icon, PressableCard, ProgressBar, Screen, shared } from '@/ui/components';
 import { colors } from '@/ui/theme';
 
@@ -65,6 +66,8 @@ export default function HomeScreen() {
         <Eyebrow>{curriculum.curriculumVersion.label}</Eyebrow>
         <Heading size="xl">Your reading</Heading>
       </View>
+
+      <TestCountdown />
 
       <ContinueStudying />
 

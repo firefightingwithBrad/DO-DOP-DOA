@@ -9214,5 +9214,2373 @@
     ],
     "answerId": "d",
     "explanation": "Exchange the cylinder if it contains less than 90 percent of capacity during daily or weekly inspection."
+  },
+  {
+    "id": "ff1-ch07-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 274"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is a common combination rating for portable fire extinguishers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Class A-D"
+      },
+      {
+        "id": "b",
+        "text": "Class C-D"
+      },
+      {
+        "id": "c",
+        "text": "Class A-B-C"
+      },
+      {
+        "id": "d",
+        "text": "Class B-K"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The three most common combinations are Class A-B-C, A-B and B-C."
+  },
+  {
+    "id": "ff1-ch07-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 274"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A 4-A rated extinguisher can extinguish a fire how much larger than a 1-A extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4 times larger"
+      },
+      {
+        "id": "b",
+        "text": "10 times larger"
+      },
+      {
+        "id": "c",
+        "text": "Twice as large"
+      },
+      {
+        "id": "d",
+        "text": "The same size"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A Class A fire that is 4 times larger than a 1-A fire can be handled by a 4-A extinguisher."
+  },
+  {
+    "id": "ff1-ch07-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 274"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who conducts the tests that the extinguisher rating system is based on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA and OSHA"
+      },
+      {
+        "id": "b",
+        "text": "Underwriters Laboratories (UL) and UL Canada (ULC)"
+      },
+      {
+        "id": "c",
+        "text": "The fire department"
+      },
+      {
+        "id": "d",
+        "text": "The manufacturer alone"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Ratings are based on tests by UL and ULC to determine extinguishing capability for each size and type of fire."
+  },
+  {
+    "id": "ff1-ch07-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 275"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a Class C rating indicate about an extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It has a numerical capacity"
+      },
+      {
+        "id": "b",
+        "text": "It is for cooking oil"
+      },
+      {
+        "id": "c",
+        "text": "It is for metals"
+      },
+      {
+        "id": "d",
+        "text": "Its agent is nonconductive"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Class C has no numerical rating; tests determine that the agent does not conduct electricity."
+  },
+  {
+    "id": "ff1-ch07-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 275"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the geometric shape and color symbol for Class B fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Red square"
+      },
+      {
+        "id": "b",
+        "text": "Yellow star"
+      },
+      {
+        "id": "c",
+        "text": "Green triangle"
+      },
+      {
+        "id": "d",
+        "text": "Blue circle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Class B flammable liquids and gases are shown with a red square."
+  },
+  {
+    "id": "ff1-ch07-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 275"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which symbol identifies Class D combustible metals?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Red square"
+      },
+      {
+        "id": "b",
+        "text": "Blue circle"
+      },
+      {
+        "id": "c",
+        "text": "Green triangle"
+      },
+      {
+        "id": "d",
+        "text": "Yellow star"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Class D uses a yellow star."
+  },
+  {
+    "id": "ff1-ch07-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 276"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How much water does each 1-A rating represent in a Class A extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 1/2 gallons"
+      },
+      {
+        "id": "b",
+        "text": "5 gallons"
+      },
+      {
+        "id": "c",
+        "text": "1 1/4 gallons (5 L)"
+      },
+      {
+        "id": "d",
+        "text": "1/2 gallon"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Each 1-A requires 1 1/4 gallons (5 L) of water, so a 2-A needs 2 1/2 gallons."
+  },
+  {
+    "id": "ff1-ch07-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 276"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which fuel is a Class A material?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cooking oil"
+      },
+      {
+        "id": "b",
+        "text": "Gasoline"
+      },
+      {
+        "id": "c",
+        "text": "Wood"
+      },
+      {
+        "id": "d",
+        "text": "Magnesium"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Class A fires involve ordinary combustibles like textiles, paper, plastics, rubber and wood."
+  },
+  {
+    "id": "ff1-ch07-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 278"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A Class B rating number represents the approximate area a nonexpert can extinguish of:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Electrical fire"
+      },
+      {
+        "id": "b",
+        "text": "Wood fire"
+      },
+      {
+        "id": "c",
+        "text": "Metal fire"
+      },
+      {
+        "id": "d",
+        "text": "Flammable liquid fire"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The B number is the approximate square footage of flammable liquid fire a nonexpert operator can put out; 1 square foot per point."
+  },
+  {
+    "id": "ff1-ch07-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 278"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why shouldn't water-based extinguishers be used on Class C fires before the power is shut off?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water-based agents may conduct electrical current"
+      },
+      {
+        "id": "b",
+        "text": "Water spreads the fire"
+      },
+      {
+        "id": "c",
+        "text": "Water damages the extinguisher"
+      },
+      {
+        "id": "d",
+        "text": "Water is too cold"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Water and water-based agents may conduct electricity, so they should not be used until the power is off."
+  },
+  {
+    "id": "ff1-ch07-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 278"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Once power to an electrical fire is shut off, how is the fire treated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As a Class A or B fire"
+      },
+      {
+        "id": "b",
+        "text": "Still as Class C"
+      },
+      {
+        "id": "c",
+        "text": "As Class K"
+      },
+      {
+        "id": "d",
+        "text": "As Class D"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "With the power turned off or disconnected, firefighters can treat the fire as Class A or B."
+  },
+  {
+    "id": "ff1-ch07-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 279"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can you identify a magnesium fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bright white emissions"
+      },
+      {
+        "id": "b",
+        "text": "Black smoke only"
+      },
+      {
+        "id": "c",
+        "text": "Blue smoke"
+      },
+      {
+        "id": "d",
+        "text": "No flame"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Magnesium fires are identified by the bright white emissions during combustion."
+  },
+  {
+    "id": "ff1-ch07-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 279"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if water is applied to a Class D fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire can react violently and spatter molten metal"
+      },
+      {
+        "id": "b",
+        "text": "Nothing"
+      },
+      {
+        "id": "c",
+        "text": "It turns to foam"
+      },
+      {
+        "id": "d",
+        "text": "It extinguishes the fire quickly"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Water or water-based agents on Class D fires can make them react violently and emit bits of molten metal."
+  },
+  {
+    "id": "ff1-ch07-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 279"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What type of extinguisher works best on Class D fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "CO2"
+      },
+      {
+        "id": "b",
+        "text": "Water mist"
+      },
+      {
+        "id": "c",
+        "text": "Dry chemical"
+      },
+      {
+        "id": "d",
+        "text": "Dry powder"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Class D dry powder extinguishers work best; don't confuse dry powder with dry chemical."
+  },
+  {
+    "id": "ff1-ch07-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 280"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What process do Class K wet chemical agents use to extinguish cooking oil fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Oxygen exclusion"
+      },
+      {
+        "id": "b",
+        "text": "Saponification, turning fatty acids into soapy foam"
+      },
+      {
+        "id": "c",
+        "text": "Pyrolysis"
+      },
+      {
+        "id": "d",
+        "text": "Vaporization"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Saponification converts fatty acids into a soapy film that smothers the fire."
+  },
+  {
+    "id": "ff1-ch07-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 280"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which extinguishing method interrupts the chemical chain reaction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chemical flame inhibition"
+      },
+      {
+        "id": "b",
+        "text": "Cooling"
+      },
+      {
+        "id": "c",
+        "text": "Smothering"
+      },
+      {
+        "id": "d",
+        "text": "Dilution"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Chemical flame inhibition interrupts the chemical chain reaction in the burning process."
+  },
+  {
+    "id": "ff1-ch07-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 280"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How must water-type extinguishers be protected below 40°F (4°C)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By covering in plastic"
+      },
+      {
+        "id": "b",
+        "text": "They need no protection"
+      },
+      {
+        "id": "c",
+        "text": "By keeping them upside down"
+      },
+      {
+        "id": "d",
+        "text": "With antifreeze or warm storage"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Protect water-type extinguishers from freezing by adding antifreeze or storing them in warm areas."
+  },
+  {
+    "id": "ff1-ch07-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 281"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary extinguishing method of a water extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chain inhibition"
+      },
+      {
+        "id": "b",
+        "text": "Oxygen depletion"
+      },
+      {
+        "id": "c",
+        "text": "Cooling"
+      },
+      {
+        "id": "d",
+        "text": "Vapor suppression"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Water's primary method is cooling, with oxygen depletion secondary."
+  },
+  {
+    "id": "ff1-ch07-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 282"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a pressure-cartridge extinguisher work?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is always pressurized"
+      },
+      {
+        "id": "b",
+        "text": "It uses gravity"
+      },
+      {
+        "id": "c",
+        "text": "The operator pumps a handle"
+      },
+      {
+        "id": "d",
+        "text": "A separate cartridge of inert gas is punctured to pressurize the container"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The operator punctures a cartridge seal and the expellant pressurizes the container, forcing the agent out."
+  },
+  {
+    "id": "ff1-ch07-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 282"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Pump-type water extinguishers are mainly used for:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ground cover fires"
+      },
+      {
+        "id": "b",
+        "text": "Kitchen fires"
+      },
+      {
+        "id": "c",
+        "text": "Metal fires"
+      },
+      {
+        "id": "d",
+        "text": "Electrical fires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Pump-type water extinguishers are mainly for ground cover fires, often carried as backpacks."
+  },
+  {
+    "id": "ff1-ch07-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 282"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Stored-pressure water extinguishers are also called:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dry chemical units"
+      },
+      {
+        "id": "b",
+        "text": "Air-pressurized water (APW) extinguishers"
+      },
+      {
+        "id": "c",
+        "text": "Cartridge units"
+      },
+      {
+        "id": "d",
+        "text": "Halon units"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "They are also called APW or pressurized water (PW) extinguishers."
+  },
+  {
+    "id": "ff1-ch07-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 283"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can water-mist extinguishers be used on energized electrical equipment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They use deionized water that does not conduct electricity"
+      },
+      {
+        "id": "b",
+        "text": "They are low pressure"
+      },
+      {
+        "id": "c",
+        "text": "They are foam"
+      },
+      {
+        "id": "d",
+        "text": "They use salt water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Deionized water has impurities removed, so the fine spray won't conduct electricity."
+  },
+  {
+    "id": "ff1-ch07-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 283"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Stored-pressure wet chemical extinguishers are intended for:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wildland fires"
+      },
+      {
+        "id": "b",
+        "text": "Class C fires only"
+      },
+      {
+        "id": "c",
+        "text": "Class K fires"
+      },
+      {
+        "id": "d",
+        "text": "Class D fires"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "They are intended for Class K cooking fires using potassium-based agents."
+  },
+  {
+    "id": "ff1-ch07-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 284"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should you apply AFFF foam to a fuel spill to avoid disturbing the blanket?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Let it rain gently onto the surface or deflect it off a nearby object"
+      },
+      {
+        "id": "b",
+        "text": "Stir the fuel first"
+      },
+      {
+        "id": "c",
+        "text": "Spray directly into the fuel"
+      },
+      {
+        "id": "d",
+        "text": "Use a straight stream"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Don't apply foam directly into the fuel; let it fall gently or deflect it off an object."
+  },
+  {
+    "id": "ff1-ch07-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 285"
+    },
+    "reviewStatus": "draft",
+    "prompt": "AFFF extinguishers are not suitable for:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Static pools of flammable liquid"
+      },
+      {
+        "id": "b",
+        "text": "Class B fires"
+      },
+      {
+        "id": "c",
+        "text": "Class C, D or K fires and fuel under pressure"
+      },
+      {
+        "id": "d",
+        "text": "Small fuel spills"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "AFFF is not suitable for Class C, D or K fires, flowing fuel from an elevated point, or pressurized fuel spray."
+  },
+  {
+    "id": "ff1-ch07-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 285"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why have Halons been replaced by halogenated alternatives like Halotron?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Halons were ineffective"
+      },
+      {
+        "id": "b",
+        "text": "Halons froze"
+      },
+      {
+        "id": "c",
+        "text": "Halons damage the ozone layer"
+      },
+      {
+        "id": "d",
+        "text": "Halons were too expensive"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Halons were very effective but damage the ozone layer; Halotron is an EPA-approved alternative."
+  },
+  {
+    "id": "ff1-ch07-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 285"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a limitation of CO2 extinguishers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They freeze easily"
+      },
+      {
+        "id": "b",
+        "text": "They leave heavy residue"
+      },
+      {
+        "id": "c",
+        "text": "They conduct electricity"
+      },
+      {
+        "id": "d",
+        "text": "They have a limited reach and wind disperses the agent"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "CO2 discharges a gas with limited reach and wind disperses it."
+  },
+  {
+    "id": "ff1-ch07-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 286"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should you not touch the horn of a CO2 extinguisher during discharge?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's hot"
+      },
+      {
+        "id": "b",
+        "text": "Static electricity can build up and the horn becomes extremely cold"
+      },
+      {
+        "id": "c",
+        "text": "It's sharp"
+      },
+      {
+        "id": "d",
+        "text": "It will fall off"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A static charge can build on the horn, creating an ignition hazard and shock risk, and it gets very cold."
+  },
+  {
+    "id": "ff1-ch07-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 286"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which agent is in multipurpose A-B-C dry chemical extinguishers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sodium chloride"
+      },
+      {
+        "id": "b",
+        "text": "Potassium acetate"
+      },
+      {
+        "id": "c",
+        "text": "Monoammonium phosphate"
+      },
+      {
+        "id": "d",
+        "text": "Sodium bicarbonate"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Multipurpose dry chemical units use monoammonium phosphate."
+  },
+  {
+    "id": "ff1-ch07-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 286"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how much pressure is stored in a stored-pressure dry chemical extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 psi"
+      },
+      {
+        "id": "b",
+        "text": "200 psi"
+      },
+      {
+        "id": "c",
+        "text": "1,000 psi"
+      },
+      {
+        "id": "d",
+        "text": "50 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The agent tank is pressurized to about 200 psi (1,400 kPa)."
+  },
+  {
+    "id": "ff1-ch07-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 287"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When pressurizing a cartridge-type dry chemical extinguisher, what must you avoid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wearing gloves"
+      },
+      {
+        "id": "b",
+        "text": "Placing your head or body above the top of the extinguisher"
+      },
+      {
+        "id": "c",
+        "text": "Standing still"
+      },
+      {
+        "id": "d",
+        "text": "Holding it upright"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Do not place your head or body above the top; if the fill cap is not screwed on properly, it can be forcibly ejected."
+  },
+  {
+    "id": "ff1-ch07-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 288"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How deep should a layer of dry powder be applied over a burning metal fire on a surface?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 to 2 inches"
+      },
+      {
+        "id": "b",
+        "text": "1 foot"
+      },
+      {
+        "id": "c",
+        "text": "6 inches"
+      },
+      {
+        "id": "d",
+        "text": "1/4 inch"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Cover the burning metal with 1 to 2 inches (25 to 50 mm) of powder and add more if hot spots develop."
+  },
+  {
+    "id": "ff1-ch07-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 289"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are CO2 or clean agent extinguishers used on sensitive computer equipment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are heavier"
+      },
+      {
+        "id": "b",
+        "text": "They work on metal"
+      },
+      {
+        "id": "c",
+        "text": "Dry chemical leaves residue that can do more damage than the fire"
+      },
+      {
+        "id": "d",
+        "text": "They are cheaper"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Dry chemicals leave a residue on electronics that may cause more damage than the fire itself."
+  },
+  {
+    "id": "ff1-ch07-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 289"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the PASS method stand for when using an extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push, Activate, Shoot, Spray"
+      },
+      {
+        "id": "b",
+        "text": "Pull, Aim, Squeeze, Sweep"
+      },
+      {
+        "id": "c",
+        "text": "Pull, Activate, Squeeze, Stop"
+      },
+      {
+        "id": "d",
+        "text": "Point, Aim, Spray, Stop"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Pull the pin, Aim at the base, Squeeze the handles, Sweep side to side."
+  },
+  {
+    "id": "ff1-ch07-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 289"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should you approach a fire with a portable extinguisher?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From downwind"
+      },
+      {
+        "id": "b",
+        "text": "From any direction"
+      },
+      {
+        "id": "c",
+        "text": "From directly above"
+      },
+      {
+        "id": "d",
+        "text": "From upwind, with the wind at your back"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Approach from upwind, with the wind at your back, and uphill if possible."
+  },
+  {
+    "id": "ff1-ch07-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 289"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During the quick visual inspection before using an extinguisher, what do you check?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Manufacturer date only"
+      },
+      {
+        "id": "b",
+        "text": "Paint color"
+      },
+      {
+        "id": "c",
+        "text": "Label language"
+      },
+      {
+        "id": "d",
+        "text": "External condition, hose/nozzle, weight and pressure gauge"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Check for damage, hose and nozzle condition, that it feels full, and that the gauge is in the operable range."
+  },
+  {
+    "id": "ff1-ch08-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 299"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For what purpose is life safety rope designed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hoisting tools only"
+      },
+      {
+        "id": "b",
+        "text": "Rescue and other emergency operations that support people"
+      },
+      {
+        "id": "c",
+        "text": "Cordoning off areas"
+      },
+      {
+        "id": "d",
+        "text": "Securing unstable objects"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Life safety rope is used only for rescue and emergency operations, or in training to raise, lower or support people."
+  },
+  {
+    "id": "ff1-ch08-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 299"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to NFPA 2500, what is the only acceptable construction for life safety rope?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Block creel construction using continuous filament virgin fiber"
+      },
+      {
+        "id": "b",
+        "text": "Braided rope"
+      },
+      {
+        "id": "c",
+        "text": "Laid rope"
+      },
+      {
+        "id": "d",
+        "text": "Natural fiber rope"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Only rope of block creel construction with continuous filament virgin fiber for load-bearing elements is suitable for life safety."
+  },
+  {
+    "id": "ff1-ch08-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 300"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a criterion for reusing life safety rope under NFPA 2500?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is older than ten years"
+      },
+      {
+        "id": "b",
+        "text": "It has been exposed to an impact load"
+      },
+      {
+        "id": "c",
+        "text": "No abrasion or visible damage"
+      },
+      {
+        "id": "d",
+        "text": "It has been in a fire"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Rope may be reused if it shows no abrasion or damage, no heat or flame exposure, no impact load and no harmful chemical exposure."
+  },
+  {
+    "id": "ff1-ch08-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 300"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must happen to a life safety rope that has been subjected to an impact load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove it from service, and destroy or downgrade it to utility rope"
+      },
+      {
+        "id": "b",
+        "text": "Tag it for training only"
+      },
+      {
+        "id": "c",
+        "text": "Wash it and reuse it"
+      },
+      {
+        "id": "d",
+        "text": "Store it for six months"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A rope that has been impact loaded, fails inspection or is suspect must be removed from life safety service and destroyed or downgraded."
+  },
+  {
+    "id": "ff1-ch08-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 300"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Does NFPA have standards addressing utility rope?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, NFPA does not have standards for utility rope"
+      },
+      {
+        "id": "b",
+        "text": "Yes, NFPA 1970"
+      },
+      {
+        "id": "c",
+        "text": "Yes, NFPA 1010"
+      },
+      {
+        "id": "d",
+        "text": "Yes, NFPA 2500"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA does not have standards for utility rope; it should still be inspected regularly."
+  },
+  {
+    "id": "ff1-ch08-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 301"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a disadvantage of synthetic fiber rope?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It melts when exposed to heat"
+      },
+      {
+        "id": "b",
+        "text": "It cannot be cleaned"
+      },
+      {
+        "id": "c",
+        "text": "It is very heavy"
+      },
+      {
+        "id": "d",
+        "text": "It rots quickly"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Synthetic fibers melt when exposed to heat, though they resist rot, mildew and shrinkage."
+  },
+  {
+    "id": "ff1-ch08-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 301"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why shouldn't natural fiber rope be used for life safety?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is too strong"
+      },
+      {
+        "id": "b",
+        "text": "It deteriorates with wetting and drying, mildew and chemicals"
+      },
+      {
+        "id": "c",
+        "text": "It is too stiff"
+      },
+      {
+        "id": "d",
+        "text": "It is too expensive"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Natural fiber rope degrades from mildew, repeated wetting and drying and chemicals, so it is not used for life safety."
+  },
+  {
+    "id": "ff1-ch08-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 301"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In kernmantle rope, about how much of the rope's strength comes from the core?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 percent"
+      },
+      {
+        "id": "b",
+        "text": "25 percent"
+      },
+      {
+        "id": "c",
+        "text": "75 percent"
+      },
+      {
+        "id": "d",
+        "text": "50 percent"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The kern, usually nylon, accounts for about 75 percent of the rope's strength; the sheath protects it."
+  },
+  {
+    "id": "ff1-ch08-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 302"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the difference between dynamic and static rope?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dynamic is natural fiber"
+      },
+      {
+        "id": "b",
+        "text": "Static is used for falls"
+      },
+      {
+        "id": "c",
+        "text": "There is no difference"
+      },
+      {
+        "id": "d",
+        "text": "Dynamic stretches to absorb shock; static stretches very little"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Dynamic rope stretches to absorb falls; static rope has little stretch and is used for rescue and hoisting."
+  },
+  {
+    "id": "ff1-ch08-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 302"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under NFPA 2500, low-stretch rope must not elongate more than what percent at 10 percent of breaking strength?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 percent"
+      },
+      {
+        "id": "b",
+        "text": "10 percent"
+      },
+      {
+        "id": "c",
+        "text": "5 percent"
+      },
+      {
+        "id": "d",
+        "text": "25 percent"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Low-stretch rope cannot elongate more than 10 percent when tested under a load equal to 10 percent of its breaking strength."
+  },
+  {
+    "id": "ff1-ch08-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 302"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of laid (twisted) rope?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is susceptible to abrasion and an object being raised tends to spin"
+      },
+      {
+        "id": "b",
+        "text": "It is too stiff to tie"
+      },
+      {
+        "id": "c",
+        "text": "It cannot be made of natural fibers"
+      },
+      {
+        "id": "d",
+        "text": "It is hard to inspect"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Laid rope abrades easily, loads tend to spin with the twist, and damage immediately affects its strength."
+  },
+  {
+    "id": "ff1-ch08-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 303"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Braid-on-braid rope is sometimes confused with kernmantle because:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Both are laid"
+      },
+      {
+        "id": "b",
+        "text": "Both are natural fiber"
+      },
+      {
+        "id": "c",
+        "text": "Both are jacketed"
+      },
+      {
+        "id": "d",
+        "text": "Both have no core"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Both have a sheath over a core, but braid-on-braid has a braided core while kernmantle has a strand core."
+  },
+  {
+    "id": "ff1-ch08-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 303"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How often should unused rope be inspected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every five years"
+      },
+      {
+        "id": "b",
+        "text": "At least once a year"
+      },
+      {
+        "id": "c",
+        "text": "Only before use"
+      },
+      {
+        "id": "d",
+        "text": "Every month"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Inspect all ropes after each use and unused ropes at least once a year, documenting it in the rope log."
+  },
+  {
+    "id": "ff1-ch08-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 304"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may a soft spot found in a kernmantle rope indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing, it is normal"
+      },
+      {
+        "id": "b",
+        "text": "The rope is new"
+      },
+      {
+        "id": "c",
+        "text": "Possible core damage"
+      },
+      {
+        "id": "d",
+        "text": "The rope needs washing only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Soft spots can come from knots or bends, but if found, inspect the sheath; damaged sheath likely means a damaged core."
+  },
+  {
+    "id": "ff1-ch08-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 305"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Rope stored near rust may lose how much of its strength if the rust is halfway through?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "25 percent"
+      },
+      {
+        "id": "b",
+        "text": "10 percent"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "Up to half"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If rust is halfway through the rope, it may have lost as much as half its strength."
+  },
+  {
+    "id": "ff1-ch08-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 305"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Sharp angles, bends and knots in a rope can reduce its strength by as much as:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "75 percent"
+      },
+      {
+        "id": "b",
+        "text": "10 percent"
+      },
+      {
+        "id": "c",
+        "text": "25 percent"
+      },
+      {
+        "id": "d",
+        "text": "50 percent"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Sharp angles, bends and knots can reduce rope strength by as much as 50 percent."
+  },
+  {
+    "id": "ff1-ch08-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 306"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which cleaning agents should not be used on synthetic rope?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mild detergent"
+      },
+      {
+        "id": "b",
+        "text": "Bleach or strong cleansers"
+      },
+      {
+        "id": "c",
+        "text": "Fabric softener"
+      },
+      {
+        "id": "d",
+        "text": "Lukewarm water"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Do not use bleach or strong cleansers on synthetic rope."
+  },
+  {
+    "id": "ff1-ch08-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 306"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a wet synthetic rope be dried?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In a clothes dryer on high"
+      },
+      {
+        "id": "b",
+        "text": "In the sun"
+      },
+      {
+        "id": "c",
+        "text": "Over a heater"
+      },
+      {
+        "id": "d",
+        "text": "Out of direct sunlight in a hose dryer, hose tower or loosely coiled"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Dry ropes out of direct sunlight and away from heat; UV light can weaken them."
+  },
+  {
+    "id": "ff1-ch08-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 307"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What information must a rope log include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Label/ID, purchase date, use, maintenance, inspection and impact-load incidents"
+      },
+      {
+        "id": "b",
+        "text": "Only the color"
+      },
+      {
+        "id": "c",
+        "text": "Only the length"
+      },
+      {
+        "id": "d",
+        "text": "Only the purchase price"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The log records identification, purchase, use, maintenance and inspection information and any impact loading."
+  },
+  {
+    "id": "ff1-ch08-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 307"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should rope be stored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In direct sunlight"
+      },
+      {
+        "id": "b",
+        "text": "Near gasoline tools"
+      },
+      {
+        "id": "c",
+        "text": "Wet in a bag"
+      },
+      {
+        "id": "d",
+        "text": "In a clean, dry, unheated area with freely circulating air, out of sunlight"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Store rope in a clean, dry, unheated area with free airflow, away from weather, sunlight and chemicals."
+  },
+  {
+    "id": "ff1-ch08-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 308"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What size webbing does the fire service most commonly use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3-inch"
+      },
+      {
+        "id": "b",
+        "text": "6-inch"
+      },
+      {
+        "id": "c",
+        "text": "One-inch"
+      },
+      {
+        "id": "d",
+        "text": "1/2-inch"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The fire service commonly uses one-inch (25 mm) webbing."
+  },
+  {
+    "id": "ff1-ch08-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 308"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which webbing type do firefighters prefer for rescue harnesses because it is easier to tie?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Laid webbing"
+      },
+      {
+        "id": "b",
+        "text": "Natural webbing"
+      },
+      {
+        "id": "c",
+        "text": "Tubular spiral-weave webbing"
+      },
+      {
+        "id": "d",
+        "text": "Flat webbing"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tubular webbing, especially spiral weave, is easier to tie than flat webbing and is preferred for rescue."
+  },
+  {
+    "id": "ff1-ch08-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 309"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which part of the rope is used to tie the knot?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Working end"
+      },
+      {
+        "id": "b",
+        "text": "Running part"
+      },
+      {
+        "id": "c",
+        "text": "Standing part"
+      },
+      {
+        "id": "d",
+        "text": "Bight"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The working end is used to tie the knot or hitch; the running part is used for hoisting or pulling."
+  },
+  {
+    "id": "ff1-ch08-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 309"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does 'dressing' a knot mean?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Coloring the knot"
+      },
+      {
+        "id": "b",
+        "text": "Tightening it until snug and removing all slack"
+      },
+      {
+        "id": "c",
+        "text": "Untying it"
+      },
+      {
+        "id": "d",
+        "text": "Covering it with tape"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Dressing a knot means tightening it and removing all slack."
+  },
+  {
+    "id": "ff1-ch08-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a required qualification of a fire service knot?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hard to untie"
+      },
+      {
+        "id": "b",
+        "text": "Easy to tie and untie, secure under load and keeps rope strength high"
+      },
+      {
+        "id": "c",
+        "text": "Tied with three ropes"
+      },
+      {
+        "id": "d",
+        "text": "Bulky"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Knots must be easy to tie and untie, secure under load and reduce rope strength as little as possible."
+  },
+  {
+    "id": "ff1-ch08-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three bends a rope undergoes when tying a knot?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bight, loop and round turn"
+      },
+      {
+        "id": "b",
+        "text": "Hitch, knot and bend"
+      },
+      {
+        "id": "c",
+        "text": "Twist, turn, pull"
+      },
+      {
+        "id": "d",
+        "text": "Lay, braid and kern"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The bight, loop and round turn are the bends that make up knots and hitches."
+  },
+  {
+    "id": "ff1-ch08-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of an overhand safety knot?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To prevent the running end from slipping back through the knot"
+      },
+      {
+        "id": "b",
+        "text": "To hoist an axe"
+      },
+      {
+        "id": "c",
+        "text": "To tie webbing"
+      },
+      {
+        "id": "d",
+        "text": "To join two ropes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An overhand safety eliminates the danger of the running end slipping back through the knot."
+  },
+  {
+    "id": "ff1-ch08-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 311"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a clove hitch not appropriate for life safety applications?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is too hard to tie"
+      },
+      {
+        "id": "b",
+        "text": "It uses too much rope"
+      },
+      {
+        "id": "c",
+        "text": "It is too strong"
+      },
+      {
+        "id": "d",
+        "text": "Repeated loading and unloading can cause it to fail"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Repeated loading and unloading can cause a clove hitch to fail, so it is not for life safety."
+  },
+  {
+    "id": "ff1-ch08-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 311"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which knot is the foundation for the entire family of figure-eight knots?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clove hitch"
+      },
+      {
+        "id": "b",
+        "text": "Water knot"
+      },
+      {
+        "id": "c",
+        "text": "Half-hitch"
+      },
+      {
+        "id": "d",
+        "text": "Figure-eight"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The figure-eight is the foundation knot for the whole figure-eight family and can also be a stopper knot."
+  },
+  {
+    "id": "ff1-ch08-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 311"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the figure-eight bend used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tying webbing"
+      },
+      {
+        "id": "b",
+        "text": "Stabilizing vehicles"
+      },
+      {
+        "id": "c",
+        "text": "Joining ropes of equal diameters"
+      },
+      {
+        "id": "d",
+        "text": "Hoisting a pike pole"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The figure-eight bend is used primarily on life safety rope to tie ropes of equal diameters together."
+  },
+  {
+    "id": "ff1-ch08-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 313"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which knot is preferred for joining two pieces of webbing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Figure-eight bend"
+      },
+      {
+        "id": "b",
+        "text": "Clove hitch"
+      },
+      {
+        "id": "c",
+        "text": "Bowline"
+      },
+      {
+        "id": "d",
+        "text": "Water knot"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The water knot is preferred for joining webbing; leave at least 3 inches (75 mm) of tail."
+  },
+  {
+    "id": "ff1-ch08-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 313"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which item does OSHA prohibit hoisting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Axes"
+      },
+      {
+        "id": "b",
+        "text": "Pike poles"
+      },
+      {
+        "id": "c",
+        "text": "Pressurized cylinders such as SCBA"
+      },
+      {
+        "id": "d",
+        "text": "Ladders"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "For safety, OSHA prohibits hoisting pressurized cylinders such as SCBA."
+  },
+  {
+    "id": "ff1-ch08-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 313"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of a tag line when hoisting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To attach a pulley"
+      },
+      {
+        "id": "b",
+        "text": "To carry the load"
+      },
+      {
+        "id": "c",
+        "text": "A non-load-bearing line that keeps tools from spinning or snagging"
+      },
+      {
+        "id": "d",
+        "text": "To anchor the hoist"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tag lines are non-load-bearing and help prevent tools from spinning or snagging while being hoisted."
+  },
+  {
+    "id": "ff1-ch08-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 314"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a mechanical advantage in rope work?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A pulley system that redistributes force so lifting is easier"
+      },
+      {
+        "id": "b",
+        "text": "A stronger knot"
+      },
+      {
+        "id": "c",
+        "text": "A heavier rope"
+      },
+      {
+        "id": "d",
+        "text": "A longer rope"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Pulleys can make hoisting easier by creating a mechanical advantage that redistributes force."
+  },
+  {
+    "id": "ff1-ch08-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 315"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a general hoisting safety guideline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Work alone at heights"
+      },
+      {
+        "id": "b",
+        "text": "Hoist charged hoselines with the bale open"
+      },
+      {
+        "id": "c",
+        "text": "Hoist near power lines freely"
+      },
+      {
+        "id": "d",
+        "text": "Use the hand-over-hand method to keep control of the rope"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Use hand-over-hand to maintain control, stand balanced, work in teams and keep clear of power lines."
+  },
+  {
+    "id": "ff1-ch08-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 316"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you hoist a ladder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tie a clove hitch on the bottom rung"
+      },
+      {
+        "id": "b",
+        "text": "Tie a water knot on the beams"
+      },
+      {
+        "id": "c",
+        "text": "Tie a figure-eight on a bight, slip it through two rungs about one-third from the top, loop it over the top, and add a tag line"
+      },
+      {
+        "id": "d",
+        "text": "Use only the tag line"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tie a figure-eight on a bight through two rungs about a third from the top, slip it over the top, and attach a tag line near the bottom."
+  },
+  {
+    "id": "ff1-ch08-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 316"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What type of rope should never be used during rescue operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Low-stretch rope"
+      },
+      {
+        "id": "b",
+        "text": "Life safety rope"
+      },
+      {
+        "id": "c",
+        "text": "Utility rope"
+      },
+      {
+        "id": "d",
+        "text": "Static kernmantle"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Personnel should never use utility rope during rescue operations; use life safety rope instead."
+  },
+  {
+    "id": "ff1-ch08-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 317"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before using rope to stabilize an object, you must be sure that:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only one firefighter is present"
+      },
+      {
+        "id": "b",
+        "text": "The rope is wet"
+      },
+      {
+        "id": "c",
+        "text": "The rope is new"
+      },
+      {
+        "id": "d",
+        "text": "The rope, anchor point and knots can hold the object's weight and personnel are clear"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Ensure the rope and anchor can hold the weight, knots are tight with safeties, attachments are secure, and personnel are clear."
   }
 ]

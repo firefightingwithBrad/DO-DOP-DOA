@@ -72,13 +72,14 @@ describe('curriculum (IFSTA)', () => {
     }
   });
 
-  it('ships Colorado CDL practice items only as unreviewed drafts with page references inside each section', () => {
-    const items = validatePracticeItems(cdlDrafts, curriculum, 'CDL drafts');
+  it('ships Colorado CDL practice items with page references inside each section', () => {
+    const drafts = validatePracticeItems(cdlDrafts, curriculum, 'CDL drafts');
+    expect(drafts.every((i) => i.reviewStatus !== 'reviewed' && i.sourceRef.sourceId === 'co-cdl-2023')).toBe(true);
+    const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice').filter((i) => i.sourceRef.sourceId === 'co-cdl-2023');
+    const items = [...drafts, ...approved];
     const ranges: Record<number, [number, number]> = { 2: [16, 55], 5: [62, 70], 11: [119, 126] };
     for (const unit of [2, 5, 11]) expect(items.filter((i) => i.sourceRef.unit === unit).length).toBeGreaterThanOrEqual(30);
     for (const item of items) {
-      expect(item.reviewStatus).not.toBe('reviewed');
-      expect(item.sourceRef.sourceId).toBe('co-cdl-2023');
       const page = Number(item.sourceRef.pages?.match(/^p\. (\d+)$/)?.[1]);
       const [first, last] = ranges[item.sourceRef.unit];
       expect([item.id, page >= first && page <= last]).toEqual([item.id, true]);

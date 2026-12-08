@@ -50,8 +50,18 @@ export interface Reading {
   unit: number;
   /** Only set once verified against the source. Null means "show the number only". */
   title: string | null;
+  /** Page range in the source, e.g. "pp. 8-41". Only set once verified against the source. */
+  pages?: string;
+  /** Section headings from the source, as navigation references only (no source text). */
+  sections?: SectionRef[];
   links: AuthorizedLink[];
   studyMaterials: StudyMaterial[];
+}
+
+export interface SectionRef {
+  title: string;
+  /** First page of the section in the source. */
+  page?: number;
 }
 
 export interface Track {
@@ -165,6 +175,15 @@ export function validateCurriculum(raw: unknown): Curriculum {
     if (!sourceIds.has(r.sourceId as string)) problems.push(`${where}: unknown sourceId ${String(r.sourceId)}`);
     if (!isPositiveInt(r.unit)) problems.push(`${where}: unit must be a positive integer`);
     if (r.title !== null && !isNonEmptyString(r.title)) problems.push(`${where}: title must be null or text`);
+    if (r.pages !== undefined && !isNonEmptyString(r.pages)) problems.push(`${where}: pages must be text when present`);
+    if (r.sections !== undefined) {
+      if (!Array.isArray(r.sections)) problems.push(`${where}: sections must be an array`);
+      else
+        r.sections.forEach((sec, j) => {
+          if (!isObj(sec) || !isNonEmptyString(sec.title)) problems.push(`${where}.sections[${j}]: title is required`);
+          else if (sec.page !== undefined && !isPositiveInt(sec.page)) problems.push(`${where}.sections[${j}]: page must be a positive integer`);
+        });
+    }
     if (!Array.isArray(r.links)) problems.push(`${where}: links must be an array`);
     else
       r.links.forEach((l, j) => {

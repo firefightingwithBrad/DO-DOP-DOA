@@ -9,7 +9,9 @@ import { colors, spacing } from '@/ui/theme';
 export function sourceRefLabel(item: PracticeItem): string {
   const source = getSource(item.sourceRef.sourceId);
   const base = `${source?.shortName ?? item.sourceRef.sourceId} ${source?.unitLabel ?? ''} ${item.sourceRef.unit}`.replace(/\s+/g, ' ');
-  return item.sourceRef.pages ? `${base} · ${item.sourceRef.pages}` : base;
+  const label = item.sourceRef.pages ? `${base} · ${item.sourceRef.pages}` : base;
+  // Only visible in review mode (dev builds); production never loads unreviewed items.
+  return item.reviewStatus === 'reviewed' ? label : `${label} · DRAFT, not yet reviewed`;
 }
 
 export function BookmarkButton({ itemId }: { itemId: string }) {

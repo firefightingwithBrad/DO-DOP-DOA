@@ -51,7 +51,9 @@
     "test": "jest",
     "validate-content": "jest __tests__/content.test.ts",
     "check": "npm run typecheck && npm run lint && npm test",
-    "icons": "python3 scripts/build-icons.py"
+    "icons": "python3 scripts/build-icons.py",
+    "start:review": "EXPO_PUBLIC_SHOW_UNREVIEWED=1 expo start",
+    "review": "node scripts/review-drafts.mjs"
   },
   "private": true,
   "jest": {

@@ -1,7 +1,7 @@
 import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
 import reviewed from '@/content/practice/reviewed.json';
 import type { MultipleChoiceQuestion } from '@/content/schema';
-import { filterPracticeItems, itemsForMode, loadPracticeItems, practiceItems, scoreQuiz } from '@/lib/practice';
+import { allPracticeContent, filterPracticeItems, itemsForMode, loadPracticeItems, practiceItems, scoreQuiz } from '@/lib/practice';
 import { buildAttempt, buildSession, resolveItems } from '@/lib/session';
 import { initialState, studyReducer } from '@/state/study-state';
 
@@ -10,6 +10,15 @@ const bank = loadPracticeItems(fixtures);
 const ids = (items: { id: string }[]) => items.map((i) => i.id).sort();
 
 describe('review gating', () => {
+  it('approved IFSTA items appear in quiz and flashcard modes for every chapter', () => {
+    for (let ch = 1; ch <= 19; ch++) {
+      const readingId = `ifsta-paad-4e-ch${String(ch).padStart(2, '0')}`;
+      const chapter = filterPracticeItems(practiceItems, { readingId });
+      expect(itemsForMode(chapter, 'quiz').length).toBeGreaterThanOrEqual(30);
+    }
+    expect(itemsForMode(practiceItems, 'flashcards').length).toBeGreaterThan(0);
+  });
+
   it('hides unreviewed items by default (production behavior)', () => {
     expect(ids(bank)).toEqual(['fixture-card-sec05', 'fixture-card-shared-ch02', 'fixture-q-ch02', 'fixture-q-ch16', 'fixture-q-sec05']);
     expect(bank.every((i) => i.reviewStatus === 'reviewed')).toBe(true);
@@ -22,7 +31,8 @@ describe('review gating', () => {
     expect(ids(preview)).not.toContain('fixture-card-retired');
   });
 
-  it('the app bank is built from reviewed content only', () => {
+  it('the app bank shows reviewed content only, even though drafts ship in the bundle', () => {
+    expect(allPracticeContent.length).toBeGreaterThanOrEqual((reviewed as unknown[]).length);
     expect(practiceItems).toEqual(loadPracticeItems(reviewed));
     expect(practiceItems.every((i) => i.reviewStatus === 'reviewed')).toBe(true);
   });
@@ -90,7 +100,7 @@ describe('quiz scoring and sessions', () => {
     const session = buildSession(bank, 'flashcards', { bookmarkedOnly: true }, new Set(['fixture-card-sec05', 'fixture-q-ch02']), AT)!;
     expect(session.itemIds).toEqual(['fixture-card-sec05']);
     expect(buildSession(bank, 'flashcards', { trackId: 'driver-operator-aerial', readingId: 'ifsta-paad-4e-ch16' }, new Set(), AT)).toBeNull();
-    expect(buildSession(practiceItems, 'quiz', {}, new Set(), AT)).toBeNull();
+    expect(buildSession([], 'quiz', {}, new Set(), AT)).toBeNull();
   });
 
   it('toggles bookmarks on and off', () => {

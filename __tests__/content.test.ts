@@ -3,6 +3,7 @@ import path from 'node:path';
 
 import rawCurriculum from '@/content/curriculum.json';
 import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
+import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewed from '@/content/practice/reviewed.json';
 import { ContentValidationError, validateCurriculum, validatePracticeItems } from '@/content/schema';
 import { curriculum, getTrack, getTracks, groupReadingsBySource } from '@/lib/curriculum';
@@ -31,18 +32,40 @@ describe('curriculum (CBFPD July 2026)', () => {
     expect(getTrack('driver-operator-aerial')!.readingIds).toEqual([...range(15, 19), ...cdl]);
   });
 
-  it('uses the specified editions and CDL section names, with no invented chapter titles', () => {
+  it('uses the specified editions, CDL section names and verified IFSTA chapter titles', () => {
     const [ifsta, cdl] = curriculum.sources;
     expect(ifsta).toMatchObject({ title: 'Pumping and Aerial Apparatus Driver/Operator Handbook', edition: '4th Edition' });
     expect(cdl).toMatchObject({ title: 'Colorado Commercial Driver’s License Manual', edition: '2023 Printing' });
     const titles = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.title]));
     expect(titles).toEqual({ 2: 'Driver Safety', 5: 'Air Brakes', 11: 'Vehicle Inspection Test' });
-    expect(curriculum.readings.filter((r) => r.sourceId === 'ifsta-paad-4e').every((r) => r.title === null)).toBe(true);
+    const ifstaReadings = curriculum.readings.filter((r) => r.sourceId === 'ifsta-paad-4e');
+    expect(ifstaReadings).toHaveLength(19);
+    // Verified against the 4th Edition table of contents.
+    expect(ifstaReadings.find((r) => r.unit === 1)).toMatchObject({ title: 'General Apparatus Visual/Operational Checks', pages: 'pp. 7-50' });
+    expect(ifstaReadings.find((r) => r.unit === 19)).toMatchObject({ title: 'Aerial Apparatus Strategies and Tactics', pages: 'pp. 685-720' });
+    for (const r of ifstaReadings) {
+      expect(r.title).toBeTruthy();
+      expect(r.sections?.length).toBeGreaterThan(0);
+    }
   });
 
-  it('ships no links, study material or practice items that were not supplied', () => {
+  it('ships no links or study material that were not supplied, and only properly approved practice items', () => {
     expect(curriculum.readings.every((r) => r.links.length === 0 && r.studyMaterials.length === 0)).toBe(true);
-    expect(reviewed).toEqual([]);
+    // Every approved item must carry who reviewed it and when (validated), and come from the
+    // review tool rather than being hand-marked; approval moves items out of the drafts file.
+    const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice');
+    expect(approved.every((i) => i.reviewStatus === 'reviewed' && i.reviewedBy && i.reviewedOn)).toBe(true);
+    const draftIds = new Set((ifstaDrafts as { id: string }[]).map((i) => i.id));
+    expect(approved.filter((i) => draftIds.has(i.id))).toEqual([]);
+  });
+
+  it('ships IFSTA practice items only as unreviewed drafts with page references', () => {
+    const items = validatePracticeItems(ifstaDrafts, curriculum, 'IFSTA drafts');
+    for (const item of items) {
+      expect(item.reviewStatus).not.toBe('reviewed');
+      expect(item.sourceRef.sourceId).toBe('ifsta-paad-4e');
+      expect(item.sourceRef.pages).toMatch(/^pp?\. \d+/);
+    }
   });
 
   it('excludes Tender everywhere in content and screens', () => {
@@ -80,7 +103,7 @@ describe('curriculum (CBFPD July 2026)', () => {
 describe('practice content validation', () => {
   it('accepts the fixtures and the production bank', () => {
     expect(validatePracticeItems(fixtures, curriculum)).toHaveLength(8);
-    expect(validatePracticeItems(reviewed, curriculum)).toHaveLength(0);
+    expect(() => validatePracticeItems(reviewed, curriculum)).not.toThrow();
   });
 
   it.each([

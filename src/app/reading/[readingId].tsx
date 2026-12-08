@@ -83,6 +83,7 @@ export default function ReadingScreen() {
         <Body style={{ fontWeight: '700' }}>{source.title}</Body>
         <Body muted>
           {source.edition} · {source.unitLabel} {reading.unit}
+          {reading.pages ? ` · ${reading.pages}` : ''}
         </Body>
         {reading.title === null ? (
           <Body muted style={[shared.small, { color: colors.textFaint }]}>
@@ -93,6 +94,20 @@ export default function ReadingScreen() {
           {curriculum.curriculumVersion.label}
         </Body>
       </Card>
+
+      {reading.sections?.length ? (
+        <View style={shared.gapSm}>
+          <SectionHeader title="In this chapter" />
+          <Card>
+            {reading.sections.map((sec) => (
+              <View key={sec.title} style={[shared.row, { justifyContent: 'space-between', gap: spacing.md }]}>
+                <Body style={{ flex: 1 }}>{sec.title}</Body>
+                {sec.page ? <Body muted>p. {sec.page}</Body> : null}
+              </View>
+            ))}
+          </Card>
+        </View>
+      ) : null}
 
       <View style={shared.gapSm}>
         <SectionHeader title="Counts toward" />

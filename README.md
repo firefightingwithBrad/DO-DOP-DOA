@@ -192,6 +192,9 @@ flashcards, keep screen on) are saved on the device.
 - Voice: the learner picks from the English voices installed on the device (`src/lib/voices.ts`), most natural
   first (Apple Premium/Enhanced, Google high-quality, browser Natural voices); novelty voices are hidden. The
   tab explains how to download free Premium voices on iPhone and Android.
+- Pacing: questions and answers are spoken in parts (prompt, each choice, answer, explanation) with short
+  pauses, later questions get a varied lead-in ("Next one."), the answer wording varies, and ranges and math
+  are read aloud naturally ("120 to 140", "2 times 4 equals 8").
 
 ## Project layout
 

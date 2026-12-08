@@ -318,3 +318,85 @@ describe('Go Mode voices', () => {
     engine.stop();
   });
 });
+
+describe('Go Mode natural pacing', () => {
+  const { leadInFor, PAUSE_AFTER_PROMPT_MS, PAUSE_BETWEEN_CHOICES_MS } = jest.requireActual('@/lib/go-mode') as typeof import('@/lib/go-mode');
+  const q: MultipleChoiceQuestion = {
+    id: 'pace',
+    kind: 'multipleChoice',
+    readingId: 'ifsta-paad-4e-ch02',
+    sourceRef: { sourceId: 'ifsta-paad-4e', unit: 2 },
+    reviewStatus: 'reviewed',
+    prompt: 'What range is normal',
+    choices: [
+      { id: 'a', text: '120-140 psi' },
+      { id: 'b', text: '55-65 psi' },
+    ],
+    answerId: 'a',
+    explanation: 'Friction loss = 2 x 4 x 5 = 40 psi.',
+  };
+
+  test('splits the question and answer where a person would pause', () => {
+    const s = scriptFor(q, { readChoices: true, readExplanation: true });
+    expect(s.questionParts).toEqual(['What range is normal.', 'A. 120 to 140 P S I.', 'B. 55 to 65 P S I.']);
+    expect(s.answerParts).toEqual(['The answer is A. 120 to 140 P S I.', 'Friction loss equals 2 times 4 times 5 equals 40 P S I.']);
+    expect(s.question).toBe(s.questionParts.join(' '));
+  });
+
+  test('varies how the answer is said', () => {
+    const phrasings = new Set([0, 1, 2, 3].map((p) => scriptFor(q, { readChoices: true, readExplanation: false }, p).answer));
+    expect(phrasings.size).toBe(4);
+    for (const a of phrasings) expect(a).toContain('A. 120 to 140 P S I.');
+  });
+
+  test('says math the way a person would', () => {
+    expect(toSpoken('25 psi x (4 - 1) = 75 psi, about 350-500 feet, 15-20 minutes')).toBe(
+      '25 P S I times (4 minus 1) equals 75 P S I, about 350 to 500 feet, 15 to 20 minutes',
+    );
+  });
+
+  test('varied lead-ins before later questions', () => {
+    expect(new Set([0, 0.2, 0.4, 0.6, 0.8, 0.99].map((r) => leadInFor(7, r))).size).toBe(6);
+    expect(leadInFor(7, 0.99)).toBe('Question 7.');
+  });
+
+  test('the player pauses after the prompt and between choices, and adds a lead-in to the next question', () => {
+    jest.useFakeTimers();
+    const spoken: string[] = [];
+    let pending: SpeakOptions | null = null;
+    const engine = new GoModeEngine({
+      speak: (text, o) => {
+        spoken.push(text);
+        pending = o;
+      },
+      stopSpeaking: async () => {
+        pending = null;
+      },
+      createSession: () => ({ start: async () => undefined, setNowPlaying: () => undefined, setPaused: () => undefined, stop: async () => undefined }),
+      random: () => 0,
+    });
+    const done = () => {
+      const p = pending;
+      pending = null;
+      p?.onDone();
+    };
+    const pool = goModePool(items, settings({ trackId: 'driver-operator-pumper', includeFlashcards: false }));
+    engine.setInput({ pool, settings: settings({ trackId: 'driver-operator-pumper', includeFlashcards: false, thinkSeconds: 5 }), introText: 'Intro.' });
+    engine.start();
+    done();
+    const parts = engine.getState().script!.questionParts;
+    expect(spoken[1]).toBe(parts[0]);
+    done();
+    jest.advanceTimersByTime(PAUSE_AFTER_PROMPT_MS - 50);
+    expect(spoken).toHaveLength(2);
+    jest.advanceTimersByTime(60);
+    expect(spoken[2]).toBe(parts[1]);
+    done();
+    jest.advanceTimersByTime(PAUSE_BETWEEN_CHOICES_MS + 10);
+    expect(spoken[3]).toBe(parts[2]);
+    engine.skip();
+    expect(spoken[spoken.length - 1]).toBe('Next one.');
+    engine.stop();
+    jest.useRealTimers();
+  });
+});

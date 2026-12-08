@@ -1,5 +1,15 @@
 import type { PracticeItem } from '@/content/schema';
-import { buildGoQueue, GAP_AFTER_ANSWER_MS, scriptFor, type GoModeSettings, type GoScript } from '@/lib/go-mode';
+import {
+  buildGoQueue,
+  GAP_AFTER_ANSWER_MS,
+  leadInFor,
+  PAUSE_AFTER_PROMPT_MS,
+  PAUSE_BETWEEN_CHOICES_MS,
+  PAUSE_IN_ANSWER_MS,
+  scriptFor,
+  type GoModeSettings,
+  type GoScript,
+} from '@/lib/go-mode';
 import type { GoAudioSession, SpeakOptions } from '@/lib/go-mode-audio.types';
 
 export type GoPhase = 'idle' | 'intro' | 'question' | 'thinking' | 'answer' | 'gap';
@@ -165,6 +175,26 @@ export class GoModeEngine {
     });
   }
 
+  /** Speaks parts one at a time, with a short silence between them, then calls `then`. */
+  private sayParts(run: number, parts: readonly string[], gapAfter: (index: number) => number, then: () => void) {
+    const step = (i: number) => {
+      if (i >= parts.length) {
+        then();
+        return;
+      }
+      this.say(run, parts[i], () => {
+        if (i === parts.length - 1) {
+          then();
+          return;
+        }
+        this.timeout = setTimeout(() => {
+          if (run === this.token) step(i + 1);
+        }, gapAfter(i));
+      });
+    };
+    step(0);
+  }
+
   private nextItem(): PracticeItem | null {
     const items = this.input.pool;
     if (!items.length) return null;
@@ -187,17 +217,27 @@ export class GoModeEngine {
       return;
     }
     const count = this.state.count + 1;
-    this.update({ item, script: scriptFor(item, this.input.settings), count });
+    // Vary the wording of the answer so it doesn't sound like the same recording every time.
+    const script = scriptFor(item, this.input.settings, Math.floor(this.random() * 12));
+    this.update({ item, script, count });
     this.session?.setNowPlaying(`Question ${count}`);
     this.input.onListened?.();
-    this.playQuestion(run);
+    // The intro already announced the first question; later ones get a short lead-in.
+    this.playQuestion(run, count > 1 ? leadInFor(count, this.random()) : undefined);
   }
 
-  private playQuestion(run: number) {
+  private playQuestion(run: number, leadIn?: string) {
     const script = this.state.script;
     if (!script) return;
     this.update({ phase: 'question', secondsLeft: 0 });
-    this.say(run, script.question, () => this.startThinking(run, this.input.settings.thinkSeconds));
+    const parts = leadIn ? [leadIn, ...script.questionParts] : script.questionParts;
+    const promptIndex = leadIn ? 1 : 0;
+    this.sayParts(
+      run,
+      parts,
+      (i) => (i < promptIndex ? PAUSE_BETWEEN_CHOICES_MS : i === promptIndex ? PAUSE_AFTER_PROMPT_MS : PAUSE_BETWEEN_CHOICES_MS),
+      () => this.startThinking(run, this.input.settings.thinkSeconds),
+    );
   }
 
   private startThinking(run: number, seconds: number) {
@@ -218,7 +258,7 @@ export class GoModeEngine {
     const script = this.state.script;
     if (!script) return;
     this.update({ phase: 'answer', secondsLeft: 0 });
-    this.say(run, script.answer, () => {
+    this.sayParts(run, script.answerParts, () => PAUSE_IN_ANSWER_MS, () => {
       this.update({ phase: 'gap' });
       this.timeout = setTimeout(() => {
         if (run === this.token) this.playNext(run);

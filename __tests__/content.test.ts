@@ -61,7 +61,6 @@ describe('curriculum (CBFPD July 2026)', () => {
 
   it('ships IFSTA practice items only as unreviewed drafts with page references', () => {
     const items = validatePracticeItems(ifstaDrafts, curriculum, 'IFSTA drafts');
-    expect(items.length).toBeGreaterThan(0);
     for (const item of items) {
       expect(item.reviewStatus).not.toBe('reviewed');
       expect(item.sourceRef.sourceId).toBe('ifsta-paad-4e');

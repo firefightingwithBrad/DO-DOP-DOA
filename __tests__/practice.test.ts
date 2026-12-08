@@ -10,6 +10,15 @@ const bank = loadPracticeItems(fixtures);
 const ids = (items: { id: string }[]) => items.map((i) => i.id).sort();
 
 describe('review gating', () => {
+  it('approved IFSTA items appear in quiz and flashcard modes for every chapter', () => {
+    for (let ch = 1; ch <= 19; ch++) {
+      const readingId = `ifsta-paad-4e-ch${String(ch).padStart(2, '0')}`;
+      const chapter = filterPracticeItems(practiceItems, { readingId });
+      expect(itemsForMode(chapter, 'quiz').length).toBeGreaterThanOrEqual(30);
+    }
+    expect(itemsForMode(practiceItems, 'flashcards').length).toBeGreaterThan(0);
+  });
+
   it('hides unreviewed items by default (production behavior)', () => {
     expect(ids(bank)).toEqual(['fixture-card-sec05', 'fixture-card-shared-ch02', 'fixture-q-ch02', 'fixture-q-ch16', 'fixture-q-sec05']);
     expect(bank.every((i) => i.reviewStatus === 'reviewed')).toBe(true);
@@ -23,7 +32,7 @@ describe('review gating', () => {
   });
 
   it('the app bank shows reviewed content only, even though drafts ship in the bundle', () => {
-    expect(allPracticeContent.length).toBeGreaterThan((reviewed as unknown[]).length);
+    expect(allPracticeContent.length).toBeGreaterThanOrEqual((reviewed as unknown[]).length);
     expect(practiceItems).toEqual(loadPracticeItems(reviewed));
     expect(practiceItems.every((i) => i.reviewStatus === 'reviewed')).toBe(true);
   });

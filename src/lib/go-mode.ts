@@ -33,6 +33,8 @@ export interface GoModeSettings {
   rate: number;
   /** Keep the screen awake while Go Mode is open (handy on a dash or treadmill mount). */
   keepScreenOn: boolean;
+  /** Device voice identifier. Null = the most natural installed voice. */
+  voiceId: string | null;
 }
 
 export const DEFAULT_GO_MODE_SETTINGS: GoModeSettings = {
@@ -43,6 +45,7 @@ export const DEFAULT_GO_MODE_SETTINGS: GoModeSettings = {
   includeFlashcards: true,
   rate: 1,
   keepScreenOn: true,
+  voiceId: null,
 };
 
 /** Pause after the answer before the next question starts. */
@@ -66,6 +69,7 @@ export function parseGoModeSettings(v: unknown): GoModeSettings {
     readExplanation: bool(v.readExplanation, d.readExplanation),
     includeFlashcards: bool(v.includeFlashcards, d.includeFlashcards),
     keepScreenOn: bool(v.keepScreenOn, d.keepScreenOn),
+    voiceId: typeof v.voiceId === 'string' && v.voiceId.length < 300 ? v.voiceId : null,
   };
 }
 

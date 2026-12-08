@@ -189,6 +189,9 @@ flashcards, keep screen on) are saved on the device.
   the think time. iOS mixes with your music and lowers it only while speaking. Android shows play/pause in
   the notification and pauses other music while Go Mode runs. No microphone permission is requested.
 - The web version speaks only while the page is open.
+- Voice: the learner picks from the English voices installed on the device (`src/lib/voices.ts`), most natural
+  first (Apple Premium/Enhanced, Google high-quality, browser Natural voices); novelty voices are hidden. The
+  tab explains how to download free Premium voices on iPhone and Android.
 
 ## Project layout
 

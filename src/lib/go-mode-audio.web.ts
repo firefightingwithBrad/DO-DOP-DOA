@@ -1,6 +1,7 @@
 import * as Speech from 'expo-speech';
 
 import type { GoAudioSession, SpeakOptions } from '@/lib/go-mode-audio.types';
+import type { DeviceVoice } from '@/lib/voices';
 
 export type { GoAudioSession, SpeakOptions } from '@/lib/go-mode-audio.types';
 
@@ -22,6 +23,7 @@ export function createGoAudioSession(): GoAudioSession {
 export function speak(text: string, options: SpeakOptions): void {
   Speech.speak(text, {
     rate: options.rate,
+    voice: options.voice,
     language: 'en-US',
     onDone: options.onDone,
     onStopped: options.onStopped,
@@ -43,5 +45,14 @@ export function primeSpeech(): void {
     if (synth && typeof SpeechSynthesisUtterance !== 'undefined') synth.speak(new SpeechSynthesisUtterance(' '));
   } catch {
     // Speech is unavailable; the player screen shows a note and its own Start button.
+  }
+}
+
+/** Voices installed on this device (or browser). */
+export async function getDeviceVoices(): Promise<DeviceVoice[]> {
+  try {
+    return await Speech.getAvailableVoicesAsync();
+  } catch {
+    return [];
   }
 }

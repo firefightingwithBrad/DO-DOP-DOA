@@ -8,6 +8,7 @@ import { APP_NAME } from '@/config/brand';
 import { getTrack } from '@/lib/curriculum';
 import { goModePool } from '@/lib/go-mode';
 import { practiceItems } from '@/lib/practice';
+import { useDeviceVoices } from '@/lib/use-device-voices';
 import { useGoModePlayer, type GoPhase } from '@/lib/use-go-mode-player';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Button, EmptyState, Icon, Screen } from '@/ui/components';
@@ -62,7 +63,9 @@ export default function GoModePlayerScreen() {
   const pool = goModePool(practiceItems, settings);
   const insets = useSafeAreaInsets();
 
+  const { voice, loaded: voicesLoaded } = useDeviceVoices(settings.voiceId);
   const player = useGoModePlayer({
+    voice,
     pool,
     settings,
     appName: APP_NAME,
@@ -74,11 +77,11 @@ export default function GoModePlayerScreen() {
 
   const autostarted = useRef(false);
   useEffect(() => {
-    if (autostart === '1' && !autostarted.current && pool.length) {
+    if (autostart === '1' && voicesLoaded && !autostarted.current && pool.length) {
       autostarted.current = true;
       engine.start();
     }
-  }, [autostart, pool.length, engine]);
+  }, [autostart, voicesLoaded, pool.length, engine]);
 
   if (!track || pool.length === 0) {
     return (

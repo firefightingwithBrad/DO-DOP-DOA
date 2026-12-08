@@ -1,13 +1,16 @@
 import { router } from 'expo-router';
-import { Platform, Switch, View } from 'react-native';
+import { useState } from 'react';
+import { Platform, Pressable, Switch, View } from 'react-native';
 
 import { getTrack } from '@/lib/curriculum';
 import { goModePool, goModeTracks, SPEECH_RATE_OPTIONS, THINK_TIME_OPTIONS, type GoModeSettings } from '@/lib/go-mode';
-import { primeSpeech } from '@/lib/go-mode-audio';
+import { primeSpeech, speak, stopSpeaking } from '@/lib/go-mode-audio';
 import { practiceItems } from '@/lib/practice';
+import { useDeviceVoices } from '@/lib/use-device-voices';
+import { VOICE_SAMPLE } from '@/lib/voices';
 import { useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, Chip, EmptyState, Eyebrow, Heading, Screen, SectionHeader, shared } from '@/ui/components';
-import { colors } from '@/ui/theme';
+import { colors, radius, spacing } from '@/ui/theme';
 
 function ToggleRow({ label, detail, value, onChange, testID }: { label: string; detail?: string; value: boolean; onChange: (v: boolean) => void; testID: string }) {
   return (
@@ -33,6 +36,12 @@ function ToggleRow({ label, detail, value, onChange, testID }: { label: string; 
   );
 }
 
+const VOICE_HELP = Platform.select({
+  ios: 'Want a more natural voice? Download a free Premium or Enhanced voice in Settings > General > Read & Speak > Voices > English (on older iOS: Settings > Accessibility > Spoken Content > Voices). Ava, Zoe, Evan and Nathan (Premium) sound the most human. Then come back here and pick it.',
+  android: 'Want a more natural voice? In Settings, search for "Text-to-speech", choose Speech Services by Google, then install English voice data. Voices marked "Needs internet" sound the most natural but use data.',
+  default: 'Voices come from your browser. Edge and Chrome include natural-sounding online voices. The iPhone and Android apps can use the phone\'s Premium voices offline.',
+});
+
 export default function GoModeSetupScreen() {
   const { state, dispatch } = useStudy();
   // Default to the track the learner was last studying.
@@ -44,6 +53,14 @@ export default function GoModeSetupScreen() {
   const set = (patch: Partial<GoModeSettings>) => dispatch({ type: 'setGoMode', settings: { ...settings, ...patch } });
 
   const pool = goModePool(practiceItems, settings);
+  const voices = useDeviceVoices(settings.voiceId);
+  const [showAllVoices, setShowAllVoices] = useState(false);
+  const shownVoices = showAllVoices ? voices.choices : voices.choices.slice(0, 6);
+  const preview = (voiceId: string | undefined) => {
+    primeSpeech();
+    stopSpeaking().catch(() => undefined);
+    speak(VOICE_SAMPLE, { rate: settings.rate, voice: voiceId, onDone: () => undefined });
+  };
   const questionCount = pool.filter((i) => i.kind === 'multipleChoice').length;
   const cardCount = pool.length - questionCount;
 
@@ -96,6 +113,67 @@ export default function GoModeSetupScreen() {
             <Chip key={s} label={`${s} sec`} selected={settings.thinkSeconds === s} onPress={() => set({ thinkSeconds: s })} />
           ))}
         </View>
+      </View>
+
+      <View style={shared.gapSm}>
+        <SectionHeader title="Voice" detail="Tap a voice to hear it. Natural voices are listed first." />
+        {!voices.loaded ? (
+          <Body muted>Loading voices…</Body>
+        ) : voices.choices.length === 0 ? (
+          <Body muted>Go Mode will use this device’s default voice.</Body>
+        ) : (
+          <Card style={{ gap: 0, paddingVertical: spacing.xs }}>
+            {shownVoices.map((v) => {
+              const selected = voices.voice === v.id;
+              return (
+                <Pressable
+                  key={v.id}
+                  testID={`voice-${v.id}`}
+                  accessibilityRole="radio"
+                  accessibilityState={{ checked: selected }}
+                  accessibilityLabel={`${v.label}, ${v.detail}`}
+                  onPress={() => {
+                    set({ voiceId: v.id });
+                    preview(v.id);
+                  }}
+                  style={({ pressed }) => [shared.row, { minHeight: 52, paddingVertical: spacing.sm }, pressed && { opacity: 0.7 }]}>
+                  <View
+                    style={{
+                      width: 22,
+                      height: 22,
+                      borderRadius: radius.pill,
+                      borderWidth: 2,
+                      borderColor: selected ? colors.gold : colors.border,
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                    }}>
+                    {selected ? <View style={{ width: 10, height: 10, borderRadius: radius.pill, backgroundColor: colors.gold }} /> : null}
+                  </View>
+                  <View style={{ flex: 1 }}>
+                    <Body style={{ fontWeight: '700' }}>{v.label}</Body>
+                    {v.detail ? (
+                      <Body muted style={shared.small}>
+                        {v.detail}
+                      </Body>
+                    ) : null}
+                  </View>
+                </Pressable>
+              );
+            })}
+            {voices.choices.length > 6 ? (
+              <Button
+                label={showAllVoices ? 'Show fewer voices' : `Show all ${voices.choices.length} voices`}
+                variant="ghost"
+                onPress={() => setShowAllVoices(!showAllVoices)}
+                style={{ marginVertical: spacing.sm }}
+              />
+            ) : null}
+          </Card>
+        )}
+        <Button label="Play sample" variant="secondary" icon={{ ios: 'speaker.wave.2.fill', android: 'volume_up', web: 'volume_up' }} onPress={() => preview(voices.voice)} />
+        <Body muted style={shared.small}>
+          {VOICE_HELP}
+        </Body>
       </View>
 
       <View style={shared.gapSm}>

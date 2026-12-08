@@ -18,6 +18,11 @@ jest.mock('expo-notifications', () => ({
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
   stop: jest.fn(async () => undefined),
+  getAvailableVoicesAsync: jest.fn(async () => [
+    { identifier: 'com.apple.voice.compact.en-US.Samantha', name: 'Samantha', quality: 'Default', language: 'en-US' },
+    { identifier: 'com.apple.voice.premium.en-US.Ava', name: 'Ava (Premium)', quality: 'Default', language: 'en-US' },
+    { identifier: 'com.apple.speech.synthesis.voice.Bubbles', name: 'Bubbles', quality: 'Default', language: 'en-US' },
+  ]),
 }));
 jest.mock('expo-audio', () => ({
   setAudioModeAsync: jest.fn(async () => undefined),

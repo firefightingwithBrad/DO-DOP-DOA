@@ -1,5 +1,7 @@
 export interface SpeakOptions {
   rate: number;
+  /** Device voice identifier; omitted = system default voice. */
+  voice?: string;
   /** Called when the text finished (or failed) so the player can move on. */
   onDone: () => void;
   /** Called when speech was cut off by stopSpeaking(). */

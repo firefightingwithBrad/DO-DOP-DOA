@@ -9787,7 +9787,7 @@
       "pages": "p. 278"
     },
     "reviewStatus": "reviewed",
-    "prompt": "During size-up, which transfer valve position should the D/O usually start in to supply enough water?",
+    "prompt": "During size-up, the D/O is unsure which transfer valve position will be needed and wants the pump's full capacity available. Which position should they start in?",
     "choices": [
       {
         "id": "a",
@@ -9807,7 +9807,7 @@
       }
     ],
     "answerId": "c",
-    "explanation": "Switch to series only if higher pressure is needed.",
+    "explanation": "When unsure of the valve position needed, or when full capacity is wanted, start in parallel (volume). Switch to series only if higher pressure is needed.",
     "reviewedBy": "Rachel",
     "reviewedOn": "2026-12-08"
   },
@@ -10988,7 +10988,7 @@
       "pages": "p. 324"
     },
     "reviewStatus": "reviewed",
-    "prompt": "Generally, which transfer valve position do two-stage pumps start in?",
+    "prompt": "A two-stage pump on a pressurized source is supplying an initial attack under 50 percent of rated capacity, such as small handlines under department SOPs. Which transfer valve position is it generally started in?",
     "choices": [
       {
         "id": "a",
@@ -11008,7 +11008,7 @@
       }
     ],
     "answerId": "a",
-    "explanation": "Switch to volume as more lines are added and more flow is needed.",
+    "explanation": "Pressurized source, initial attack under 50 percent of capacity, or SOPs for small handlines: start in series (pressure). Switch to volume as more lines are added and more flow is needed.",
     "reviewedBy": "Rachel",
     "reviewedOn": "2026-12-08"
   },

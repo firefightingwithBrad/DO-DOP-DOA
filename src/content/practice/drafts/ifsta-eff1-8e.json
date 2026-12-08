@@ -12958,5 +12958,2117 @@
     ],
     "answerId": "d",
     "explanation": "Use a leg lock only on a ground ladder, never on an aerial ladder; extending or retracting could cause serious injury."
+  },
+  {
+    "id": "ff1-ch10-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 389"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is forcible entry the right choice?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When normal means of access are locked or blocked"
+      },
+      {
+        "id": "b",
+        "text": "Only on commercial buildings"
+      },
+      {
+        "id": "c",
+        "text": "Whenever arriving first on scene"
+      },
+      {
+        "id": "d",
+        "text": "Whenever the door is wooden"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Forcible entry is used to gain access when normal entry points are locked or blocked, and it should cause as little damage as possible."
+  },
+  {
+    "id": "ff1-ch10-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 389"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must forcible entry be coordinated with fire suppression?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The opening can add air to a ventilation-limited fire"
+      },
+      {
+        "id": "b",
+        "text": "It keeps the door intact"
+      },
+      {
+        "id": "c",
+        "text": "It slows the hose crew"
+      },
+      {
+        "id": "d",
+        "text": "It is required for insurance"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An opening made by forcible entry can supply air to a ventilation-limited fire, so it must be coordinated with suppression."
+  },
+  {
+    "id": "ff1-ch10-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 390"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the phrase \"try before you pry\" remind firefighters to do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Try a second tool"
+      },
+      {
+        "id": "b",
+        "text": "Test the tool first"
+      },
+      {
+        "id": "c",
+        "text": "Ask the officer twice"
+      },
+      {
+        "id": "d",
+        "text": "Check whether the door or window is already unlocked before forcing it"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Before forcing anything, check whether the door or window will simply open."
+  },
+  {
+    "id": "ff1-ch10-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 390"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should information about a building's lockbox be recorded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the apparatus windshield"
+      },
+      {
+        "id": "b",
+        "text": "Only in the chief's memory"
+      },
+      {
+        "id": "c",
+        "text": "On the lockbox itself"
+      },
+      {
+        "id": "d",
+        "text": "In preincident plans and CAD information"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lockbox locations belong in preincident plans and computer-aided dispatch information so crews know about them before arrival."
+  },
+  {
+    "id": "ff1-ch10-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 391"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Forcible entry tools are grouped into which four categories?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Axes, bars, hooks, saws only"
+      },
+      {
+        "id": "b",
+        "text": "Hand, power, hydraulic, pneumatic"
+      },
+      {
+        "id": "c",
+        "text": "Light, medium, heavy, special"
+      },
+      {
+        "id": "d",
+        "text": "Cutting, prying, pushing/pulling, striking"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The four categories are cutting, prying, pushing/pulling and striking tools."
+  },
+  {
+    "id": "ff1-ch10-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 392"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which axe is described as the most versatile, chopping wood, shingles and siding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pick-head axe"
+      },
+      {
+        "id": "b",
+        "text": "Splitting maul"
+      },
+      {
+        "id": "c",
+        "text": "Flat-head axe"
+      },
+      {
+        "id": "d",
+        "text": "Hatchet"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The pick-head axe is the most versatile axe and cuts wood, shingles, siding and other lightweight materials."
+  },
+  {
+    "id": "ff1-ch10-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 392"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What extra job can a flat-head axe do that a pick-head axe is not designed for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cut metal"
+      },
+      {
+        "id": "b",
+        "text": "Pull ceilings"
+      },
+      {
+        "id": "c",
+        "text": "Strike the bit of another tool with its flat face"
+      },
+      {
+        "id": "d",
+        "text": "Shut off gas"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The flat striking face of the flat-head axe can be used to drive another tool such as a Halligan."
+  },
+  {
+    "id": "ff1-ch10-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 393"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On what material should bolt cutters NOT be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Light bolts"
+      },
+      {
+        "id": "b",
+        "text": "Hasps"
+      },
+      {
+        "id": "c",
+        "text": "Chains"
+      },
+      {
+        "id": "d",
+        "text": "Case-hardened material"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Bolt cutters should not be used on case-hardened materials, and never on energized cables."
+  },
+  {
+    "id": "ff1-ch10-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 394"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be ready whenever a cutting torch is used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A charged hoseline to cool slag"
+      },
+      {
+        "id": "b",
+        "text": "A pike pole"
+      },
+      {
+        "id": "c",
+        "text": "A salvage cover"
+      },
+      {
+        "id": "d",
+        "text": "A second torch"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A charged hoseline should be ready to cool slag, and a torch is never used in a flammable atmosphere."
+  },
+  {
+    "id": "ff1-ch10-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 396"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must a charged hoseline or extinguisher be ready when using a rotary saw?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It cools the operator"
+      },
+      {
+        "id": "b",
+        "text": "The saw produces sparks"
+      },
+      {
+        "id": "c",
+        "text": "The blade overheats water"
+      },
+      {
+        "id": "d",
+        "text": "It is a code requirement for all tools"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Rotary saws throw sparks, so a charged hoseline or extinguisher should be ready."
+  },
+  {
+    "id": "ff1-ch10-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 396"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which feature does a carbide-tipped blade offer on a circular saw?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It dulls less than standard blades"
+      },
+      {
+        "id": "b",
+        "text": "It needs no guard"
+      },
+      {
+        "id": "c",
+        "text": "It cuts concrete only"
+      },
+      {
+        "id": "d",
+        "text": "It runs without fuel"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Carbide-tipped blades dull less than standard blades, though some guards are not designed for them."
+  },
+  {
+    "id": "ff1-ch10-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 397"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which power saw is described as powerful, versatile and easy to control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chain saw"
+      },
+      {
+        "id": "b",
+        "text": "Reciprocating saw"
+      },
+      {
+        "id": "c",
+        "text": "Rotary saw"
+      },
+      {
+        "id": "d",
+        "text": "Hacksaw"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The reciprocating saw is powerful, versatile and easy to control."
+  },
+  {
+    "id": "ff1-ch10-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 397"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What principle lets prying tools multiply force?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Friction"
+      },
+      {
+        "id": "b",
+        "text": "Hydraulic pressure"
+      },
+      {
+        "id": "c",
+        "text": "Momentum"
+      },
+      {
+        "id": "d",
+        "text": "Lever and fulcrum; a longer handle gives more force"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Prying tools work as levers on a fulcrum, and a longer handle produces more force."
+  },
+  {
+    "id": "ff1-ch10-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 398"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a hydraulic door opener (rabbit tool) work?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It pulls the hinges"
+      },
+      {
+        "id": "b",
+        "text": "It cuts the lock"
+      },
+      {
+        "id": "c",
+        "text": "It is hand-pumped and pushes the door away from the frame"
+      },
+      {
+        "id": "d",
+        "text": "It drills the cylinder"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The hydraulic door opener is a lightweight, hand-pumped tool that spreads the door away from the frame."
+  },
+  {
+    "id": "ff1-ch10-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 400"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Pike poles and most hooks should be used only for what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cutting"
+      },
+      {
+        "id": "b",
+        "text": "Prying"
+      },
+      {
+        "id": "c",
+        "text": "Pushing and pulling"
+      },
+      {
+        "id": "d",
+        "text": "Striking"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Pushing and pulling tools are not for prying; only the all-metal roofman's hook can be used that way."
+  },
+  {
+    "id": "ff1-ch10-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 401"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What tool pair is commonly called the \"irons\"?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bolt cutters and hacksaw"
+      },
+      {
+        "id": "b",
+        "text": "Sledgehammer and K-tool"
+      },
+      {
+        "id": "c",
+        "text": "Pike pole and axe"
+      },
+      {
+        "id": "d",
+        "text": "Flat-head axe and Halligan tool"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The flat-head axe and Halligan carried together are called the irons."
+  },
+  {
+    "id": "ff1-ch10-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 402"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a cheater bar on a prying tool unacceptable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It voids the warranty only"
+      },
+      {
+        "id": "b",
+        "text": "It makes the tool too short"
+      },
+      {
+        "id": "c",
+        "text": "It is too heavy"
+      },
+      {
+        "id": "d",
+        "text": "It applies more force than the tool was designed to take"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A cheater bar adds leverage beyond the tool's design, and the tool can slip, bend or break."
+  },
+  {
+    "id": "ff1-ch10-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 402"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before starting a cut with a rotary saw, what should the blade be doing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turning slowly"
+      },
+      {
+        "id": "b",
+        "text": "Wet"
+      },
+      {
+        "id": "c",
+        "text": "Turning at full rpm"
+      },
+      {
+        "id": "d",
+        "text": "Stopped"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Start cuts at full rpm to prevent the blade from binding."
+  },
+  {
+    "id": "ff1-ch10-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 403"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a firefighter carry an axe?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Blade forward"
+      },
+      {
+        "id": "b",
+        "text": "Blade away from the body; with a pick-head, grasp and cover the pick"
+      },
+      {
+        "id": "c",
+        "text": "Swinging at the side"
+      },
+      {
+        "id": "d",
+        "text": "On the shoulder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Carry the axe with the blade away from the body, covering the pick of a pick-head axe; never on the shoulder."
+  },
+  {
+    "id": "ff1-ch10-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 403"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Outside a building, how should a pike pole be carried?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Horizontal at head height"
+      },
+      {
+        "id": "b",
+        "text": "Tool head down close to the ground"
+      },
+      {
+        "id": "c",
+        "text": "Over the shoulder"
+      },
+      {
+        "id": "d",
+        "text": "Tool head up high"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Outside, carry pike poles with the head down near the ground; inside, reposition so it is upright and close to the body."
+  },
+  {
+    "id": "ff1-ch10-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 404"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should wooden tool handles not be soaked when washed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It dulls the head"
+      },
+      {
+        "id": "b",
+        "text": "Soaking causes the wood to swell"
+      },
+      {
+        "id": "c",
+        "text": "It removes the paint"
+      },
+      {
+        "id": "d",
+        "text": "It voids the warranty"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Wash wooden handles with mild detergent but do not soak them, because the wood swells."
+  },
+  {
+    "id": "ff1-ch10-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 404"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What hazard do rags soaked with boiled linseed oil create?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They stain the apparatus"
+      },
+      {
+        "id": "b",
+        "text": "They can generate enough heat to ignite"
+      },
+      {
+        "id": "c",
+        "text": "Electrical shock"
+      },
+      {
+        "id": "d",
+        "text": "They corrode steel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Linseed-oil rags can heat up enough to start a fire, so they are laid flat to dry before disposal."
+  },
+  {
+    "id": "ff1-ch10-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 404"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should the cutting edge of an axe be sharpened?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With a power grinder"
+      },
+      {
+        "id": "b",
+        "text": "With sandpaper"
+      },
+      {
+        "id": "c",
+        "text": "It should never be sharpened"
+      },
+      {
+        "id": "d",
+        "text": "Filed by hand"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Cutting edges are filed by hand; grinding weakens the axe head."
+  },
+  {
+    "id": "ff1-ch10-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 405"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a mechanical grinder not be used to sharpen a blade edge?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overheating can make the edge lose its temper"
+      },
+      {
+        "id": "b",
+        "text": "It is too slow"
+      },
+      {
+        "id": "c",
+        "text": "It removes paint"
+      },
+      {
+        "id": "d",
+        "text": "It voids the warranty"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A grinder can overheat the metal, causing the edge to lose its temper."
+  },
+  {
+    "id": "ff1-ch10-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 406"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should metal tool surfaces not be painted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Paint hides defects"
+      },
+      {
+        "id": "b",
+        "text": "Paint is heavy"
+      },
+      {
+        "id": "c",
+        "text": "Paint makes tools slippery"
+      },
+      {
+        "id": "d",
+        "text": "Paint is flammable"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Paint can hide cracks and other defects in metal tool surfaces."
+  },
+  {
+    "id": "ff1-ch10-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 406"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When forcing a door, what should the decision process aim for first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fastest method regardless of damage"
+      },
+      {
+        "id": "b",
+        "text": "Removing the whole door"
+      },
+      {
+        "id": "c",
+        "text": "The minimum amount of damage needed to enter"
+      },
+      {
+        "id": "d",
+        "text": "Breaking the nearest window"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Begin with the method that causes the minimum damage necessary, scaled to the emergency."
+  },
+  {
+    "id": "ff1-ch10-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 406"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might removing hinge pins fail on high-security doors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "High-security hinges are designed to prevent pin removal"
+      },
+      {
+        "id": "b",
+        "text": "There are no hinges"
+      },
+      {
+        "id": "c",
+        "text": "The pins are inside the wall"
+      },
+      {
+        "id": "d",
+        "text": "The pins are welded"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "High-security doors use hinges designed so the pins cannot be removed."
+  },
+  {
+    "id": "ff1-ch10-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 407"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who has master keys for rapid-entry lockboxes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any tenant"
+      },
+      {
+        "id": "b",
+        "text": "Locksmiths"
+      },
+      {
+        "id": "c",
+        "text": "The utility company"
+      },
+      {
+        "id": "d",
+        "text": "Emergency responders such as the fire department and police"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Special key blanks are not available to locksmiths; emergency responders hold a master key for their jurisdiction."
+  },
+  {
+    "id": "ff1-ch10-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 407"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When may a firefighter prop a forced door open?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never"
+      },
+      {
+        "id": "b",
+        "text": "Always, to help ventilation"
+      },
+      {
+        "id": "c",
+        "text": "Only if closing it would block a means of egress"
+      },
+      {
+        "id": "d",
+        "text": "Only during overhaul"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Controlling the door limits the flow path; propping it is acceptable only when a closed door would block egress."
+  },
+  {
+    "id": "ff1-ch10-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 408"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should a firefighter stand and cut when cutting barbed wire fencing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Beside the fence post, cutting where the wire joins the post"
+      },
+      {
+        "id": "b",
+        "text": "On the far side"
+      },
+      {
+        "id": "c",
+        "text": "In the middle of the span"
+      },
+      {
+        "id": "d",
+        "text": "In front of the wire"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Wire recoils toward the next post when cut, so stand beside the post and cut at the post."
+  },
+  {
+    "id": "ff1-ch10-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 408"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tool is preferred for cutting chain-link fencing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rotary saw"
+      },
+      {
+        "id": "b",
+        "text": "Flat-head axe"
+      },
+      {
+        "id": "c",
+        "text": "Halligan"
+      },
+      {
+        "id": "d",
+        "text": "Pike pole"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Chain-link can be cut with a rotary saw; bolt cutters work but are slower."
+  },
+  {
+    "id": "ff1-ch10-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 409"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which four basic types of door locks are described?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Key, card, code, chain"
+      },
+      {
+        "id": "b",
+        "text": "Mortise, cylindrical, rim, high-security"
+      },
+      {
+        "id": "c",
+        "text": "Pin, wafer, disc, lever"
+      },
+      {
+        "id": "d",
+        "text": "Dead, live, spring, latch"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Locks fall into four types: mortise latch and lock, cylindrical, rim and high-security."
+  },
+  {
+    "id": "ff1-ch10-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 410"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is a mortise lock mounted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the floor"
+      },
+      {
+        "id": "b",
+        "text": "On the interior surface"
+      },
+      {
+        "id": "c",
+        "text": "In a cavity in the edge of the door"
+      },
+      {
+        "id": "d",
+        "text": "Above the door"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The mortise lock assembly is mounted in a cavity in the door edge."
+  },
+  {
+    "id": "ff1-ch10-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 410"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which lock is the most common in residential applications?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rim"
+      },
+      {
+        "id": "b",
+        "text": "Multiple bolt"
+      },
+      {
+        "id": "c",
+        "text": "Cylindrical"
+      },
+      {
+        "id": "d",
+        "text": "Mortise"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Cylindrical locks are the most common type found in residences."
+  },
+  {
+    "id": "ff1-ch10-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 411"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to the text, what is the easiest way to breach a modern residential deadbolt on a wood door?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use a J-tool"
+      },
+      {
+        "id": "b",
+        "text": "Cut the hinges"
+      },
+      {
+        "id": "c",
+        "text": "Force the door"
+      },
+      {
+        "id": "d",
+        "text": "Pull the cylinder"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The easiest way to breach a modern residential deadbolt on a wood door is to force the door."
+  },
+  {
+    "id": "ff1-ch10-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 412"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can a vertical deadbolt not be defeated by spreading the door from the jamb?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It has no bolt"
+      },
+      {
+        "id": "b",
+        "text": "It is magnetic"
+      },
+      {
+        "id": "c",
+        "text": "Its bolt slides vertically into the receiver"
+      },
+      {
+        "id": "d",
+        "text": "It uses a chain"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The vertical deadbolt's bolt slides vertically into its receiver, so spreading the door does not release it."
+  },
+  {
+    "id": "ff1-ch10-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 413"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is an electromagnetic lock released?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turning the thumb knob"
+      },
+      {
+        "id": "b",
+        "text": "Shutting off the power"
+      },
+      {
+        "id": "c",
+        "text": "Cutting the hinges"
+      },
+      {
+        "id": "d",
+        "text": "Pulling the cylinder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "An electric current holds the armature to the magnet; cutting power releases the door."
+  },
+  {
+    "id": "ff1-ch10-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 413"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What makes a heavy-duty padlock harder to force?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A short shackle only"
+      },
+      {
+        "id": "b",
+        "text": "Shackles over 1/4 inch, case-hardened steel and toe-and-heel locking"
+      },
+      {
+        "id": "c",
+        "text": "A plastic cover"
+      },
+      {
+        "id": "d",
+        "text": "Brass body"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Heavy-duty padlocks have shackles thicker than 1/4 inch (6 mm), case-hardened steel and toe-and-heel locking."
+  },
+  {
+    "id": "ff1-ch10-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 414"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a delay between forcing a door and starting interior attack dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The door may relock"
+      },
+      {
+        "id": "b",
+        "text": "Air keeps entering and the fire can grow"
+      },
+      {
+        "id": "c",
+        "text": "Crews get tired"
+      },
+      {
+        "id": "d",
+        "text": "Hose freezes"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The longer the opening exists without attack or search, the more oxygen the fire receives."
+  },
+  {
+    "id": "ff1-ch10-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is breaking glass treated as a ventilation decision?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is quiet"
+      },
+      {
+        "id": "b",
+        "text": "Glass is expensive"
+      },
+      {
+        "id": "c",
+        "text": "Once broken it cannot be undone, so the opening ventilates the fire"
+      },
+      {
+        "id": "d",
+        "text": "It requires an officer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Broken glass cannot be unbroken; that doorway becomes a ventilation opening for the rest of the operation."
+  },
+  {
+    "id": "ff1-ch10-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you can see the hinges of a swinging door, which way does it swing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Toward you"
+      },
+      {
+        "id": "b",
+        "text": "It slides"
+      },
+      {
+        "id": "c",
+        "text": "Both ways"
+      },
+      {
+        "id": "d",
+        "text": "Away from you"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Visible hinges mean the door swings toward you; hidden hinges mean it swings away."
+  },
+  {
+    "id": "ff1-ch10-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 416"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can a single firefighter force a typical inward-swinging door?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With bolt cutters"
+      },
+      {
+        "id": "b",
+        "text": "With a Halligan tool"
+      },
+      {
+        "id": "c",
+        "text": "With a shove knife only"
+      },
+      {
+        "id": "d",
+        "text": "With a pike pole"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "One firefighter can pry an inward-swinging door with a Halligan; two use a Halligan and flat-head axe."
+  },
+  {
+    "id": "ff1-ch10-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 416"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should crews avoid removing an outward-swinging door entirely?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They lose the ability to control air flow through the opening"
+      },
+      {
+        "id": "b",
+        "text": "It is heavy"
+      },
+      {
+        "id": "c",
+        "text": "It is illegal"
+      },
+      {
+        "id": "d",
+        "text": "It damages hose"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Removing the door means it cannot be closed to control the air and smoke flow."
+  },
+  {
+    "id": "ff1-ch10-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 417"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should tempered plate glass be broken when there is no alternative?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use a pike pole from far away"
+      },
+      {
+        "id": "b",
+        "text": "Strike the center with a sledge"
+      },
+      {
+        "id": "c",
+        "text": "Place a salvage cover over it and strike a bottom corner with the pick of an axe"
+      },
+      {
+        "id": "d",
+        "text": "Kick it"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Wearing full PPE, place a salvage cover against the glass and strike a bottom corner with the pick of a pick-head axe."
+  },
+  {
+    "id": "ff1-ch10-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 418"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if firefighters try to spread a sliding glass door from its frame?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "The lock releases"
+      },
+      {
+        "id": "c",
+        "text": "It slides open"
+      },
+      {
+        "id": "d",
+        "text": "The glass can shatter uncontrollably"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Spreading a sliding door from its frame can shatter the glass."
+  },
+  {
+    "id": "ff1-ch10-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 419"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which method is preferred for commercial doors, residential security locks and padlocks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Through-the-lock"
+      },
+      {
+        "id": "b",
+        "text": "Wall breaching"
+      },
+      {
+        "id": "c",
+        "text": "Glass breaking"
+      },
+      {
+        "id": "d",
+        "text": "Hinge removal"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The through-the-lock method is preferred for these locks because it is effective and does minimal damage when done correctly."
+  },
+  {
+    "id": "ff1-ch10-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 419"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Through-the-lock entry is a two-step process. What are the steps?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove the lock cylinder, then insert a key tool to operate the mechanism"
+      },
+      {
+        "id": "b",
+        "text": "Drill and kick"
+      },
+      {
+        "id": "c",
+        "text": "Pry and strike"
+      },
+      {
+        "id": "d",
+        "text": "Cut and pull the door"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Removing the cylinder is only half the job; a key tool is then used to open the lock."
+  },
+  {
+    "id": "ff1-ch10-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 419"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the K-tool do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shoves latches"
+      },
+      {
+        "id": "b",
+        "text": "Opens panic bars"
+      },
+      {
+        "id": "c",
+        "text": "Cuts padlocks"
+      },
+      {
+        "id": "d",
+        "text": "Its V-blades bite into a lock cylinder so it can be pulled"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The K-tool is driven behind the cylinder ring, wedging its blades in so a prying tool can pull the cylinder."
+  },
+  {
+    "id": "ff1-ch10-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 420"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is the A-tool used instead of the K-tool?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On panic hardware"
+      },
+      {
+        "id": "b",
+        "text": "On locks with collars or cone-shaped protective covers"
+      },
+      {
+        "id": "c",
+        "text": "On sliding windows"
+      },
+      {
+        "id": "d",
+        "text": "On padlocks"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The A-tool cuts behind protective collars and covers to grip and pull the cylinder, but it does more damage."
+  },
+  {
+    "id": "ff1-ch10-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 421"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the J-tool designed to do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Operate panic hardware on double-swinging doors"
+      },
+      {
+        "id": "b",
+        "text": "Pull cylinders"
+      },
+      {
+        "id": "c",
+        "text": "Break glass"
+      },
+      {
+        "id": "d",
+        "text": "Cut wire"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The J-tool slips between double doors, rotates and pulls the panic bar to open the door."
+  },
+  {
+    "id": "ff1-ch10-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 421"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a shove knife do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Removes hinges"
+      },
+      {
+        "id": "b",
+        "text": "Cuts padlocks"
+      },
+      {
+        "id": "c",
+        "text": "Breaks windows"
+      },
+      {
+        "id": "d",
+        "text": "Slips between the door and frame to push the latch back"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The shove knife's blade is inserted near the latch and pushes it so the door opens normally with little damage."
+  },
+  {
+    "id": "ff1-ch10-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 422"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which padlock tool is a wedge that widens the shackle until it breaks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Duck-billed lock breaker"
+      },
+      {
+        "id": "b",
+        "text": "J-tool"
+      },
+      {
+        "id": "c",
+        "text": "Hockey puck lock breaker"
+      },
+      {
+        "id": "d",
+        "text": "Rabbit tool"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The duck-billed lock breaker is wedge-shaped and is driven into the shackle to spread and break it."
+  },
+  {
+    "id": "ff1-ch10-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 423"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is often the quickest way to remove a high-security padlock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pipe wrench"
+      },
+      {
+        "id": "b",
+        "text": "Rotary saw with a metal-cutting blade or a cutting torch"
+      },
+      {
+        "id": "c",
+        "text": "Shove knife"
+      },
+      {
+        "id": "d",
+        "text": "Pike pole"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Cutting with a rotary saw (metal blade) or a torch may be quickest; stabilize the lock and cut both sides of the shackle."
+  },
+  {
+    "id": "ff1-ch10-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 423"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After an overhead door is forced open, why is it blocked in the up position?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To ventilate"
+      },
+      {
+        "id": "b",
+        "text": "To save the motor"
+      },
+      {
+        "id": "c",
+        "text": "To prevent injury if the door's built-in control fails"
+      },
+      {
+        "id": "d",
+        "text": "For photos"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Overhead doors are blocked open so they cannot drop on firefighters if the built-in control fails."
+  },
+  {
+    "id": "ff1-ch10-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 424"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should crews use caution when propping a fire door open?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It changes the flow path and may let fire spread"
+      },
+      {
+        "id": "b",
+        "text": "It voids inspections"
+      },
+      {
+        "id": "c",
+        "text": "It breaks the hinges"
+      },
+      {
+        "id": "d",
+        "text": "It may trigger alarms"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fire doors separate areas; propping them changes the flow path, so block them open only as needed, for example for hoselines."
+  },
+  {
+    "id": "ff1-ch10-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 425"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When using a pike pole to break a window, how should it be held?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Above the window, tool pointed down"
+      },
+      {
+        "id": "b",
+        "text": "Below the window, tool pointed up"
+      },
+      {
+        "id": "c",
+        "text": "Directly in front of the glass"
+      },
+      {
+        "id": "d",
+        "text": "Upwind and higher than the window so glass does not slide down the handle"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Position yourself upwind and keep your hands higher than the window so falling glass does not slide toward you."
+  },
+  {
+    "id": "ff1-ch10-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 425"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is wire glass harder to break and remove?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is tempered"
+      },
+      {
+        "id": "b",
+        "text": "It is plastic"
+      },
+      {
+        "id": "c",
+        "text": "It is thicker"
+      },
+      {
+        "id": "d",
+        "text": "Embedded wire keeps it from shattering and falling out"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Wire glass is held together by embedded wire, so it must be chopped out with a sharp tool."
+  },
+  {
+    "id": "ff1-ch10-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 427"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are fixed block glass walls handled?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Forced only as a last resort, with a sledgehammer or battering ram"
+      },
+      {
+        "id": "b",
+        "text": "With a K-tool"
+      },
+      {
+        "id": "c",
+        "text": "With a shove knife"
+      },
+      {
+        "id": "d",
+        "text": "By sliding"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fixed block windows are breached only as a last resort, using a sledgehammer or battering ram."
+  },
+  {
+    "id": "ff1-ch10-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 427"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which window type requires removing several panes and often isn't worth forcing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Jalousie"
+      },
+      {
+        "id": "b",
+        "text": "Casement"
+      },
+      {
+        "id": "c",
+        "text": "Double-hung"
+      },
+      {
+        "id": "d",
+        "text": "Sliding"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Jalousie windows have many small panes; removing the entire assembly or picking another opening is often more efficient."
+  },
+  {
+    "id": "ff1-ch10-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 428"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is breaching?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Opening a lock"
+      },
+      {
+        "id": "b",
+        "text": "Breaking a window"
+      },
+      {
+        "id": "c",
+        "text": "Creating a hole in a wall or floor"
+      },
+      {
+        "id": "d",
+        "text": "Removing a door"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Breaching is making an opening in a wall or floor."
+  },
+  {
+    "id": "ff1-ch10-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 428"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must be considered before breaching a load-bearing exterior wall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Time of day"
+      },
+      {
+        "id": "b",
+        "text": "Distance to hydrant"
+      },
+      {
+        "id": "c",
+        "text": "Collapse risk and hidden utilities such as wires and pipes"
+      },
+      {
+        "id": "d",
+        "text": "Paint color"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Breaching a load-bearing wall in a fire-weakened structure can cause collapse, and walls may hide wires, gas and water pipes."
+  },
+  {
+    "id": "ff1-ch10-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 428"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should the first cuts be made when breaching a wood-frame wall with hand tools?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the corners"
+      },
+      {
+        "id": "b",
+        "text": "At the floor"
+      },
+      {
+        "id": "c",
+        "text": "Toward the center of the opening"
+      },
+      {
+        "id": "d",
+        "text": "At the top"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Strike and make cuts toward the center first; attacking corners first is harder and unsafe."
+  },
+  {
+    "id": "ff1-ch10-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 429"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tools are fastest for breaching brick or concrete block walls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shove knives"
+      },
+      {
+        "id": "b",
+        "text": "Power tools such as rotary saws with masonry blades or jackhammers"
+      },
+      {
+        "id": "c",
+        "text": "Pike poles"
+      },
+      {
+        "id": "d",
+        "text": "K-tools"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Power tools such as rotary saws with masonry blades and jackhammers are faster and usually need one person."
+  },
+  {
+    "id": "ff1-ch10-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 429"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which method is fastest for breaching poured concrete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chain saw with a diamond-tipped chain"
+      },
+      {
+        "id": "b",
+        "text": "Axe"
+      },
+      {
+        "id": "c",
+        "text": "Hacksaw"
+      },
+      {
+        "id": "d",
+        "text": "Sledgehammer"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "One of the fastest and most efficient tools for poured concrete is a chain saw equipped with a diamond-tipped chain."
+  },
+  {
+    "id": "ff1-ch10-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 429"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When cutting into a metal wall, how big should the opening be for firefighters to pass?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At least 6 ft tall and as wide as needed"
+      },
+      {
+        "id": "b",
+        "text": "2 ft square"
+      },
+      {
+        "id": "c",
+        "text": "Only large enough for a nozzle"
+      },
+      {
+        "id": "d",
+        "text": "1 ft round"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A square or rectangular cut at least 6 ft (2 m) tall and as wide as needed lets firefighters pass through."
+  },
+  {
+    "id": "ff1-ch10-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 430"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is special about reinforced gypsum wallboard?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is transparent"
+      },
+      {
+        "id": "b",
+        "text": "It is fireproof"
+      },
+      {
+        "id": "c",
+        "text": "It is lighter"
+      },
+      {
+        "id": "d",
+        "text": "It looks like normal wallboard but resists breaching with hand tools"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Reinforced wallboard resists conventional hand tools and looks identical to other wallboard; only preincident planning reveals it."
   }
 ]

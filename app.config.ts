@@ -60,6 +60,8 @@ const config: ExpoConfig = {
         imageWidth: 160,
       },
     ],
+    // Daily study reminders on native builds. The web build uses in-app and calendar reminders instead.
+    ['expo-notifications', { color: brand.colors.charcoal }],
   ],
   experiments: {
     typedRoutes: true,

@@ -4,6 +4,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 
+import { ReminderSync } from '@/state/ReminderSync';
 import { StudyProvider, useStudy } from '@/state/StudyProvider';
 import { colors, fonts } from '@/ui/theme';
 
@@ -48,6 +49,7 @@ function AppStack() {
       <Stack.Screen name="session/flashcards" options={{ title: 'Flashcards' }} />
       <Stack.Screen name="session/quiz" options={{ title: 'Quiz' }} />
       <Stack.Screen name="session/results" options={{ title: 'Quiz Results' }} />
+      <Stack.Screen name="test-date" options={{ title: 'Test Date & Reminders' }} />
     </Stack>
   );
 }
@@ -57,6 +59,7 @@ export default function RootLayout() {
     <ThemeProvider value={navTheme}>
       <StudyProvider>
         <StatusBar style="light" />
+        <ReminderSync />
         <AppStack />
       </StudyProvider>
     </ThemeProvider>

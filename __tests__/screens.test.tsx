@@ -7,6 +7,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
 
 jest.mock('@/content/practice/reviewed.json', () => jest.requireActual('@/content/practice/__fixtures__/practice-fixtures.json'));
+jest.mock('@/content/practice/memory-aids.json', () => ({
+  'fixture-q-ch02': '[TEST FIXTURE] Aid for question 1',
+  'fixture-card-sec05': '[TEST FIXTURE] Aid for card B',
+}));
 
 const APP_DIR = 'src/app';
 
@@ -76,17 +80,20 @@ test('practice hides unreviewed fixtures, filters by track, and scores a quiz', 
   await screen.findByText('[TEST FIXTURE] Question 1');
   await act(async () => fireEvent.press(screen.getByTestId('choice-a')));
   expect(screen.getByTestId('answer-feedback')).toHaveTextContent('Not quite');
+  expect(screen.getByTestId('memory-aid')).toHaveTextContent(/Aid for question 1/);
   await act(async () => fireEvent.press(screen.getByTestId('bookmark-toggle')));
   await act(async () => fireEvent.press(screen.getByText('Next question')));
 
   await screen.findByText('[TEST FIXTURE] Question 3');
   await act(async () => fireEvent.press(screen.getByTestId('choice-a')));
   expect(screen.getByTestId('answer-feedback')).toHaveTextContent('Correct');
+  expect(screen.queryByTestId('memory-aid')).toBeNull();
   await act(async () => fireEvent.press(screen.getByText('See results')));
 
   expect(await screen.findByTestId('score')).toHaveTextContent('1 of 2 correct');
   expect(screen.getByText('Missed questions (1)')).toBeTruthy();
   expect(screen.getByText('[TEST FIXTURE] Question 1')).toBeTruthy();
+  expect(screen.getByText('[TEST FIXTURE] Aid for question 1')).toBeTruthy();
 });
 
 test('flashcards flip, and the Driver Operator empty state shows when a reading has no reviewed items', async () => {
@@ -94,8 +101,10 @@ test('flashcards flip, and the Driver Operator empty state shows when a reading 
   await act(async () => fireEvent.press(screen.getByText('Start flashcards')));
   const card = await screen.findByTestId('flashcard');
   expect(card).toHaveTextContent(/Card B front/);
+  expect(screen.queryByTestId('memory-aid')).toBeNull();
   await act(async () => fireEvent.press(card));
   expect(screen.getByTestId('flashcard')).toHaveTextContent(/Card B back/);
+  expect(screen.getByTestId('memory-aid')).toHaveTextContent(/Aid for card B/);
 
   const { router: r } = jest.requireActual('expo-router');
   await act(async () => r.replace('/practice?trackId=driver-operator&readingId=ifsta-paad-4e-ch01'));

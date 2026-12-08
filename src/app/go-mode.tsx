@@ -129,6 +129,11 @@ export default function GoModePlayerScreen() {
             {script.answerDisplay}
           </Text>
         ) : null}
+        {showAnswer && script?.memoryAidDisplay ? (
+          <Text style={styles.memoryAid} numberOfLines={4} testID="go-memory-aid">
+            {script.memoryAidDisplay}
+          </Text>
+        ) : null}
         {item ? <Text style={styles.source}>{sourceRefLabel(item)}</Text> : null}
       </View>
 
@@ -179,6 +184,7 @@ const styles = StyleSheet.create({
   countdown: { fontFamily: fonts.heading, color: colors.gold, fontSize: 96, lineHeight: 104 },
   prompt: { color: colors.text, fontSize: 20, lineHeight: 27, textAlign: 'center' },
   answer: { color: colors.success, fontSize: 24, lineHeight: 31, fontWeight: '700', textAlign: 'center' },
+  memoryAid: { color: colors.gold, fontSize: 17, lineHeight: 24, textAlign: 'center' },
   source: { color: colors.textFaint, fontSize: 13 },
   controls: { gap: spacing.md, width: '100%', maxWidth: 640, alignSelf: 'center' },
   controlRow: { flexDirection: 'row', gap: spacing.md },

@@ -1,5 +1,6 @@
 import type { PracticeItem } from '@/content/schema';
 import { getTrack, getTracks } from '@/lib/curriculum';
+import { memoryAidFor } from '@/lib/memory-aids';
 import { filterPracticeItems } from '@/lib/practice';
 
 /**
@@ -27,6 +28,8 @@ export interface GoModeSettings {
   readChoices: boolean;
   /** Read the explanation (when one exists) after the answer. */
   readExplanation: boolean;
+  /** Read the memory aid (when one exists) after the answer and explanation. */
+  readMemoryAid: boolean;
   /** Include flashcards as well as multiple-choice questions. */
   includeFlashcards: boolean;
   /** Speech rate multiplier (1 = the voice's normal speed). */
@@ -42,6 +45,7 @@ export const DEFAULT_GO_MODE_SETTINGS: GoModeSettings = {
   thinkSeconds: 10,
   readChoices: true,
   readExplanation: false,
+  readMemoryAid: true,
   includeFlashcards: true,
   rate: 1,
   keepScreenOn: true,
@@ -67,6 +71,7 @@ export function parseGoModeSettings(v: unknown): GoModeSettings {
     rate,
     readChoices: bool(v.readChoices, d.readChoices),
     readExplanation: bool(v.readExplanation, d.readExplanation),
+    readMemoryAid: bool(v.readMemoryAid, d.readMemoryAid),
     includeFlashcards: bool(v.includeFlashcards, d.includeFlashcards),
     keepScreenOn: bool(v.keepScreenOn, d.keepScreenOn),
     voiceId: typeof v.voiceId === 'string' && v.voiceId.length < 300 ? v.voiceId : null,
@@ -127,6 +132,12 @@ const SPOKEN_REPLACEMENTS: [RegExp, string][] = [
   [/\be\.g\.,?/gi, 'for example,'],
   [/\bi\.e\.,?/gi, 'that is,'],
   [/\band\/or\b/gi, 'and or'],
+  [/\s*×\s*/g, ' times '],
+  [/\s*÷\s*/g, ' divided by '],
+  [/≈\s*/g, 'about '],
+  [/√\s*/g, 'the square root of '],
+  [/²/g, ' squared'],
+  [/\s*(→|↔)\s*/g, ' to '],
   [/\s+/g, ' '],
 ];
 
@@ -146,14 +157,25 @@ export interface GoScript {
   answer: string;
   /** Short text for the screen during the answer. */
   answerDisplay: string;
+  /** Memory aid shown under the answer, when Go Mode reads one. */
+  memoryAidDisplay?: string;
 }
 
-export function scriptFor(item: PracticeItem, settings: Pick<GoModeSettings, 'readChoices' | 'readExplanation'>): GoScript {
+type ScriptSettings = Pick<GoModeSettings, 'readChoices' | 'readExplanation'> & Partial<Pick<GoModeSettings, 'readMemoryAid'>>;
+
+function memoryAidPart(item: PracticeItem, settings: ScriptSettings) {
+  const aid = settings.readMemoryAid ? memoryAidFor(item.id) : undefined;
+  return aid ? { spoken: ` Remember it: ${endSentence(aid)}`, display: aid } : { spoken: '', display: undefined };
+}
+
+export function scriptFor(item: PracticeItem, settings: ScriptSettings): GoScript {
+  const aid = memoryAidPart(item, settings);
   if (item.kind === 'flashcard') {
     return {
       question: toSpoken(endSentence(item.front)),
-      answer: toSpoken(`Answer: ${endSentence(item.back)}`),
+      answer: toSpoken(`Answer: ${endSentence(item.back)}${aid.spoken}`),
       answerDisplay: item.back,
+      memoryAidDisplay: aid.display,
     };
   }
   const index = item.choices.findIndex((c) => c.id === item.answerId);
@@ -164,8 +186,9 @@ export function scriptFor(item: PracticeItem, settings: Pick<GoModeSettings, 're
   const explanation = settings.readExplanation && item.explanation ? ` ${endSentence(item.explanation)}` : '';
   return {
     question: toSpoken(`${endSentence(item.prompt)} ${choices}`),
-    answer: toSpoken(`${answerText}${explanation}`),
+    answer: toSpoken(`${answerText}${explanation}${aid.spoken}`),
     answerDisplay: settings.readChoices ? `${letter}. ${correct.text}` : correct.text,
+    memoryAidDisplay: aid.display,
   };
 }
 

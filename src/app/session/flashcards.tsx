@@ -7,7 +7,7 @@ import { describeFilter, practiceItems } from '@/lib/practice';
 import { resolveItems } from '@/lib/session';
 import { useStudy } from '@/state/StudyProvider';
 import { Body, Button, EmptyState, Eyebrow, ProgressBar, Screen, shared } from '@/ui/components';
-import { BookmarkButton, sourceRefLabel } from '@/ui/practice-parts';
+import { BookmarkButton, MemoryAid, sourceRefLabel } from '@/ui/practice-parts';
 import { colors, fonts, radius, spacing } from '@/ui/theme';
 
 function CardFace({ card }: { card: Flashcard }) {
@@ -21,6 +21,7 @@ function CardFace({ card }: { card: Flashcard }) {
       style={({ pressed }) => [styles.card, flipped && styles.cardBack, pressed && { opacity: 0.85 }]}>
       <Eyebrow color={flipped ? colors.gold : colors.redText}>{flipped ? 'Answer' : 'Prompt'}</Eyebrow>
       <Text style={styles.cardText}>{flipped ? card.back : card.front}</Text>
+      {flipped ? <MemoryAid itemId={card.id} /> : null}
       <Body muted style={shared.small}>
         Tap to {flipped ? 'see prompt' : 'flip'}
       </Body>

@@ -5,6 +5,7 @@ Input:  assets/branding/icon-artwork-transparent.png  (approved art, transparent
 Output: assets/branding/app-icon-1024.png   opaque 1024x1024 bundled icon (iOS, favicon)
         assets/branding/icon-foreground.png 1024x1024 transparent foreground (Android adaptive
                                             icon and splash), art kept inside the safe zone
+        assets/branding/web/*.png           web app icons (apple-touch-icon 180, PWA 192/512)
 
 If you receive an opaque 1024x1024 export instead, save it directly as
 assets/branding/app-icon-1024.png and skip this script.
@@ -43,7 +44,11 @@ def main() -> None:
     # Android adaptive icons crop to the inner ~66%; keep the art inside it.
     foreground = centered(Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0)), fit(art, int(SIZE * 0.62)))
     foreground.save(BRANDING / "icon-foreground.png")
-    print("Wrote app-icon-1024.png and icon-foreground.png")
+    web = BRANDING / "web"
+    web.mkdir(exist_ok=True)
+    for name, px in (("apple-touch-icon.png", 180), ("icon-192.png", 192), ("icon-512.png", 512)):
+        opaque.convert("RGB").resize((px, px), Image.LANCZOS).save(web / name)
+    print("Wrote app-icon-1024.png, icon-foreground.png and web icons")
 
 
 if __name__ == "__main__":

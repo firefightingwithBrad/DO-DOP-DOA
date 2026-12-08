@@ -17,6 +17,10 @@ const OPAQUE_ICON = './assets/branding/app-icon-1024.png';
 const FOREGROUND_ICON = './assets/branding/icon-foreground.png';
 const hasForeground = fs.existsSync(path.join(BRANDING_DIR, 'icon-foreground.png'));
 
+// Web builds hosted under a subpath (GitHub Pages serves this repo at /DO-DOP-DOA) set
+// EXPO_BASE_URL at export time. Leave it unset for local dev and native builds.
+const baseUrl = process.env.EXPO_BASE_URL?.replace(/\/+$/, '') || undefined;
+
 const config: ExpoConfig = {
   name: brand.displayName,
   slug: brand.slug,
@@ -60,6 +64,7 @@ const config: ExpoConfig = {
   experiments: {
     typedRoutes: true,
     reactCompiler: true,
+    ...(baseUrl ? { baseUrl } : {}),
   },
 };
 

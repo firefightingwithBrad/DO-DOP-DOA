@@ -10,7 +10,7 @@ import { curriculum, getTrack, getTracks, groupReadingsBySource } from '@/lib/cu
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 
-describe('curriculum (CBFPD July 2026)', () => {
+describe('curriculum (IFSTA July 2026)', () => {
   it('has exactly the three Driver Operator tracks', () => {
     expect(getTracks().map((t) => t.name)).toEqual(['Driver Operator', 'Driver Operator Pumper', 'Driver Operator Aerial']);
   });

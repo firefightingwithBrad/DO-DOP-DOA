@@ -1,9 +1,9 @@
 {
-  "$comment": "CBFPD Driver Operator reading list, July 2026. IFSTA chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07).",
+  "$comment": "IFSTA Driver Operator reading list, July 2026. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07).",
   "curriculumVersion": {
-    "id": "cbfpd-2026-07",
-    "organization": "CBFPD",
-    "label": "CBFPD reading list, July 2026"
+    "id": "ifsta-2026-07",
+    "organization": "IFSTA",
+    "label": "IFSTA reading list, July 2026"
   },
   "sources": [
     {

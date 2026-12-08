@@ -101,3 +101,27 @@ test('flashcards flip, and the Driver Operator empty state shows when a reading 
   await act(async () => r.replace('/practice?trackId=driver-operator&readingId=ifsta-paad-4e-ch01'));
   expect(await screen.findByText('No reviewed practice yet')).toBeTruthy();
 });
+
+test('Go Mode plays random reviewed questions from the chosen test path', async () => {
+  const Speech = jest.requireMock('expo-speech') as { speak: jest.Mock };
+  Speech.speak.mockClear();
+  await openApp('/go', 'Pick a test path to start.');
+  await act(async () => fireEvent.press(screen.getByText('Pumper')));
+  // Fixtures: 2 reviewed questions and 2 reviewed flashcards on the Pumper track (drafts excluded).
+  expect(screen.getByTestId('go-mode-counts')).toHaveTextContent('2 questions · 2 flashcards in random order');
+
+  await act(async () => fireEvent.press(screen.getByTestId('go-mode-start')));
+  await screen.findByTestId('go-phase');
+  expect(Speech.speak).toHaveBeenCalledWith('Go Mode. Driver Operator Pumper. Here is your first question.', expect.anything());
+
+  // Finish the intro: the first question is read aloud and shown in large type.
+  await act(async () => Speech.speak.mock.calls[0][1].onDone());
+  expect(screen.getByTestId('go-phase')).toHaveTextContent('Listen');
+  expect(screen.getByTestId('go-count')).toHaveTextContent('Question 1');
+
+  await act(async () => fireEvent.press(screen.getByTestId('go-play-pause')));
+  expect(screen.getByTestId('go-phase')).toHaveTextContent('Paused');
+  await act(async () => fireEvent.press(screen.getByTestId('go-reveal')));
+  expect(screen.getByTestId('go-phase')).toHaveTextContent('Answer');
+  expect(screen.getByTestId('go-answer')).toBeTruthy();
+});

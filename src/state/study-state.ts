@@ -1,3 +1,4 @@
+import { DEFAULT_GO_MODE_SETTINGS, parseGoModeSettings, type GoModeSettings } from '@/lib/go-mode';
 import type { PracticeFilter, PracticeMode } from '@/lib/practice';
 import {
   DEFAULT_REMINDER_TIME,
@@ -55,6 +56,8 @@ export interface StudyState {
   reminder: ReminderSettings;
   /** Local days with any study activity, used to quiet the reminder once today's study is done. */
   studyDays: Record<DateKey, true>;
+  /** Go Mode (audio quizzing) choices, remembered between sessions. */
+  goMode: GoModeSettings;
 }
 
 export const initialState: StudyState = {
@@ -68,6 +71,7 @@ export const initialState: StudyState = {
   testDate: null,
   reminder: { enabled: false, time: DEFAULT_REMINDER_TIME },
   studyDays: {},
+  goMode: DEFAULT_GO_MODE_SETTINGS,
 };
 
 export type StudyAction =
@@ -84,10 +88,12 @@ export type StudyAction =
   | { type: 'endSession' }
   | { type: 'setTestDate'; testDate: TestDate | null }
   | { type: 'setReminder'; reminder: ReminderSettings }
+  | { type: 'setGoMode'; settings: GoModeSettings }
+  | { type: 'goModeListened'; at: string }
   | { type: 'reset' };
 
 /** Actions that count as studying for the daily reminder. */
-const STUDY_ACTIONS = new Set<StudyAction['type']>(['setReadingComplete', 'openReading', 'saveNote', 'startSession', 'resumeSession', 'answerQuestion', 'finishQuiz']);
+const STUDY_ACTIONS = new Set<StudyAction['type']>(['setReadingComplete', 'openReading', 'saveNote', 'startSession', 'resumeSession', 'answerQuestion', 'finishQuiz', 'goModeListened']);
 
 const MAX_STUDY_DAYS = 400;
 
@@ -180,6 +186,11 @@ function applyAction(state: StudyState, action: StudyAction): StudyState {
       return { ...state, testDate: action.testDate };
     case 'setReminder':
       return { ...state, reminder: action.reminder };
+    case 'setGoMode':
+      return { ...state, goMode: action.settings };
+    case 'goModeListened':
+      // Only marks today as a study day (see studyReducer); nothing else to store.
+      return { ...state };
     case 'reset':
       return initialState;
   }
@@ -206,6 +217,7 @@ export function deserializeState(json: string | null): StudyState {
       studyDays: isRecord(parsed.studyDays)
         ? Object.fromEntries(Object.keys(parsed.studyDays).filter(isDateKey).map((d) => [d, true as const]))
         : {},
+      goMode: parseGoModeSettings(parsed.goMode),
     };
   } catch {
     return initialState;

@@ -13,3 +13,24 @@ jest.mock('expo-notifications', () => ({
   scheduleNotificationAsync: jest.fn(async () => 'id'),
   SchedulableTriggerInputTypes: { DATE: 'date' },
 }));
+
+// Go Mode audio: no native speech or audio session in Jest. The engine is tested with fakes.
+jest.mock('expo-speech', () => ({
+  speak: jest.fn(),
+  stop: jest.fn(async () => undefined),
+}));
+jest.mock('expo-audio', () => ({
+  setAudioModeAsync: jest.fn(async () => undefined),
+  setIsAudioActiveAsync: jest.fn(async () => undefined),
+  createAudioPlayer: jest.fn(() => ({
+    loop: false,
+    play: jest.fn(),
+    pause: jest.fn(),
+    remove: jest.fn(),
+    addListener: jest.fn(() => ({ remove: jest.fn() })),
+    setActiveForLockScreen: jest.fn(),
+    updateLockScreenMetadata: jest.fn(),
+    clearLockScreenControls: jest.fn(),
+  })),
+}));
+jest.mock('expo-keep-awake', () => ({ useKeepAwake: jest.fn() }));

@@ -62,6 +62,10 @@ const config: ExpoConfig = {
     ],
     // Daily study reminders on native builds. The web build uses in-app and calendar reminders instead.
     ['expo-notifications', { color: brand.colors.charcoal }],
+    // Go Mode (audio quizzing) keeps speaking with the screen locked: adds UIBackgroundModes "audio"
+    // on iOS and a media-playback foreground service on Android. The app never records, so no
+    // microphone permission is requested on either platform.
+    ['expo-audio', { microphonePermission: false, recordAudioAndroid: false, enableBackgroundPlayback: true }],
   ],
   experiments: {
     typedRoutes: true,

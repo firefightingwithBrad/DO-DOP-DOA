@@ -1,0 +1,256 @@
+import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
+import type { MultipleChoiceQuestion, PracticeItem } from '@/content/schema';
+import { getTrack } from '@/lib/curriculum';
+import { buildGoQueue, DEFAULT_GO_MODE_SETTINGS, goModePool, parseGoModeSettings, scriptFor, toSpoken, type GoModeSettings } from '@/lib/go-mode';
+import type { GoAudioSession, SpeakOptions } from '@/lib/go-mode-audio.types';
+import { GoModeEngine } from '@/lib/go-mode-engine';
+import { loadPracticeItems, practiceItems } from '@/lib/practice';
+import { deserializeState, initialState, serializeState, studyReducer } from '@/state/study-state';
+
+const items = loadPracticeItems(fixtures);
+const settings = (patch: Partial<GoModeSettings> = {}): GoModeSettings => ({ ...DEFAULT_GO_MODE_SETTINGS, trackId: 'driver-operator', ...patch });
+
+describe('Go Mode pool', () => {
+  test('draws only reviewed items from the chosen track', () => {
+    const pool = goModePool(items, settings({ trackId: 'driver-operator-pumper' }));
+    const track = getTrack('driver-operator-pumper')!;
+    expect(pool.length).toBeGreaterThan(0);
+    for (const item of pool) {
+      expect(item.reviewStatus).toBe('reviewed');
+      expect(track.readingIds).toContain(item.readingId);
+    }
+    expect(pool.map((i) => i.id)).not.toContain('fixture-q-in-review');
+  });
+
+  test('can leave out flashcards, and is empty without a track', () => {
+    expect(goModePool(items, settings({ includeFlashcards: false })).every((i) => i.kind === 'multipleChoice')).toBe(true);
+    expect(goModePool(items, { trackId: null, includeFlashcards: true })).toEqual([]);
+  });
+
+  test('every track in the real bank has questions to play', () => {
+    for (const id of ['driver-operator', 'driver-operator-pumper', 'driver-operator-aerial']) {
+      expect(goModePool(practiceItems, settings({ trackId: id })).length).toBeGreaterThan(10);
+    }
+  });
+});
+
+describe('Go Mode queue', () => {
+  test('plays every item once per round, in a shuffled order', () => {
+    const pool = goModePool(items, settings({ trackId: 'driver-operator-pumper' }));
+    const queue = buildGoQueue(pool, () => 0.3);
+    expect([...queue].sort()).toEqual(pool.map((i) => i.id).sort());
+  });
+
+  test('a new round does not start with the question that just played', () => {
+    const pool = goModePool(items, settings({ trackId: 'driver-operator-pumper' }));
+    for (let seed = 0; seed < 20; seed += 1) {
+      let n = seed;
+      const random = () => ((n = (n * 9301 + 49297) % 233280) / 233280);
+      const first = buildGoQueue(pool, random)[0];
+      expect(buildGoQueue(pool, random, first)[0]).not.toBe(first);
+    }
+  });
+});
+
+describe('Go Mode script', () => {
+  const q: MultipleChoiceQuestion = {
+    id: 'q',
+    kind: 'multipleChoice',
+    readingId: 'ifsta-paad-4e-ch02',
+    sourceRef: { sourceId: 'ifsta-paad-4e', unit: 2 },
+    reviewStatus: 'reviewed',
+    prompt: 'What is the minimum pump test pressure',
+    choices: [
+      { id: 'a', text: '150 psi' },
+      { id: 'b', text: '250 psi' },
+      { id: 'c', text: '1,000 gpm' },
+    ],
+    answerId: 'b',
+    explanation: 'Because the standard says so.',
+  };
+
+  test('reads the question with lettered choices, then the lettered answer', () => {
+    const s = scriptFor(q, { readChoices: true, readExplanation: false });
+    expect(s.question).toBe('What is the minimum pump test pressure. A. 150 P S I. B. 250 P S I. C. 1,000 gallons per minute.');
+    expect(s.answer).toBe('The answer is B. 250 P S I.');
+    expect(s.answerDisplay).toBe('B. 250 psi');
+  });
+
+  test('without choices it reads the answer text, and can add the explanation', () => {
+    const s = scriptFor(q, { readChoices: false, readExplanation: true });
+    expect(s.question).toBe('What is the minimum pump test pressure.');
+    expect(s.answer).toBe('The answer is: 250 P S I. Because the standard says so.');
+  });
+
+  test('flashcards read the front, then the back', () => {
+    const card = items.find((i): i is Extract<PracticeItem, { kind: 'flashcard' }> => i.kind === 'flashcard')!;
+    const s = scriptFor(card, DEFAULT_GO_MODE_SETTINGS);
+    expect(s.answer.startsWith('Answer:')).toBe(true);
+  });
+
+  test('reads D/O as driver operator', () => {
+    expect(toSpoken('Why might the D/O open it? Ask the driver/operator.')).toBe('Why might the driver operator open it? Ask the driver operator.');
+  });
+
+  test('says units the way a person would', () => {
+    expect(toSpoken('A 2½-in. line at 100 psi, 20 ft, 35 mph, 5 lb')).toBe('A 2 and a half inch line at 100 P S I, 20 feet, 35 miles per hour, 5 pounds');
+  });
+});
+
+describe('Go Mode settings in saved state', () => {
+  test('are remembered and survive a reload', () => {
+    const s = studyReducer(initialState, { type: 'setGoMode', settings: settings({ trackId: 'driver-operator-aerial', thinkSeconds: 15 }) });
+    const restored = deserializeState(serializeState(s));
+    expect(restored.goMode.trackId).toBe('driver-operator-aerial');
+    expect(restored.goMode.thinkSeconds).toBe(15);
+  });
+
+  test('bad or missing values fall back to defaults', () => {
+    expect(parseGoModeSettings({ trackId: 'nope', thinkSeconds: 999, rate: 7, readChoices: 'yes' })).toEqual(DEFAULT_GO_MODE_SETTINGS);
+    const old = JSON.stringify({ ...initialState, goMode: undefined });
+    expect(deserializeState(old).goMode).toEqual(DEFAULT_GO_MODE_SETTINGS);
+  });
+
+  test('listening counts as studying today', () => {
+    const s = studyReducer(initialState, { type: 'goModeListened', at: new Date(2026, 11, 8, 9).toISOString() });
+    expect(Object.keys(s.studyDays)).toEqual(['2026-12-08']);
+  });
+});
+
+describe('Go Mode engine', () => {
+  beforeEach(() => jest.useFakeTimers());
+  afterEach(() => jest.useRealTimers());
+
+  function setup(patch: Partial<GoModeSettings> = {}) {
+    const spoken: string[] = [];
+    let pending: SpeakOptions | null = null;
+    const session: GoAudioSession & { paused: boolean[] } = {
+      paused: [],
+      start: jest.fn(async () => undefined),
+      setNowPlaying: jest.fn(),
+      setPaused(p) {
+        this.paused.push(p);
+      },
+      stop: jest.fn(async () => undefined),
+    };
+    const engine = new GoModeEngine({
+      speak: (text, options) => {
+        spoken.push(text);
+        pending = options;
+      },
+      stopSpeaking: async () => {
+        pending = null;
+      },
+      createSession: () => session,
+      random: () => 0.5,
+      now: () => Date.now(),
+    });
+    const pool = goModePool(items, settings({ trackId: 'driver-operator-pumper', ...patch }));
+    const onListened = jest.fn();
+    engine.setInput({ pool, settings: settings({ trackId: 'driver-operator-pumper', ...patch }), introText: 'Go Mode.', onListened });
+    const finishSpeech = () => {
+      const p = pending;
+      pending = null;
+      p?.onDone();
+    };
+    return { engine, spoken, finishSpeech, session, onListened, pool };
+  }
+
+  test('question, think time, answer, then the next question', () => {
+    const { engine, spoken, finishSpeech, session, onListened } = setup({ thinkSeconds: 5 });
+    engine.start();
+    expect(session.start).toHaveBeenCalled();
+    expect(spoken).toEqual(['Go Mode.']);
+
+    finishSpeech();
+    expect(engine.getState().phase).toBe('question');
+    expect(engine.getState().count).toBe(1);
+    expect(onListened).toHaveBeenCalledTimes(1);
+    const question = engine.getState().script!.question;
+    expect(spoken[1]).toBe(question);
+
+    finishSpeech();
+    expect(engine.getState().phase).toBe('thinking');
+    expect(engine.getState().secondsLeft).toBe(5);
+    jest.advanceTimersByTime(3000);
+    expect(engine.getState().secondsLeft).toBe(2);
+    expect(spoken).toHaveLength(2);
+    jest.advanceTimersByTime(2100);
+    expect(engine.getState().phase).toBe('answer');
+    expect(spoken[2]).toBe(engine.getState().script!.answer);
+
+    finishSpeech();
+    expect(engine.getState().phase).toBe('gap');
+    jest.advanceTimersByTime(2100);
+    expect(engine.getState().count).toBe(2);
+    expect(engine.getState().phase).toBe('question');
+  });
+
+  test('pause holds the think time and resume finishes it', () => {
+    const { engine, spoken, finishSpeech, session } = setup({ thinkSeconds: 10 });
+    engine.start();
+    finishSpeech();
+    finishSpeech();
+    jest.advanceTimersByTime(4000);
+    engine.pause();
+    expect(engine.getState().paused).toBe(true);
+    expect(session.paused).toEqual([true]);
+    jest.advanceTimersByTime(60000);
+    expect(engine.getState().phase).toBe('thinking');
+    expect(spoken).toHaveLength(2);
+
+    engine.resume();
+    expect(engine.getState().secondsLeft).toBe(6);
+    jest.advanceTimersByTime(6100);
+    expect(engine.getState().phase).toBe('answer');
+  });
+
+  test('a pause during the question re-reads it on resume, ignoring the cut-off speech', () => {
+    const { engine, spoken, finishSpeech } = setup();
+    engine.start();
+    finishSpeech();
+    engine.pause();
+    finishSpeech(); // late callback from the stopped utterance must not advance
+    expect(engine.getState().phase).toBe('question');
+    engine.resume();
+    expect(spoken[spoken.length - 1]).toBe(spoken[1]);
+  });
+
+  test('skip, answer-now and repeat', () => {
+    const { engine, spoken, finishSpeech } = setup();
+    engine.start();
+    finishSpeech();
+    const firstId = engine.getState().item!.id;
+    engine.revealNow();
+    expect(engine.getState().phase).toBe('answer');
+    engine.repeat();
+    expect(engine.getState().phase).toBe('question');
+    expect(spoken[spoken.length - 1]).toBe(engine.getState().script!.question);
+    engine.skip();
+    expect(engine.getState().count).toBe(2);
+    expect(engine.getState().item!.id).not.toBe(firstId);
+  });
+
+  test('plays every question once before any repeats', () => {
+    const { engine, finishSpeech, pool } = setup({ thinkSeconds: 5 });
+    engine.start();
+    finishSpeech();
+    const heard: string[] = [];
+    for (let i = 0; i < pool.length; i += 1) {
+      heard.push(engine.getState().item!.id);
+      engine.skip();
+    }
+    expect(new Set(heard).size).toBe(pool.length);
+  });
+
+  test('stop ends the session and releases audio', () => {
+    const { engine, finishSpeech, session } = setup();
+    engine.start();
+    finishSpeech();
+    engine.stop();
+    expect(engine.getState().phase).toBe('idle');
+    expect(session.stop).toHaveBeenCalled();
+    jest.advanceTimersByTime(60000);
+    expect(engine.getState().phase).toBe('idle');
+  });
+});

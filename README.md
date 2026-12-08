@@ -175,6 +175,21 @@ items are never shown.
 Test fixtures live in `src/content/practice/__fixtures__/` and are only used by tests. They are
 clearly labeled `[TEST FIXTURE]` and are not training content.
 
+## Go Mode (hands-free audio quizzing)
+
+The **Go Mode** tab reads random reviewed questions aloud for workouts and driving: the question and its
+A-D choices, a think-time pause (5-20 s), then the answer. Questions come from every reading in the chosen
+track, each heard once before any repeats. Settings (track, think time, voice speed, choices, explanations,
+flashcards, keep screen on) are saved on the device.
+
+- Logic: `src/lib/go-mode.ts` (pool, shuffle, spoken script) and `src/lib/go-mode-engine.ts` (the player).
+- Audio: `src/lib/go-mode-audio.ts` (native) and `go-mode-audio.web.ts` (browser speech).
+- Native builds keep playing with the screen locked. The `expo-audio` config plugin adds iOS background
+  audio and an Android media-playback foreground service; a silent loop keeps the session alive during
+  the think time. iOS mixes with your music and lowers it only while speaking. Android shows play/pause in
+  the notification and pauses other music while Go Mode runs. No microphone permission is requested.
+- The web version speaks only while the page is open.
+
 ## Project layout
 
 ```

@@ -2,12 +2,15 @@
 /**
  * Review tool for draft practice items.
  *
- *   npm run review -- list [--chapter 5]
+ *   npm run review -- list [--source co-cdl-2023] [--chapter 5]
  *       Writes docs/review/draft-questions.md (every draft with its answer and page
  *       reference) and prints a count per chapter.
  *
  *   npm run review -- approve --by "Rachel" <item-id> [<item-id> ...]
  *   npm run review -- approve --by "Rachel" --chapter 5
+ *   npm run review -- approve --by "Rachel" --source co-cdl-2023 --chapter 5
+ *       --source limits --chapter to one book (IFSTA chapters and CDL sections share
+ *       numbers 2, 5 and 11), e.g. ifsta-paad-4e or co-cdl-2023.
  *       Marks items reviewed (reviewedBy, reviewedOn = today) and moves them from the
  *       drafts file into reviewed.json, where they show in production builds.
  *
@@ -36,12 +39,18 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === '--by') opts.by = argv[++i];
     else if (a === '--chapter') opts.chapter = Number(argv[++i]);
+    else if (a === '--source') opts.source = argv[++i];
     else opts.ids.push(a);
   }
   return opts;
 }
 
-function list({ chapter }) {
+const UNIT_LABELS = { 'co-cdl-2023': 'CDL Manual Section' };
+const unitLabel = (it) => UNIT_LABELS[it.sourceRef.sourceId] ?? 'Chapter';
+const inScope = (it, { chapter, source }) =>
+  (!source || it.sourceRef.sourceId === source) && (!chapter || it.sourceRef.unit === chapter);
+
+function list({ chapter, source }) {
   const lines = [
     '# Draft practice items awaiting review',
     '',
@@ -53,15 +62,15 @@ function list({ chapter }) {
   const counts = new Map();
   for (const file of draftFiles()) {
     const items = readJson(file).filter(
-      (it) => it.reviewStatus !== 'reviewed' && it.reviewStatus !== 'retired' && (!chapter || it.sourceRef.unit === chapter),
+      (it) => it.reviewStatus !== 'reviewed' && it.reviewStatus !== 'retired' && inScope(it, { chapter, source }),
     );
     let current = null;
     for (const it of items) {
-      const unit = it.sourceRef.unit;
+      const unit = `${unitLabel(it)} ${it.sourceRef.unit}`;
       counts.set(unit, (counts.get(unit) ?? 0) + 1);
       if (unit !== current) {
         current = unit;
-        lines.push(`## Chapter ${unit}`, '');
+        lines.push(`## ${unit}`, '');
       }
       const ref = it.sourceRef.pages ? ` (${it.sourceRef.pages})` : '';
       if (it.kind === 'flashcard') {
@@ -78,10 +87,10 @@ function list({ chapter }) {
   fs.writeFileSync(reportPath, lines.join('\n'));
   const total = [...counts.values()].reduce((a, b) => a + b, 0);
   console.log(`${total} draft items. Wrote ${path.relative(root, reportPath)}`);
-  for (const [unit, n] of [...counts].sort((a, b) => a[0] - b[0])) console.log(`  Chapter ${unit}: ${n}`);
+  for (const [unit, n] of counts) console.log(`  ${unit}: ${n}`);
 }
 
-function update({ ids, chapter, by }, mode) {
+function update({ ids, chapter, source, by }, mode) {
   if (mode === 'approve' && !by) throw new Error('approve needs --by "Reviewer name"');
   if (!ids.length && !chapter) throw new Error('give item ids or --chapter N');
   const today = new Date().toISOString().slice(0, 10);
@@ -91,7 +100,7 @@ function update({ ids, chapter, by }, mode) {
   for (const file of draftFiles()) {
     const keep = [];
     for (const it of readJson(file)) {
-      const hit = wanted.has(it.id) || (chapter && it.sourceRef.unit === chapter && it.reviewStatus !== 'retired');
+      const hit = wanted.has(it.id) || (chapter && inScope(it, { chapter, source }) && it.reviewStatus !== 'retired');
       if (!hit) {
         keep.push(it);
         continue;
@@ -114,7 +123,7 @@ try {
   if (cmd === 'list') list(opts);
   else if (cmd === 'approve' || cmd === 'retire') update(opts, cmd);
   else {
-    console.log('Usage: npm run review -- list|approve|retire [--chapter N] [--by "Name"] [ids...]');
+    console.log('Usage: npm run review -- list|approve|retire [--source id] [--chapter N] [--by "Name"] [ids...]');
     process.exitCode = 1;
   }
 } catch (e) {

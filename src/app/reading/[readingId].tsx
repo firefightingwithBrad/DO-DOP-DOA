@@ -97,7 +97,7 @@ export default function ReadingScreen() {
 
       {reading.sections?.length ? (
         <View style={shared.gapSm}>
-          <SectionHeader title="In this chapter" />
+          <SectionHeader title={`In this ${source.unitLabel.toLowerCase()}`} />
           <Card>
             {reading.sections.map((sec) => (
               <View key={sec.title} style={[shared.row, { justifyContent: 'space-between', gap: spacing.md }]}>

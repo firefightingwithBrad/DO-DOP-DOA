@@ -1,0 +1,3458 @@
+[
+  {
+    "id": "cdl-sec02-q-01",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the manual name as the most important reason to inspect your vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lowering repair costs"
+      },
+      {
+        "id": "b",
+        "text": "Safety for you and other road users"
+      },
+      {
+        "id": "c",
+        "text": "Passing a roadside inspection"
+      },
+      {
+        "id": "d",
+        "text": "Meeting company policy"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Inspection is first about safety for yourself and everyone else on the road."
+  },
+  {
+    "id": "cdl-sec02-q-02",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum tread depth for front tires, measured in every major groove?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6/32 inch"
+      },
+      {
+        "id": "b",
+        "text": "3/32 inch"
+      },
+      {
+        "id": "c",
+        "text": "2/32 inch"
+      },
+      {
+        "id": "d",
+        "text": "4/32 inch"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Front tires need at least 4/32 inch; other tires need at least 2/32 inch."
+  },
+  {
+    "id": "cdl-sec02-q-03",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tires are prohibited on the front wheels of a bus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Regrooved, recapped or retreaded tires"
+      },
+      {
+        "id": "b",
+        "text": "Radial tires"
+      },
+      {
+        "id": "c",
+        "text": "Tires of matching size"
+      },
+      {
+        "id": "d",
+        "text": "Tubeless tires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Regrooved, recapped and retreaded tires may not be used on a bus's front wheels."
+  },
+  {
+    "id": "cdl-sec02-q-04",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 17"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Steering wheel play of more than how much makes a vehicle hard to steer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10 degrees"
+      },
+      {
+        "id": "b",
+        "text": "5 degrees"
+      },
+      {
+        "id": "c",
+        "text": "30 degrees"
+      },
+      {
+        "id": "d",
+        "text": "20 degrees"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "More than 10 degrees is about 2 inches at the rim of a 20-inch wheel."
+  },
+  {
+    "id": "cdl-sec02-q-05",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 17"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What fraction of missing leaves in a leaf spring puts a vehicle out of service?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One-half or more"
+      },
+      {
+        "id": "b",
+        "text": "One-tenth or more"
+      },
+      {
+        "id": "c",
+        "text": "Any single leaf"
+      },
+      {
+        "id": "d",
+        "text": "One-fourth or more"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "One-fourth or more missing leaves means out of service, though any defect can be dangerous."
+  },
+  {
+    "id": "cdl-sec02-q-06",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 18"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which warning devices for a parked vehicle meet the manual's equipment list?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One orange cone and a flashlight"
+      },
+      {
+        "id": "b",
+        "text": "Four-way flashers only"
+      },
+      {
+        "id": "c",
+        "text": "Two road flares"
+      },
+      {
+        "id": "d",
+        "text": "Three reflective triangles"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The list is three reflective triangles, or at least 6 fusees, or 3 liquid-burning flares."
+  },
+  {
+    "id": "cdl-sec02-q-07",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During the in-cab check, air pressure should build from 50 to 90 psi within about how long?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 minutes"
+      },
+      {
+        "id": "b",
+        "text": "10 minutes"
+      },
+      {
+        "id": "c",
+        "text": "30 seconds"
+      },
+      {
+        "id": "d",
+        "text": "1 minute"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Then build to governor cut-out, usually around 120-140 psi."
+  },
+  {
+    "id": "cdl-sec02-q-08",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Drivers hauling cargo must first check its securement within the first how many miles of a trip?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 miles"
+      },
+      {
+        "id": "b",
+        "text": "10 miles"
+      },
+      {
+        "id": "c",
+        "text": "25 miles"
+      },
+      {
+        "id": "d",
+        "text": "100 miles"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "After that, recheck every 150 miles or every three hours, whichever comes first."
+  },
+  {
+    "id": "cdl-sec02-q-09",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you test a hydraulic brake system for leaks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Watch the brake light on the dash"
+      },
+      {
+        "id": "b",
+        "text": "Tap the pedal while rolling at 5 mph"
+      },
+      {
+        "id": "c",
+        "text": "Pump the pedal three times, then hold firm pressure for five seconds"
+      },
+      {
+        "id": "d",
+        "text": "Hold the pedal down for one minute with the engine off"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The pedal should not move; if it does there may be a leak."
+  },
+  {
+    "id": "cdl-sec02-q-10",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When you have to back up, which direction does the manual recommend turning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Straight back only"
+      },
+      {
+        "id": "b",
+        "text": "Toward the driver's side"
+      },
+      {
+        "id": "c",
+        "text": "Whichever side has more room"
+      },
+      {
+        "id": "d",
+        "text": "Toward the right side"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Backing toward the driver's side lets you see the rear by looking out the side window."
+  },
+  {
+    "id": "cdl-sec02-q-11",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hand signal is most important to agree on with a backing helper?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turn left"
+      },
+      {
+        "id": "b",
+        "text": "Turn right"
+      },
+      {
+        "id": "c",
+        "text": "Slow down"
+      },
+      {
+        "id": "d",
+        "text": "Stop"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Work out signals before backing, and above all a signal for stop."
+  },
+  {
+    "id": "cdl-sec02-q-12",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 24"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should you downshift, according to the manual's special conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After you reach the bottom of a hill"
+      },
+      {
+        "id": "b",
+        "text": "Only when the engine lugs"
+      },
+      {
+        "id": "c",
+        "text": "Before starting down a hill and before entering a curve"
+      },
+      {
+        "id": "d",
+        "text": "In the middle of a curve"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Slow down and get into the right gear before the hill or curve, not in it."
+  },
+  {
+    "id": "cdl-sec02-q-13",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 24"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should a retarder be turned off?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Whenever you use cruise control"
+      },
+      {
+        "id": "b",
+        "text": "When the road is wet, icy or snow covered"
+      },
+      {
+        "id": "c",
+        "text": "On long downgrades"
+      },
+      {
+        "id": "d",
+        "text": "When the vehicle is fully loaded"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "With poor traction, the retarder can make the drive wheels skid."
+  },
+  {
+    "id": "cdl-sec02-q-14",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far ahead do most good drivers look?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 to 5 seconds"
+      },
+      {
+        "id": "b",
+        "text": "6 to 8 seconds"
+      },
+      {
+        "id": "c",
+        "text": "30 seconds"
+      },
+      {
+        "id": "d",
+        "text": "12 to 15 seconds"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "At highway speed that is about a quarter mile; in town about a block."
+  },
+  {
+    "id": "cdl-sec02-q-15",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do objects look in a convex (spot) mirror?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Upside down"
+      },
+      {
+        "id": "b",
+        "text": "Smaller and farther away than they are"
+      },
+      {
+        "id": "c",
+        "text": "Exactly as they are"
+      },
+      {
+        "id": "d",
+        "text": "Larger and closer than they are"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Convex mirrors show a wider area but shrink objects and make them seem farther away."
+  },
+  {
+    "id": "cdl-sec02-q-16",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How soon after stopping on a road or shoulder must you put out emergency warning devices?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only if it gets dark"
+      },
+      {
+        "id": "b",
+        "text": "Within 30 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Within 10 minutes"
+      },
+      {
+        "id": "d",
+        "text": "Within 2 minutes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Warning devices go out within ten minutes."
+  },
+  {
+    "id": "cdl-sec02-q-17",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a one-way or divided highway, where do the warning devices go?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "500 feet behind only"
+      },
+      {
+        "id": "b",
+        "text": "10, 100 and 200 feet toward approaching traffic"
+      },
+      {
+        "id": "c",
+        "text": "100 feet ahead, 100 feet behind and beside the cab"
+      },
+      {
+        "id": "d",
+        "text": "50 feet ahead and 50 feet behind"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "All three go behind the vehicle, facing approaching traffic."
+  },
+  {
+    "id": "cdl-sec02-q-18",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 27"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a two-lane road or undivided highway, where are warning devices placed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10, 100 and 200 feet behind"
+      },
+      {
+        "id": "b",
+        "text": "Only in front of the vehicle"
+      },
+      {
+        "id": "c",
+        "text": "All three 100 feet behind"
+      },
+      {
+        "id": "d",
+        "text": "Within 10 feet of the front or rear corner, plus 100 feet behind and 100 feet ahead"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Traffic comes from both directions, so devices go ahead and behind."
+  },
+  {
+    "id": "cdl-sec02-q-19",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you double your speed from 20 to 40 mph, what happens to braking distance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It doubles"
+      },
+      {
+        "id": "b",
+        "text": "It triples"
+      },
+      {
+        "id": "c",
+        "text": "It stays the same"
+      },
+      {
+        "id": "d",
+        "text": "It becomes about 4 times longer"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Impact and braking distance both grow about fourfold."
+  },
+  {
+    "id": "cdl-sec02-q-20",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a wet road, how much should you reduce your speed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About one-third"
+      },
+      {
+        "id": "b",
+        "text": "Stop driving"
+      },
+      {
+        "id": "c",
+        "text": "About 10 percent"
+      },
+      {
+        "id": "d",
+        "text": "About one-half"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "For example, from 55 mph down to about 35 mph."
+  },
+  {
+    "id": "cdl-sec02-q-21",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is black ice?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ice mixed with road oil"
+      },
+      {
+        "id": "b",
+        "text": "A thin clear layer that makes the road look wet"
+      },
+      {
+        "id": "c",
+        "text": "Snow packed by traffic"
+      },
+      {
+        "id": "d",
+        "text": "Ice found only on bridges"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Whenever it is below freezing and the road looks wet, watch for black ice."
+  },
+  {
+    "id": "cdl-sec02-q-22",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If your vehicle starts to hydroplane, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Brake firmly"
+      },
+      {
+        "id": "b",
+        "text": "Speed up to push through the water"
+      },
+      {
+        "id": "c",
+        "text": "Steer sharply toward the shoulder"
+      },
+      {
+        "id": "d",
+        "text": "Release the accelerator and push in the clutch"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Let the wheels turn freely and do not brake."
+  },
+  {
+    "id": "cdl-sec02-q-23",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Below 40 mph, how much following distance should a 40-foot vehicle keep?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 seconds"
+      },
+      {
+        "id": "b",
+        "text": "8 seconds"
+      },
+      {
+        "id": "c",
+        "text": "4 seconds"
+      },
+      {
+        "id": "d",
+        "text": "2 seconds"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "One second for each 10 feet of length; add one second above 40 mph."
+  },
+  {
+    "id": "cdl-sec02-q-24",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a safe way to deal with a tailgater?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Speed up to get away"
+      },
+      {
+        "id": "b",
+        "text": "Increase your following distance"
+      },
+      {
+        "id": "c",
+        "text": "Flash your brake lights"
+      },
+      {
+        "id": "d",
+        "text": "Turn on your taillights"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Extra space ahead lets you avoid sudden changes and lets the tailgater get around you."
+  },
+  {
+    "id": "cdl-sec02-q-25",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For a right turn you cannot make without swinging wide, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Back up and try again"
+      },
+      {
+        "id": "b",
+        "text": "Swing left first, then turn"
+      },
+      {
+        "id": "c",
+        "text": "Use the shoulder"
+      },
+      {
+        "id": "d",
+        "text": "Turn wide as you complete the turn, keeping the rear close to the curb"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Swinging left first invites drivers to pass on your right."
+  },
+  {
+    "id": "cdl-sec02-q-26",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If there are two left-turn lanes, which should you use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The right-hand (outer) lane"
+      },
+      {
+        "id": "b",
+        "text": "Neither; go straight"
+      },
+      {
+        "id": "c",
+        "text": "The inside (left) lane"
+      },
+      {
+        "id": "d",
+        "text": "Either lane"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Starting in the inside lane may force you to swing right into the other lane."
+  },
+  {
+    "id": "cdl-sec02-q-27",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 35"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A second conviction for hand-held phone use within 3 years disqualifies a CDL holder for how long?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "60 days"
+      },
+      {
+        "id": "b",
+        "text": "120 days"
+      },
+      {
+        "id": "c",
+        "text": "1 year"
+      },
+      {
+        "id": "d",
+        "text": "30 days"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Three or more within 3 years brings 120 days."
+  },
+  {
+    "id": "cdl-sec02-q-28",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 36"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On average, how long are a driver's eyes off the road while texting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8 seconds"
+      },
+      {
+        "id": "b",
+        "text": "4.6 seconds"
+      },
+      {
+        "id": "c",
+        "text": "2.5 seconds"
+      },
+      {
+        "id": "d",
+        "text": "1.2 seconds"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "At 55 mph that is about 371 feet, the length of a football field."
+  },
+  {
+    "id": "cdl-sec02-q-29",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you notice signs of fatigue, what does the manual recommend?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Open the window and turn up the radio"
+      },
+      {
+        "id": "b",
+        "text": "Stop for the night or take a 15-20 minute nap"
+      },
+      {
+        "id": "c",
+        "text": "Drink coffee and keep going"
+      },
+      {
+        "id": "d",
+        "text": "Drive faster to finish sooner"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Sleep is the only real cure for fatigue."
+  },
+  {
+    "id": "cdl-sec02-q-30",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With low beams, about how far ahead can you see?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,000 feet"
+      },
+      {
+        "id": "b",
+        "text": "100 feet"
+      },
+      {
+        "id": "c",
+        "text": "500 feet"
+      },
+      {
+        "id": "d",
+        "text": "250 feet"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "High beams reach about 350-500 feet, so slow down on low beams."
+  },
+  {
+    "id": "cdl-sec02-q-31",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 40"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Dim your headlights when you are within how many feet of an oncoming vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,000 feet"
+      },
+      {
+        "id": "b",
+        "text": "300 feet"
+      },
+      {
+        "id": "c",
+        "text": "200 feet"
+      },
+      {
+        "id": "d",
+        "text": "500 feet"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Also dim them when following another vehicle within 500 feet."
+  },
+  {
+    "id": "cdl-sec02-q-32",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 41"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In very hot weather, how often should you inspect your tires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only at the end of the day"
+      },
+      {
+        "id": "b",
+        "text": "Every 50 miles"
+      },
+      {
+        "id": "c",
+        "text": "Every two hours or every 100 miles"
+      },
+      {
+        "id": "d",
+        "text": "Every 500 miles"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Do not let air out of hot tires; pressure will be too low when they cool."
+  },
+  {
+    "id": "cdl-sec02-q-33",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At a crossing with no white stop line, where must a vehicle that has to stop do so?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Anywhere it can see the tracks"
+      },
+      {
+        "id": "b",
+        "text": "Right at the first rail"
+      },
+      {
+        "id": "c",
+        "text": "100 feet from the crossing"
+      },
+      {
+        "id": "d",
+        "text": "No closer than 15 feet and no more than 50 feet from the nearest rail"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "That range keeps you clear of the train but close enough to see."
+  },
+  {
+    "id": "cdl-sec02-q-34",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how long does a typical tractor-trailer need to clear a single track?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8 seconds"
+      },
+      {
+        "id": "b",
+        "text": "5 seconds"
+      },
+      {
+        "id": "c",
+        "text": "At least 14 seconds"
+      },
+      {
+        "id": "d",
+        "text": "30 seconds"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It needs more than 15 seconds to clear a double track."
+  },
+  {
+    "id": "cdl-sec02-q-35",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should you shift into a low gear for a long downgrade?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only if the grade is posted"
+      },
+      {
+        "id": "b",
+        "text": "Before starting down the grade"
+      },
+      {
+        "id": "c",
+        "text": "When the brakes start to fade"
+      },
+      {
+        "id": "d",
+        "text": "Halfway down"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Once speed builds up you may not be able to downshift at all."
+  },
+  {
+    "id": "cdl-sec02-q-36",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If an oncoming driver drifts into your lane, which way is usually best to steer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Toward the center line"
+      },
+      {
+        "id": "b",
+        "text": "Straight, while braking hard"
+      },
+      {
+        "id": "c",
+        "text": "Left, into the other lane"
+      },
+      {
+        "id": "d",
+        "text": "To the right"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the other driver corrects, they will return to their own lane."
+  },
+  {
+    "id": "cdl-sec02-q-37",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a front tire fails, what should you do first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turn on the four-way flashers"
+      },
+      {
+        "id": "b",
+        "text": "Brake hard"
+      },
+      {
+        "id": "c",
+        "text": "Hold the steering wheel firmly and stay off the brake"
+      },
+      {
+        "id": "d",
+        "text": "Steer quickly to the shoulder"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Brake gently only after the vehicle has slowed."
+  },
+  {
+    "id": "cdl-sec02-q-38",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you correct a drive-wheel braking skid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Brake harder"
+      },
+      {
+        "id": "b",
+        "text": "Stop braking and counter-steer"
+      },
+      {
+        "id": "c",
+        "text": "Turn into the skid and hold the brakes"
+      },
+      {
+        "id": "d",
+        "text": "Accelerate"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Releasing the brakes lets the rear wheels roll and grip again."
+  },
+  {
+    "id": "cdl-sec02-q-39",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 50"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If cargo catches fire in a van or box trailer, what should you do with the doors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Open them to reach the fire"
+      },
+      {
+        "id": "b",
+        "text": "Remove them"
+      },
+      {
+        "id": "c",
+        "text": "Keep them shut"
+      },
+      {
+        "id": "d",
+        "text": "Open only the side door"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Opening the doors feeds the fire oxygen."
+  },
+  {
+    "id": "cdl-sec02-q-40",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What sobers up a person who has been drinking?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fresh air"
+      },
+      {
+        "id": "b",
+        "text": "A cold shower"
+      },
+      {
+        "id": "c",
+        "text": "Black coffee"
+      },
+      {
+        "id": "d",
+        "text": "Only time"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The liver processes alcohol at a fixed rate."
+  },
+  {
+    "id": "cdl-sec02-q-41",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 53"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How many identical placards must a placarded vehicle display?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At least four"
+      },
+      {
+        "id": "b",
+        "text": "One"
+      },
+      {
+        "id": "c",
+        "text": "Six"
+      },
+      {
+        "id": "d",
+        "text": "Two"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Placards go on the front, rear and both sides."
+  },
+  {
+    "id": "cdl-sec02-q-42",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec02",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When meeting or overtaking a stopped school bus with its signal lights on, how far back must you stop?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At least 20 feet"
+      },
+      {
+        "id": "b",
+        "text": "At least 5 feet"
+      },
+      {
+        "id": "c",
+        "text": "At least 50 feet"
+      },
+      {
+        "id": "d",
+        "text": "At least 100 feet"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Do not go on until the signal lights are turned off."
+  },
+  {
+    "id": "cdl-sec05-q-01",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Air brakes are really three braking systems. Which three?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Foot, hand and engine"
+      },
+      {
+        "id": "b",
+        "text": "Primary, secondary and backup"
+      },
+      {
+        "id": "c",
+        "text": "Service, parking and emergency"
+      },
+      {
+        "id": "d",
+        "text": "Front, rear and trailer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Each system shares parts of the air brake system."
+  },
+  {
+    "id": "cdl-sec05-q-02",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what pressure does the governor stop the compressor (cut-out)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "125 psi"
+      },
+      {
+        "id": "b",
+        "text": "55 psi"
+      },
+      {
+        "id": "c",
+        "text": "100 psi"
+      },
+      {
+        "id": "d",
+        "text": "150 psi"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The compressor cuts back in around 100 psi."
+  },
+  {
+    "id": "cdl-sec05-q-03",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what pressure does the governor let the compressor start pumping again (cut-in)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "125 psi"
+      },
+      {
+        "id": "b",
+        "text": "100 psi"
+      },
+      {
+        "id": "c",
+        "text": "60 psi"
+      },
+      {
+        "id": "d",
+        "text": "140 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Cut-out is around 125 psi."
+  },
+  {
+    "id": "cdl-sec05-q-04",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must air tanks be drained?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To test the governor"
+      },
+      {
+        "id": "b",
+        "text": "To lower air pressure before driving"
+      },
+      {
+        "id": "c",
+        "text": "To remove water and compressor oil that can cause brake failure"
+      },
+      {
+        "id": "d",
+        "text": "To check for alcohol"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Water in the system can freeze in cold weather."
+  },
+  {
+    "id": "cdl-sec05-q-05",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How often should manually drained air tanks be drained?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Whenever the warning light comes on"
+      },
+      {
+        "id": "b",
+        "text": "At the end of each day of driving"
+      },
+      {
+        "id": "c",
+        "text": "Only in winter"
+      },
+      {
+        "id": "d",
+        "text": "Once a week"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Open the drain with a quarter turn or by pulling a cable."
+  },
+  {
+    "id": "cdl-sec05-q-06",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does an alcohol evaporator do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cools the air compressor"
+      },
+      {
+        "id": "b",
+        "text": "Reduces the risk of ice in air brake valves in cold weather"
+      },
+      {
+        "id": "c",
+        "text": "Cleans the brake linings"
+      },
+      {
+        "id": "d",
+        "text": "Removes oil from the air"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Check and fill it every day in cold weather."
+  },
+  {
+    "id": "cdl-sec05-q-07",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The safety relief valve in the first tank is usually set to open at what pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "200 psi"
+      },
+      {
+        "id": "b",
+        "text": "150 psi"
+      },
+      {
+        "id": "c",
+        "text": "100 psi"
+      },
+      {
+        "id": "d",
+        "text": "125 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "If it releases air, something is wrong; have a mechanic fix it."
+  },
+  {
+    "id": "cdl-sec05-q-08",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What else is the air brake pedal called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The foot valve or treadle valve"
+      },
+      {
+        "id": "b",
+        "text": "The relay valve"
+      },
+      {
+        "id": "c",
+        "text": "The quick release valve"
+      },
+      {
+        "id": "d",
+        "text": "The modulating valve"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Pressing harder applies more air pressure."
+  },
+  {
+    "id": "cdl-sec05-q-09",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common type of foundation brake?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "S-cam drum brake"
+      },
+      {
+        "id": "b",
+        "text": "Disc brake"
+      },
+      {
+        "id": "c",
+        "text": "Wedge brake"
+      },
+      {
+        "id": "d",
+        "text": "Band brake"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Wedge and disc brakes are less common."
+  },
+  {
+    "id": "cdl-sec05-q-10",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you need more application pressure to hold the same speed, what does that mean?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The governor is set too high"
+      },
+      {
+        "id": "b",
+        "text": "The tanks are overfilled"
+      },
+      {
+        "id": "c",
+        "text": "ABS is working"
+      },
+      {
+        "id": "d",
+        "text": "The brakes are fading"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Slow down and use a lower gear."
+  },
+  {
+    "id": "cdl-sec05-q-11",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The low air pressure warning must come on before tank pressure falls below what level?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "45 psi"
+      },
+      {
+        "id": "b",
+        "text": "20 psi"
+      },
+      {
+        "id": "c",
+        "text": "55 psi"
+      },
+      {
+        "id": "d",
+        "text": "100 psi"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Older vehicles may use half the governor cut-out pressure."
+  },
+  {
+    "id": "cdl-sec05-q-12",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On large buses, the low air warning commonly signals at what pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "120-125 psi"
+      },
+      {
+        "id": "b",
+        "text": "80-85 psi"
+      },
+      {
+        "id": "c",
+        "text": "35-45 psi"
+      },
+      {
+        "id": "d",
+        "text": "55-60 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "That is higher than the 55 psi minimum."
+  },
+  {
+    "id": "cdl-sec05-q-13",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On older vehicles, what does putting the front brake limiting valve in \"slippery\" do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turns off ABS"
+      },
+      {
+        "id": "b",
+        "text": "Cuts air pressure to the front brakes by half"
+      },
+      {
+        "id": "c",
+        "text": "Raises governor cut-out"
+      },
+      {
+        "id": "d",
+        "text": "Locks the rear wheels"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Tests show front-wheel skids are unlikely even on ice, so keep it in normal."
+  },
+  {
+    "id": "cdl-sec05-q-14",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what pressure range do spring brakes come fully on in trucks and tractors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20 to 45 psi"
+      },
+      {
+        "id": "b",
+        "text": "80 to 100 psi"
+      },
+      {
+        "id": "c",
+        "text": "55 to 65 psi"
+      },
+      {
+        "id": "d",
+        "text": "5 to 15 psi"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Typically 20 to 30 psi; stop safely as soon as the warning comes on."
+  },
+  {
+    "id": "cdl-sec05-q-15",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On newer vehicles, what does the parking brake control look like?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A floor lever"
+      },
+      {
+        "id": "b",
+        "text": "A yellow, diamond-shaped push-pull knob"
+      },
+      {
+        "id": "c",
+        "text": "A blue toggle switch"
+      },
+      {
+        "id": "d",
+        "text": "A round red knob"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Pull it out to set the parking brakes and push it in to release them."
+  },
+  {
+    "id": "cdl-sec05-q-16",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should you never push the brake pedal down while the spring brakes are on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It turns off ABS"
+      },
+      {
+        "id": "b",
+        "text": "The combined forces can damage the brakes"
+      },
+      {
+        "id": "c",
+        "text": "It resets the governor"
+      },
+      {
+        "id": "d",
+        "text": "It drains the tanks"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Spring force plus air pressure together can be too much."
+  },
+  {
+    "id": "cdl-sec05-q-17",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Truck-tractors with air brakes built on or after what date must have ABS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "March 1, 1999"
+      },
+      {
+        "id": "b",
+        "text": "March 1, 1997"
+      },
+      {
+        "id": "c",
+        "text": "March 1, 1995"
+      },
+      {
+        "id": "d",
+        "text": "January 1, 2000"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Other air-braked vehicles built on or after March 1, 1998 also need ABS."
+  },
+  {
+    "id": "cdl-sec05-q-18",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is a trailer's ABS malfunction lamp located?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Under the trailer"
+      },
+      {
+        "id": "b",
+        "text": "On the instrument panel only"
+      },
+      {
+        "id": "c",
+        "text": "On the left side, front or rear corner"
+      },
+      {
+        "id": "d",
+        "text": "On the right rear corner"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The lamp is yellow."
+  },
+  {
+    "id": "cdl-sec05-q-19",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does ABS do for stopping distance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always cuts it in half"
+      },
+      {
+        "id": "b",
+        "text": "Makes it longer"
+      },
+      {
+        "id": "c",
+        "text": "Does not necessarily shorten it, but helps keep control"
+      },
+      {
+        "id": "d",
+        "text": "Removes brake lag"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "ABS only acts when wheels are about to lock."
+  },
+  {
+    "id": "cdl-sec05-q-20",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before driving a vehicle with dual air brakes, both systems should reach at least what pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "85 psi"
+      },
+      {
+        "id": "b",
+        "text": "100 psi"
+      },
+      {
+        "id": "c",
+        "text": "150 psi"
+      },
+      {
+        "id": "d",
+        "text": "55 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Watch both gauges or both needles."
+  },
+  {
+    "id": "cdl-sec05-q-21",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During the walk-around, a slack adjuster that moves more than about how much probably needs adjustment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 inches"
+      },
+      {
+        "id": "b",
+        "text": "1/4 inch"
+      },
+      {
+        "id": "c",
+        "text": "1 inch"
+      },
+      {
+        "id": "d",
+        "text": "3 inches"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Pull hard on it with gloved hands, wheels chocked, parking brakes released."
+  },
+  {
+    "id": "cdl-sec05-q-22",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common problem found in roadside inspections?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Out-of-adjustment brakes"
+      },
+      {
+        "id": "b",
+        "text": "Low tire pressure"
+      },
+      {
+        "id": "c",
+        "text": "Burned-out lights"
+      },
+      {
+        "id": "d",
+        "text": "Leaking air tanks"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Brakes out of adjustment can make the vehicle very hard to stop."
+  },
+  {
+    "id": "cdl-sec05-q-23",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is manually adjusting an automatic slack adjuster risky?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It disables ABS"
+      },
+      {
+        "id": "b",
+        "text": "It drains the air tanks"
+      },
+      {
+        "id": "c",
+        "text": "It voids the warranty"
+      },
+      {
+        "id": "d",
+        "text": "It can hide a mechanical problem and give false confidence"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Get the vehicle to a repair facility as soon as possible."
+  },
+  {
+    "id": "cdl-sec05-q-24",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Brake drums must not have cracks longer than what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Half the width of the friction area"
+      },
+      {
+        "id": "b",
+        "text": "The full width of the drum"
+      },
+      {
+        "id": "c",
+        "text": "One inch"
+      },
+      {
+        "id": "d",
+        "text": "One quarter inch"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Linings must not be loose, soaked with oil or grease, or dangerously thin."
+  },
+  {
+    "id": "cdl-sec05-q-25",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With the engine off and brakes fully applied, what pressure drop in one minute is too much for a combination vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "More than 4 psi"
+      },
+      {
+        "id": "b",
+        "text": "More than 10 psi"
+      },
+      {
+        "id": "c",
+        "text": "More than 2 psi"
+      },
+      {
+        "id": "d",
+        "text": "More than 8 psi"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "For a single vehicle the limit is 3 psi."
+  },
+  {
+    "id": "cdl-sec05-q-26",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a dual air system, how fast should pressure build from 85 to 100 psi?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Within 5 minutes"
+      },
+      {
+        "id": "b",
+        "text": "Within 2 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Within 45 seconds"
+      },
+      {
+        "id": "d",
+        "text": "Within 15 seconds"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Larger tanks may take longer; check the manufacturer's specifications."
+  },
+  {
+    "id": "cdl-sec05-q-27",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the final air brake check, when should the tractor protection valve and parking brake valve pop out?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At exactly 55 psi"
+      },
+      {
+        "id": "b",
+        "text": "Only after the engine stops"
+      },
+      {
+        "id": "c",
+        "text": "At the manufacturer's setting, within 20-45 psi"
+      },
+      {
+        "id": "d",
+        "text": "Above 100 psi"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "This shows the spring brakes come on automatically."
+  },
+  {
+    "id": "cdl-sec05-q-28",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With stab braking, about how long can wheels take to start rolling after you release the brakes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Up to one second"
+      },
+      {
+        "id": "b",
+        "text": "Instantly"
+      },
+      {
+        "id": "c",
+        "text": "Up to five seconds"
+      },
+      {
+        "id": "d",
+        "text": "Ten seconds"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Reapply before they roll and the vehicle will not straighten out."
+  },
+  {
+    "id": "cdl-sec05-q-29",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When only the trailer has ABS and the tractor begins to jackknife, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Let up on the brakes until you regain control"
+      },
+      {
+        "id": "b",
+        "text": "Brake harder"
+      },
+      {
+        "id": "c",
+        "text": "Pull the trailer hand valve"
+      },
+      {
+        "id": "d",
+        "text": "Accelerate"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The trailer is less likely to swing out, but the tractor can still jackknife."
+  },
+  {
+    "id": "cdl-sec05-q-30",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which vehicle may fully apply its brakes in an emergency stop?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only buses"
+      },
+      {
+        "id": "b",
+        "text": "A straight truck or combination with working ABS on all axles"
+      },
+      {
+        "id": "c",
+        "text": "A vehicle with no ABS"
+      },
+      {
+        "id": "d",
+        "text": "Any vehicle with ABS on the trailer only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "This is the one exception to braking normally with ABS."
+  },
+  {
+    "id": "cdl-sec05-q-31",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At 55 mph on dry pavement, about how much distance does air brake lag add?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "32 feet"
+      },
+      {
+        "id": "b",
+        "text": "100 feet"
+      },
+      {
+        "id": "c",
+        "text": "216 feet"
+      },
+      {
+        "id": "d",
+        "text": "5 feet"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Total stopping distance is then over 450 feet."
+  },
+  {
+    "id": "cdl-sec05-q-32",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a long downgrade in the proper low gear, when should you release the brakes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the brakes get hot"
+      },
+      {
+        "id": "b",
+        "text": "When speed is about 5 mph below your safe speed"
+      },
+      {
+        "id": "c",
+        "text": "When you stop completely"
+      },
+      {
+        "id": "d",
+        "text": "After 10 seconds"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Each brake application should last about three seconds."
+  },
+  {
+    "id": "cdl-sec05-q-33",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the low air pressure warning comes on while driving, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stop and safely park as soon as possible"
+      },
+      {
+        "id": "b",
+        "text": "Turn off the engine and coast"
+      },
+      {
+        "id": "c",
+        "text": "Keep driving to the next shop"
+      },
+      {
+        "id": "d",
+        "text": "Pump the brakes to build pressure"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Controlled braking works only while air remains in the tanks."
+  },
+  {
+    "id": "cdl-sec05-q-34",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec05",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should you avoid setting the parking brakes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the brakes are very hot or very wet in freezing weather"
+      },
+      {
+        "id": "b",
+        "text": "On a level surface"
+      },
+      {
+        "id": "c",
+        "text": "At night"
+      },
+      {
+        "id": "d",
+        "text": "When the vehicle is loaded"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Use wheel chocks on a level surface instead."
+  },
+  {
+    "id": "cdl-sec11-q-01",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During the vehicle inspection test, what must you do for each item?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Point to or touch it, name it, and explain what you are checking and why"
+      },
+      {
+        "id": "b",
+        "text": "Only look at it"
+      },
+      {
+        "id": "c",
+        "text": "Read it from a checklist"
+      },
+      {
+        "id": "d",
+        "text": "Photograph it"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "You walk around the vehicle and explain each item to the examiner."
+  },
+  {
+    "id": "cdl-sec11-q-02",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens to vehicle parts marked or labeled by anyone other than the manufacturer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are skipped by the examiner"
+      },
+      {
+        "id": "b",
+        "text": "They must be pointed out first"
+      },
+      {
+        "id": "c",
+        "text": "They cannot be used for the inspection test"
+      },
+      {
+        "id": "d",
+        "text": "They count double"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Only manufacturer labels are allowed."
+  },
+  {
+    "id": "cdl-sec11-q-03",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When checking engine oil, where must the level be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Anywhere on the dipstick"
+      },
+      {
+        "id": "b",
+        "text": "At or below the refill mark"
+      },
+      {
+        "id": "c",
+        "text": "Within the safe operating range, above the refill mark"
+      },
+      {
+        "id": "d",
+        "text": "Halfway up the filler neck"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Check oil with the engine off and show where the dipstick is."
+  },
+  {
+    "id": "cdl-sec11-q-04",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a belt deflects more than about how much when pushed, slippage is probably excessive?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1/2 to 3/4 inch"
+      },
+      {
+        "id": "b",
+        "text": "2 inches"
+      },
+      {
+        "id": "c",
+        "text": "1 1/2 inches"
+      },
+      {
+        "id": "d",
+        "text": "1/8 to 1/4 inch"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Also look for fraying, cracks, loose fibers and wear."
+  },
+  {
+    "id": "cdl-sec11-q-05",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the power steering pump, water pump, alternator or compressor is not belt driven, what must you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Run the engine first"
+      },
+      {
+        "id": "b",
+        "text": "Skip it"
+      },
+      {
+        "id": "c",
+        "text": "Tell the examiner which parts are gear driven and that they work and are not damaged or leaking"
+      },
+      {
+        "id": "d",
+        "text": "Remove the gear cover"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "You must still check and describe them."
+  },
+  {
+    "id": "cdl-sec11-q-06",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you start the engine safely during the test?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In first gear with the clutch out"
+      },
+      {
+        "id": "b",
+        "text": "While pressing the accelerator to the floor"
+      },
+      {
+        "id": "c",
+        "text": "With the parking brake released"
+      },
+      {
+        "id": "d",
+        "text": "In neutral (or park), with the clutch held in until the engine reaches idle"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Release the clutch slowly afterward."
+  },
+  {
+    "id": "cdl-sec11-q-07",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should the hydraulic brake fluid level be in the reservoir?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Below the add mark"
+      },
+      {
+        "id": "b",
+        "text": "Above the full mark"
+      },
+      {
+        "id": "c",
+        "text": "Level with the cap"
+      },
+      {
+        "id": "d",
+        "text": "Between the add and full marks"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Also make sure the master cylinder is secure and not leaking."
+  },
+  {
+    "id": "cdl-sec11-q-08",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During the cab check, the air compressor should build pressure to governor cut-out at about what level?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "150-175 psi"
+      },
+      {
+        "id": "b",
+        "text": "55-65 psi"
+      },
+      {
+        "id": "c",
+        "text": "85-100 psi"
+      },
+      {
+        "id": "d",
+        "text": "120-140 psi"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Or the pressure the manufacturer specifies."
+  },
+  {
+    "id": "cdl-sec11-q-09",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the vehicle has circuit breakers instead of electrical fuses, what must you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "Mention it to the examiner"
+      },
+      {
+        "id": "c",
+        "text": "Carry fuses anyway"
+      },
+      {
+        "id": "d",
+        "text": "Replace the breakers"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Otherwise you must show spare fuses."
+  },
+  {
+    "id": "cdl-sec11-q-10",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What color should clearance lights be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Amber everywhere"
+      },
+      {
+        "id": "b",
+        "text": "Red on the rear, amber elsewhere"
+      },
+      {
+        "id": "c",
+        "text": "White on the front, red elsewhere"
+      },
+      {
+        "id": "d",
+        "text": "Red everywhere"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Reflectors follow the same rule: red on the rear, amber elsewhere."
+  },
+  {
+    "id": "cdl-sec11-q-11",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the hydraulic brake check, what should the pedal do when pumped three times and held for five seconds?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sink slowly to the floor"
+      },
+      {
+        "id": "b",
+        "text": "Vibrate"
+      },
+      {
+        "id": "c",
+        "text": "Not move"
+      },
+      {
+        "id": "d",
+        "text": "Return to the top"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "With the engine running, the pedal should hold steady."
+  },
+  {
+    "id": "cdl-sec11-q-12",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if you skip part of the hydraulic or air brake check?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "You may retry later the same day"
+      },
+      {
+        "id": "b",
+        "text": "A warning only"
+      },
+      {
+        "id": "c",
+        "text": "Points are taken off"
+      },
+      {
+        "id": "d",
+        "text": "Automatic failure of the vehicle inspection test"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Each component must be done correctly."
+  },
+  {
+    "id": "cdl-sec11-q-13",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you check the parking brake during the test?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Roll backward downhill"
+      },
+      {
+        "id": "b",
+        "text": "Rev the engine in neutral"
+      },
+      {
+        "id": "c",
+        "text": "Gently try to pull forward against the set parking brake"
+      },
+      {
+        "id": "d",
+        "text": "Push on the vehicle by hand"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Air pressure should be at governor cut-out first."
+  },
+  {
+    "id": "cdl-sec11-q-14",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the air brake check, what leakage in one minute is too much for a single vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "More than 10 psi"
+      },
+      {
+        "id": "b",
+        "text": "More than 3 psi"
+      },
+      {
+        "id": "c",
+        "text": "More than 1 psi"
+      },
+      {
+        "id": "d",
+        "text": "More than 5 psi"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A combination vehicle may lose no more than 4 psi."
+  },
+  {
+    "id": "cdl-sec11-q-15",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When fanning off air pressure, when must the low air warning come on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At 20 psi"
+      },
+      {
+        "id": "b",
+        "text": "Before pressure drops below 55 psi (or the manufacturer's level)"
+      },
+      {
+        "id": "c",
+        "text": "At 100 psi"
+      },
+      {
+        "id": "d",
+        "text": "Only when the engine is running"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The warning may be a buzzer, light or flag."
+  },
+  {
+    "id": "cdl-sec11-q-16",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you do the service brake check?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Brake hard at 30 mph"
+      },
+      {
+        "id": "b",
+        "text": "Apply the trailer hand valve only"
+      },
+      {
+        "id": "c",
+        "text": "Brake while backing"
+      },
+      {
+        "id": "d",
+        "text": "Pull forward at 5 mph, hold the wheel loosely, and brake to a stop"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The vehicle should not pull to either side."
+  },
+  {
+    "id": "cdl-sec11-q-17",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With the brakes released, a manual slack adjuster's pushrod should not move more than how far when pulled by hand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 inch"
+      },
+      {
+        "id": "b",
+        "text": "1/4 inch"
+      },
+      {
+        "id": "c",
+        "text": "2 inches"
+      },
+      {
+        "id": "d",
+        "text": "1/2 inch"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Also look for broken, loose or missing parts."
+  },
+  {
+    "id": "cdl-sec11-q-18",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where visible, how thin can brake linings be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Not less than 1/4 inch thick"
+      },
+      {
+        "id": "b",
+        "text": "Not less than 1 inch"
+      },
+      {
+        "id": "c",
+        "text": "Any thickness without cracks"
+      },
+      {
+        "id": "d",
+        "text": "Less than 1/8 inch is fine"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Linings must not be dangerously thin."
+  },
+  {
+    "id": "cdl-sec11-q-19",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On how many axles must you repeat the suspension inspection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the steering axle"
+      },
+      {
+        "id": "b",
+        "text": "Every axle, power unit and trailer"
+      },
+      {
+        "id": "c",
+        "text": "One axle of your choice"
+      },
+      {
+        "id": "d",
+        "text": "Only the drive axles"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The same applies to the brake and wheel inspections."
+  },
+  {
+    "id": "cdl-sec11-q-20",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the minimum tread depths during the inspection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2/32 on steering tires, 4/32 on others"
+      },
+      {
+        "id": "b",
+        "text": "1/32 on all tires"
+      },
+      {
+        "id": "c",
+        "text": "4/32 on all tires"
+      },
+      {
+        "id": "d",
+        "text": "4/32 on steering axle tires, 2/32 on all others"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Also look for even wear and cuts in the tread or sidewalls."
+  },
+  {
+    "id": "cdl-sec11-q-21",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How must tire inflation be checked to get credit?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Kick the tire"
+      },
+      {
+        "id": "b",
+        "text": "Use a tire gauge"
+      },
+      {
+        "id": "c",
+        "text": "Tap it with a mallet"
+      },
+      {
+        "id": "d",
+        "text": "Look at the sidewall bulge"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Kicking or striking tires earns no credit."
+  },
+  {
+    "id": "cdl-sec11-q-22",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which rim condition is not allowed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Painted rims"
+      },
+      {
+        "id": "b",
+        "text": "Steel rims"
+      },
+      {
+        "id": "c",
+        "text": "Welding repairs"
+      },
+      {
+        "id": "d",
+        "text": "Aluminum rims"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Also check for damaged or bent rims."
+  },
+  {
+    "id": "cdl-sec11-q-23",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which signs suggest loose lug nuts?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rust trails or shiny threads"
+      },
+      {
+        "id": "b",
+        "text": "Dust on the wheel"
+      },
+      {
+        "id": "c",
+        "text": "Even spacing"
+      },
+      {
+        "id": "d",
+        "text": "Chrome caps"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "All lug nuts must be present and free of cracks."
+  },
+  {
+    "id": "cdl-sec11-q-24",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the vehicle has emissions after-treatment, how full must the DEF tank be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Completely full"
+      },
+      {
+        "id": "b",
+        "text": "More than 1/8 tank"
+      },
+      {
+        "id": "c",
+        "text": "At least half"
+      },
+      {
+        "id": "d",
+        "text": "Any amount"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Also check that the DEF indicator on the dash works."
+  },
+  {
+    "id": "cdl-sec11-q-25",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 122"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When checking air hoses and electrical lines between tractor and trailer, what should not show through?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The steel braid"
+      },
+      {
+        "id": "b",
+        "text": "The color coding"
+      },
+      {
+        "id": "c",
+        "text": "The manufacturer label"
+      },
+      {
+        "id": "d",
+        "text": "The glad hands"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Lines must not be cut, chafed, spliced or worn."
+  },
+  {
+    "id": "cdl-sec11-q-26",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 123"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does checking the kingpin, apron and gap include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Greasing the kingpin"
+      },
+      {
+        "id": "b",
+        "text": "Making sure the trailer lies flat on the fifth wheel skid plate with no gap"
+      },
+      {
+        "id": "c",
+        "text": "Measuring trailer height"
+      },
+      {
+        "id": "d",
+        "text": "Checking tire pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Also confirm the locking jaws hold the kingpin."
+  },
+  {
+    "id": "cdl-sec11-q-27",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 123"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a sliding fifth wheel be positioned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As far forward as possible"
+      },
+      {
+        "id": "b",
+        "text": "Anywhere the pins lock"
+      },
+      {
+        "id": "c",
+        "text": "So the tractor frame clears the landing gear during turns"
+      },
+      {
+        "id": "d",
+        "text": "Directly over the rear axle"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Make sure the locking pins are fully engaged."
+  },
+  {
+    "id": "cdl-sec11-q-28",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 123"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which extra emergency equipment must school bus drivers inspect?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An emergency kit and a body fluid cleanup kit"
+      },
+      {
+        "id": "b",
+        "text": "Tire chains"
+      },
+      {
+        "id": "c",
+        "text": "A tow strap"
+      },
+      {
+        "id": "d",
+        "text": "A spare tire and jack"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "This is in addition to fuses, triangles and the fire extinguisher."
+  },
+  {
+    "id": "cdl-sec11-q-29",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 124"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must you check on a school bus emergency exit release handle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "That it is out of students' reach"
+      },
+      {
+        "id": "b",
+        "text": "That it is painted red"
+      },
+      {
+        "id": "c",
+        "text": "That it is locked"
+      },
+      {
+        "id": "d",
+        "text": "That it works from both inside and outside the bus"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Show that at least one exit is undamaged and closes securely."
+  },
+  {
+    "id": "cdl-sec11-q-30",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 124"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When inspecting trailer landing gear, what should you confirm?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is fully raised, with no missing parts and a secure crank handle"
+      },
+      {
+        "id": "b",
+        "text": "It touches the ground"
+      },
+      {
+        "id": "c",
+        "text": "It is fully lowered"
+      },
+      {
+        "id": "d",
+        "text": "It is removed"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "If power operated, also check for air or hydraulic leaks."
+  },
+  {
+    "id": "cdl-sec11-q-31",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 125"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do you check under Level/Air Leaks on a coach or transit bus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fuel level"
+      },
+      {
+        "id": "b",
+        "text": "Window seals"
+      },
+      {
+        "id": "c",
+        "text": "Tire tread depth"
+      },
+      {
+        "id": "d",
+        "text": "That the bus sits level front and rear, and air suspension has no audible leaks"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "This applies if the bus has air suspension."
+  },
+  {
+    "id": "cdl-sec11-q-32",
+    "kind": "multipleChoice",
+    "readingId": "co-cdl-2023-sec11",
+    "sourceRef": {
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "pages": "p. 125"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must be passed before you can go on to the Basic Control Skills Test?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The road test"
+      },
+      {
+        "id": "b",
+        "text": "The vehicle inspection"
+      },
+      {
+        "id": "c",
+        "text": "The air brake knowledge test"
+      },
+      {
+        "id": "d",
+        "text": "A medical exam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The vehicle inspection comes first."
+  }
+]

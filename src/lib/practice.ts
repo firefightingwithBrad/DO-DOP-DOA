@@ -1,3 +1,4 @@
+import cdlDrafts from '@/content/practice/drafts/co-cdl-2023.json';
 import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewedContent from '@/content/practice/reviewed.json';
 import { validatePracticeItems, type MultipleChoiceQuestion, type PracticeItem } from '@/content/schema';
@@ -29,7 +30,11 @@ export function shouldIncludeUnreviewed(): boolean {
  * like everything else but filtered out unless review mode is on (dev builds only).
  * Approve items with `npm run review -- approve ...`, which moves them into reviewed.json.
  */
-export const allPracticeContent: unknown[] = [...(reviewedContent as unknown[]), ...(ifstaDrafts as unknown[])];
+export const allPracticeContent: unknown[] = [
+  ...(reviewedContent as unknown[]),
+  ...(ifstaDrafts as unknown[]),
+  ...(cdlDrafts as unknown[]),
+];
 
 /** The practice bank used by the app. */
 export const practiceItems: PracticeItem[] = loadPracticeItems(allPracticeContent, {

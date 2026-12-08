@@ -1,4 +1,5 @@
 import cdlDrafts from '@/content/practice/drafts/co-cdl-2023.json';
+import ff1Drafts from '@/content/practice/drafts/ifsta-eff1-8e.json';
 import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewedContent from '@/content/practice/reviewed.json';
 import { validatePracticeItems, type MultipleChoiceQuestion, type PracticeItem } from '@/content/schema';
@@ -34,6 +35,7 @@ export const allPracticeContent: unknown[] = [
   ...(reviewedContent as unknown[]),
   ...(ifstaDrafts as unknown[]),
   ...(cdlDrafts as unknown[]),
+  ...(ff1Drafts as unknown[]),
 ];
 
 /** The practice bank used by the app. */

@@ -1,5 +1,5 @@
 import rawCurriculum from '@/content/curriculum.json';
-import { validateCurriculum, type Curriculum, type Reading, type Source, type Track } from '@/content/schema';
+import { validateCurriculum, type Curriculum, type Program, type Reading, type Source, type Track } from '@/content/schema';
 
 export const curriculum: Curriculum = validateCurriculum(rawCurriculum);
 
@@ -8,6 +8,18 @@ const sourcesById = new Map(curriculum.sources.map((s) => [s.id, s]));
 
 export function getTracks(c: Curriculum = curriculum): Track[] {
   return c.tracks;
+}
+
+export interface ProgramGroup {
+  program: Program;
+  tracks: Track[];
+}
+
+/** Tracks grouped under their program (Driver Operator, Firefighter), in curriculum order. */
+export function getProgramGroups(c: Curriculum = curriculum): ProgramGroup[] {
+  return c.programs
+    .map((program) => ({ program, tracks: c.tracks.filter((t) => t.program === program.id) }))
+    .filter((g) => g.tracks.length > 0);
 }
 
 export function getTrack(trackId: string, c: Curriculum = curriculum): Track | undefined {

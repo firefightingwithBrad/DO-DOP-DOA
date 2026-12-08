@@ -20,8 +20,20 @@ export interface Source {
   shortName: string;
   title: string;
   edition: string;
-  /** "Chapter" for the IFSTA handbook, "Section" for the CDL manual. */
+  /** "Chapter" for the IFSTA handbooks, "Section" for the CDL manual. */
   unitLabel: string;
+  /** Short tag for compact chips, e.g. "IFSTA", "CDL" or "FF1". */
+  abbreviation: string;
+}
+
+/**
+ * A family of tracks shown together on Home, e.g. "Driver Operator" (Driver Operator, Pumper,
+ * Aerial) or "Firefighter" (Firefighter I, later Firefighter II). Adding a new level is a new
+ * source, its readings, and one more track that names an existing program.
+ */
+export interface Program {
+  id: string;
+  name: string;
 }
 
 /** A link to material the department is authorized to share (never a scraped or guessed URL). */
@@ -68,6 +80,8 @@ export interface SectionRef {
 
 export interface Track {
   id: string;
+  /** The program this track is listed under on Home. */
+  program: string;
   name: string;
   shortName: string;
   readingIds: string[];
@@ -75,6 +89,7 @@ export interface Track {
 
 export interface Curriculum {
   curriculumVersion: CurriculumVersion;
+  programs: Program[];
   sources: Source[];
   readings: Reading[];
   tracks: Track[];
@@ -156,13 +171,24 @@ export function validateCurriculum(raw: unknown): Curriculum {
     problems.push('curriculumVersion needs id and label');
   }
 
+  const programs = Array.isArray(raw.programs) ? raw.programs : [];
+  if (programs.length === 0) problems.push('programs must be a non-empty array');
+  programs.forEach((p, i) => {
+    const where = `programs[${i}]`;
+    if (!isObj(p)) return problems.push(`${where}: must be an object`);
+    checkId(p.id, where, problems);
+    if (!isNonEmptyString(p.name)) problems.push(`${where}: name is required`);
+  });
+  const programIds = new Set(programs.filter(isObj).map((p) => p.id as string));
+  checkUnique(programs.filter(isObj).map((p) => p.id as string), 'programs', problems);
+
   const sources = Array.isArray(raw.sources) ? raw.sources : [];
   if (sources.length === 0) problems.push('sources must be a non-empty array');
   sources.forEach((s, i) => {
     const where = `sources[${i}]`;
     if (!isObj(s)) return problems.push(`${where}: must be an object`);
     checkId(s.id, where, problems);
-    for (const key of ['shortName', 'title', 'edition', 'unitLabel']) {
+    for (const key of ['shortName', 'abbreviation', 'title', 'edition', 'unitLabel']) {
       if (!isNonEmptyString(s[key])) problems.push(`${where}: ${key} is required`);
     }
   });
@@ -221,6 +247,7 @@ export function validateCurriculum(raw: unknown): Curriculum {
     if (!isObj(t)) return problems.push(`${where}: must be an object`);
     checkId(t.id, where, problems);
     if (!isNonEmptyString(t.name) || !isNonEmptyString(t.shortName)) problems.push(`${where}: name and shortName are required`);
+    if (!programIds.has(t.program as string)) problems.push(`${where}: unknown program ${String(t.program)}`);
     if (!Array.isArray(t.readingIds) || t.readingIds.length === 0) {
       problems.push(`${where}: readingIds must be a non-empty array`);
     } else {

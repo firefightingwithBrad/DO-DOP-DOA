@@ -4,16 +4,33 @@ import path from 'node:path';
 import rawCurriculum from '@/content/curriculum.json';
 import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
 import cdlDrafts from '@/content/practice/drafts/co-cdl-2023.json';
+import ff1Drafts from '@/content/practice/drafts/ifsta-eff1-8e.json';
+import ff1DraftAids from '@/content/practice/drafts/memory-aids/ifsta-eff1-8e.json';
 import ifstaDrafts from '@/content/practice/drafts/ifsta-paad-4e.json';
 import reviewed from '@/content/practice/reviewed.json';
 import { ContentValidationError, validateCurriculum, validatePracticeItems } from '@/content/schema';
-import { curriculum, formatReadingLabel, getReading, getTrack, getTracks, groupReadingsBySource } from '@/lib/curriculum';
+import { curriculum, formatReadingLabel, getProgramGroups, getReading, getTrack, getTracks, groupReadingsBySource } from '@/lib/curriculum';
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 
 describe('curriculum (IFSTA)', () => {
-  it('has exactly the three Driver Operator tracks', () => {
-    expect(getTracks().map((t) => t.name)).toEqual(['Driver Operator', 'Driver Operator Pumper', 'Driver Operator Aerial']);
+  it('has the three Driver Operator tracks and the Firefighter I track, grouped by program', () => {
+    expect(getTracks().map((t) => t.name)).toEqual(['Driver Operator', 'Driver Operator Pumper', 'Driver Operator Aerial', 'Firefighter I']);
+    expect(getProgramGroups().map((g) => [g.program.name, g.tracks.map((t) => t.id)])).toEqual([
+      ['Driver Operator', ['driver-operator', 'driver-operator-pumper', 'driver-operator-aerial']],
+      ['Firefighter', ['firefighter-1']],
+    ]);
+  });
+
+  it('assigns all 16 chapters of Essentials of Fire Fighting: Firefighter 1 (8th Edition) to Firefighter I', () => {
+    const source = curriculum.sources.find((s) => s.id === 'ifsta-eff1-8e');
+    expect(source).toMatchObject({ title: 'Essentials of Fire Fighting: Firefighter 1', edition: '8th Edition', abbreviation: 'FF1' });
+    const ch = (n: number) => `ifsta-eff1-8e-ch${String(n).padStart(2, '0')}`;
+    expect(getTrack('firefighter-1')!.readingIds).toEqual(Array.from({ length: 16 }, (_, i) => ch(i + 1)));
+    // Verified against the 8th Edition table of contents.
+    expect(getReading(ch(1))).toMatchObject({ title: 'Introduction to the Fire Service and Firefighter Safety', pages: 'pp. 7-38' });
+    expect(getReading(ch(5))).toMatchObject({ title: 'Fire Dynamics', pages: 'pp. 133-194' });
+    expect(getReading(ch(16))).toMatchObject({ title: 'First Aid Provider', pages: 'pp. 801-828' });
   });
 
   it.each([
@@ -35,6 +52,7 @@ describe('curriculum (IFSTA)', () => {
 
   it('uses the specified editions, CDL section names and verified IFSTA chapter titles', () => {
     const [ifsta, cdl] = curriculum.sources;
+    expect([ifsta.abbreviation, cdl.abbreviation]).toEqual(['IFSTA', 'CDL']);
     expect(ifsta).toMatchObject({ title: 'Pumping and Aerial Apparatus Driver/Operator Handbook', edition: '4th Edition' });
     expect(cdl).toMatchObject({ title: 'Colorado Commercial Driver’s License Manual', edition: '2023 Printing' });
     const titles = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.title]));
@@ -61,7 +79,7 @@ describe('curriculum (IFSTA)', () => {
     // review tool rather than being hand-marked; approval moves items out of the drafts file.
     const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice');
     expect(approved.every((i) => i.reviewStatus === 'reviewed' && i.reviewedBy && i.reviewedOn)).toBe(true);
-    const draftIds = new Set([...ifstaDrafts, ...cdlDrafts].map((i) => (i as { id: string }).id));
+    const draftIds = new Set([...ifstaDrafts, ...cdlDrafts, ...ff1Drafts].map((i) => (i as { id: string }).id));
     expect(approved.filter((i) => draftIds.has(i.id))).toEqual([]);
   });
 
@@ -72,6 +90,23 @@ describe('curriculum (IFSTA)', () => {
       expect(item.sourceRef.sourceId).toBe('ifsta-paad-4e');
       expect(item.sourceRef.pages).toMatch(/^pp?\. \d+/);
     }
+  });
+
+  it('ships Firefighter I drafts with page references inside each chapter, each with a memory aid', () => {
+    const drafts = validatePracticeItems(ff1Drafts, curriculum, 'Firefighter I drafts');
+    const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice').filter((i) => i.sourceRef.sourceId === 'ifsta-eff1-8e');
+    for (const item of drafts) {
+      expect(item.reviewStatus).not.toBe('reviewed');
+      expect(item.sourceRef.sourceId).toBe('ifsta-eff1-8e');
+    }
+    const items = [...drafts, ...approved];
+    for (const item of items) {
+      const [first, last] = getReading(item.readingId)!.pages!.match(/(\d+)-(\d+)/)!.slice(1).map(Number);
+      const page = Number(item.sourceRef.pages?.match(/^pp?\. (\d+)/)?.[1]);
+      expect([item.id, page >= first && page <= last]).toEqual([item.id, true]);
+    }
+    const live = drafts.filter((i) => i.reviewStatus !== 'retired').map((i) => i.id).sort();
+    expect(Object.keys(ff1DraftAids).sort()).toEqual(live);
   });
 
   it('ships Colorado CDL practice items with page references inside each section', () => {

@@ -1,3 +1,4 @@
+import ff1DraftAids from '@/content/practice/drafts/memory-aids/ifsta-eff1-8e.json';
 import rawMemoryAids from '@/content/practice/memory-aids.json';
 import { ContentValidationError } from '@/content/schema';
 
@@ -32,7 +33,18 @@ export function validateMemoryAids(raw: unknown, itemIds?: ReadonlySet<string>, 
  */
 export const memoryAids: Readonly<Record<string, string>> = validateMemoryAids(rawMemoryAids);
 
+/**
+ * Aids written for draft items. They are only used in review mode (dev builds with
+ * EXPO_PUBLIC_SHOW_UNREVIEWED=1), and `npm run review -- approve` moves each one into
+ * memory-aids.json together with its item.
+ */
+export const draftMemoryAids: Readonly<Record<string, string>> = validateMemoryAids(ff1DraftAids, undefined, 'Draft memory aids');
+
+const showDraftAids = typeof __DEV__ !== 'undefined' && __DEV__ && process.env.EXPO_PUBLIC_SHOW_UNREVIEWED === '1';
+
 /** The memory aid for a practice item, if one has been written. */
 export function memoryAidFor(itemId: string): string | undefined {
-  return Object.prototype.hasOwnProperty.call(memoryAids, itemId) ? memoryAids[itemId] : undefined;
+  if (Object.prototype.hasOwnProperty.call(memoryAids, itemId)) return memoryAids[itemId];
+  if (showDraftAids && Object.prototype.hasOwnProperty.call(draftMemoryAids, itemId)) return draftMemoryAids[itemId];
+  return undefined;
 }

@@ -1,11 +1,12 @@
 import { router } from 'expo-router';
 import { View } from 'react-native';
 
-import { curriculum, formatReadingLabel, getNextUnread, getReading, getSource, getTrack, getTrackProgress, getTracks } from '@/lib/curriculum';
+import type { Track } from '@/content/schema';
+import { curriculum, formatReadingLabel, getNextUnread, getProgramGroups, getReading, getSource, getTrack, getTrackProgress } from '@/lib/curriculum';
 import { describeFilter } from '@/lib/practice';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { TestCountdown } from '@/ui/TestCountdown';
-import { Body, Button, Eyebrow, Heading, Icon, PressableCard, ProgressBar, Screen, shared } from '@/ui/components';
+import { Body, Button, Eyebrow, Heading, Icon, PressableCard, ProgressBar, Screen, SectionHeader, shared } from '@/ui/components';
 import { colors } from '@/ui/theme';
 
 function ContinueStudying() {
@@ -57,6 +58,35 @@ function ContinueStudying() {
   );
 }
 
+function TrackCard({ track, completed }: { track: Track; completed: ReadonlySet<string> }) {
+  const progress = getTrackProgress(track, completed);
+  const next = getNextUnread(track, completed);
+  const nextSource = next ? getSource(next.sourceId) : undefined;
+  return (
+    <PressableCard
+      testID={`track-card-${track.id}`}
+      accessibilityLabel={`${track.name}, ${progress.completed} of ${progress.total} readings complete`}
+      onPress={() => router.push({ pathname: '/track/[trackId]', params: { trackId: track.id } })}>
+      <View style={[shared.row, { justifyContent: 'space-between' }]}>
+        <Heading size="md" style={{ flex: 1 }}>
+          {track.name}
+        </Heading>
+        <Icon name={{ ios: 'chevron.right', android: 'chevron_right', web: 'chevron_right' }} color={colors.textFaint} />
+      </View>
+      <ProgressBar percent={progress.percent} label={`${track.name} progress`} color={progress.percent === 100 ? colors.success : colors.red} />
+      <View style={[shared.row, { justifyContent: 'space-between' }]}>
+        <Body style={shared.small}>
+          {progress.completed} of {progress.total} readings
+        </Body>
+        <Body style={[shared.small, { color: colors.gold, fontWeight: '700' }]}>{progress.percent}%</Body>
+      </View>
+      <Body muted style={shared.small} numberOfLines={1}>
+        {next && nextSource ? `Next: ${nextSource.shortName} ${formatReadingLabel(next)}` : 'All assigned reading complete'}
+      </Body>
+    </PressableCard>
+  );
+}
+
 export default function HomeScreen() {
   const { completed } = useStudy();
 
@@ -71,37 +101,14 @@ export default function HomeScreen() {
 
       <ContinueStudying />
 
-      <View style={shared.gapMd}>
-        {getTracks().map((track) => {
-          const progress = getTrackProgress(track, completed);
-          const next = getNextUnread(track, completed);
-          const nextSource = next ? getSource(next.sourceId) : undefined;
-          return (
-            <PressableCard
-              key={track.id}
-              testID={`track-card-${track.id}`}
-              accessibilityLabel={`${track.name}, ${progress.completed} of ${progress.total} readings complete`}
-              onPress={() => router.push({ pathname: '/track/[trackId]', params: { trackId: track.id } })}>
-              <View style={[shared.row, { justifyContent: 'space-between' }]}>
-                <Heading size="md" style={{ flex: 1 }}>
-                  {track.name}
-                </Heading>
-                <Icon name={{ ios: 'chevron.right', android: 'chevron_right', web: 'chevron_right' }} color={colors.textFaint} />
-              </View>
-              <ProgressBar percent={progress.percent} label={`${track.name} progress`} color={progress.percent === 100 ? colors.success : colors.red} />
-              <View style={[shared.row, { justifyContent: 'space-between' }]}>
-                <Body style={shared.small}>
-                  {progress.completed} of {progress.total} readings
-                </Body>
-                <Body style={[shared.small, { color: colors.gold, fontWeight: '700' }]}>{progress.percent}%</Body>
-              </View>
-              <Body muted style={shared.small} numberOfLines={1}>
-                {next && nextSource ? `Next: ${nextSource.shortName} ${formatReadingLabel(next)}` : 'All assigned reading complete'}
-              </Body>
-            </PressableCard>
-          );
-        })}
-      </View>
+      {getProgramGroups().map((group) => (
+        <View key={group.program.id} style={shared.gapMd} testID={`program-${group.program.id}`}>
+          <SectionHeader title={group.program.name} />
+          {group.tracks.map((track) => (
+            <TrackCard key={track.id} track={track} completed={completed} />
+          ))}
+        </View>
+      ))}
 
       <Button
         label="Practice"

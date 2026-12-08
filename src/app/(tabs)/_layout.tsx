@@ -1,0 +1,37 @@
+import { Tabs } from 'expo-router';
+
+import { APP_NAME } from '@/config/brand';
+import { Icon } from '@/ui/components';
+import { colors, fonts } from '@/ui/theme';
+
+export default function TabsLayout() {
+  return (
+    <Tabs
+      screenOptions={{
+        headerStyle: { backgroundColor: colors.background },
+        headerTintColor: colors.text,
+        headerTitleStyle: { fontFamily: fonts.heading, textTransform: 'uppercase', letterSpacing: 0.5 },
+        tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
+        tabBarActiveTintColor: colors.gold,
+        tabBarInactiveTintColor: colors.textFaint,
+        tabBarLabelStyle: { fontSize: 11, fontWeight: '700', letterSpacing: 1, textTransform: 'uppercase' },
+        sceneStyle: { backgroundColor: colors.background },
+      }}>
+      <Tabs.Screen
+        name="index"
+        options={{
+          title: 'Study',
+          headerTitle: APP_NAME,
+          tabBarIcon: ({ color }) => <Icon name={{ ios: 'book.fill', android: 'menu_book', web: 'menu_book' }} color={color} size={24} />,
+        }}
+      />
+      <Tabs.Screen
+        name="practice"
+        options={{
+          title: 'Practice',
+          tabBarIcon: ({ color }) => <Icon name={{ ios: 'rectangle.stack.fill', android: 'style', web: 'style' }} color={color} size={24} />,
+        }}
+      />
+    </Tabs>
+  );
+}

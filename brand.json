@@ -1,0 +1,10 @@
+{
+  "displayName": "Driver Operator Study",
+  "slug": "driver-operator-study",
+  "scheme": "driveroperatorstudy",
+  "iosBundleIdentifier": "com.driveroperatorstudy.app",
+  "androidPackage": "com.driveroperatorstudy.app",
+  "colors": {
+    "charcoal": "#17191C"
+  }
+}

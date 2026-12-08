@@ -1,0 +1,40 @@
+import { Pressable, StyleSheet, Text } from 'react-native';
+
+import type { PracticeItem } from '@/content/schema';
+import { getSource } from '@/lib/curriculum';
+import { nowIso, useStudy } from '@/state/StudyProvider';
+import { Icon } from '@/ui/components';
+import { colors, spacing } from '@/ui/theme';
+
+export function sourceRefLabel(item: PracticeItem): string {
+  const source = getSource(item.sourceRef.sourceId);
+  const base = `${source?.shortName ?? item.sourceRef.sourceId} ${source?.unitLabel ?? ''} ${item.sourceRef.unit}`.replace(/\s+/g, ' ');
+  return item.sourceRef.pages ? `${base} · ${item.sourceRef.pages}` : base;
+}
+
+export function BookmarkButton({ itemId }: { itemId: string }) {
+  const { state, dispatch } = useStudy();
+  const saved = !!state.bookmarks[itemId];
+  return (
+    <Pressable
+      testID="bookmark-toggle"
+      accessibilityRole="button"
+      accessibilityState={{ selected: saved }}
+      accessibilityLabel={saved ? 'Remove bookmark' : 'Bookmark this item'}
+      hitSlop={8}
+      onPress={() => dispatch({ type: 'toggleBookmark', itemId, at: nowIso() })}
+      style={({ pressed }) => [styles.bookmark, pressed && { opacity: 0.7 }]}>
+      <Icon
+        name={saved ? { ios: 'bookmark.fill', android: 'bookmark', web: 'bookmark' } : { ios: 'bookmark', android: 'bookmark_border', web: 'bookmark_border' }}
+        color={colors.gold}
+        size={22}
+      />
+      <Text style={styles.bookmarkLabel}>{saved ? 'Saved' : 'Save'}</Text>
+    </Pressable>
+  );
+}
+
+const styles = StyleSheet.create({
+  bookmark: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, minHeight: 44, paddingHorizontal: spacing.xs },
+  bookmarkLabel: { color: colors.gold, fontWeight: '700', fontSize: 14 },
+});

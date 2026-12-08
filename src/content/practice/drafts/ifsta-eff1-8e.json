@@ -7102,5 +7102,2117 @@
     ],
     "answerId": "d",
     "explanation": "Partially completed buildings lack protective features, and exposed wood framing acts like a vertical lumberyard."
+  },
+  {
+    "id": "ff1-ch06-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 197"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before you enter a hazardous environment, who should give your PPE a quick inspection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The PIO"
+      },
+      {
+        "id": "b",
+        "text": "Your supervisor, the incident safety officer or another firefighter"
+      },
+      {
+        "id": "c",
+        "text": "The apparatus driver only"
+      },
+      {
+        "id": "d",
+        "text": "No one, it is your own responsibility only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A supervisor, ISO or another firefighter should quickly inspect your PPE to make sure it is properly donned and working."
+  },
+  {
+    "id": "ff1-ch06-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 198"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard covers the design of structural fire fighting PPE, SCBA and PASS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1404"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1851"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1977"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1970"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NFPA 1970 covers design and construction of structural and proximity PPE, SCBA and PASS devices."
+  },
+  {
+    "id": "ff1-ch06-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 198"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard addresses selection, care and maintenance of structural PPE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1977"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1582"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1970"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1851"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NFPA 1851 covers selection, care and maintenance of structural and proximity fire fighting ensembles."
+  },
+  {
+    "id": "ff1-ch06-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 198"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must firefighters not wear clothing made of non-fire-resistant synthetics like nylon or polyester?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can melt and stick to the skin, causing serious burns"
+      },
+      {
+        "id": "b",
+        "text": "They are uncomfortable"
+      },
+      {
+        "id": "c",
+        "text": "They are too heavy"
+      },
+      {
+        "id": "d",
+        "text": "They trap cold"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Non-fire-resistant synthetic materials can shrink and melt onto the skin, causing serious burns."
+  },
+  {
+    "id": "ff1-ch06-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 199"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is recommended for underwear worn under PPE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Spandex for flexibility"
+      },
+      {
+        "id": "b",
+        "text": "Polyester blends"
+      },
+      {
+        "id": "c",
+        "text": "100 percent natural fibers"
+      },
+      {
+        "id": "d",
+        "text": "Nylon for durability"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Underwear made of 100 percent natural fibers is recommended."
+  },
+  {
+    "id": "ff1-ch06-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 199"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should contaminated station uniforms be laundered?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At a public laundromat"
+      },
+      {
+        "id": "b",
+        "text": "At the station in a designated machine or by an AHJ-approved contractor"
+      },
+      {
+        "id": "c",
+        "text": "At home"
+      },
+      {
+        "id": "d",
+        "text": "In the apparatus bay sink"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Never take uniforms home or wash them in public machines; launder them at the station or through an approved contractor."
+  },
+  {
+    "id": "ff1-ch06-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 200"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is suggested guidance to reduce exposure to chemicals used in turnout gear?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Limit wearing turnout gear as much as possible and keep it clean"
+      },
+      {
+        "id": "b",
+        "text": "Keep gear in the living areas"
+      },
+      {
+        "id": "c",
+        "text": "Wear gear during meals"
+      },
+      {
+        "id": "d",
+        "text": "Store gear in your car trunk"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Limit wearing turnouts, keep them clean, and keep them out of living areas, car trunks and the apparatus cab when possible."
+  },
+  {
+    "id": "ff1-ch06-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 201"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if you sew extra hooks or loops onto your protective coat?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It may void the manufacturer's warranty and reduce protection"
+      },
+      {
+        "id": "b",
+        "text": "Nothing, it is allowed"
+      },
+      {
+        "id": "c",
+        "text": "It is required by NFPA 1970"
+      },
+      {
+        "id": "d",
+        "text": "It improves protection"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Altering PPE can endanger your life, void the warranty and affect workers' compensation benefits."
+  },
+  {
+    "id": "ff1-ch06-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 202"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does protective clothing affect the body during strenuous work?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It traps body heat and moisture, raising heart rate and core temperature"
+      },
+      {
+        "id": "b",
+        "text": "It lowers heart rate"
+      },
+      {
+        "id": "c",
+        "text": "It has no effect"
+      },
+      {
+        "id": "d",
+        "text": "It cools the body"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Protective clothing prevents heat from leaving the body, increasing heart rate, core and skin temperature and physiological stress."
+  },
+  {
+    "id": "ff1-ch06-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should you fold down your helmet ear flaps even when wearing a protective hood?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is only for appearance"
+      },
+      {
+        "id": "b",
+        "text": "To hold the helmet on"
+      },
+      {
+        "id": "c",
+        "text": "To hear better"
+      },
+      {
+        "id": "d",
+        "text": "For added protection of ears and neck"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Ear flaps should be down for full protection of the ears and neck even if a hood is worn."
+  },
+  {
+    "id": "ff1-ch06-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On many helmets, what is often indicated by the color of the shell?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The firefighter's rank"
+      },
+      {
+        "id": "b",
+        "text": "The manufacturer"
+      },
+      {
+        "id": "c",
+        "text": "The type of fire"
+      },
+      {
+        "id": "d",
+        "text": "The firefighter's age"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Shell color often indicates rank, per department SOPs."
+  },
+  {
+    "id": "ff1-ch06-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to NFPA 1550, what is the primary eye protection during fire fighting operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The helmet faceshield"
+      },
+      {
+        "id": "b",
+        "text": "The SCBA facepiece"
+      },
+      {
+        "id": "c",
+        "text": "Goggles"
+      },
+      {
+        "id": "d",
+        "text": "Safety glasses"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Faceshields and goggles are secondary eye protection; during fire fighting, the SCBA facepiece is primary."
+  },
+  {
+    "id": "ff1-ch06-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When donning a protective hood with SCBA, what should you secure first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The hood"
+      },
+      {
+        "id": "b",
+        "text": "The SCBA facepiece, then pull the hood up"
+      },
+      {
+        "id": "c",
+        "text": "The helmet"
+      },
+      {
+        "id": "d",
+        "text": "The coat collar"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Secure the facepiece first, then pull the hood up so the facepiece seal isn't compromised."
+  },
+  {
+    "id": "ff1-ch06-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three components of a structural fire fighting protective coat?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Kevlar, nylon and rubber"
+      },
+      {
+        "id": "b",
+        "text": "Shell, liner and reflective trim"
+      },
+      {
+        "id": "c",
+        "text": "Cotton, wool and leather"
+      },
+      {
+        "id": "d",
+        "text": "Outer shell, moisture barrier and thermal barrier"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NFPA 1970 requires an outer shell, a moisture barrier and a thermal barrier."
+  },
+  {
+    "id": "ff1-ch06-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of a drag rescue device (DRD)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To hang the coat"
+      },
+      {
+        "id": "b",
+        "text": "To hold a radio"
+      },
+      {
+        "id": "c",
+        "text": "A harness and hand loop at the neck so rescuers can drag a downed firefighter"
+      },
+      {
+        "id": "d",
+        "text": "To carry tools"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The DRD is a harness and hand loop at the back of the neck used to grab and drag a downed firefighter."
+  },
+  {
+    "id": "ff1-ch06-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which feature must structural fire fighting boots have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel inner sole and steel or reinforced toe cap"
+      },
+      {
+        "id": "b",
+        "text": "Plastic soles"
+      },
+      {
+        "id": "c",
+        "text": "Leather laces only"
+      },
+      {
+        "id": "d",
+        "text": "Open heels"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Boots must have a steel inner sole and a steel or reinforced toe cap and protect the lower leg."
+  },
+  {
+    "id": "ff1-ch06-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When does a PASS device alarm activate automatically?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the radio is keyed"
+      },
+      {
+        "id": "b",
+        "text": "When the firefighter is motionless for more than 30 seconds"
+      },
+      {
+        "id": "c",
+        "text": "When the firefighter runs"
+      },
+      {
+        "id": "d",
+        "text": "After 5 minutes in the structure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The PASS activates when a firefighter is motionless for more than 30 seconds, or when the emergency button is pressed."
+  },
+  {
+    "id": "ff1-ch06-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How loud must a PASS alarm be and for how long must it sound?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At least 92 dBA, continuously for at least one hour"
+      },
+      {
+        "id": "b",
+        "text": "Any volume for 10 minutes"
+      },
+      {
+        "id": "c",
+        "text": "At least 120 dBA for 30 seconds"
+      },
+      {
+        "id": "d",
+        "text": "At least 60 dBA for 5 minutes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The alarm must be at least 92 dBA and continue for at least one hour."
+  },
+  {
+    "id": "ff1-ch06-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the PASS pre-alarm do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Calls dispatch"
+      },
+      {
+        "id": "b",
+        "text": "Sounds a different tone when the user has been motionless, so the full alarm can be prevented"
+      },
+      {
+        "id": "c",
+        "text": "Shuts off the SCBA"
+      },
+      {
+        "id": "d",
+        "text": "Turns on lights"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "PASS devices have a pre-alarm with a distinct tone so a moving user can cancel it before the full alarm."
+  },
+  {
+    "id": "ff1-ch06-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Above what noise level do U.S. departments generally need hearing protection on the apparatus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "75 decibels"
+      },
+      {
+        "id": "b",
+        "text": "60 decibels"
+      },
+      {
+        "id": "c",
+        "text": "90 decibels"
+      },
+      {
+        "id": "d",
+        "text": "120 decibels"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Departments must provide hearing protection when exposure exceeds 90 decibels in the U.S. (85 in Canada)."
+  },
+  {
+    "id": "ff1-ch06-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How high must wildland fire boots be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4 inches"
+      },
+      {
+        "id": "b",
+        "text": "At least 8 inches"
+      },
+      {
+        "id": "c",
+        "text": "12 inches"
+      },
+      {
+        "id": "d",
+        "text": "6 inches"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Wildland boots must be at least 8 inches (200 mm) high, with lug or grip-tread soles."
+  },
+  {
+    "id": "ff1-ch06-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are steel-toed boots not recommended for wildland fire fighting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are too heavy"
+      },
+      {
+        "id": "b",
+        "text": "They are not waterproof"
+      },
+      {
+        "id": "c",
+        "text": "They slip on grass"
+      },
+      {
+        "id": "d",
+        "text": "Steel toes absorb and retain heat"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Steel toes in safety boots absorb and retain heat, so they are not recommended for wildland work."
+  },
+  {
+    "id": "ff1-ch06-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 211"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should a firefighter not wear a high-visibility vest over PPE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "While fire fighting or doing hazardous materials control"
+      },
+      {
+        "id": "b",
+        "text": "At night"
+      },
+      {
+        "id": "c",
+        "text": "In daylight"
+      },
+      {
+        "id": "d",
+        "text": "On highways"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Wear vests over PPE when possible but not while fire fighting or performing hazmat activities; don the vest afterward."
+  },
+  {
+    "id": "ff1-ch06-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 212"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum overlap between coat and trousers when bending over at 90 degrees?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Half an inch"
+      },
+      {
+        "id": "b",
+        "text": "1 inch"
+      },
+      {
+        "id": "c",
+        "text": "2 inches (50 mm)"
+      },
+      {
+        "id": "d",
+        "text": "6 inches"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Coat and trousers must overlap by at least 2 inches (50 mm) at the waist when bending to 90 degrees."
+  },
+  {
+    "id": "ff1-ch06-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 212"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should PPE be dry before entering a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wet gear won't fasten"
+      },
+      {
+        "id": "b",
+        "text": "Water damages the reflective trim"
+      },
+      {
+        "id": "c",
+        "text": "Wet PPE is heavier"
+      },
+      {
+        "id": "d",
+        "text": "Moisture in the shell and liner can transfer heat rapidly, causing steam burns"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Moisture in the shell and liner can transfer heat rapidly and cause steam burns."
+  },
+  {
+    "id": "ff1-ch06-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 213"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what skin temperature do second-degree burns start?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "152°F (66.7°C)"
+      },
+      {
+        "id": "b",
+        "text": "118°F (47.8°C)"
+      },
+      {
+        "id": "c",
+        "text": "131°F (55°C)"
+      },
+      {
+        "id": "d",
+        "text": "212°F (100°C)"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "First-degree burns start at about 118°F, second-degree at about 131°F and third-degree at about 152°F skin temperature."
+  },
+  {
+    "id": "ff1-ch06-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 214"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should you inspect your PPE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only when it looks dirty"
+      },
+      {
+        "id": "b",
+        "text": "Only once a year"
+      },
+      {
+        "id": "c",
+        "text": "At the start of each shift, after every use, after cleaning or repair, and periodically"
+      },
+      {
+        "id": "d",
+        "text": "Only after a fire"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Inspect PPE at the start of each shift, after every use, after washing, repair or decon, and on a periodic basis."
+  },
+  {
+    "id": "ff1-ch06-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 215"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which three types of PPE cleaning does NFPA 1851 define?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Field, station, factory"
+      },
+      {
+        "id": "b",
+        "text": "Daily, weekly, monthly"
+      },
+      {
+        "id": "c",
+        "text": "Preliminary exposure reduction, advanced cleaning and specialized cleaning"
+      },
+      {
+        "id": "d",
+        "text": "Rinse, scrub, dry"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "NFPA 1851 defines preliminary exposure reduction, advanced cleaning and specialized cleaning."
+  },
+  {
+    "id": "ff1-ch06-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 215"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do many departments provide each firefighter with two sets of PPE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To meet uniform rules"
+      },
+      {
+        "id": "b",
+        "text": "So a clean set is available while the contaminated set is laundered"
+      },
+      {
+        "id": "c",
+        "text": "For training only"
+      },
+      {
+        "id": "d",
+        "text": "So one can be decorated"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A second set lets the first be laundered after an incident while the firefighter stays protected; wearing clean PPE reduces cancer risk."
+  },
+  {
+    "id": "ff1-ch06-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 216"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should PPE never be stored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In a closable bag for transport"
+      },
+      {
+        "id": "b",
+        "text": "In a designated gear room"
+      },
+      {
+        "id": "c",
+        "text": "Where it can contact vehicle exhaust or in living and sleeping quarters"
+      },
+      {
+        "id": "d",
+        "text": "In a ventilated locker"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Don't take protective clothing into living or sleeping quarters and don't store it where it contacts vehicle exhaust."
+  },
+  {
+    "id": "ff1-ch06-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 217"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary type of respiratory protection used in the fire service?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dust mask"
+      },
+      {
+        "id": "b",
+        "text": "Air-purifying respirator"
+      },
+      {
+        "id": "c",
+        "text": "Surgical mask"
+      },
+      {
+        "id": "d",
+        "text": "Atmosphere-supplying respirator"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "ASRs supply breathable air and are the primary respiratory protection in the fire service."
+  },
+  {
+    "id": "ff1-ch06-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 217"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common cause of oxygen-deficient atmospheres?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leaking pipes"
+      },
+      {
+        "id": "b",
+        "text": "Air conditioning"
+      },
+      {
+        "id": "c",
+        "text": "Rain"
+      },
+      {
+        "id": "d",
+        "text": "Combustion"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Combustion consumes oxygen and produces toxic gases, making it the most common cause of oxygen deficiency."
+  },
+  {
+    "id": "ff1-ch06-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 218"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At roughly what oxygen level does dizziness, headache and rapid fatigue occur?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Below 6 percent"
+      },
+      {
+        "id": "b",
+        "text": "12-14 percent"
+      },
+      {
+        "id": "c",
+        "text": "15-19 percent"
+      },
+      {
+        "id": "d",
+        "text": "19.5 percent"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "At about 12 to 14 percent oxygen, dizziness, headache and rapid fatigue set in."
+  },
+  {
+    "id": "ff1-ch06-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 219"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can't APRs or PAPRs be used in oxygen-deficient atmospheres?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They don't fit with helmets"
+      },
+      {
+        "id": "b",
+        "text": "They are too heavy"
+      },
+      {
+        "id": "c",
+        "text": "They are too loud"
+      },
+      {
+        "id": "d",
+        "text": "They only filter the surrounding air and do not supply oxygen"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "APRs filter ambient air but cannot protect against oxygen deficiency or toxic gases."
+  },
+  {
+    "id": "ff1-ch06-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 221"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At a hazmat incident, where should you remain until a risk analysis is complete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Inside the hot zone"
+      },
+      {
+        "id": "b",
+        "text": "As close as possible"
+      },
+      {
+        "id": "c",
+        "text": "A safe distance uphill, upwind and upstream"
+      },
+      {
+        "id": "d",
+        "text": "Downhill and downwind"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Remain at a safe distance uphill, upwind and upstream until the risk analysis is complete."
+  },
+  {
+    "id": "ff1-ch06-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 221"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which respiratory protection is used against airborne pathogens on medical calls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bandanas"
+      },
+      {
+        "id": "b",
+        "text": "HEPA filter masks"
+      },
+      {
+        "id": "c",
+        "text": "Surgical masks"
+      },
+      {
+        "id": "d",
+        "text": "Nothing is needed"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "HEPA filters protect against airborne pathogens; surgical masks are not approved for this."
+  },
+  {
+    "id": "ff1-ch06-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 222"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does open-circuit SCBA differ from closed-circuit SCBA?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "There is no difference"
+      },
+      {
+        "id": "b",
+        "text": "Open-circuit uses pure oxygen"
+      },
+      {
+        "id": "c",
+        "text": "Open-circuit vents exhaled air outside; closed-circuit recycles it"
+      },
+      {
+        "id": "d",
+        "text": "Closed-circuit is used in all structure fires"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Open-circuit SCBA uses compressed air and vents exhaled air outside; closed-circuit (rebreather) scrubs and reuses it."
+  },
+  {
+    "id": "ff1-ch06-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 223"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which statement about SCBA cylinder rated duration is correct?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rated duration does not indicate the actual time the cylinder will provide air"
+      },
+      {
+        "id": "b",
+        "text": "Cylinders have no rating"
+      },
+      {
+        "id": "c",
+        "text": "Rated duration is always longer in real use"
+      },
+      {
+        "id": "d",
+        "text": "A 30-minute cylinder always lasts 30 minutes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Actual air time depends on the wearer and the work; the rated duration is not the actual working time."
+  },
+  {
+    "id": "ff1-ch06-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 224"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the SCBA bypass valve do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Releases exhaled air"
+      },
+      {
+        "id": "b",
+        "text": "Fills the cylinder"
+      },
+      {
+        "id": "c",
+        "text": "Sends air directly to the facepiece if the regulator fails"
+      },
+      {
+        "id": "d",
+        "text": "Shuts off the PASS"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The bypass valve provides a direct flow of air to the facepiece if the regulator fails."
+  },
+  {
+    "id": "ff1-ch06-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 225"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of the nose cup in an SCBA facepiece?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To deflect exhalations away from the lens and reduce fogging"
+      },
+      {
+        "id": "b",
+        "text": "To filter smoke"
+      },
+      {
+        "id": "c",
+        "text": "To improve speaking"
+      },
+      {
+        "id": "d",
+        "text": "To hold the regulator"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The nose cup deflects exhaled breath from the lens to reduce fogging."
+  },
+  {
+    "id": "ff1-ch06-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 225"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How often must SCBA facepiece fit testing be conducted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Annually"
+      },
+      {
+        "id": "b",
+        "text": "Every five years"
+      },
+      {
+        "id": "c",
+        "text": "Only when hired"
+      },
+      {
+        "id": "d",
+        "text": "Never"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "OSHA requires qualitative or quantitative fit testing at least annually."
+  },
+  {
+    "id": "ff1-ch06-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 225"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does NFPA 1550 say about facial hair and SCBA?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is left to the firefighter"
+      },
+      {
+        "id": "b",
+        "text": "Beards are allowed if trimmed"
+      },
+      {
+        "id": "c",
+        "text": "Only mustaches are banned"
+      },
+      {
+        "id": "d",
+        "text": "It prohibits facial hair that prevents a complete seal"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Beards or facial hair that prevent a complete seal between the facepiece and the face are prohibited."
+  },
+  {
+    "id": "ff1-ch06-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 226"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the remote pressure gauge and regulator gauge disagree, which reading should you use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The lower reading"
+      },
+      {
+        "id": "b",
+        "text": "Neither, guess"
+      },
+      {
+        "id": "c",
+        "text": "The higher reading"
+      },
+      {
+        "id": "d",
+        "text": "The average"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Always use the lower of the two readings."
+  },
+  {
+    "id": "ff1-ch06-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 226"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what percentage of cylinder capacity does a modern EOSTI activate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "33 percent"
+      },
+      {
+        "id": "b",
+        "text": "10 percent"
+      },
+      {
+        "id": "c",
+        "text": "5 percent"
+      },
+      {
+        "id": "d",
+        "text": "50 percent"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The EOSTI alarm warns when the cylinder reaches about 33 percent on modern units (older models 25 percent)."
+  },
+  {
+    "id": "ff1-ch06-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 227"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the RIC universal air connection located?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the PASS"
+      },
+      {
+        "id": "b",
+        "text": "On the facepiece"
+      },
+      {
+        "id": "c",
+        "text": "Within 4 inches of the cylinder outlet"
+      },
+      {
+        "id": "d",
+        "text": "On the waist belt"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The RIC UAC is within 4 inches (100 mm) of the cylinder outlet so air can be transferred regardless of manufacturer."
+  },
+  {
+    "id": "ff1-ch06-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 230"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how much does an SCBA typically weigh?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 to 60 pounds"
+      },
+      {
+        "id": "b",
+        "text": "25 to 35 pounds"
+      },
+      {
+        "id": "c",
+        "text": "5 to 10 pounds"
+      },
+      {
+        "id": "d",
+        "text": "Over 80 pounds"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "SCBA units average 25 to 35 pounds (11 to 16 kg), reducing endurance."
+  },
+  {
+    "id": "ff1-ch06-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 230"
+    },
+    "reviewStatus": "draft",
+    "prompt": "NFPA 1852 recommends an SCBA cylinder be filled to no less than what percent before donning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "75 percent"
+      },
+      {
+        "id": "b",
+        "text": "50 percent"
+      },
+      {
+        "id": "c",
+        "text": "100 percent exactly"
+      },
+      {
+        "id": "d",
+        "text": "90 percent"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Check the cylinder is full; NFPA 1852 recommends no less than 90 percent of capacity."
+  },
+  {
+    "id": "ff1-ch06-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 231"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How must seat-mounted SCBA be held in place according to NFPA 1900?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By a mechanical latching device"
+      },
+      {
+        "id": "b",
+        "text": "Loose in the seat"
+      },
+      {
+        "id": "c",
+        "text": "With bungee cords"
+      },
+      {
+        "id": "d",
+        "text": "By the firefighter's hand"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA 1900 requires seat-mounted SCBA to be held in place by a mechanical latching device."
+  },
+  {
+    "id": "ff1-ch06-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 232"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why shouldn't the facepiece be connected to the regulator during storage?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It prevents checking the facepiece seal during donning"
+      },
+      {
+        "id": "b",
+        "text": "It damages the lens"
+      },
+      {
+        "id": "c",
+        "text": "It sets off the PASS"
+      },
+      {
+        "id": "d",
+        "text": "It wastes air"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Keeping the regulator attached prevents firefighters from checking the face seal while donning."
+  },
+  {
+    "id": "ff1-ch06-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 232"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should you connect your regulator and breathe cylinder air while riding to a call?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only at night"
+      },
+      {
+        "id": "b",
+        "text": "Never while seated in the apparatus"
+      },
+      {
+        "id": "c",
+        "text": "When the siren is on"
+      },
+      {
+        "id": "d",
+        "text": "As soon as you are seated"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Never connect the regulator and breathe cylinder air while seated in the apparatus; it depletes your supply."
+  },
+  {
+    "id": "ff1-ch06-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 233"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When tightening facepiece straps, how should you pull them?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Forward over the face"
+      },
+      {
+        "id": "b",
+        "text": "One at a time, top first"
+      },
+      {
+        "id": "c",
+        "text": "Straight out to the sides"
+      },
+      {
+        "id": "d",
+        "text": "Evenly and simultaneously to the rear"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Pull opposing straps evenly to the rear; pulling outward can damage them. Tighten lower, then temple, then top."
+  },
+  {
+    "id": "ff1-ch06-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 234"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before entering an IDLH atmosphere, what should you estimate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The number of hoselines"
+      },
+      {
+        "id": "b",
+        "text": "Your point of no return based on air supply, pressure and mission"
+      },
+      {
+        "id": "c",
+        "text": "The building's age"
+      },
+      {
+        "id": "d",
+        "text": "The fire's temperature"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Check cylinder pressure and estimate your point of no return based on air supply and mission objective."
+  },
+  {
+    "id": "ff1-ch06-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 234"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Is radio contact sufficient communication between team members in an IDLH atmosphere?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only for officers"
+      },
+      {
+        "id": "b",
+        "text": "No, members must stay in physical, voice or visual contact"
+      },
+      {
+        "id": "c",
+        "text": "Only with good batteries"
+      },
+      {
+        "id": "d",
+        "text": "Yes"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Radio contact is not sufficient; team members must remain in physical, voice or visual contact."
+  },
+  {
+    "id": "ff1-ch06-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 234"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should you exit the IDLH atmosphere?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the low-air alarm sounds"
+      },
+      {
+        "id": "b",
+        "text": "Only when ordered"
+      },
+      {
+        "id": "c",
+        "text": "When the cylinder is empty"
+      },
+      {
+        "id": "d",
+        "text": "Before the low-air alarm activates, to avoid using the reserve"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Exit before the low-air alarm so you don't use the reserve air supply."
+  },
+  {
+    "id": "ff1-ch06-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 235"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an emergency exit indicator?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Need to replace a cylinder"
+      },
+      {
+        "id": "b",
+        "text": "Activation of the SCBA low-pressure alarm"
+      },
+      {
+        "id": "c",
+        "text": "Assignment completed"
+      },
+      {
+        "id": "d",
+        "text": "The situation is stabilized"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Emergency exit indicators include low-pressure alarm activation, SCBA failure, withdrawal orders, environmental changes and new hazards."
+  },
+  {
+    "id": "ff1-ch06-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 236"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most basic method for reducing air consumption?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Breathe as fast as possible"
+      },
+      {
+        "id": "b",
+        "text": "Inhale naturally through the nose and exhale forcefully through the mouth"
+      },
+      {
+        "id": "c",
+        "text": "Hold your breath"
+      },
+      {
+        "id": "d",
+        "text": "Breathe only through the mouth"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Controlled breathing is inhaling naturally through the nose and exhaling forcefully through the mouth."
+  },
+  {
+    "id": "ff1-ch06-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 236"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a recommended egress practice in an IDLH atmosphere?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Take a new path out"
+      },
+      {
+        "id": "b",
+        "text": "Always use windows"
+      },
+      {
+        "id": "c",
+        "text": "Wait for rescue"
+      },
+      {
+        "id": "d",
+        "text": "Exit the same path you entered, following hoselines or search lines if needed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Exiting the way you entered reduces the chance of getting lost; hoselines and search lines can guide you."
+  },
+  {
+    "id": "ff1-ch06-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 237"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under the clean cab concept, what should happen to PPE and SCBA after an incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They ride in the passenger compartment"
+      },
+      {
+        "id": "b",
+        "text": "They are worn back to the station"
+      },
+      {
+        "id": "c",
+        "text": "They are not transported in the cab and are stored in a separate compartment"
+      },
+      {
+        "id": "d",
+        "text": "They are left at the scene"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "PPE and SCBA are kept out of the passenger compartment and moved in an exterior compartment or sealed bags."
+  },
+  {
+    "id": "ff1-ch06-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 237"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During doffing after field reduction, what do you do while still on air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove your boots"
+      },
+      {
+        "id": "b",
+        "text": "Remove your gloves"
+      },
+      {
+        "id": "c",
+        "text": "Drink water"
+      },
+      {
+        "id": "d",
+        "text": "Remove the backpack assembly"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "After field reduction, remove the backpack while remaining on air, then remove the coat, then hood and facepiece together."
+  },
+  {
+    "id": "ff1-ch06-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 239"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should you do after returning to the station from a contaminated environment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Eat first"
+      },
+      {
+        "id": "b",
+        "text": "Shower as soon as possible"
+      },
+      {
+        "id": "c",
+        "text": "Wait until end of shift"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Shower immediately after returning to the station or as soon as possible per SOPs."
+  },
+  {
+    "id": "ff1-ch06-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 239"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How often at minimum must SCBA be inspected according to the text?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yearly"
+      },
+      {
+        "id": "b",
+        "text": "Daily or weekly, never exceeding one week, and after each use"
+      },
+      {
+        "id": "c",
+        "text": "Only after fires"
+      },
+      {
+        "id": "d",
+        "text": "Monthly"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Inspections are typically daily, weekly or after use, and the period between them must never exceed one week."
+  },
+  {
+    "id": "ff1-ch06-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 240"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During SCBA inspection, what should you check on the cylinder label?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color"
+      },
+      {
+        "id": "b",
+        "text": "The serial number only"
+      },
+      {
+        "id": "c",
+        "text": "The hydrostatic test date"
+      },
+      {
+        "id": "d",
+        "text": "The fill station name"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Check the hydrostatic test date label to see if the cylinder is due for testing."
+  },
+  {
+    "id": "ff1-ch06-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 241"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why shouldn't you dry an SCBA facepiece lens with paper towels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are too absorbent"
+      },
+      {
+        "id": "b",
+        "text": "They scratch the facepiece lens"
+      },
+      {
+        "id": "c",
+        "text": "They spread germs"
+      },
+      {
+        "id": "d",
+        "text": "They leave lint"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Paper towels scratch the lens; use a lint-free cloth or air dry."
+  },
+  {
+    "id": "ff1-ch06-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 242"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a rule for refilling SCBA cylinders?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Place the cylinder in a shielded fill station and fill slowly"
+      },
+      {
+        "id": "b",
+        "text": "Fill past capacity for extra air"
+      },
+      {
+        "id": "c",
+        "text": "Skip the hydrostatic date check"
+      },
+      {
+        "id": "d",
+        "text": "Fill quickly to save time"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Check the hydro date, inspect, wear hearing and eye protection, use a shielded station and fill slowly to avoid overheating."
+  },
+  {
+    "id": "ff1-ch06-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 243"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Firefighter Breathing Air Replenishment Systems (FBARS) are commonly required in buildings taller than:",
+    "choices": [
+      {
+        "id": "a",
+        "text": "75 feet"
+      },
+      {
+        "id": "b",
+        "text": "25 feet"
+      },
+      {
+        "id": "c",
+        "text": "50 feet"
+      },
+      {
+        "id": "d",
+        "text": "150 feet"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Many municipalities require FBARS in new buildings taller than 75 feet (25 m)."
+  },
+  {
+    "id": "ff1-ch06-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 244"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should an SCBA cylinder be exchanged during daily inspection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At 50 percent"
+      },
+      {
+        "id": "b",
+        "text": "Never"
+      },
+      {
+        "id": "c",
+        "text": "Only when empty"
+      },
+      {
+        "id": "d",
+        "text": "When it contains less than 90 percent of capacity"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Exchange the cylinder if it contains less than 90 percent of capacity during daily or weekly inspection."
   }
 ]

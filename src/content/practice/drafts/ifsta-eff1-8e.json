@@ -15070,5 +15070,2181 @@
     ],
     "answerId": "d",
     "explanation": "Reinforced wallboard resists conventional hand tools and looks identical to other wallboard; only preincident planning reveals it."
+  },
+  {
+    "id": "ff1-ch11-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 453"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is a search-and-rescue condition that should be observed and reported to crew members or the supervisor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the apparatus"
+      },
+      {
+        "id": "b",
+        "text": "The number of hydrants on the block"
+      },
+      {
+        "id": "c",
+        "text": "The age of the building's owner"
+      },
+      {
+        "id": "d",
+        "text": "Changes to the neutral plane in the structure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Observations to report include fire location and extent, heat, fire behavior, visibility, neutral plane changes, smoke and known victims."
+  },
+  {
+    "id": "ff1-ch11-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 454"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a hoseline useful for firefighter survival during interior operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It provides fire protection and a guideline back to the point of entry"
+      },
+      {
+        "id": "b",
+        "text": "It marks searched rooms"
+      },
+      {
+        "id": "c",
+        "text": "It lights the way"
+      },
+      {
+        "id": "d",
+        "text": "It carries air"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A hoseline protects firefighters from rapidly progressing fire and can guide them back out."
+  },
+  {
+    "id": "ff1-ch11-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 455"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a psychological effect of obscured vision conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Better hearing"
+      },
+      {
+        "id": "b",
+        "text": "Lower heart rate"
+      },
+      {
+        "id": "c",
+        "text": "Disorientation, fear, claustrophobia or panic"
+      },
+      {
+        "id": "d",
+        "text": "Improved focus"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Obscured vision can cause disorientation, fear, claustrophobia and panic."
+  },
+  {
+    "id": "ff1-ch11-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 455"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which action helps overcome the effects of obscured vision?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Removing the facepiece"
+      },
+      {
+        "id": "b",
+        "text": "Remaining calm and controlling breathing"
+      },
+      {
+        "id": "c",
+        "text": "Separating from your partner"
+      },
+      {
+        "id": "d",
+        "text": "Moving faster"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Stay calm, control breathing, keep situational awareness, stay in contact with your partner, focus on the task and use your other senses."
+  },
+  {
+    "id": "ff1-ch11-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 456"
+    },
+    "reviewStatus": "draft",
+    "prompt": "An air emergency that calls for a MAYDAY includes which situation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Your radio battery is low at rehab"
+      },
+      {
+        "id": "b",
+        "text": "You change cylinders outside"
+      },
+      {
+        "id": "c",
+        "text": "The low-pressure alarm activates and you cannot immediately exit the hazard area"
+      },
+      {
+        "id": "d",
+        "text": "You finish your assignment"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "An air emergency includes running out of air, SCBA malfunction, a dislodged facepiece, or a low-pressure alarm when you cannot exit immediately."
+  },
+  {
+    "id": "ff1-ch11-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 457"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can a room with a closed hollow-core door serve as a safe haven?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Even a hollow-core door can give several minutes of protection"
+      },
+      {
+        "id": "b",
+        "text": "It has a window"
+      },
+      {
+        "id": "c",
+        "text": "It is fireproof"
+      },
+      {
+        "id": "d",
+        "text": "It has a sprinkler"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A hollow-core interior door can provide several minutes of protection from heat and smoke."
+  },
+  {
+    "id": "ff1-ch11-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 457"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three key principles of air management?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fill, check, store"
+      },
+      {
+        "id": "b",
+        "text": "Breathe slowly, skip breaths, share air"
+      },
+      {
+        "id": "c",
+        "text": "Mask on, mask off, mask clean"
+      },
+      {
+        "id": "d",
+        "text": "Know how much air you have, know your point of no return, inform the IC if you must exit"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Know your air (including end-of-service-time indicator), know your point of no return, and inform the IC if you must exit."
+  },
+  {
+    "id": "ff1-ch11-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 457"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should a firefighter check the air gauge?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Before entering an IDLH atmosphere, after heavy work, at intervals and before new assignments"
+      },
+      {
+        "id": "b",
+        "text": "Once per shift"
+      },
+      {
+        "id": "c",
+        "text": "Only when told"
+      },
+      {
+        "id": "d",
+        "text": "Only at the low-air alarm"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Check air before entering, when moving areas, after heavy work, at intervals, when retreating and before new assignments."
+  },
+  {
+    "id": "ff1-ch11-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 458"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a cylinder's rated time (such as 30 or 45 minutes) not a reliable guide?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cylinders leak"
+      },
+      {
+        "id": "b",
+        "text": "Rated time is for divers only"
+      },
+      {
+        "id": "c",
+        "text": "Air consumption varies widely between individuals and with workload"
+      },
+      {
+        "id": "d",
+        "text": "It is printed wrong"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Consumption rates vary widely, so the rated operating time is not a reliable indicator of actual time."
+  },
+  {
+    "id": "ff1-ch11-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 458"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During an air emergency, how should the SCBA bypass valve be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never touched"
+      },
+      {
+        "id": "b",
+        "text": "Removed"
+      },
+      {
+        "id": "c",
+        "text": "Opened only as needed, per local SOPs"
+      },
+      {
+        "id": "d",
+        "text": "Left open the whole time"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Stay low, make sure the cylinder valve is fully open, and use the bypass valve only as needed."
+  },
+  {
+    "id": "ff1-ch11-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 459"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When sheltering in place during an emergency, which action helps rescuers find you?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turn off your light"
+      },
+      {
+        "id": "b",
+        "text": "Remove your helmet"
+      },
+      {
+        "id": "c",
+        "text": "Hide in a closet quietly"
+      },
+      {
+        "id": "d",
+        "text": "Shine a light through a window or overhead and activate your PASS"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Shine a light where it can be seen, activate your PASS, and make noise by tapping a tool."
+  },
+  {
+    "id": "ff1-ch11-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 459"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before entering an IDLH area for search, what should be true of your portable radio?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On, working and set to the correct fireground channel"
+      },
+      {
+        "id": "b",
+        "text": "Off to save battery"
+      },
+      {
+        "id": "c",
+        "text": "On a dispatch channel"
+      },
+      {
+        "id": "d",
+        "text": "Left on the apparatus"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Your radio must be turned on, working properly and on the correct fireground channel."
+  },
+  {
+    "id": "ff1-ch11-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 460"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where can firefighters obtain floor plan knowledge before a search?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From neighbors"
+      },
+      {
+        "id": "b",
+        "text": "Only from occupants on scene"
+      },
+      {
+        "id": "c",
+        "text": "Social media only"
+      },
+      {
+        "id": "d",
+        "text": "Inspections, preincident surveys, architectural plans and personal observation"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Floor plan knowledge can come from inspections, preincident surveys, architectural plans and personal observation."
+  },
+  {
+    "id": "ff1-ch11-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 461"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do thermal imagers actually detect?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sound"
+      },
+      {
+        "id": "b",
+        "text": "Objects through walls"
+      },
+      {
+        "id": "c",
+        "text": "Temperature differences on surfaces"
+      },
+      {
+        "id": "d",
+        "text": "Smoke density"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Thermal imagers display temperature differentials on surfaces; they cannot see through objects."
+  },
+  {
+    "id": "ff1-ch11-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 462"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a limitation of thermal imagers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They only work outdoors"
+      },
+      {
+        "id": "b",
+        "text": "They are too heavy to carry"
+      },
+      {
+        "id": "c",
+        "text": "They cannot show heat"
+      },
+      {
+        "id": "d",
+        "text": "They cannot detect a person behind furniture or on the other side of a wall"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "TIs cannot see through furniture, walls, water, glass or reflective surfaces."
+  },
+  {
+    "id": "ff1-ch11-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 462"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a thermal imager be viewed during a search?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As optional equipment never used"
+      },
+      {
+        "id": "b",
+        "text": "As a radio"
+      },
+      {
+        "id": "c",
+        "text": "As a replacement for search techniques"
+      },
+      {
+        "id": "d",
+        "text": "As an aid, not a substitute for proper search techniques"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "TIs aid searches but do not replace proper search techniques."
+  },
+  {
+    "id": "ff1-ch11-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 462"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should a searcher do on encountering fire in a room?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Close the door and report the condition"
+      },
+      {
+        "id": "b",
+        "text": "Open windows"
+      },
+      {
+        "id": "c",
+        "text": "Ignore it"
+      },
+      {
+        "id": "d",
+        "text": "Stay and search the room"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "If you encounter fire in a room, close the door and report it to your supervisor."
+  },
+  {
+    "id": "ff1-ch11-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 463"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When entering a room to search, why remember which way you turned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To find the next room"
+      },
+      {
+        "id": "b",
+        "text": "To mark the door"
+      },
+      {
+        "id": "c",
+        "text": "To exit by turning the opposite direction"
+      },
+      {
+        "id": "d",
+        "text": "For the report"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Remember your turn on entering; exit by turning the opposite way."
+  },
+  {
+    "id": "ff1-ch11-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 463"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is fire isolation a priority during search?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It saves water"
+      },
+      {
+        "id": "b",
+        "text": "Entering creates a ventilation opening, so isolating the fire compartment protects victims and firefighters"
+      },
+      {
+        "id": "c",
+        "text": "It is faster"
+      },
+      {
+        "id": "d",
+        "text": "It is required by insurance"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Entering a structure makes a ventilation opening, so isolating the compartment of origin is a high priority."
+  },
+  {
+    "id": "ff1-ch11-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 463"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters avoid blocking doors open with furniture?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It confuses occupants"
+      },
+      {
+        "id": "b",
+        "text": "It can contribute to fire spread"
+      },
+      {
+        "id": "c",
+        "text": "It blocks the TI"
+      },
+      {
+        "id": "d",
+        "text": "It damages furniture"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Never block a door open with furniture; it can contribute to fire spread."
+  },
+  {
+    "id": "ff1-ch11-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 464"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the FEMA US&R marking system, what is drawn when entering a room or area?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A single diagonal slash from upper right to lower left"
+      },
+      {
+        "id": "b",
+        "text": "A circle"
+      },
+      {
+        "id": "c",
+        "text": "A full X"
+      },
+      {
+        "id": "d",
+        "text": "A check mark"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A single slash shows a search is underway; a second slash forms an X when the team exits."
+  },
+  {
+    "id": "ff1-ch11-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 464"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How large are FEMA US&R search markings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 in x 6 in"
+      },
+      {
+        "id": "b",
+        "text": "2 ft x 2 ft"
+      },
+      {
+        "id": "c",
+        "text": "10 ft x 10 ft"
+      },
+      {
+        "id": "d",
+        "text": "1 in x 1 in"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The marks form an X about 2 ft by 2 ft (0.61 m by 0.61 m)."
+  },
+  {
+    "id": "ff1-ch11-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 465"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to many SOPs, where should a search start?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the entrance and move toward the fire"
+      },
+      {
+        "id": "b",
+        "text": "On the top floor always"
+      },
+      {
+        "id": "c",
+        "text": "As close to the fire as possible and work back toward the entrance"
+      },
+      {
+        "id": "d",
+        "text": "In the basement"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Victims nearest the fire are in greatest danger, so search starts near the fire and works back toward the entry."
+  },
+  {
+    "id": "ff1-ch11-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 466"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is kneeling on one knee sometimes better than crawling on hands and knees during search?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It protects the SCBA"
+      },
+      {
+        "id": "b",
+        "text": "It offers better visibility while staying low"
+      },
+      {
+        "id": "c",
+        "text": "It is faster than walking"
+      },
+      {
+        "id": "d",
+        "text": "It is required by NFPA"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Moving forward with one knee down and one knee up can give better visibility than crawling."
+  },
+  {
+    "id": "ff1-ch11-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 466"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a firefighter move on stairs while staying low under smoke?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Standing upright"
+      },
+      {
+        "id": "b",
+        "text": "Feetfirst ascending, headfirst descending"
+      },
+      {
+        "id": "c",
+        "text": "Backwards both ways"
+      },
+      {
+        "id": "d",
+        "text": "Headfirst ascending and feetfirst descending"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Go headfirst going up and feetfirst going down, keeping weight near the wall side."
+  },
+  {
+    "id": "ff1-ch11-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 466"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a likely place to find victims during a search?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bathrooms, closets, under beds and behind furniture"
+      },
+      {
+        "id": "b",
+        "text": "Only in hallways"
+      },
+      {
+        "id": "c",
+        "text": "Only on the roof"
+      },
+      {
+        "id": "d",
+        "text": "Only near windows"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Victims may be in bathrooms, tubs, showers, closets, under beds and stairs, behind furniture, attics, basements and cabinets."
+  },
+  {
+    "id": "ff1-ch11-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 467"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a thermal imager screen \"white out\"?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It detects high levels of heat"
+      },
+      {
+        "id": "b",
+        "text": "It is cold"
+      },
+      {
+        "id": "c",
+        "text": "The battery is low"
+      },
+      {
+        "id": "d",
+        "text": "Smoke is thin"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The camera screen may white out when it detects high heat; allow it time to readjust."
+  },
+  {
+    "id": "ff1-ch11-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 468"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In an oriented search, what does the team leader do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Operates the pump"
+      },
+      {
+        "id": "b",
+        "text": "Waits outside"
+      },
+      {
+        "id": "c",
+        "text": "Remains anchored at the door, window or hoseline while members search"
+      },
+      {
+        "id": "d",
+        "text": "Searches every room alone"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The leader stays at a point of orientation and keeps contact with members searching the room."
+  },
+  {
+    "id": "ff1-ch11-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 468"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What rope is typically used for a wide-area search line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "200 ft (60 m) of 3/8-inch (10 mm) rope"
+      },
+      {
+        "id": "b",
+        "text": "Utility cord of any length"
+      },
+      {
+        "id": "c",
+        "text": "500 ft of webbing"
+      },
+      {
+        "id": "d",
+        "text": "50 ft of 1-inch rope"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A dedicated search line is typically 200 ft (60 m) of 3/8-inch (10 mm) rope."
+  },
+  {
+    "id": "ff1-ch11-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 468"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the end of a wide-area search line anchored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the roof"
+      },
+      {
+        "id": "b",
+        "text": "About 10 ft (3 m) outside the entry, about 3 ft (1 m) above the floor"
+      },
+      {
+        "id": "c",
+        "text": "Inside the first room"
+      },
+      {
+        "id": "d",
+        "text": "On the apparatus"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The line is tied off outside the entry point, about 3 ft above the floor, with a tag naming the unit."
+  },
+  {
+    "id": "ff1-ch11-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 469"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a wide-area search line, what do rings and knots indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Distance and direction: knots toward the fire, rings toward the exit"
+      },
+      {
+        "id": "b",
+        "text": "Team identity"
+      },
+      {
+        "id": "c",
+        "text": "Rope length only"
+      },
+      {
+        "id": "d",
+        "text": "Air remaining"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Knots mark distance from the entrance and direction: knots point toward the fire and the ring toward the exit."
+  },
+  {
+    "id": "ff1-ch11-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 470"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does VEIS stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Vent, Enter, Isolate, Search"
+      },
+      {
+        "id": "b",
+        "text": "View, Evaluate, Investigate, Secure"
+      },
+      {
+        "id": "c",
+        "text": "Victim, Entry, Isolation, Safety"
+      },
+      {
+        "id": "d",
+        "text": "Vent, Extinguish, Inspect, Save"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "VEIS means vent, enter, isolate and search."
+  },
+  {
+    "id": "ff1-ch11-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 470"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should VEIS not be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When a ladder is available"
+      },
+      {
+        "id": "b",
+        "text": "In rooms where fire is involved or backdraft or flashover indicators exist"
+      },
+      {
+        "id": "c",
+        "text": "When there is a credible report of a victim"
+      },
+      {
+        "id": "d",
+        "text": "On the second floor"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "VEIS should not be used for rooms involved with fire or showing signs of backdraft or flashover."
+  },
+  {
+    "id": "ff1-ch11-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 471"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In VEIS, what is the searching firefighter's first priority after entering?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Search under the bed"
+      },
+      {
+        "id": "b",
+        "text": "Open more windows"
+      },
+      {
+        "id": "c",
+        "text": "Call for a hoseline"
+      },
+      {
+        "id": "d",
+        "text": "Find and close the door to the room"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The first priority is to locate the room's door and close it, isolating the room from the fire."
+  },
+  {
+    "id": "ff1-ch11-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 472"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a secondary search differ from a primary search?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is slow and thorough, done after the fire is under control, often by different crews"
+      },
+      {
+        "id": "b",
+        "text": "It is done from outside"
+      },
+      {
+        "id": "c",
+        "text": "It is fast and done during suppression"
+      },
+      {
+        "id": "d",
+        "text": "It skips small rooms"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The secondary search is a slow, thorough search after fire control, often by fresh personnel."
+  },
+  {
+    "id": "ff1-ch11-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 472"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should SCBA remain on during the secondary search even if smoke has cleared?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "For radio use"
+      },
+      {
+        "id": "b",
+        "text": "Toxic gases such as CO and hydrogen cyanide may still be present"
+      },
+      {
+        "id": "c",
+        "text": "It is required for photos"
+      },
+      {
+        "id": "d",
+        "text": "It is warmer"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Even without visible smoke, carbon monoxide and hydrogen cyanide can remain."
+  },
+  {
+    "id": "ff1-ch11-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 473"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is sheltering in place used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the hazard is minor, moving victims is more dangerous, and the structure provides a protective barrier"
+      },
+      {
+        "id": "b",
+        "text": "Only in single-family homes"
+      },
+      {
+        "id": "c",
+        "text": "Never"
+      },
+      {
+        "id": "d",
+        "text": "Whenever there is smoke"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sheltering in place is used when victims are safer inside a protected area than being moved."
+  },
+  {
+    "id": "ff1-ch11-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 473"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who can decide to use shelter in place?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the supervisor or IC"
+      },
+      {
+        "id": "b",
+        "text": "The building owner"
+      },
+      {
+        "id": "c",
+        "text": "The victims"
+      },
+      {
+        "id": "d",
+        "text": "Any firefighter"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Only your supervisor or the IC can make the decision to shelter in place."
+  },
+  {
+    "id": "ff1-ch11-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 474"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a victim be pulled to minimize spinal injury in an emergency?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lifted overhead"
+      },
+      {
+        "id": "b",
+        "text": "By the feet only"
+      },
+      {
+        "id": "c",
+        "text": "Sideways by the arms"
+      },
+      {
+        "id": "d",
+        "text": "Along the long axis of the body, by clothing at the neck or shoulders"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Pull the victim along the long axis, using clothing at the neck and shoulders, and keep the head low."
+  },
+  {
+    "id": "ff1-ch11-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 474"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which carry is not practical for unconscious adults?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cradle-in-arms lift/carry"
+      },
+      {
+        "id": "b",
+        "text": "Extremities lift"
+      },
+      {
+        "id": "c",
+        "text": "Litter carry"
+      },
+      {
+        "id": "d",
+        "text": "Webbing drag"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The cradle-in-arms carry is for children or small adults and is not practical for an unconscious adult."
+  },
+  {
+    "id": "ff1-ch11-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 475"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a firefighter transmit the MAYDAY before activating the PASS device?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An activated PASS can prevent you from being heard on the radio"
+      },
+      {
+        "id": "b",
+        "text": "The PASS drains the radio"
+      },
+      {
+        "id": "c",
+        "text": "It is required by OSHA"
+      },
+      {
+        "id": "d",
+        "text": "The PASS is quiet"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Make radio contact first; the PASS alarm can drown out your voice."
+  },
+  {
+    "id": "ff1-ch11-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 476"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the MAYDAY acronym LUNAR stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Location, Unit, Name, Assignment and air, Resources needed"
+      },
+      {
+        "id": "b",
+        "text": "Line, Unit, Number, Action, Report"
+      },
+      {
+        "id": "c",
+        "text": "Ladder, Unit, Nozzle, Air, Rescue"
+      },
+      {
+        "id": "d",
+        "text": "Location, Urgency, Need, Air, Radio"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "LUNAR: Location, Unit, Name, Assignment and air supply, Resources needed."
+  },
+  {
+    "id": "ff1-ch11-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 476"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the acronym LIPS stand for in a MAYDAY report?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ladder, IC, PAR, SCBA"
+      },
+      {
+        "id": "b",
+        "text": "Lost, Injured, Pinned, Stuck"
+      },
+      {
+        "id": "c",
+        "text": "Line, Injury, Position, Safety"
+      },
+      {
+        "id": "d",
+        "text": "Location, Identification, Problem, Survival"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "LIPS: Location, Identification, Problem, Survival."
+  },
+  {
+    "id": "ff1-ch11-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 476"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens to radio traffic once a MAYDAY is broadcast?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It continues normally"
+      },
+      {
+        "id": "b",
+        "text": "Everyone switches off radios"
+      },
+      {
+        "id": "c",
+        "text": "Dispatch takes over all channels"
+      },
+      {
+        "id": "d",
+        "text": "All radio traffic ceases except traffic related to the MAYDAY"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "All radio traffic stops except MAYDAY-related traffic, and the RIC is dispatched."
+  },
+  {
+    "id": "ff1-ch11-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 477"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three courses of action when a MAYDAY event occurs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remain in place, seek a safe haven, or escape"
+      },
+      {
+        "id": "b",
+        "text": "Call, wait, leave"
+      },
+      {
+        "id": "c",
+        "text": "Ventilate, extinguish, overhaul"
+      },
+      {
+        "id": "d",
+        "text": "Run, hide, fight"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "You must choose to remain in place, seek a safe haven, or escape."
+  },
+  {
+    "id": "ff1-ch11-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 477"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which immediate action improves survivability?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Closing doors between you and the fire"
+      },
+      {
+        "id": "b",
+        "text": "Removing gloves"
+      },
+      {
+        "id": "c",
+        "text": "Opening windows above you"
+      },
+      {
+        "id": "d",
+        "text": "Standing up to look around"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Stay low, cool overhead gases with the hose stream, close doors between you and the fire, and shore with tools."
+  },
+  {
+    "id": "ff1-ch11-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 478"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is filtering air through a hood a last resort?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It does not remove toxins such as CO and HCN and exposes you to heated air"
+      },
+      {
+        "id": "b",
+        "text": "It is slow"
+      },
+      {
+        "id": "c",
+        "text": "It damages the hood"
+      },
+      {
+        "id": "d",
+        "text": "It is uncomfortable"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Breaking the mask seal to filter air does not remove CO or HCN and exposes you to heated air."
+  },
+  {
+    "id": "ff1-ch11-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 478"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is escaping to a safe haven the best option?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the start of every operation"
+      },
+      {
+        "id": "b",
+        "text": "When the radio fails"
+      },
+      {
+        "id": "c",
+        "text": "When imminent collapse, exhausted air supply or rapid fire development threatens, or you are ordered to abandon"
+      },
+      {
+        "id": "d",
+        "text": "Whenever tired"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Escape to a safe haven when collapse is imminent, air is exhausted, rapid fire development is about to occur or you are ordered to abandon."
+  },
+  {
+    "id": "ff1-ch11-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 479"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is the duck walk more dangerous than crawling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It uses more air"
+      },
+      {
+        "id": "b",
+        "text": "It is quieter"
+      },
+      {
+        "id": "c",
+        "text": "It is only safe if you can clearly see the floor"
+      },
+      {
+        "id": "d",
+        "text": "It is slower"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The duck walk is faster but more dangerous; use it only if you can clearly see the floor."
+  },
+  {
+    "id": "ff1-ch11-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 479"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When escaping through a ground-floor window, how should you exit?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Backward with SCBA on"
+      },
+      {
+        "id": "b",
+        "text": "Sideways"
+      },
+      {
+        "id": "c",
+        "text": "Headfirst"
+      },
+      {
+        "id": "d",
+        "text": "Feetfirst"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Make the frame clear of glass shards and lower yourself to the ground feetfirst."
+  },
+  {
+    "id": "ff1-ch11-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 480"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What spacing between wall studs must be passed when exiting SCBA-first through a breached wall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "8 inches"
+      },
+      {
+        "id": "b",
+        "text": "36 inches"
+      },
+      {
+        "id": "c",
+        "text": "16 inches (406 mm)"
+      },
+      {
+        "id": "d",
+        "text": "24 inches"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Standard stud spacing is 16 inches (406 mm), requiring a reduced profile maneuver."
+  },
+  {
+    "id": "ff1-ch11-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 480"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should a firefighter do if entangled?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Broadcast an updated situation report and back up to work free"
+      },
+      {
+        "id": "b",
+        "text": "Cut all wires, energized or not"
+      },
+      {
+        "id": "c",
+        "text": "Panic and pull"
+      },
+      {
+        "id": "d",
+        "text": "Remove SCBA first"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Notify the IC, stay calm, and back up the way you came; never cut energized wires."
+  },
+  {
+    "id": "ff1-ch11-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 480"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a rapid intervention crew (RIC)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A crew standing by to rescue trapped or injured firefighters"
+      },
+      {
+        "id": "b",
+        "text": "A ventilation team"
+      },
+      {
+        "id": "c",
+        "text": "An EMS unit"
+      },
+      {
+        "id": "d",
+        "text": "A water supply crew"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A RIC of at least two members stands ready to rescue injured or trapped firefighters."
+  },
+  {
+    "id": "ff1-ch11-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 481"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After a MAYDAY, why might the IC order a brief shutdown of pumps, generators and fans?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To reset equipment"
+      },
+      {
+        "id": "b",
+        "text": "So crews can hear the downed firefighter's PASS device"
+      },
+      {
+        "id": "c",
+        "text": "To save fuel"
+      },
+      {
+        "id": "d",
+        "text": "To end the incident"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Shutting down noisy equipment helps crews hear the PASS alarm."
+  },
+  {
+    "id": "ff1-ch11-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 482"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is one of the first things a RIC does after locating a downed firefighter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Takes photos"
+      },
+      {
+        "id": "b",
+        "text": "Checks the firefighter's air supply"
+      },
+      {
+        "id": "c",
+        "text": "Leaves to get help"
+      },
+      {
+        "id": "d",
+        "text": "Removes the facepiece"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The RIC checks the air supply, provides a replacement cylinder if needed, silences the PASS and notifies Command."
+  },
+  {
+    "id": "ff1-ch11-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 483"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does air monitoring alone not justify removing SCBA during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Monitors are too slow"
+      },
+      {
+        "id": "b",
+        "text": "Monitors only work outdoors"
+      },
+      {
+        "id": "c",
+        "text": "It is against the law"
+      },
+      {
+        "id": "d",
+        "text": "Toxic gases can be more abundant during overhaul, and gas-powered PPV fans add CO"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "During overhaul toxic gases may be more abundant than in the fully developed stage, and gasoline-powered PPV fans add CO."
+  },
+  {
+    "id": "ff1-ch11-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 484"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must firefighters move slowly while monitoring?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To avoid noise"
+      },
+      {
+        "id": "b",
+        "text": "To save batteries"
+      },
+      {
+        "id": "c",
+        "text": "For accuracy of radio"
+      },
+      {
+        "id": "d",
+        "text": "Instrument reaction time may be several seconds"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Instruments may take several seconds to respond, so moving fast can put you in danger before a reading appears."
+  },
+  {
+    "id": "ff1-ch11-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 485"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a monitor show no alarm even when a hazard exists?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The air is clean"
+      },
+      {
+        "id": "b",
+        "text": "It is set to mute"
+      },
+      {
+        "id": "c",
+        "text": "Poor sampling, improper initialization, low battery or wrong sensor"
+      },
+      {
+        "id": "d",
+        "text": "Monitors never miss"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Lack of an alarm does not mean no hazard; poor technique, low battery or the wrong sensor can be the cause."
+  },
+  {
+    "id": "ff1-ch11-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 485"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what oxygen concentration is the atmosphere considered oxygen deficient and IDLH?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Below 15 percent only"
+      },
+      {
+        "id": "b",
+        "text": "Below 23.5 percent"
+      },
+      {
+        "id": "c",
+        "text": "Below 19.5 percent"
+      },
+      {
+        "id": "d",
+        "text": "Below 20.9 percent"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Below 19.5 percent oxygen the atmosphere is oxygen deficient and IDLH."
+  },
+  {
+    "id": "ff1-ch11-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 485"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Above what oxygen concentration is the atmosphere considered oxygen enriched?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20.9 percent"
+      },
+      {
+        "id": "b",
+        "text": "30 percent"
+      },
+      {
+        "id": "c",
+        "text": "19.5 percent"
+      },
+      {
+        "id": "d",
+        "text": "23.5 percent"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Above 23.5 percent oxygen is considered enriched and increases fire and explosion risk."
+  },
+  {
+    "id": "ff1-ch11-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a combustible gas indicator (CGI) usually measure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Noise"
+      },
+      {
+        "id": "b",
+        "text": "Percent of the lower explosive limit (LEL)"
+      },
+      {
+        "id": "c",
+        "text": "Radiation"
+      },
+      {
+        "id": "d",
+        "text": "Oxygen only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "CGIs measure flammable gases, typically reported as a percentage of the LEL."
+  },
+  {
+    "id": "ff1-ch11-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what reading do most CGIs alarm?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 percent LEL"
+      },
+      {
+        "id": "b",
+        "text": "100 percent LEL"
+      },
+      {
+        "id": "c",
+        "text": "10 percent of the LEL"
+      },
+      {
+        "id": "d",
+        "text": "50 percent LEL"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Most LEL meters sound an alarm at 10 percent of the LEL."
+  },
+  {
+    "id": "ff1-ch11-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are CGI readings unreliable in oxygen-deficient or oxygen-enriched atmospheres?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They lose calibration gas"
+      },
+      {
+        "id": "b",
+        "text": "They need sunlight"
+      },
+      {
+        "id": "c",
+        "text": "The meters are designed for normal oxygen levels"
+      },
+      {
+        "id": "d",
+        "text": "They overheat"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "CGI meters will not provide accurate readings in oxygen-deficient or enriched atmospheres."
+  },
+  {
+    "id": "ff1-ch11-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 488"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a typical four-gas monitor detect?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Radiation, noise, heat and smoke"
+      },
+      {
+        "id": "b",
+        "text": "Chlorine, ammonia, phosgene and HCN"
+      },
+      {
+        "id": "c",
+        "text": "LEL, oxygen, carbon monoxide and hydrogen sulfide"
+      },
+      {
+        "id": "d",
+        "text": "Methane only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A typical four-gas monitor reads LEL, oxygen, CO and hydrogen sulfide."
+  },
+  {
+    "id": "ff1-ch11-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 489"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a bump test?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A check that sensors respond to calibration gas before use"
+      },
+      {
+        "id": "b",
+        "text": "A battery test"
+      },
+      {
+        "id": "c",
+        "text": "A test of the alarm volume"
+      },
+      {
+        "id": "d",
+        "text": "A drop test of the monitor"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A bump test confirms the sensors respond correctly to target gases before deployment; failure means full calibration."
+  },
+  {
+    "id": "ff1-ch11-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 489"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should fresh-air (zero) calibration be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In a clean-air environment, upwind and away from apparatus exhaust"
+      },
+      {
+        "id": "b",
+        "text": "Next to the fire"
+      },
+      {
+        "id": "c",
+        "text": "Inside the apparatus cab"
+      },
+      {
+        "id": "d",
+        "text": "Inside the hazard area"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fresh-air calibration is done in clean air, upwind of the incident and away from exhaust."
+  },
+  {
+    "id": "ff1-ch11-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 490"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why monitor at low, medium and high levels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "For photos"
+      },
+      {
+        "id": "b",
+        "text": "Some gases are heavier than air and some are lighter"
+      },
+      {
+        "id": "c",
+        "text": "To exercise"
+      },
+      {
+        "id": "d",
+        "text": "To check ceiling height"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Gases may collect low or high depending on density, so check ground, waist and above-head levels."
+  },
+  {
+    "id": "ff1-ch11-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 490"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can reaching an action level trigger?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Removal of personnel, more monitoring, PPE changes or total evacuation"
+      },
+      {
+        "id": "b",
+        "text": "Ending the incident"
+      },
+      {
+        "id": "c",
+        "text": "Turning off the meter"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Action levels can trigger removal of personnel, additional monitoring, PPE changes or total evacuation."
   }
 ]

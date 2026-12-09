@@ -7646,5 +7646,4421 @@
     ],
     "answerId": "b",
     "explanation": "Remarks are usually a narrative written by the officer in charge."
+  },
+  {
+    "id": "ff2-ch02-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which building materials can prevent or limit the spread of fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wood and plastic"
+      },
+      {
+        "id": "b",
+        "text": "Plastic and fiberglass"
+      },
+      {
+        "id": "c",
+        "text": "Concrete and masonry"
+      },
+      {
+        "id": "d",
+        "text": "Wood and engineered wood"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Wood and plastic add to the fuel load; concrete and masonry can prevent or limit fire spread."
+  },
+  {
+    "id": "ff2-ch02-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common building material used in North America?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel"
+      },
+      {
+        "id": "b",
+        "text": "Wood"
+      },
+      {
+        "id": "c",
+        "text": "Concrete"
+      },
+      {
+        "id": "d",
+        "text": "Brick"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Wood is the most common building material in North America and a primary part of many structural assemblies."
+  },
+  {
+    "id": "ff2-ch02-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does lumber from old growth trees compare with lumber from new growth trees?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "New growth lumber is denser and stronger"
+      },
+      {
+        "id": "b",
+        "text": "They are identical"
+      },
+      {
+        "id": "c",
+        "text": "Old growth lumber is likely denser and structurally stronger"
+      },
+      {
+        "id": "d",
+        "text": "Old growth lumber ignites faster"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Naturally grown (old growth) lumber is likely denser and stronger than farmed (new growth) lumber."
+  },
+  {
+    "id": "ff2-ch02-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does the size of a piece of wood affect how it reacts to fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The smaller the dimensions, the easier it ignites and the faster it loses strength"
+      },
+      {
+        "id": "b",
+        "text": "Smaller wood is harder to ignite"
+      },
+      {
+        "id": "c",
+        "text": "Size has no effect"
+      },
+      {
+        "id": "d",
+        "text": "Larger wood burns faster"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Smaller dimensions or mass mean easier ignition and faster loss of structural integrity."
+  },
+  {
+    "id": "ff2-ch02-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do large heavy-timber beams hold up well in fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are difficult to ignite and retain structural integrity after prolonged flame exposure"
+      },
+      {
+        "id": "b",
+        "text": "They are coated in steel"
+      },
+      {
+        "id": "c",
+        "text": "They contain no moisture"
+      },
+      {
+        "id": "d",
+        "text": "They are hollow inside"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Large wooden beams in heavy-timber construction are hard to ignite and keep their integrity a long time."
+  },
+  {
+    "id": "ff2-ch02-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What protects smaller-dimension lumber to increase its resistance to fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Paint"
+      },
+      {
+        "id": "b",
+        "text": "Gypsum drywall or other insulation"
+      },
+      {
+        "id": "c",
+        "text": "Vinyl siding"
+      },
+      {
+        "id": "d",
+        "text": "Carpet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Smaller lumber needs gypsum drywall or other insulation to resist heat or fire."
+  },
+  {
+    "id": "ff2-ch02-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does \"green wood\" with high moisture content behave in fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It does not ignite as readily or burn as fast as kiln-dried wood"
+      },
+      {
+        "id": "b",
+        "text": "It ignites faster than dry wood"
+      },
+      {
+        "id": "c",
+        "text": "It explodes when heated"
+      },
+      {
+        "id": "d",
+        "text": "It burns the same as dry wood"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "High-moisture green wood ignites less readily and burns slower than kiln-dried wood."
+  },
+  {
+    "id": "ff2-ch02-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the text say about fire-retardant pressure-treated wood?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It cannot burn at all"
+      },
+      {
+        "id": "b",
+        "text": "It burns faster than untreated wood"
+      },
+      {
+        "id": "c",
+        "text": "Fire retardants are not fully effective in reducing fire spread"
+      },
+      {
+        "id": "d",
+        "text": "It is banned in construction"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fire retardants slow ignition, but they are not fully effective in reducing fire spread."
+  },
+  {
+    "id": "ff2-ch02-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common use of wood in construction today?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Engineered lumber products"
+      },
+      {
+        "id": "b",
+        "text": "Log homes"
+      },
+      {
+        "id": "c",
+        "text": "Heavy-timber beams"
+      },
+      {
+        "id": "d",
+        "text": "Wood shingles"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The most common use of wood in construction today is in engineered lumber products."
+  },
+  {
+    "id": "ff2-ch02-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a veneered wall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A load-bearing concrete wall"
+      },
+      {
+        "id": "b",
+        "text": "A firewall between units"
+      },
+      {
+        "id": "c",
+        "text": "A decorative brick or stone cover over wood, metal, or other walls"
+      },
+      {
+        "id": "d",
+        "text": "A glass curtain wall"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Brick and stone are generally used for veneered walls, decorative covers on wood, metal, or block walls."
+  },
+  {
+    "id": "ff2-ch02-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Buildings with brick or stone load-bearing walls are usually built before what year?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1990"
+      },
+      {
+        "id": "b",
+        "text": "1950"
+      },
+      {
+        "id": "c",
+        "text": "2010"
+      },
+      {
+        "id": "d",
+        "text": "1850"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Load-bearing brick or stone walls are usually in buildings built before 1950."
+  },
+  {
+    "id": "ff2-ch02-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is spalling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stone or concrete losing small portions of its surface when heated"
+      },
+      {
+        "id": "b",
+        "text": "Steel twisting in heat"
+      },
+      {
+        "id": "c",
+        "text": "Wood charring deeply"
+      },
+      {
+        "id": "d",
+        "text": "Glass shattering from cold water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Stones and concrete may lose small portions of their surface when heated, called spalling."
+  },
+  {
+    "id": "ff2-ch02-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does fire usually affect bricks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bricks rarely show signs of loss of integrity or serious deterioration"
+      },
+      {
+        "id": "b",
+        "text": "Bricks melt at low temperatures"
+      },
+      {
+        "id": "c",
+        "text": "Bricks always explode"
+      },
+      {
+        "id": "d",
+        "text": "Bricks lose all strength in minutes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "High heat has minimal effect on masonry; bricks rarely show loss of integrity."
+  },
+  {
+    "id": "ff2-ch02-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In masonry, what part may be degraded by heat?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The bricks' color only"
+      },
+      {
+        "id": "b",
+        "text": "Nothing at all"
+      },
+      {
+        "id": "c",
+        "text": "The paint on the stones only"
+      },
+      {
+        "id": "d",
+        "text": "The mortar between bricks, blocks, and stone"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Heat may degrade the mortar between bricks, blocks, and stone."
+  },
+  {
+    "id": "ff2-ch02-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 61"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The effect of heat and fire on metal depends on what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The type of metal and whether it is exposed or protected"
+      },
+      {
+        "id": "b",
+        "text": "Only the color of the metal"
+      },
+      {
+        "id": "c",
+        "text": "Only the age of the building"
+      },
+      {
+        "id": "d",
+        "text": "Only the outside temperature"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The effect on metal depends on the type of metal and whether it is exposed or protected."
+  },
+  {
+    "id": "ff2-ch02-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 61"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which metals are commonly used as building materials?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gold, silver, and platinum"
+      },
+      {
+        "id": "b",
+        "text": "Lead, tin, and zinc only"
+      },
+      {
+        "id": "c",
+        "text": "Titanium and magnesium only"
+      },
+      {
+        "id": "d",
+        "text": "Cast iron, steel, aluminum, and copper"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Common metal building materials include cast iron, steel, aluminum, and copper."
+  },
+  {
+    "id": "ff2-ch02-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 61"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Cast iron was commonly used in which century for columns, stairs, balconies, and facades?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The seventeenth century"
+      },
+      {
+        "id": "b",
+        "text": "The twentieth century"
+      },
+      {
+        "id": "c",
+        "text": "The nineteenth century"
+      },
+      {
+        "id": "d",
+        "text": "The twenty-first century"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Cast iron was commonly used in the 1800s for supports, stairs, balconies, railings, elevators, and facades."
+  },
+  {
+    "id": "ff2-ch02-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can cast iron react when it is rapidly cooled with water?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It may crack or shatter"
+      },
+      {
+        "id": "b",
+        "text": "It becomes stronger"
+      },
+      {
+        "id": "c",
+        "text": "It melts"
+      },
+      {
+        "id": "d",
+        "text": "It bends slowly"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Cast iron stands up well to fire but may crack or shatter when rapidly cooled with water."
+  },
+  {
+    "id": "ff2-ch02-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can cast iron facade components fall during a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cast iron melts at low temperatures"
+      },
+      {
+        "id": "b",
+        "text": "Cast iron is lighter than air"
+      },
+      {
+        "id": "c",
+        "text": "The bolts or connections holding them to the building can fail"
+      },
+      {
+        "id": "d",
+        "text": "Cast iron absorbs water and swells"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Bolts or connections can fail, or rust or loose mortar can release the components."
+  },
+  {
+    "id": "ff2-ch02-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is wrought iron usually joined, compared with cast iron?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Both are glued"
+      },
+      {
+        "id": "b",
+        "text": "Wrought iron is bolted; cast iron is welded"
+      },
+      {
+        "id": "c",
+        "text": "Neither can be joined"
+      },
+      {
+        "id": "d",
+        "text": "Wrought iron is riveted or welded; cast iron is bolted or screwed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Wrought iron is usually riveted or welded, while cast iron is bolted or screwed."
+  },
+  {
+    "id": "ff2-ch02-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Today, wrought iron is mostly used for what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Primary structural columns in high-rises"
+      },
+      {
+        "id": "b",
+        "text": "Roof trusses"
+      },
+      {
+        "id": "c",
+        "text": "Decoration, such as gates, fences, and balcony railings"
+      },
+      {
+        "id": "d",
+        "text": "Fire hose couplings"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Today wrought iron is used for decorative gates, fences, and balcony railings."
+  },
+  {
+    "id": "ff2-ch02-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary material for structural support in large buildings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel"
+      },
+      {
+        "id": "b",
+        "text": "Wood"
+      },
+      {
+        "id": "c",
+        "text": "Cast iron"
+      },
+      {
+        "id": "d",
+        "text": "Aluminum"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Steel is the primary structural support material in large buildings."
+  },
+  {
+    "id": "ff2-ch02-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a heated steel structural member tend to do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shrink and pull walls in"
+      },
+      {
+        "id": "b",
+        "text": "Stay the same length"
+      },
+      {
+        "id": "c",
+        "text": "Turn to liquid immediately"
+      },
+      {
+        "id": "d",
+        "text": "Elongate and push walls out"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Steel elongates when heated, pushing walls out; if it buckles and fails in the middle, it pulls walls in."
+  },
+  {
+    "id": "ff2-ch02-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which variable affects the temperature at which a steel member fails?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of its paint"
+      },
+      {
+        "id": "b",
+        "text": "The load it is under"
+      },
+      {
+        "id": "c",
+        "text": "The day of the week"
+      },
+      {
+        "id": "d",
+        "text": "The name of the manufacturer"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Failure depends on member size, load, composition, and geometry."
+  },
+  {
+    "id": "ff2-ch02-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which will fail more quickly in a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A large, heavy steel I-beam"
+      },
+      {
+        "id": "b",
+        "text": "A heavy-timber beam"
+      },
+      {
+        "id": "c",
+        "text": "A lightweight steel truss"
+      },
+      {
+        "id": "d",
+        "text": "A concrete column"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A lightweight steel truss fails more quickly than a large, heavy I-beam."
+  },
+  {
+    "id": "ff2-ch02-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which fire-resistant materials are used to reduce the effect of heat on steel members?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sprayed-on concrete or sprayed-on insulation"
+      },
+      {
+        "id": "b",
+        "text": "Paint and varnish"
+      },
+      {
+        "id": "c",
+        "text": "Vinyl wrap"
+      },
+      {
+        "id": "d",
+        "text": "Wood paneling"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sprayed-on concrete or insulation reduces heat's effect on structural steel."
+  },
+  {
+    "id": "ff2-ch02-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most commonly used structural steel in the United States?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "B12 steel"
+      },
+      {
+        "id": "b",
+        "text": "C40 steel"
+      },
+      {
+        "id": "c",
+        "text": "Type 304 stainless"
+      },
+      {
+        "id": "d",
+        "text": "A36 steel"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A36 steel is the most commonly used structural steel in the U.S."
+  },
+  {
+    "id": "ff2-ch02-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 2.1, about what load-bearing capacity does A36 steel keep at 1,100°F (600°C)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 percent"
+      },
+      {
+        "id": "b",
+        "text": "77 percent"
+      },
+      {
+        "id": "c",
+        "text": "40 percent"
+      },
+      {
+        "id": "d",
+        "text": "5 percent"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Table 2.1 shows A36 steel at 40 percent of its yield strength at 1,100°F (600°C)."
+  },
+  {
+    "id": "ff2-ch02-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Does steel begin losing structural integrity at temperatures common in structure fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, only above 3,000°F"
+      },
+      {
+        "id": "b",
+        "text": "Only when wet"
+      },
+      {
+        "id": "c",
+        "text": "Yes"
+      },
+      {
+        "id": "d",
+        "text": "Only in wildland fires"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Steel begins losing structural integrity at temperatures commonly found in most structure fires."
+  },
+  {
+    "id": "ff2-ch02-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what temperature does steel begin losing its strength?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 570°F (300°C)"
+      },
+      {
+        "id": "b",
+        "text": "About 100°F (38°C)"
+      },
+      {
+        "id": "c",
+        "text": "About 2,000°F (1,093°C)"
+      },
+      {
+        "id": "d",
+        "text": "About 212°F (100°C)"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Steel begins losing strength around 570°F (300°C) and is likely to fail around 1,110°F (600°C)."
+  },
+  {
+    "id": "ff2-ch02-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a steel structure has not collapsed after a long exposure to significant fire, what should firefighters do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Enter, since it has proven it will stand"
+      },
+      {
+        "id": "b",
+        "text": "Stay out of the collapse zone"
+      },
+      {
+        "id": "c",
+        "text": "Climb onto the roof to check it"
+      },
+      {
+        "id": "d",
+        "text": "Cut the steel to relieve stress"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "After flashover, steel may hold 40 percent or less of its designed load and could fail at any time."
+  },
+  {
+    "id": "ff2-ch02-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can water help with heated steel structural members?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It makes them stronger than before"
+      },
+      {
+        "id": "b",
+        "text": "It has no effect"
+      },
+      {
+        "id": "c",
+        "text": "It can cool them and stop elongation, reducing collapse risk"
+      },
+      {
+        "id": "d",
+        "text": "It always causes immediate collapse"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Water can cool steel members and stop elongation, which reduces collapse risk."
+  },
+  {
+    "id": "ff2-ch02-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what temperature does aluminum melt?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 1,220°F (660°C)"
+      },
+      {
+        "id": "b",
+        "text": "About 2,800°F (1,538°C)"
+      },
+      {
+        "id": "c",
+        "text": "About 300°F (149°C)"
+      },
+      {
+        "id": "d",
+        "text": "About 5,000°F (2,760°C)"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Aluminum melts around 1,220°F (660°C); heat affects it more quickly than steel."
+  },
+  {
+    "id": "ff2-ch02-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What hazard can aluminum framing above acoustical tile ceilings create?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Toxic smoke only"
+      },
+      {
+        "id": "b",
+        "text": "Electrocution in every case"
+      },
+      {
+        "id": "c",
+        "text": "Entanglement hazards for firefighters"
+      },
+      {
+        "id": "d",
+        "text": "Explosions"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Acoustical tile ceilings hung on aluminum framing and wires can create entanglement hazards."
+  },
+  {
+    "id": "ff2-ch02-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which metal has been used for metal ceiling tiles for over a century?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Copper"
+      },
+      {
+        "id": "b",
+        "text": "Tin"
+      },
+      {
+        "id": "c",
+        "text": "Aluminum"
+      },
+      {
+        "id": "d",
+        "text": "Lead"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Metal ceiling tiles have been made from tin for over a century."
+  },
+  {
+    "id": "ff2-ch02-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 64"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where might lead still be found in buildings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In pipes, flashing, and stained or leaded glass windows"
+      },
+      {
+        "id": "b",
+        "text": "In drywall"
+      },
+      {
+        "id": "c",
+        "text": "In concrete blocks"
+      },
+      {
+        "id": "d",
+        "text": "In wood studs"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Lead is still found in pipes, flashing, and stained or leaded glass windows."
+  },
+  {
+    "id": "ff2-ch02-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the steel reinforcement bars in reinforced concrete called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lath"
+      },
+      {
+        "id": "b",
+        "text": "Purlins"
+      },
+      {
+        "id": "c",
+        "text": "Rebar"
+      },
+      {
+        "id": "d",
+        "text": "Studs"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Reinforced concrete is fortified with steel rebar, wire mesh, or pre- or post-tensioned cabling."
+  },
+  {
+    "id": "ff2-ch02-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Reinforced concrete combines concrete's compressive strength with what property of steel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Compressive strength"
+      },
+      {
+        "id": "b",
+        "text": "Thermal conductivity"
+      },
+      {
+        "id": "c",
+        "text": "Flexibility in water"
+      },
+      {
+        "id": "d",
+        "text": "Tensile strength"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Concrete supplies compressive strength (resisting pressure); steel supplies tensile strength (resisting being pulled apart)."
+  },
+  {
+    "id": "ff2-ch02-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do cracks and spalling in reinforced concrete surfaces indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Damage has occurred and strength may be reduced"
+      },
+      {
+        "id": "b",
+        "text": "The concrete is curing normally"
+      },
+      {
+        "id": "c",
+        "text": "The concrete is getting stronger"
+      },
+      {
+        "id": "d",
+        "text": "Nothing of concern"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Cracks and spalling show damage and possible loss of strength."
+  },
+  {
+    "id": "ff2-ch02-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is it important to know a structure's occupancy history when it has reinforced concrete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To learn the original paint color"
+      },
+      {
+        "id": "b",
+        "text": "Prolonged chemical exposure can corrode rebar and weaken the bond before any fire"
+      },
+      {
+        "id": "c",
+        "text": "To find who poured the concrete"
+      },
+      {
+        "id": "d",
+        "text": "To estimate the property tax"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Chemicals can corrode rebar and weaken the concrete bond, cutting the time to failure significantly."
+  },
+  {
+    "id": "ff2-ch02-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What gives gypsum its heat-resistant and fire-retardant properties?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Its steel core"
+      },
+      {
+        "id": "b",
+        "text": "Its high water content, which absorbs heat as the moisture evaporates"
+      },
+      {
+        "id": "c",
+        "text": "Its plastic coating"
+      },
+      {
+        "id": "d",
+        "text": "Its high oil content"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Gypsum's water content absorbs a great deal of heat as it evaporates."
+  },
+  {
+    "id": "ff2-ch02-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens where gypsum protecting structural members has failed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The members behind it are exposed to higher temperatures and could fail"
+      },
+      {
+        "id": "b",
+        "text": "The members become fireproof"
+      },
+      {
+        "id": "c",
+        "text": "Nothing changes"
+      },
+      {
+        "id": "d",
+        "text": "The fire goes out"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Where gypsum fails, structural members behind it see higher temperatures and could fail."
+  },
+  {
+    "id": "ff2-ch02-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how much lighter is lightweight drywall than regular drywall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 5 percent"
+      },
+      {
+        "id": "b",
+        "text": "About 75 percent"
+      },
+      {
+        "id": "c",
+        "text": "They weigh the same"
+      },
+      {
+        "id": "d",
+        "text": "About 30 percent"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lightweight drywall is about 30 percent lighter, so fire may overcome it faster."
+  },
+  {
+    "id": "ff2-ch02-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of drywall is most common in residential construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire-rated drywall"
+      },
+      {
+        "id": "b",
+        "text": "Lead-lined drywall"
+      },
+      {
+        "id": "c",
+        "text": "Lightweight drywall"
+      },
+      {
+        "id": "d",
+        "text": "Concrete board"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Lightweight drywall is most common in residential construction."
+  },
+  {
+    "id": "ff2-ch02-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is lath?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel bars inside concrete"
+      },
+      {
+        "id": "b",
+        "text": "Glass blocks in a wall"
+      },
+      {
+        "id": "c",
+        "text": "Vinyl siding strips"
+      },
+      {
+        "id": "d",
+        "text": "Horizontal wood strips nailed to studs and covered with plaster"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lath and plaster uses horizontal wood strips covered with plaster to form a wall finish."
+  },
+  {
+    "id": "ff2-ch02-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Lath and plaster construction is generally found in buildings built before what year?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2000"
+      },
+      {
+        "id": "b",
+        "text": "1980"
+      },
+      {
+        "id": "c",
+        "text": "1950"
+      },
+      {
+        "id": "d",
+        "text": "1900 only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Lath and plaster is generally in buildings constructed before 1950."
+  },
+  {
+    "id": "ff2-ch02-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What challenge do lath and plaster walls create for firefighters?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They collapse instantly when wet"
+      },
+      {
+        "id": "b",
+        "text": "They are fireproof"
+      },
+      {
+        "id": "c",
+        "text": "They conduct electricity"
+      },
+      {
+        "id": "d",
+        "text": "They are very difficult to penetrate and can conceal fire in the cavity"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lath and plaster walls are hard to breach with hand tools and can hide fire while adding fuel."
+  },
+  {
+    "id": "ff2-ch02-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Is glass typically used for structural support?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, in all modern buildings"
+      },
+      {
+        "id": "b",
+        "text": "Only in basements"
+      },
+      {
+        "id": "c",
+        "text": "Only for roofs"
+      },
+      {
+        "id": "d",
+        "text": "No; it is used in sheets for doors and windows and blocks for nonload-bearing walls"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Glass is not typically used for structural support."
+  },
+  {
+    "id": "ff2-ch02-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen when a cold hose stream strikes heated glass?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It gets stronger"
+      },
+      {
+        "id": "b",
+        "text": "It melts instantly"
+      },
+      {
+        "id": "c",
+        "text": "It may crack and shatter"
+      },
+      {
+        "id": "d",
+        "text": "Nothing happens"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Heated glass may crack and shatter when struck by a cold hose stream."
+  },
+  {
+    "id": "ff2-ch02-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may make breaking or forcing a window harder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dust on the glass"
+      },
+      {
+        "id": "b",
+        "text": "Safety film or wire within the glass"
+      },
+      {
+        "id": "c",
+        "text": "A painted frame"
+      },
+      {
+        "id": "d",
+        "text": "A curtain behind it"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Safety film or wire within the glass may impede breaking or forcing windows."
+  },
+  {
+    "id": "ff2-ch02-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In fiberglass insulation, which component may be combustible and hard to extinguish?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The glass fibers themselves"
+      },
+      {
+        "id": "b",
+        "text": "The materials used to bind the fiberglass"
+      },
+      {
+        "id": "c",
+        "text": "The aluminum backing only"
+      },
+      {
+        "id": "d",
+        "text": "The water content"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The glass component is not a significant fuel, but the binders may be combustible and hard to extinguish."
+  },
+  {
+    "id": "ff2-ch02-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is respiratory protection a must during overhaul when insulation is involved?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Insulation always contains carbon monoxide"
+      },
+      {
+        "id": "b",
+        "text": "Dust, fibers, and particulates from insulation are post-fire hazards that do not dissipate"
+      },
+      {
+        "id": "c",
+        "text": "It keeps the mask from fogging"
+      },
+      {
+        "id": "d",
+        "text": "It is only required for photos"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Insulation dust and fibers remain after the fire, so respiratory protection is needed during overhaul."
+  },
+  {
+    "id": "ff2-ch02-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Asbestos was commonly used for insulation and fire retardant before about what year?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2010"
+      },
+      {
+        "id": "b",
+        "text": "1970"
+      },
+      {
+        "id": "c",
+        "text": "1920"
+      },
+      {
+        "id": "d",
+        "text": "1995"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Asbestos was common before 1970, is a known carcinogen, and has been banned since 1989."
+  },
+  {
+    "id": "ff2-ch02-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Homes built before what year may contain asbestos in floor tiles, siding, and insulation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2020"
+      },
+      {
+        "id": "b",
+        "text": "1980"
+      },
+      {
+        "id": "c",
+        "text": "1900"
+      },
+      {
+        "id": "d",
+        "text": "1940"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Homes built before 1980 may have asbestos in tiles, shingles, siding, insulation, pipe cement, and joint compound."
+  },
+  {
+    "id": "ff2-ch02-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which attic and wall insulation may contain asbestos, according to studies since 2000?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cellulose made from newspaper"
+      },
+      {
+        "id": "b",
+        "text": "Vermiculite insulation, such as Zonolite"
+      },
+      {
+        "id": "c",
+        "text": "Cotton insulation"
+      },
+      {
+        "id": "d",
+        "text": "Closed-cell spray foam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Vermiculite insulation (Zonolite) may contain asbestos and release dangerous airborne levels when heated."
+  },
+  {
+    "id": "ff2-ch02-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which insulation caused high formaldehyde emissions when improperly installed in the 1970s?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mineral wool"
+      },
+      {
+        "id": "b",
+        "text": "Straw"
+      },
+      {
+        "id": "c",
+        "text": "Urea formaldehyde foam insulation (UFFI)"
+      },
+      {
+        "id": "d",
+        "text": "Cotton"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "UFFI was used in the 1970s and caused high formaldehyde emissions when improperly installed."
+  },
+  {
+    "id": "ff2-ch02-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About 80 percent of mineral wool produced is which type?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rock wool from natural rocks"
+      },
+      {
+        "id": "b",
+        "text": "Slag wool from iron ore blast furnace slag"
+      },
+      {
+        "id": "c",
+        "text": "Sheep's wool"
+      },
+      {
+        "id": "d",
+        "text": "Glass wool"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Slag wool accounts for about 80 percent of mineral wool; rock wool is made from natural rock."
+  },
+  {
+    "id": "ff2-ch02-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is most cellulose insulation made of?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cotton mill scraps"
+      },
+      {
+        "id": "b",
+        "text": "Rock fibers"
+      },
+      {
+        "id": "c",
+        "text": "Plastic bottles"
+      },
+      {
+        "id": "d",
+        "text": "Post-consumer recycled newspaper"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Cellulose is about 80 percent recycled newspaper by weight, plus fire-retardant chemicals."
+  },
+  {
+    "id": "ff2-ch02-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen to cellulose insulation over time?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It loses its ability to be fire retardant as it compacts and may decay"
+      },
+      {
+        "id": "b",
+        "text": "It becomes fireproof"
+      },
+      {
+        "id": "c",
+        "text": "It turns into foam"
+      },
+      {
+        "id": "d",
+        "text": "It hardens like concrete"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Over time cellulose compacts, may decay, and loses its fire retardance."
+  },
+  {
+    "id": "ff2-ch02-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the two types of foam insulation currently in use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wet and dry"
+      },
+      {
+        "id": "b",
+        "text": "Hot and cold"
+      },
+      {
+        "id": "c",
+        "text": "Open-cell and closed-cell"
+      },
+      {
+        "id": "d",
+        "text": "Hard and liquid"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The two foam insulation types are open-cell and closed-cell; spray foam is toxic and adds fuel."
+  },
+  {
+    "id": "ff2-ch02-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which insulation can be affected by moisture and infested by insects and vermin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mineral wool"
+      },
+      {
+        "id": "b",
+        "text": "Straw"
+      },
+      {
+        "id": "c",
+        "text": "Fiberglass"
+      },
+      {
+        "id": "d",
+        "text": "Closed-cell foam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Straw insulation in green buildings can be affected by moisture and may be infested by insects and vermin."
+  },
+  {
+    "id": "ff2-ch02-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do most plastic building materials do in a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Resist all heat"
+      },
+      {
+        "id": "b",
+        "text": "Turn into water"
+      },
+      {
+        "id": "c",
+        "text": "Melt and contribute to the fuel load"
+      },
+      {
+        "id": "d",
+        "text": "Extinguish the fire"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Most plastic will melt and contribute to the fuel load."
+  },
+  {
+    "id": "ff2-ch02-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are composite or engineered materials frequently used in place of older wood or steel framing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They never burn"
+      },
+      {
+        "id": "b",
+        "text": "They are always heavier and stronger"
+      },
+      {
+        "id": "c",
+        "text": "They are required by the NFPA"
+      },
+      {
+        "id": "d",
+        "text": "They are cost effective and fairly easy to manufacture"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Composite materials are cost effective and easy to make, creating lightweight materials with strength and resistance."
+  },
+  {
+    "id": "ff2-ch02-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What warning does the text give about engineered wood products?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They cannot be cut with saws"
+      },
+      {
+        "id": "b",
+        "text": "They are always fire-rated"
+      },
+      {
+        "id": "c",
+        "text": "They pose a risk of rapid deterioration under fire conditions, which can lead to structural collapse"
+      },
+      {
+        "id": "d",
+        "text": "They are only used outdoors"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Engineered wood products risk rapid deterioration in fire, leading to collapse."
+  },
+  {
+    "id": "ff2-ch02-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of an engineered wood product that can deteriorate rapidly in fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cast iron"
+      },
+      {
+        "id": "b",
+        "text": "Brick"
+      },
+      {
+        "id": "c",
+        "text": "Reinforced concrete"
+      },
+      {
+        "id": "d",
+        "text": "Oriented strand board (OSB)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Examples include plywood, particle board, fiberboard, OSB, and paneling."
+  },
+  {
+    "id": "ff2-ch02-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is finger-jointed timber?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Timber with finger-shaped holes"
+      },
+      {
+        "id": "b",
+        "text": "Solid old-growth beams"
+      },
+      {
+        "id": "c",
+        "text": "Steel-reinforced wood"
+      },
+      {
+        "id": "d",
+        "text": "Small pieces of wood joined with epoxy resins and glues to form longer boards"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Finger-jointed timber joins small pieces with epoxy resins and glues into longer boards."
+  },
+  {
+    "id": "ff2-ch02-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is glulam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Glass-lined aluminum"
+      },
+      {
+        "id": "b",
+        "text": "A gypsum laminate"
+      },
+      {
+        "id": "c",
+        "text": "A type of brick"
+      },
+      {
+        "id": "d",
+        "text": "Glued-laminated wood"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Laminated timber, also called glulam, is sheets of wood glued together for decking, walls, and treads."
+  },
+  {
+    "id": "ff2-ch02-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Medium density fiberboard (MDF) is closer in appearance and strength to what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel"
+      },
+      {
+        "id": "b",
+        "text": "Glass"
+      },
+      {
+        "id": "c",
+        "text": "Concrete"
+      },
+      {
+        "id": "d",
+        "text": "Hardwood"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "MDF is closer in appearance and strength to hardwood and is used for doors, moldings, rails, and cornices."
+  },
+  {
+    "id": "ff2-ch02-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which glue used in particle board can pose a health hazard by off-gassing when heated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Urea formaldehyde"
+      },
+      {
+        "id": "b",
+        "text": "Epoxy"
+      },
+      {
+        "id": "c",
+        "text": "Wood glue made from water"
+      },
+      {
+        "id": "d",
+        "text": "Silicone"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Urea formaldehyde is a glue used in particle board that off-gasses when heated."
+  },
+  {
+    "id": "ff2-ch02-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Synthetic wood is made primarily from what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Recycled plastic from liquid containers, primarily milk bottles"
+      },
+      {
+        "id": "b",
+        "text": "Recycled newspapers"
+      },
+      {
+        "id": "c",
+        "text": "Sawdust and water"
+      },
+      {
+        "id": "d",
+        "text": "Steel shavings"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Synthetic wood is made of recycled plastic, mainly milk bottles, and is used for rails, stairs, and decks."
+  },
+  {
+    "id": "ff2-ch02-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does CLT stand for in building construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Concrete load transfer"
+      },
+      {
+        "id": "b",
+        "text": "Composite lightweight truss"
+      },
+      {
+        "id": "c",
+        "text": "Cross-laminated timber"
+      },
+      {
+        "id": "d",
+        "text": "Cast-iron lintel"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Engineered elements can be glulam or cross-laminated timber (CLT) beams, columns, or panels."
+  },
+  {
+    "id": "ff2-ch02-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must massive glulam and CLT elements still be accounted for even though rapid collapse risk is lower?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They conduct electricity"
+      },
+      {
+        "id": "b",
+        "text": "They are made of steel"
+      },
+      {
+        "id": "c",
+        "text": "They melt quickly"
+      },
+      {
+        "id": "d",
+        "text": "They contribute to the fuel load"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The risk of rapid collapse is less, but their contribution to the fuel load must be accounted for."
+  },
+  {
+    "id": "ff2-ch02-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is structural collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only a complete building failure caused by fire"
+      },
+      {
+        "id": "b",
+        "text": "A roof leak"
+      },
+      {
+        "id": "c",
+        "text": "A broken window"
+      },
+      {
+        "id": "d",
+        "text": "The structural failure of a building or any portion of it from fire, snow, wind, water, or other forces"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Structural collapse is failure of all or part of a building from fire, snow, wind, water, or other damage."
+  },
+  {
+    "id": "ff2-ch02-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do fire-caused collapses usually differ in timing from natural or explosion-caused collapses?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire-caused collapses often occur during emergency operations"
+      },
+      {
+        "id": "b",
+        "text": "Fire-caused collapses always occur before arrival"
+      },
+      {
+        "id": "c",
+        "text": "They happen at the same time"
+      },
+      {
+        "id": "d",
+        "text": "Fire never causes collapse"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Natural or explosion collapses usually happen before the response; fire-caused collapses often happen during operations."
+  },
+  {
+    "id": "ff2-ch02-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should collapse potential be considered?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only after the fire is out"
+      },
+      {
+        "id": "b",
+        "text": "Only if the IC sees cracks"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      },
+      {
+        "id": "d",
+        "text": "During preincident surveys and throughout size-up until the situation is mitigated"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Collapse potential should be considered in preincident surveys and throughout size-up."
+  },
+  {
+    "id": "ff2-ch02-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is listed as a factor contributing to structural collapse potential?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the roof"
+      },
+      {
+        "id": "b",
+        "text": "Length of fire exposure"
+      },
+      {
+        "id": "c",
+        "text": "The owner's name"
+      },
+      {
+        "id": "d",
+        "text": "The street's speed limit"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Factors include renovations, alterations, weather, construction type, stage of fire, additions, age, loads, exposure time, and contents."
+  },
+  {
+    "id": "ff2-ch02-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In North America, how common are structural collapses involving high-rise or Type I buildings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Very common in every high-rise fire"
+      },
+      {
+        "id": "b",
+        "text": "Very limited, because strict codes keep members sound until the fire is out"
+      },
+      {
+        "id": "c",
+        "text": "They happen weekly"
+      },
+      {
+        "id": "d",
+        "text": "They are the most common collapse type"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Strict Type I building codes mean examples of high-rise collapse are very limited."
+  },
+  {
+    "id": "ff2-ch02-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be viewed as potential collapse hazards even if the structure itself is not?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sidewalks"
+      },
+      {
+        "id": "b",
+        "text": "Fire hydrants"
+      },
+      {
+        "id": "c",
+        "text": "Church steeples, water tanks, chimneys, and false facades extending above the structure"
+      },
+      {
+        "id": "d",
+        "text": "Parked cars"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Elements that extend above the structure must be seen as potential collapse hazards."
+  },
+  {
+    "id": "ff2-ch02-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Can structural collapses occur well after the fire is extinguished?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes"
+      },
+      {
+        "id": "b",
+        "text": "No, never"
+      },
+      {
+        "id": "c",
+        "text": "Only in Type I buildings"
+      },
+      {
+        "id": "d",
+        "text": "Only in winter"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Collapses are not limited to the emergency and can occur after extinguishment, so check stability before entering."
+  },
+  {
+    "id": "ff2-ch02-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In Type I construction, what is the primary collapse-related concern?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flying glass from windows or curtain walls"
+      },
+      {
+        "id": "b",
+        "text": "Sudden whole-building collapse"
+      },
+      {
+        "id": "c",
+        "text": "Wood truss failure"
+      },
+      {
+        "id": "d",
+        "text": "Masonry walls falling outward"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Type I high-rises are not likely to collapse; flying glass is the primary concern and any collapse is localized."
+  },
+  {
+    "id": "ff2-ch02-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what temperature does unprotected steel in Type II construction expand and twist?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Above 200°F (93°C)"
+      },
+      {
+        "id": "b",
+        "text": "Above 400°F (204°C)"
+      },
+      {
+        "id": "c",
+        "text": "Above 1,000°F (537°C)"
+      },
+      {
+        "id": "d",
+        "text": "Above 3,000°F (1,649°C)"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Above 1,000°F (537°C), unprotected steel expands and twists, pushing walls out; when cooled it constricts."
+  },
+  {
+    "id": "ff2-ch02-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can masonry walls in Type III construction collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only straight down in small pieces"
+      },
+      {
+        "id": "b",
+        "text": "They cannot collapse"
+      },
+      {
+        "id": "c",
+        "text": "In one piece or crumble, with debris that can travel some distance"
+      },
+      {
+        "id": "d",
+        "text": "Only inward"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Type III masonry walls can collapse in one piece or crumble, with debris traveling some distance."
+  },
+  {
+    "id": "ff2-ch02-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which construction type is one of the least likely to collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type V, wood frame"
+      },
+      {
+        "id": "b",
+        "text": "Type II, noncombustible"
+      },
+      {
+        "id": "c",
+        "text": "Type III, ordinary"
+      },
+      {
+        "id": "d",
+        "text": "Type IV, heavy-timber or mill construction"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Type IV's large wood members resist collapse unless affected by a large volume of fire."
+  },
+  {
+    "id": "ff2-ch02-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A brick veneer wall that falls straight down into a pile is called what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A lean-to collapse"
+      },
+      {
+        "id": "b",
+        "text": "A V-shaped collapse"
+      },
+      {
+        "id": "c",
+        "text": "A curtain collapse"
+      },
+      {
+        "id": "d",
+        "text": "A pancake collapse"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Brick veneer on a frame can fall straight down (curtain collapse) or fall out as a unit."
+  },
+  {
+    "id": "ff2-ch02-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Lightweight trusses and engineered floor systems in Type V construction can fail within what time?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Several hours"
+      },
+      {
+        "id": "b",
+        "text": "Minutes, often within firefighters' average response time of about 10 minutes"
+      },
+      {
+        "id": "c",
+        "text": "At least one full day"
+      },
+      {
+        "id": "d",
+        "text": "Never, under fire conditions"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Lightweight trusses and engineered floors can fail within minutes, often within the 10-minute average response time."
+  },
+  {
+    "id": "ff2-ch02-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What did tests show about collapse times of steel bar joist roofs versus wood truss roofs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel lasts ten times longer"
+      },
+      {
+        "id": "b",
+        "text": "Wood lasts ten times longer"
+      },
+      {
+        "id": "c",
+        "text": "There is very little difference; both are prone to rapid collapse"
+      },
+      {
+        "id": "d",
+        "text": "Neither ever collapses"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tests indicate very little difference between steel bar joist and wood truss roofs; both collapse rapidly."
+  },
+  {
+    "id": "ff2-ch02-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In balloon frame construction, what allows fire to spread from the basement to the attic?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire stops at every floor"
+      },
+      {
+        "id": "b",
+        "text": "Solid concrete floors"
+      },
+      {
+        "id": "c",
+        "text": "Steel decking"
+      },
+      {
+        "id": "d",
+        "text": "Long continuous studs creating open wall cavities from the sill plate to the eave line"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Balloon frame studs run continuously, so wall cavities are open from the ground floor to the attic."
+  },
+  {
+    "id": "ff2-ch02-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Between which years was balloon frame construction common?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The late 1800s and the mid-1950s"
+      },
+      {
+        "id": "b",
+        "text": "The 1600s and 1700s"
+      },
+      {
+        "id": "c",
+        "text": "1980 to today"
+      },
+      {
+        "id": "d",
+        "text": "Only during World War II"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Balloon frame construction was common between the late 1800s and the mid-1950s."
+  },
+  {
+    "id": "ff2-ch02-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What feature of platform frame construction restricts fire spread within the walls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Each platform creates fire stops at every floor level"
+      },
+      {
+        "id": "b",
+        "text": "Continuous studs from foundation to roof"
+      },
+      {
+        "id": "c",
+        "text": "Hollow floors"
+      },
+      {
+        "id": "d",
+        "text": "Open attics"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Platform construction creates fire stops at each floor level, restricting vertical spread in walls."
+  },
+  {
+    "id": "ff2-ch02-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When did platform frame construction become popular?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Before the Civil War"
+      },
+      {
+        "id": "b",
+        "text": "In the 1890s"
+      },
+      {
+        "id": "c",
+        "text": "After World War II"
+      },
+      {
+        "id": "d",
+        "text": "After 2000"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Platform framing became popular after World War II, replacing balloon frame."
+  },
+  {
+    "id": "ff2-ch02-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "To minimize risk at truss fires, what should firefighters do immediately when they see fire impinging on truss construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cut the trusses"
+      },
+      {
+        "id": "b",
+        "text": "Go onto the roof to check"
+      },
+      {
+        "id": "c",
+        "text": "Report it to the Incident Commander"
+      },
+      {
+        "id": "d",
+        "text": "Ignore it if no smoke is visible"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "NIOSH recommends immediately reporting fire impingement on truss construction to the IC."
+  },
+  {
+    "id": "ff2-ch02-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the text say about fire-resistance ratings of truss systems?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are always accurate in real fires"
+      },
+      {
+        "id": "b",
+        "text": "They guarantee 2 hours of protection"
+      },
+      {
+        "id": "c",
+        "text": "They apply only to steel trusses"
+      },
+      {
+        "id": "d",
+        "text": "They may not truly represent real-time fire conditions"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fire-resistance ratings may not reflect real-time fire conditions; performance depends on fire severity."
+  },
+  {
+    "id": "ff2-ch02-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Some jurisdictions mark truss buildings in what way?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By painting the roof red"
+      },
+      {
+        "id": "b",
+        "text": "With placards that identify them"
+      },
+      {
+        "id": "c",
+        "text": "With flags on the chimney"
+      },
+      {
+        "id": "d",
+        "text": "By listing them in the phone book"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Some jurisdictions mark truss buildings with placards."
+  },
+  {
+    "id": "ff2-ch02-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before incidents, what NIOSH-recommended step should departments take regarding truss construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Avoid all truss buildings forever"
+      },
+      {
+        "id": "b",
+        "text": "Conduct preincident planning and inspections to identify structures with trusses"
+      },
+      {
+        "id": "c",
+        "text": "Remove trusses from buildings"
+      },
+      {
+        "id": "d",
+        "text": "Only respond defensively to every house"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Departments should do preincident planning and inspections to identify truss structures."
+  },
+  {
+    "id": "ff2-ch02-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At an incident, what should be done as soon as it is determined that trusses are exposed to fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Send more crews onto the roof"
+      },
+      {
+        "id": "b",
+        "text": "Begin salvage under the trusses"
+      },
+      {
+        "id": "c",
+        "text": "Wait for visible sagging before acting"
+      },
+      {
+        "id": "d",
+        "text": "Evacuate firefighters under or above the trusses and move to a defensive mode"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NIOSH recommends evacuating firefighters under or above trusses and going defensive once trusses are exposed."
+  },
+  {
+    "id": "ff2-ch02-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After extinguishing a fire in a truss building where the trusses were affected, what overhaul approach should be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Aggressive interior overhaul from above"
+      },
+      {
+        "id": "b",
+        "text": "No overhaul at all"
+      },
+      {
+        "id": "c",
+        "text": "Overhaul by cutting every truss"
+      },
+      {
+        "id": "d",
+        "text": "Defensive overhauling procedures"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Use defensive overhauling if the truss system has been affected or weakened."
+  },
+  {
+    "id": "ff2-ch02-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should smoldering trusses be soaked to prevent rekindles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With a pump can from inside"
+      },
+      {
+        "id": "b",
+        "text": "By pulling them down with pike poles"
+      },
+      {
+        "id": "c",
+        "text": "With outside master streams or large handline streams"
+      },
+      {
+        "id": "d",
+        "text": "With CO2 extinguishers"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use outside master or large handline streams to soak smoldering trusses."
+  },
+  {
+    "id": "ff2-ch02-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which buildings pose a greater risk of structural collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Old, poorly maintained, or abandoned buildings"
+      },
+      {
+        "id": "b",
+        "text": "New, properly maintained, occupied buildings"
+      },
+      {
+        "id": "c",
+        "text": "Buildings with sprinklers"
+      },
+      {
+        "id": "d",
+        "text": "Buildings painted white"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Old, unmaintained, or abandoned buildings pose a greater collapse risk."
+  },
+  {
+    "id": "ff2-ch02-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 73"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can squatters make abandoned buildings more dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They always install sprinklers"
+      },
+      {
+        "id": "b",
+        "text": "They reinforce the structure"
+      },
+      {
+        "id": "c",
+        "text": "They may alter load-bearing supports or set up unsafe gas and power supplies"
+      },
+      {
+        "id": "d",
+        "text": "They remove the fuel load"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Squatters may gut copper, alter load-bearing supports, bypass utilities, or set up alternate supplies."
+  },
+  {
+    "id": "ff2-ch02-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens to collapse risk as structural elements are exposed to high heat release rates for longer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The risk decreases"
+      },
+      {
+        "id": "b",
+        "text": "The risk stays the same"
+      },
+      {
+        "id": "c",
+        "text": "The building becomes fireproof"
+      },
+      {
+        "id": "d",
+        "text": "The risk of collapse increases"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "More time exposed to high heat release rates means more damage and greater collapse risk."
+  },
+  {
+    "id": "ff2-ch02-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In which stage of fire does collapse become very likely?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The decay stage and during post-suppression activities"
+      },
+      {
+        "id": "b",
+        "text": "The incipient stage"
+      },
+      {
+        "id": "c",
+        "text": "Before ignition"
+      },
+      {
+        "id": "d",
+        "text": "Only during flashover"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "In decay and post-suppression, weakened members and water buildup make collapse very likely."
+  },
+  {
+    "id": "ff2-ch02-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is collapse unlikely in the incipient stage?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire does not generate enough heat or flame to cause collapse"
+      },
+      {
+        "id": "b",
+        "text": "Buildings are always reinforced then"
+      },
+      {
+        "id": "c",
+        "text": "Water is already applied"
+      },
+      {
+        "id": "d",
+        "text": "The fire is in the attic"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Incipient-stage fires do not generate enough heat or flame to collapse unprotected steel or wood frame."
+  },
+  {
+    "id": "ff2-ch02-q-103",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Figure 2.19, what is the measured minimum time to collapse for an unprotected parallel chord truss?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "7:11"
+      },
+      {
+        "id": "b",
+        "text": "5:15"
+      },
+      {
+        "id": "c",
+        "text": "1:50 (one minute 50 seconds)"
+      },
+      {
+        "id": "d",
+        "text": "2:45"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Figure 2.19 shows parallel chord truss at 1:50, engineered I-joist at 2:45, steel C-joist at 5:15, and 2x12 lumber at 7:11."
+  },
+  {
+    "id": "ff2-ch02-q-104",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Figure 2.19, which unprotected residential member lasted longest before collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2-in x 12-in dimensional lumber"
+      },
+      {
+        "id": "b",
+        "text": "Parallel chord truss"
+      },
+      {
+        "id": "c",
+        "text": "Engineered wood I-joist"
+      },
+      {
+        "id": "d",
+        "text": "Steel C-joist"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Dimensional 2x12 lumber had the longest measured minimum time at 7:11."
+  },
+  {
+    "id": "ff2-ch02-q-105",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can building contents contribute to structural collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By adding dead weight, higher fuel load, and weight from retained water"
+      },
+      {
+        "id": "b",
+        "text": "By cooling the structure"
+      },
+      {
+        "id": "c",
+        "text": "By making the building lighter"
+      },
+      {
+        "id": "d",
+        "text": "By blocking smoke from spreading"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Contents raise temperatures, add dead weight, and add stress from water retention."
+  },
+  {
+    "id": "ff2-ch02-q-106",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is knowledge of a building's contents gained?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From the evening news"
+      },
+      {
+        "id": "b",
+        "text": "Through preincident surveys and inspections"
+      },
+      {
+        "id": "c",
+        "text": "From the incident report afterward"
+      },
+      {
+        "id": "d",
+        "text": "By guessing at the scene"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Like construction type, knowledge of contents comes from preincident surveys and inspections."
+  },
+  {
+    "id": "ff2-ch02-q-107",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is attic storage dangerous during a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always contains explosives"
+      },
+      {
+        "id": "b",
+        "text": "It is often heavier than the ceiling joists were designed to carry"
+      },
+      {
+        "id": "c",
+        "text": "It blocks the roof vents"
+      },
+      {
+        "id": "d",
+        "text": "It is always made of metal"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Attic storage is often heavier than joists are designed for, raising the chance they fail when weakened."
+  },
+  {
+    "id": "ff2-ch02-q-108",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an indicator of structural instability or collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Little or no water runoff from the interior of the structure"
+      },
+      {
+        "id": "b",
+        "text": "Plenty of water running out the doors"
+      },
+      {
+        "id": "c",
+        "text": "Clear smoke"
+      },
+      {
+        "id": "d",
+        "text": "Quiet surroundings"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Little or no runoff means water is being retained, adding weight; it is a collapse indicator."
+  },
+  {
+    "id": "ff2-ch02-q-109",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do tie rods in a wall indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The building is brand new"
+      },
+      {
+        "id": "b",
+        "text": "They were installed to hold walls together and strengthen an older structure"
+      },
+      {
+        "id": "c",
+        "text": "The building has sprinklers"
+      },
+      {
+        "id": "d",
+        "text": "The building is a Type I high-rise"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The presence of tie rods that hold walls together is listed as a collapse indicator."
+  },
+  {
+    "id": "ff2-ch02-q-110",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A roof that feels spongy underfoot indicates what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A newly installed roof"
+      },
+      {
+        "id": "b",
+        "text": "Normal roof conditions"
+      },
+      {
+        "id": "c",
+        "text": "Possible structural instability or collapse"
+      },
+      {
+        "id": "d",
+        "text": "A sprinkler activation"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Roof sagging, pulling away from parapets, or feeling spongy underfoot are collapse indicators."
+  },
+  {
+    "id": "ff2-ch02-q-111",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should personnel do if collapse indicators start to appear?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Move deeper into the building"
+      },
+      {
+        "id": "b",
+        "text": "Put more weight on the roof"
+      },
+      {
+        "id": "c",
+        "text": "Ignore them until the IC confirms"
+      },
+      {
+        "id": "d",
+        "text": "Withdraw from the structure and the collapse zone"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Collapse can occur with little warning; if indicators appear, collapse may be imminent and everyone must withdraw."
+  },
+  {
+    "id": "ff2-ch02-q-112",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Traditionally, how is a collapse zone estimated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Equal to the structure's width"
+      },
+      {
+        "id": "b",
+        "text": "Multiply the structure's height by 1½"
+      },
+      {
+        "id": "c",
+        "text": "Twice the length of the building"
+      },
+      {
+        "id": "d",
+        "text": "50 feet for every building"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Traditionally the collapse zone is the height multiplied by 1½."
+  },
+  {
+    "id": "ff2-ch02-q-113",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum collapse zone for a three-story structure that is 30 feet (10 m) tall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "30 feet (10 m)"
+      },
+      {
+        "id": "b",
+        "text": "60 feet (20 m)"
+      },
+      {
+        "id": "c",
+        "text": "45 feet (15 m)"
+      },
+      {
+        "id": "d",
+        "text": "15 feet (5 m)"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "30 feet x 1½ = 45 feet (15 m) from the base."
+  },
+  {
+    "id": "ff2-ch02-q-114",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who must not be positioned in the collapse zone?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Apparatus and personnel operating master stream appliances"
+      },
+      {
+        "id": "b",
+        "text": "The media"
+      },
+      {
+        "id": "c",
+        "text": "The incident safety officer at the ICP"
+      },
+      {
+        "id": "d",
+        "text": "Utility workers outside the zone"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Apparatus and master stream personnel must not be positioned in the collapse zone."
+  },
+  {
+    "id": "ff2-ch02-q-115",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should collapse zones be established?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only after a collapse occurs"
+      },
+      {
+        "id": "b",
+        "text": "When the structure has been weakened by prolonged fire, or when a defensive strategy is adopted"
+      },
+      {
+        "id": "c",
+        "text": "Only at Type I buildings"
+      },
+      {
+        "id": "d",
+        "text": "Only when the media asks"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Collapse zones are needed when there are signs of weakening or when interior operations can't be justified."
+  },
+  {
+    "id": "ff2-ch02-q-116",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do traditional collapse zones become impractical as structures increase in height?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Taller buildings never collapse"
+      },
+      {
+        "id": "b",
+        "text": "There is no math for tall buildings"
+      },
+      {
+        "id": "c",
+        "text": "They create a space that limits defensive fire fighting operations"
+      },
+      {
+        "id": "d",
+        "text": "The IC can't see the top"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "As height increases, a 1½ x height zone becomes impractical and limits defensive operations."
+  },
+  {
+    "id": "ff2-ch02-q-117",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a factor the size of the collapse zone must take into account?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The safest location for apparatus and personnel"
+      },
+      {
+        "id": "b",
+        "text": "The owner's preference"
+      },
+      {
+        "id": "c",
+        "text": "The time of day"
+      },
+      {
+        "id": "d",
+        "text": "The color of the walls"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Collapse zone size considers construction type, exposures, and the safest location for apparatus and personnel."
+  },
+  {
+    "id": "ff2-ch02-q-118",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the safest location for defensive operations when the collapse zone covers the full length of the walls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Directly in front of the tallest wall"
+      },
+      {
+        "id": "b",
+        "text": "Under an awning"
+      },
+      {
+        "id": "c",
+        "text": "Inside the front door"
+      },
+      {
+        "id": "d",
+        "text": "At the corner of the building"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The corner is safest; apparatus can sit in a 90-degree arc from the wall intersection if far enough from flying debris."
+  },
+  {
+    "id": "ff2-ch02-q-119",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If structural collapse is likely, what is the first step?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Set up a new hoseline inside"
+      },
+      {
+        "id": "b",
+        "text": "As your crew exits, inform Command of the situation"
+      },
+      {
+        "id": "c",
+        "text": "Call the media"
+      },
+      {
+        "id": "d",
+        "text": "Start a PAR before leaving"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "First inform Command as you exit, then establish and clear the collapse zone, then conduct a PAR."
+  },
+  {
+    "id": "ff2-ch02-q-120",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the collapse zone, which operation may be cautiously allowed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Staffed handlines"
+      },
+      {
+        "id": "b",
+        "text": "Placing unstaffed master stream devices, then withdrawing immediately"
+      },
+      {
+        "id": "c",
+        "text": "Parking the aerial for an attack"
+      },
+      {
+        "id": "d",
+        "text": "Setting up rehab"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "No personnel or apparatus should operate in the zone except to place unstaffed master streams and leave."
+  },
+  {
+    "id": "ff2-ch02-q-121",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After establishing the collapse zone when collapse is likely, what final step ensures all personnel are safe?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A roll call or PAR"
+      },
+      {
+        "id": "b",
+        "text": "A media briefing"
+      },
+      {
+        "id": "c",
+        "text": "A postincident analysis"
+      },
+      {
+        "id": "d",
+        "text": "An origin-and-cause investigation"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The final step is a roll call or PAR."
+  },
+  {
+    "id": "ff2-ch02-q-122",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the two primary types of dangerous building conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Conditions that contribute to fire spread and intensity, and conditions that make the building susceptible to collapse"
+      },
+      {
+        "id": "b",
+        "text": "Electrical and plumbing conditions"
+      },
+      {
+        "id": "c",
+        "text": "Interior and exterior paint conditions"
+      },
+      {
+        "id": "d",
+        "text": "Day and night conditions"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The two types are conditions affecting fire spread and intensity, and conditions that make collapse likely."
+  },
+  {
+    "id": "ff2-ch02-q-123",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In general, how does elapsed burn time relate to structural integrity, especially in Type V construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Longer burning makes the structure stronger"
+      },
+      {
+        "id": "b",
+        "text": "Burn time doesn't matter"
+      },
+      {
+        "id": "c",
+        "text": "The longer the fire burns, the more likely integrity is compromised"
+      },
+      {
+        "id": "d",
+        "text": "Integrity is only lost in the first minute"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The longer the fire has been burning, the more likely structural integrity is compromised."
+  },
+  {
+    "id": "ff2-ch02-q-124",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is fuel load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The maximum heat that can be produced in an area if all combustible materials burn"
+      },
+      {
+        "id": "b",
+        "text": "The weight of the fire apparatus"
+      },
+      {
+        "id": "c",
+        "text": "The amount of fuel in the pump"
+      },
+      {
+        "id": "d",
+        "text": "The number of occupants"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fuel load is the maximum heat produced if all contents and building materials in an area burn."
+  },
+  {
+    "id": "ff2-ch02-q-125",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does compartmentation affect fire spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "More compartmentation provides more fire barriers; open floor plans may contribute to fire spread"
+      },
+      {
+        "id": "b",
+        "text": "Open floor plans stop fire"
+      },
+      {
+        "id": "c",
+        "text": "Compartments make fire spread faster"
+      },
+      {
+        "id": "d",
+        "text": "It has no effect"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Higher compartmentation adds fire barriers; open floor plans may contribute to spread."
+  },
+  {
+    "id": "ff2-ch02-q-126",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can insulation be a dangerous construction feature in a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always extinguishes fire"
+      },
+      {
+        "id": "b",
+        "text": "It conducts water"
+      },
+      {
+        "id": "c",
+        "text": "It can retain additional heat under fire conditions"
+      },
+      {
+        "id": "d",
+        "text": "It makes walls transparent"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Insulation can retain additional heat under fire conditions."
+  },
+  {
+    "id": "ff2-ch02-q-127",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are buildings under construction or renovation more susceptible to fire spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They have more sprinklers than finished buildings"
+      },
+      {
+        "id": "b",
+        "text": "They are always made of steel"
+      },
+      {
+        "id": "c",
+        "text": "They are always guarded"
+      },
+      {
+        "id": "d",
+        "text": "Fire protection systems may not be operational yet, and fire barriers may be missing"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Construction sites may lack working fire protection; abandoned buildings may lack doors or walls."
+  },
+  {
+    "id": "ff2-ch02-q-128",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can HVAC systems affect a structure fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They always extinguish the fire"
+      },
+      {
+        "id": "b",
+        "text": "They have no effect"
+      },
+      {
+        "id": "c",
+        "text": "They only cool the fire room"
+      },
+      {
+        "id": "d",
+        "text": "Their ducts can move heated air and products of combustion to uninvolved compartments"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "HVAC ducts can carry heat and smoke from the fire compartment to others, even igniting materials there."
+  },
+  {
+    "id": "ff2-ch02-q-129",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens in an HVAC system with smoke detectors and dampers when smoke is detected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fans speed up"
+      },
+      {
+        "id": "b",
+        "text": "The dampers close, blocking air flow through the affected ducts"
+      },
+      {
+        "id": "c",
+        "text": "The system opens all vents"
+      },
+      {
+        "id": "d",
+        "text": "The building's power shuts off"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Smoke activates a detector, which closes one or more dampers to block air flow."
+  },
+  {
+    "id": "ff2-ch02-q-130",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who may operate an HVAC system to draw smoke from an involved compartment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any bystander"
+      },
+      {
+        "id": "b",
+        "text": "The building's tenants"
+      },
+      {
+        "id": "c",
+        "text": "The media"
+      },
+      {
+        "id": "d",
+        "text": "Trained personnel acting under orders from the IC"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Trained personnel under the IC's orders can use HVAC to draw smoke out or control pressurization."
+  },
+  {
+    "id": "ff2-ch02-q-131",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how much weight does each U.S. gallon of water add to a structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 1 pound"
+      },
+      {
+        "id": "b",
+        "text": "About 20 pounds"
+      },
+      {
+        "id": "c",
+        "text": "About 50 pounds"
+      },
+      {
+        "id": "d",
+        "text": "About 8 pounds (4 kg)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Every gallon of suppression water adds about 8 pounds (4 kg) of weight."
+  },
+  {
+    "id": "ff2-ch02-q-132",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how much water weight does a 250 gpm (1 000 L/min) stream add to a structure each minute?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 1 ton (900 kg)"
+      },
+      {
+        "id": "b",
+        "text": "About 100 pounds"
+      },
+      {
+        "id": "c",
+        "text": "About 10 tons"
+      },
+      {
+        "id": "d",
+        "text": "About 250 pounds"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "As an estimate, 250 gpm adds about 1 ton of water per minute."
+  },
+  {
+    "id": "ff2-ch02-q-133",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can the added weight of suppression water do to a weakened structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Make floors stronger"
+      },
+      {
+        "id": "b",
+        "text": "Cause floors to pancake down or push walls out"
+      },
+      {
+        "id": "c",
+        "text": "Lift the roof"
+      },
+      {
+        "id": "d",
+        "text": "Seal cracks in walls"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Added water weight may make floors pancake or push walls out, causing complete failure."
+  },
+  {
+    "id": "ff2-ch02-q-134",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must salvage and overhaul be completed after extinguishment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To raise the insurance payout"
+      },
+      {
+        "id": "b",
+        "text": "To speed the crew's return"
+      },
+      {
+        "id": "c",
+        "text": "To test the hoseline"
+      },
+      {
+        "id": "d",
+        "text": "To protect contents and make sure the fire is completely out and will not rekindle"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Salvage and overhaul protect contents and ensure no rekindle; then secure the structure for the owner."
+  },
+  {
+    "id": "ff2-ch02-q-135",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During overhaul, what caution applies when opening or cutting walls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cut every wall to the studs"
+      },
+      {
+        "id": "b",
+        "text": "Avoid cutting load-bearing components"
+      },
+      {
+        "id": "c",
+        "text": "Only cut exterior walls"
+      },
+      {
+        "id": "d",
+        "text": "Use only a pike pole"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Firefighters should take care not to cut load-bearing components during overhaul."
+  },
+  {
+    "id": "ff2-ch02-q-136",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before moving heavy property during salvage, what should be checked?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "That the owner is home"
+      },
+      {
+        "id": "b",
+        "text": "That the media is present"
+      },
+      {
+        "id": "c",
+        "text": "That the hydrant is closed"
+      },
+      {
+        "id": "d",
+        "text": "That floors and stairs will support the movement of heavy items"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Examine floors and stairs carefully to ensure they will support heavy items during salvage."
+  },
+  {
+    "id": "ff2-ch02-q-137",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do firefighters often use to reinforce damaged walls and floors after a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Salvage covers"
+      },
+      {
+        "id": "b",
+        "text": "Lumber such as 2 x 4s"
+      },
+      {
+        "id": "c",
+        "text": "Hose straps"
+      },
+      {
+        "id": "d",
+        "text": "Duct tape"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Lumber such as 2 x 4s reinforces damaged parts; plywood or OSB covers doors, windows, and holes."
+  },
+  {
+    "id": "ff2-ch02-q-138",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is typically used to cover doors, windows, and holes when securing a structure after a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Salvage covers only"
+      },
+      {
+        "id": "b",
+        "text": "Plastic bags"
+      },
+      {
+        "id": "c",
+        "text": "Cardboard boxes"
+      },
+      {
+        "id": "d",
+        "text": "Sheets of plywood or OSB"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Plywood or OSB sheets cover doors, windows, and holes in walls or roofs."
   }
 ]

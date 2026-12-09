@@ -7315,4 +7315,1198 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - Cook
   - Why: Shower immediately and clean gear and apparatus interiors afterward.
   - Remember it: Shower within the hour.
+## Chapter 16
+
+- [ ] `ff1-ch16-q-01` Question (p. 801)
+  - Under NFPA 1010, who is responsible for training firefighters to an EMS level?
+    - The local hospital
+    - **The authority having jurisdiction (AHJ)** (answer)
+    - Each firefighter individually
+    - The state EMS director only
+  - Why: The AHJ is responsible for training firefighters to one of the EMS levels.
+  - Remember it: AHJ trains = the jurisdiction sets your EMS level.
+- [ ] `ff1-ch16-q-02` Question (p. 801)
+  - When a firefighter arrives at a medical call, which is part of the first actions?
+    - Driving the patient to the hospital
+    - Starting an IV
+    - **Size-up and evaluating scene safety** (answer)
+    - Calling the patient's family
+  - Why: On arrival a firefighter sizes up the scene, checks safety and recognizes the need for more advanced care.
+  - Remember it: Arrive: size it up, make it safe.
+- [ ] `ff1-ch16-q-03` Question (p. 802)
+  - What is the minimum EMS level of care for entry-level firefighters?
+    - **First aid provider** (answer)
+    - EMT
+    - Advanced EMT
+    - Paramedic
+  - Why: First aid provider is the minimum EMS level for entry-level firefighters.
+  - Remember it: Entry level = first aid first.
+- [ ] `ff1-ch16-q-04` Question (p. 802)
+  - Which skill is part of first aid provider training?
+    - Starting IV fluids
+    - Giving narcotics
+    - Intubation
+    - **AED operations** (answer)
+  - Why: First aid providers are trained in infection control, CPR, CCR, AED operations, bleeding control and shock control.
+  - Remember it: First aid kit skills: CPR, AED, bleeding, shock.
+- [ ] `ff1-ch16-q-05` Question (p. 802)
+  - What is the primary function of an emergency medical responder (medical first responder)?
+    - Supervise paramedics
+    - **Maintain life until more highly trained personnel arrive** (answer)
+    - Perform surgery in the field
+    - Transport patients to the hospital
+  - Why: The EMR keeps the patient alive until more highly trained personnel arrive; EMRs usually don't transport.
+  - Remember it: EMR = hold the line until help arrives.
+- [ ] `ff1-ch16-q-06` Question (p. 802)
+  - Are emergency medical responders usually responsible for transporting patients to the hospital?
+    - **Usually not** (answer)
+    - Yes, always
+    - Only for cardiac arrest
+    - Only at night
+  - Why: EMRs have basic training and equipment and are usually not responsible for patient transport.
+  - Remember it: EMR stabilizes; someone else drives.
+- [ ] `ff1-ch16-q-07` Question (p. 802)
+  - Which level of EMS provider generally provides basic life support (BLS) in most jurisdictions?
+    - Medical control physician
+    - **Emergency medical technician (EMT)** (answer)
+    - First aid provider
+    - Paramedic
+  - Why: In most jurisdictions the EMT provides basic life support.
+  - Remember it: EMT = BLS.
+- [ ] `ff1-ch16-q-08` Question (p. 802)
+  - Which task is generally expected of an EMT but not listed for a first aid provider?
+    - **Using suction and oxygen to support breathing** (answer)
+    - Calling dispatch
+    - Wearing gloves
+    - Handwashing
+  - Why: EMTs use equipment such as suction and oxygen, obtain vital signs and immobilize fractures.
+  - Remember it: EMT tools: suction, oxygen, vitals, splints.
+- [ ] `ff1-ch16-q-09` Question (p. 803)
+  - Which EMS level provides the highest level of patient care?
+    - Advanced EMT
+    - EMT
+    - Emergency medical responder
+    - **Paramedic** (answer)
+  - Why: Paramedics provide the highest level of patient care in EMS.
+  - Remember it: Paramedic = top of the EMS ladder.
+- [ ] `ff1-ch16-q-10` Question (p. 803)
+  - Which skill is performed by paramedics rather than EMTs?
+    - Taking off soiled gloves
+    - **Managing an airway including intubation** (answer)
+    - Checking scene safety
+    - Applying direct pressure
+  - Why: Paramedic skills include airway management with intubation and giving IV fluids and narcotics per orders.
+  - Remember it: Paramedic = tube and IV.
+- [ ] `ff1-ch16-q-100` Question (p. 818)
+  - How are chest compressions performed on an infant?
+    - With the heel of one hand
+    - With the thumb only
+    - With both hands
+    - **With the index and middle fingers of one hand** (answer)
+  - Why: Infant compressions use the index and middle fingers of one hand.
+  - Remember it: Infant = two fingers.
+- [ ] `ff1-ch16-q-101` Question (p. 818)
+  - How deep are infant chest compressions?
+    - About 0.5 inch
+    - About 2.4 inches
+    - About 3 inches
+    - **About 1.5 inches (38 mm), one-third of the torso** (answer)
+  - Why: Compress an infant's chest one-third the depth of the torso, about 1.5 inches (38 mm).
+  - Remember it: Infant: one-third, about 1.5 inches.
+- [ ] `ff1-ch16-q-102` Question (p. 818)
+  - What age is considered an infant for CPR?
+    - **Under 1 year old** (answer)
+    - Under 12 years old
+    - Under 3 years old
+    - Under 5 years old
+  - Why: An infant is a patient less than one year old.
+  - Remember it: Infant = under 1.
+- [ ] `ff1-ch16-q-103` Question (p. 819)
+  - What is the main way to tell that CPR or CCR is working?
+    - Bystanders leave
+    - The rescuer is tired
+    - The AED turns off
+    - **The patient regains consciousness or begins to move** (answer)
+  - Why: The main sign of success is the patient regaining consciousness or moving.
+  - Remember it: Moving or waking = it's working.
+- [ ] `ff1-ch16-q-104` Question (p. 819)
+  - Once CPR or CCR is started, which event allows it to stop?
+    - The rescuer gets bored
+    - **A medical control physician instructs you to stop** (answer)
+    - A bystander asks
+    - Ten minutes pass
+  - Why: Continue until the patient moves, has a pulse, breathes, care is handed to someone with more training, or a medical control physician says stop.
+  - Remember it: Stop only for: pulse, breath, movement, handoff, or doctor's order.
+- [ ] `ff1-ch16-q-105` Question (p. 819)
+  - What is definitive care?
+    - **Comprehensive care for a broad range of injuries beyond initial assessment and resuscitation** (answer)
+    - The first aid given at the scene
+    - A bandage
+    - CPR only
+  - Why: Definitive care is comprehensive care beyond initial assessment and resuscitation, given at a care facility.
+  - Remember it: Definitive = the hospital finish line.
+- [ ] `ff1-ch16-q-106` Question (p. 819)
+  - When stopping CPR without patient response, what should rescuers remember about family and bystanders?
+    - Ask them to leave immediately
+    - Ignore them
+    - Have them do compressions
+    - **They may be angry or emotional; speak calmly** (answer)
+  - Why: Family may react with anger or emotion; speak calmly and keep their feelings in mind.
+  - Remember it: Calm words for grieving people.
+- [ ] `ff1-ch16-q-107` Question (p. 819)
+  - What are the two types of bleeding?
+    - Red and blue
+    - Fast and slow
+    - **External and internal** (answer)
+    - Major and minor
+  - Why: Bleeding is either external or internal.
+  - Remember it: Bleeding is outside or inside.
+- [ ] `ff1-ch16-q-108` Question (p. 819)
+  - Which type of wound is made by scraping the skin?
+    - Amputation
+    - Laceration
+    - **Abrasion** (answer)
+    - Puncture
+  - Why: An abrasion is a scraping wound; a laceration is a cut and a puncture is a piercing wound.
+  - Remember it: Abrasion = scrape.
+- [ ] `ff1-ch16-q-109` Question (p. 819)
+  - Which type of wound is a cut in the skin?
+    - Bruise
+    - Abrasion
+    - Puncture
+    - **Laceration** (answer)
+  - Why: A laceration is a cutting wound.
+  - Remember it: Laceration = slice.
+- [ ] `ff1-ch16-q-11` Question (p. 803)
+  - When a paramedic is out of contact with a physician, what should guide treatment?
+    - The patient's family
+    - **Standard of care protocols** (answer)
+    - The fire chief's preference
+    - Bystander advice
+  - Why: Paramedics use proper judgment and standard of care protocols when out of contact with a physician.
+  - Remember it: No doctor on the line? Follow the protocols.
+- [ ] `ff1-ch16-q-110` Question (p. 820)
+  - Arterial blood is bright red because of what?
+    - Carbon dioxide
+    - Its low pressure
+    - **Its large amount of oxygen** (answer)
+    - Waste products
+  - Why: Arterial blood carries a large amount of oxygen, making it bright red.
+  - Remember it: Bright red = loaded with oxygen.
+- [ ] `ff1-ch16-q-111` Question (p. 820)
+  - Arterial bleeding typically looks like what?
+    - Clear fluid
+    - Dark red, slow flow
+    - **Bright red, spurting or pulsing with each heartbeat** (answer)
+    - A slow ooze
+  - Why: Arterial bleeding is bright red and spurts or pulses with each heart contraction.
+  - Remember it: Artery = bright red squirt with each beat.
+- [ ] `ff1-ch16-q-112` Question (p. 820)
+  - Why should there be no delay transporting a patient with arterial bleeding?
+    - It always stops on its own
+    - **It sometimes cannot be stopped without surgery** (answer)
+    - It is not serious
+    - The ambulance is faster than CPR
+  - Why: Some arterial bleeding can only be stopped by surgery, so transport without delay.
+  - Remember it: Artery bleed may need a surgeon: go.
+- [ ] `ff1-ch16-q-113` Question (p. 820)
+  - Why is venous bleeding usually easier to control than arterial bleeding?
+    - Veins carry more oxygen
+    - **Blood moves through veins in a slow, steady flow** (answer)
+    - Veins have no blood
+    - Veins are bigger
+  - Why: Veins carry blood back to the heart in a slow, steady flow, so venous bleeding is easier to control.
+  - Remember it: Vein = steady flow, easier to stop.
+- [ ] `ff1-ch16-q-114` Question (p. 820)
+  - What color is venous blood compared with arterial blood?
+    - **Much darker** (answer)
+    - The same
+    - Clear
+    - Brighter red
+  - Why: Venous blood is much darker because its oxygen has been used by the cells.
+  - Remember it: Vein blood = dark, oxygen spent.
+- [ ] `ff1-ch16-q-115` Question (p. 820)
+  - What are capillaries?
+    - **Small vessels between arteries and veins where oxygen and nutrients are delivered** (answer)
+    - Heart valves
+    - The largest arteries
+    - Nerves
+  - Why: Capillaries connect arteries and veins and exchange oxygen, nutrients and waste with cells.
+  - Remember it: Capillaries = the tiny trade zone.
+- [ ] `ff1-ch16-q-116` Question (p. 820)
+  - What is the main concern with capillary bleeding?
+    - It causes shock in minutes
+    - It cannot stop
+    - **Infection, so it should be cleaned and bandaged** (answer)
+    - It spurts
+  - Why: Capillary bleeding often oozes and may stop on its own, but the wound should be cleaned and bandaged to prevent infection.
+  - Remember it: Scrape oozes; clean it so it won't fester.
+- [ ] `ff1-ch16-q-117` Question (p. 820)
+  - What minimum PPE should be worn when treating uncontrolled bleeding?
+    - Nothing
+    - **Gloves and eye protection** (answer)
+    - Helmet only
+    - SCBA
+  - Why: Wear gloves and eye protection at a minimum for uncontrolled bleeding.
+  - Remember it: Bleeding: gloves + eyes minimum.
+- [ ] `ff1-ch16-q-118` Question (p. 821)
+  - Who introduced the Stop the Bleed program in 2017?
+    - FEMA
+    - NFPA
+    - The American Heart Association
+    - **The American College of Surgeons** (answer)
+  - Why: The American College of Surgeons introduced Stop the Bleed in 2017.
+  - Remember it: Stop the Bleed came from the surgeons.
+- [ ] `ff1-ch16-q-119` Question (p. 821)
+  - Under the Stop the Bleed program, which bleeding treatment was dropped?
+    - **Elevation** (answer)
+    - Direct pressure
+    - Packing the wound
+    - Tourniquets
+  - Why: Elevation was dropped and tourniquet use received more emphasis.
+  - Remember it: Stop the Bleed: no more elevating; tourniquet up.
+- [ ] `ff1-ch16-q-12` Question (p. 803)
+  - What training does a paramedic position require?
+    - Online video only
+    - On-the-job only
+    - Classroom only
+    - **Classroom, practical instruction and a field internship** (answer)
+  - Why: Paramedic training requires classroom and practical instruction plus a field internship.
+  - Remember it: Paramedic = class + practice + internship.
+- [ ] `ff1-ch16-q-120` Question (p. 821)
+  - Under Stop the Bleed, what is the number one cause of preventable death from trauma?
+    - Burns
+    - Smoke inhalation
+    - Falls
+    - **Uncontrolled bleeding** (answer)
+  - Why: Uncontrolled bleeding is the leading cause of preventable trauma death.
+  - Remember it: Bleeding out = top preventable trauma death.
+- [ ] `ff1-ch16-q-121` Question (p. 821)
+  - Without a trauma kit, how does a rescuer control bleeding under Stop the Bleed?
+    - **Use clean clothes to pack the wound and bind it** (answer)
+    - Wait for EMS
+    - Pour water on it
+    - Use a belt as a tourniquet only
+  - Why: Without a kit, use available clean clothes to pack and bind the wound.
+  - Remember it: No kit? Clean cloth, pack and wrap.
+- [ ] `ff1-ch16-q-122` Question (p. 821)
+  - What is the first and most commonly used method to control bleeding?
+    - Tourniquet
+    - **Direct pressure** (answer)
+    - Ice
+    - Elevation
+  - Why: Direct pressure is the first and most common bleeding control method.
+  - Remember it: Press first.
+- [ ] `ff1-ch16-q-123` Question (p. 821)
+  - If blood soaks through a dressing, what should you do?
+    - Rinse the wound
+    - Remove it and start over
+    - Stop applying pressure
+    - **Add more dressings on top without removing the soiled ones** (answer)
+  - Why: Add dressings on top without removing the soaked ones, and keep pressure on.
+  - Remember it: Soaked? Stack, don't swap.
+- [ ] `ff1-ch16-q-124` Question (p. 821)
+  - For a major wound, what is done before applying pressure with both hands?
+    - Apply ice
+    - Elevate the limb
+    - **Pack the wound with dressing** (answer)
+    - Clean the wound with alcohol
+  - Why: Pack (stuff) the wound with gauze, hemostatic gauze or clean cloth, then press with both hands.
+  - Remember it: Big wound: pack it, then press.
+- [ ] `ff1-ch16-q-125` Question (p. 822)
+  - For severe or arterial bleeding, when should direct pressure be applied?
+    - **Immediately with a gloved hand** (answer)
+    - Only after a tourniquet
+    - After finding dressings
+    - After transport
+  - Why: Apply direct pressure with a gloved hand immediately; add dressings once they are ready.
+  - Remember it: Spurting? Gloved hand on it now.
+- [ ] `ff1-ch16-q-126` Question (p. 822)
+  - How far above the wound should a tourniquet be placed?
+    - Directly on the wound
+    - Below the wound
+    - **2 to 3 inches (50 to 77 mm) above the wound** (answer)
+    - 12 inches above
+  - Why: Place the tourniquet 2 to 3 inches above the wound, not around a joint.
+  - Remember it: Tourniquet: 2-3 inches above.
+- [ ] `ff1-ch16-q-127` Question (p. 822)
+  - Where should a tourniquet NOT be placed?
+    - On the thigh
+    - Above the wound
+    - On the upper arm
+    - **Around a joint** (answer)
+  - Why: Do not place a tourniquet around a joint; if needed, go above the joint.
+  - Remember it: Never on a joint.
+- [ ] `ff1-ch16-q-128` Question (p. 822)
+  - What is the rod used to tighten a tourniquet called?
+    - Splint
+    - **Windlass** (answer)
+    - Clamp
+    - Dressing
+  - Why: A rod, called a windlass, is inserted and twisted until bleeding stops.
+  - Remember it: Windlass = wind it tight.
+- [ ] `ff1-ch16-q-129` Question (p. 822)
+  - After applying a tourniquet, what must be recorded?
+    - **The time it was applied** (answer)
+    - The weather
+    - The color of the tourniquet
+    - The patient's address
+  - Why: Note the time the tourniquet was applied, on the tourniquet or the patient's forehead.
+  - Remember it: Tourniquet on? Write the time.
+- [ ] `ff1-ch16-q-13` Question (p. 803)
+  - Which describes the role of the advanced EMT?
+    - Same duties as a first aid provider
+    - **More intensive duties for acute management and transport of critically injured or ill patients** (answer)
+    - Only drives the ambulance
+    - Only does paperwork
+  - Why: Advanced EMTs have more training and equipment for acute management and transport of critically ill or injured patients.
+  - Remember it: Advanced EMT = advanced duties, sicker patients.
+- [ ] `ff1-ch16-q-130` Question (p. 823)
+  - Why is internal bleeding dangerous?
+    - **Body spaces can hold a lot of blood before there is any sign** (answer)
+    - It stops on its own
+    - It never causes shock
+    - It is always visible
+  - Why: Body spaces can hold a large amount of blood before the problem shows.
+  - Remember it: Internal bleeding hides.
+- [ ] `ff1-ch16-q-131` Question (p. 823)
+  - Which is a sign of possible internal bleeding?
+    - Warm, dry skin
+    - A runny nose from allergies
+    - Normal stool
+    - **Vomit that looks like coffee grounds** (answer)
+  - Why: Signs include bruising of the torso, bleeding from openings, bloody stool or urine, rigid abdomen, coffee-ground vomit and cool, pale, clammy skin.
+  - Remember it: Coffee-ground vomit = blood inside.
+- [ ] `ff1-ch16-q-132` Question (p. 823)
+  - How should patients with signs of internal bleeding be treated?
+    - Have them walk around
+    - Send them home
+    - **Treat for shock and transport immediately by ambulance** (answer)
+    - Give them food
+  - Why: Treat for shock and transport immediately by ambulance.
+  - Remember it: Inside bleed: shock care + go.
+- [ ] `ff1-ch16-q-133` Question (p. 823)
+  - What is shock?
+    - An electrical injury only
+    - A fever
+    - A strong emotional reaction
+    - **The body cannot supply enough blood to vital organs** (answer)
+  - Why: Shock is when the body can't supply enough blood to vital organs to keep them working.
+  - Remember it: Shock = organs starving for blood.
+- [ ] `ff1-ch16-q-134` Question (p. 823)
+  - Which are the most common types of shock?
+    - Anaphylactic, emotional and chemical
+    - **Hypovolemic, cardiogenic and neurogenic** (answer)
+    - Respiratory, metabolic and spinal
+    - Septic, thermal and electric
+  - Why: The most common types are hypovolemic, cardiogenic and neurogenic.
+  - Remember it: Common shock: volume, pump, container.
+- [ ] `ff1-ch16-q-135` Question (p. 823)
+  - Anaphylactic shock is caused by what?
+    - Head injury
+    - Heart attack
+    - **Severe allergic reaction** (answer)
+    - Severe infection
+  - Why: Anaphylactic shock comes from a severe allergic reaction.
+  - Remember it: Anaphylactic = allergy.
+- [ ] `ff1-ch16-q-136` Question (p. 824)
+  - Hypovolemic shock is described as what kind of issue?
+    - **A volume issue** (answer)
+    - A pump issue
+    - A container issue
+    - An infection issue
+  - Why: Hypovolemic shock is a volume issue: the amount of blood is substantially reduced.
+  - Remember it: Hypo-volemic = low volume.
+- [ ] `ff1-ch16-q-137` Question (p. 824)
+  - Which type of shock accounts for the majority of shock cases?
+    - **Hypovolemic** (answer)
+    - Septic
+    - Anaphylactic
+    - Neurogenic
+  - Why: Most shock is due to hypovolemia.
+  - Remember it: Most shock = lost blood.
+- [ ] `ff1-ch16-q-138` Question (p. 824)
+  - Cardiogenic shock is described as what kind of issue?
+    - An allergy issue
+    - **A pump issue** (answer)
+    - A volume issue
+    - A container issue
+  - Why: In cardiogenic shock the heart can't pump enough blood: a pump issue.
+  - Remember it: Cardio = the pump fails.
+- [ ] `ff1-ch16-q-139` Question (p. 824)
+  - Neurogenic shock is described as what kind of issue?
+    - A breathing issue
+    - A pump issue
+    - **A container issue** (answer)
+    - A volume issue
+  - Why: Neurogenic shock is a container issue: vessels overexpand and blood pressure drops.
+  - Remember it: Neuro = the container stretches.
+- [ ] `ff1-ch16-q-14` Question (p. 803)
+  - Since about when has EMS had formal recognition in the United States?
+    - The 1880s
+    - The 1920s
+    - **The 1960s** (answer)
+    - The 2000s
+  - Why: EMS has only had formal recognition since the 1960s, though the fire service has long provided emergency care.
+  - Remember it: EMS went official in the '60s.
+- [ ] `ff1-ch16-q-140` Question (p. 824)
+  - What are common causes of neurogenic shock?
+    - Food allergies
+    - Blood loss from a cut
+    - Severe infection
+    - **Spinal trauma and head injuries** (answer)
+  - Why: Neurogenic shock commonly results from spinal trauma and head injuries.
+  - Remember it: Neuro shock: spine and head.
+- [ ] `ff1-ch16-q-141` Question (p. 824)
+  - Septic shock results from what?
+    - **A severe infection** (answer)
+    - Dehydration
+    - An insect sting
+    - A broken leg
+  - Why: Sepsis is the result of a severe infection.
+  - Remember it: Septic = infection.
+- [ ] `ff1-ch16-q-142` Question (p. 824)
+  - What is tachycardia?
+    - High fever
+    - Slow breathing
+    - **Rapid heart rate** (answer)
+    - Low blood sugar
+  - Why: Tachycardia is a rapid heart rate, a sign of shock.
+  - Remember it: Tachy-cardia = fast heart.
+- [ ] `ff1-ch16-q-143` Question (p. 824)
+  - What is tachypnea?
+    - Slow pulse
+    - Dilated pupils
+    - **Rapid breathing** (answer)
+    - Rapid heart rate
+  - Why: Tachypnea is rapid breathing, a sign of shock.
+  - Remember it: Tachy-pnea = fast breathing.
+- [ ] `ff1-ch16-q-144` Question (p. 824)
+  - Which skin condition is a sign of shock?
+    - Dry, flushed skin
+    - Hot, red skin
+    - **Pale, cool or moist skin** (answer)
+    - Normal warm skin
+  - Why: Shock signs include pale, cool or moist skin.
+  - Remember it: Shock skin: pale, cool, clammy.
+- [ ] `ff1-ch16-q-145` Question (p. 824)
+  - Confusion in a patient in shock is also called what?
+    - Lividity
+    - **Altered mental status** (answer)
+    - Agonal respirations
+    - Tachypnea
+  - Why: Confusion is also known as altered mental status.
+  - Remember it: Confused = altered mental status.
+- [ ] `ff1-ch16-q-146` Question (p. 825)
+  - Why should transport of a shock patient never be delayed?
+    - Paramedics cannot treat shock
+    - **Transport to a hospital is in most cases the best treatment for shock** (answer)
+    - Shock always resolves on scene
+    - Hospitals require it
+  - Why: Transport to a hospital is in most cases the best treatment, so advanced treatments should not delay it.
+  - Remember it: Shock's best medicine: the ride to the hospital.
+- [ ] `ff1-ch16-q-147` Question (p. 825)
+  - How should a shock patient be positioned?
+    - Sitting up
+    - Standing
+    - Face down
+    - **Lying on their back with feet elevated** (answer)
+  - Why: Position the patient on their back with feet elevated to support blood flow to vital organs.
+  - Remember it: Shock: flat on back, feet up.
+- [ ] `ff1-ch16-q-148` Question (p. 825)
+  - Why is a blanket placed over a shock patient?
+    - **To maintain body temperature and prevent hypothermia** (answer)
+    - To hide injuries
+    - To keep them from moving
+    - To absorb blood
+  - Why: Cover the patient with a blanket to hold body temperature and prevent hypothermia.
+  - Remember it: Shock patient: keep them warm.
+- [ ] `ff1-ch16-q-149` Question (p. 825)
+  - When can oxygen be given to a shock patient?
+    - Always without question
+    - Only after transport
+    - Never
+    - **If within local protocols** (answer)
+  - Why: Oxygen should be provided if it is within local protocols.
+  - Remember it: Oxygen: if protocol allows.
+- [ ] `ff1-ch16-q-15` Question (p. 803)
+  - Why can fire department personnel often reach a medical call before EMS units?
+    - Fire apparatus have bigger engines
+    - Hospitals delay ambulances
+    - EMS units are not allowed to use lights
+    - **There are usually more fire stations and apparatus than ambulances** (answer)
+  - Why: Most areas have many fire stations and apparatus but few ambulances, so the fire department often arrives first.
+  - Remember it: More stations than ambulances = fire gets there first.
+- [ ] `ff1-ch16-q-16` Question (p. 804)
+  - In fire service-based EMS, how is ambulance staffing typically provided?
+    - By hospital nurses
+    - **By firefighters cross-trained as EMTs, advanced EMTs or paramedics** (answer)
+    - By volunteers with no training
+    - By police officers
+  - Why: Fire service-based EMS is usually staffed by firefighters cross-trained as EMTs, AEMTs or paramedics.
+  - Remember it: Fire-based EMS = firefighters wearing two hats.
+- [ ] `ff1-ch16-q-17` Question (p. 804)
+  - What is third-service EMS?
+    - Hospital-owned ambulances
+    - **An organization separate from fire and police with its own administration and personnel** (answer)
+    - Air ambulances only
+    - Ambulances run by the fire department
+  - Why: Third-service EMS is separate from fire and police, with its own administration and personnel.
+  - Remember it: Third service = third agency, after fire and police.
+- [ ] `ff1-ch16-q-18` Question (p. 804)
+  - In hospital-based EMS, where are patients typically transported?
+    - **To the contracted hospital** (answer)
+    - To a clinic only
+    - To any hospital the patient chooses
+    - To the fire station
+  - Why: In hospital-based EMS, personnel work at the hospital and patients usually go to that contracted hospital.
+  - Remember it: Hospital-based = back to the home hospital.
+- [ ] `ff1-ch16-q-19` Question (p. 804)
+  - Where the fire department does not provide ambulance service, what is especially important?
+    - Never going on medical calls
+    - Buying an ambulance
+    - **Training regularly with EMS personnel and keeping a good working relationship** (answer)
+    - Avoiding EMS crews
+  - Why: Firefighters should train regularly with EMS and keep a good working relationship with them.
+  - Remember it: No ambulance of your own? Train with the ones who have it.
+- [ ] `ff1-ch16-q-20` Question (p. 804)
+  - What U.S. law regulates protected health information (PHI)?
+    - ADA
+    - NFPA 1500
+    - **HIPAA** (answer)
+    - OSHA
+  - Why: HIPAA regulates the use, distribution and storage of PHI, with civil and criminal penalties.
+  - Remember it: HIPAA guards the PHI.
+- [ ] `ff1-ch16-q-21` Question (p. 804)
+  - When are fire departments typically required to follow HIPAA regulations?
+    - Only during fires
+    - Only if they have a hospital
+    - Never
+    - **When they provide medical care and bill electronically for services** (answer)
+  - Why: Departments that provide medical care and bill electronically are typically required to follow HIPAA.
+  - Remember it: Treat + bill electronically = HIPAA applies.
+- [ ] `ff1-ch16-q-22` Question (p. 804)
+  - What penalties does HIPAA establish for noncompliance?
+    - None
+    - Only a warning letter
+    - **Civil and criminal penalties** (answer)
+    - Loss of driving privileges
+  - Why: HIPAA establishes civil and criminal penalties for noncompliance.
+  - Remember it: Break HIPAA: civil and criminal trouble.
+- [ ] `ff1-ch16-q-23` Question (p. 805)
+  - A department bound by HIPAA must have which position?
+    - A public information officer only
+    - **A designated privacy officer who provides compliance training** (answer)
+    - A hospital liaison
+    - A safety officer for vehicles
+  - Why: HIPAA-bound departments must have a designated privacy officer who provides compliance training.
+  - Remember it: HIPAA = privacy officer on staff.
+- [ ] `ff1-ch16-q-24` Question (p. 805)
+  - With whom should a patient's PHI be shared without the patient's consent?
+    - Neighbors
+    - Anyone who asks
+    - Reporters
+    - **Only those with a legitimate need, such as EMS and hospital staff** (answer)
+  - Why: Share PHI only with those who have a legitimate need, like EMS personnel and hospital staff; other releases need patient consent.
+  - Remember it: PHI: need to know, or the patient says so.
+- [ ] `ff1-ch16-q-25` Question (p. 805)
+  - What are pathogens?
+    - Types of PPE
+    - **Organisms that carry disease and can cause infection** (answer)
+    - Blood vessels
+    - Cleaning chemicals
+  - Why: Pathogens are organisms that carry disease and can cause infection; they live in body fluids.
+  - Remember it: Pathogen = germ that makes you sick.
+- [ ] `ff1-ch16-q-26` Question (p. 805)
+  - How do airborne pathogens enter the body?
+    - Only through needles
+    - Only through food
+    - **By inhaling an infected person's saliva from breathing, talking, coughing or sneezing** (answer)
+    - Through the feet
+  - Why: Airborne pathogens enter by inhalation of saliva droplets from breathing, talking, coughing or sneezing.
+  - Remember it: Airborne = breathed in.
+- [ ] `ff1-ch16-q-27` Question (p. 805)
+  - Which is a route of exposure to communicable disease?
+    - **The eyes, nose or mouth** (answer)
+    - Intact skin on the back
+    - Fingernails that are trimmed
+    - Hair
+  - Why: Exposure routes include open wounds, cuts and sores, and contact with the eyes, nose or mouth.
+  - Remember it: Eyes, nose, mouth, open skin = open doors for germs.
+- [ ] `ff1-ch16-q-28` Question (p. 805)
+  - What does body substance isolation (BSI) include?
+    - **Handwashing, proper PPE use, and proper disposal or cleaning of soiled items** (answer)
+    - Only wearing gloves
+    - Only vaccines
+    - Only isolating the patient
+  - Why: BSI includes handwashing, proper PPE use, and proper disposal or cleaning of soiled items.
+  - Remember it: BSI = wash, wear, dispose.
+- [ ] `ff1-ch16-q-29` Question (p. 805)
+  - Which agencies are named as good sources for setting BSI procedures?
+    - Local newspapers
+    - The NFL and NBA
+    - **The CDC and Canadian provincial health authorities** (answer)
+    - The DOT and FAA
+  - Why: The U.S. CDC and Canadian provincial health authorities are good sources for BSI procedures.
+  - Remember it: BSI guidance: CDC (and Canadian provinces).
+- [ ] `ff1-ch16-q-30` Question (p. 806)
+  - How long should hands be washed to ensure thorough cleaning?
+    - 5 seconds
+    - **At least 30 seconds** (answer)
+    - 5 minutes
+    - 10 seconds
+  - Why: Hands should be washed with warm water and soap for at least 30 seconds, including between fingers, under nails, wrists and forearms.
+  - Remember it: Wash for 30: count it out.
+- [ ] `ff1-ch16-q-31` Question (p. 806)
+  - When handwashing facilities are not available on a call, what should be used?
+    - Nothing
+    - **Alcohol-based hand cleaning solution** (answer)
+    - Bleach
+    - Plain water
+  - Why: When handwashing isn't possible, use an alcohol-based hand cleaner, especially after patient care.
+  - Remember it: No sink? Sanitizer.
+- [ ] `ff1-ch16-q-32` Question (p. 806)
+  - When is it good practice to clean your hands with alcohol solution?
+    - **Before entering the apparatus passenger compartment** (answer)
+    - Only at the end of the shift
+    - Only before eating
+    - Never
+  - Why: Clean hands with alcohol solution before entering the passenger compartment of the apparatus.
+  - Remember it: Sanitize before you climb in the cab.
+- [ ] `ff1-ch16-q-33` Question (p. 807)
+  - When choosing PPE for a medical call, which approach is recommended?
+    - Wear as little as possible
+    - **It is better to wear too much than not enough** (answer)
+    - Wear only a helmet
+    - Let the patient choose
+  - Why: When selecting PPE it is better to wear too much than not enough; follow department SOPs.
+  - Remember it: PPE: too much beats too little.
+- [ ] `ff1-ch16-q-34` Question (p. 807)
+  - Why do many jurisdictions supply vinyl or other non-latex gloves?
+    - **Some patients and providers are allergic to latex** (answer)
+    - They are cheaper
+    - Latex is too thick
+    - Latex melts
+  - Why: Some patients and providers have latex allergies, so non-latex gloves are often used.
+  - Remember it: Latex allergy = go vinyl.
+- [ ] `ff1-ch16-q-35` Question (p. 807)
+  - What should you do when moving from one patient to another?
+    - Keep the same gloves
+    - **Remove the old gloves and put on a clean pair** (answer)
+    - Wash the gloves while wearing them
+    - Take the gloves off and work bare-handed
+  - Why: Change to a clean pair of gloves before treating the next patient.
+  - Remember it: New patient, new gloves.
+- [ ] `ff1-ch16-q-36` Question (p. 807)
+  - How are soiled gloves removed?
+    - Pull them off by the fingertips
+    - **Place two clean fingers on the inside of the glove and peel it off** (answer)
+    - Cut them off
+    - Rinse them first
+  - Why: Remove soiled gloves by placing two clean fingers inside the glove and peeling it off.
+  - Remember it: Clean fingers inside, peel it out.
+- [ ] `ff1-ch16-q-37` Question (p. 807)
+  - Where should gloves soiled with blood or body fluids be discarded?
+    - On the apparatus floor
+    - Regular trash can
+    - In the patient's bag
+    - **A sealed biohazard container, typically red with a red liner** (answer)
+  - Why: Soiled gloves go in a sealed biohazard container, usually red with a red disposable liner.
+  - Remember it: Bloody gloves = red bag.
+- [ ] `ff1-ch16-q-38` Question (p. 807)
+  - Which does NOT provide suitable eye protection for emergency medical use?
+    - Prescription glasses with accessories
+    - Safety glasses
+    - **Helmet shields and Bourke eye shields** (answer)
+    - Combination mask and eye shield
+  - Why: Helmet shields and Bourke eye shields are not suitable eye protection for medical use.
+  - Remember it: Helmet shield is for fire, not fluids.
+- [ ] `ff1-ch16-q-39` Question (p. 807)
+  - When is eye protection necessary on a medical call?
+    - Never
+    - Only during CPR
+    - Only at night
+    - **When blood or other body fluids can be splashed, sprayed or spattered** (answer)
+  - Why: Eyes are a route for disease, so wear eye protection when fluids could splash, spray or spatter.
+  - Remember it: Splash risk = shield the eyes.
+- [ ] `ff1-ch16-q-40` Question (p. 808)
+  - If a patient is suspected of having tuberculosis, what type of respirator should responders wear?
+    - No mask
+    - **N-95 respirator** (answer)
+    - SCBA only
+    - Surgical mask
+  - Why: For TB, responders wear N-95 respirators that block at least 95% of airborne particles.
+  - Remember it: TB = N-95.
+- [ ] `ff1-ch16-q-41` Question (p. 808)
+  - What must be done for an N-95 respirator to work properly?
+    - It must be worn loosely
+    - It must be washed first
+    - **It must be fit-tested to ensure a proper seal** (answer)
+    - It must be worn with goggles over it
+  - Why: N-95 respirators must be fit-tested to ensure a proper seal.
+  - Remember it: No seal, no protection: fit-test it.
+- [ ] `ff1-ch16-q-42` Question (p. 808)
+  - Why might a mask be placed on a patient suspected of an airborne disease?
+    - To help them sleep
+    - To measure breathing
+    - To keep the patient warm
+    - **To help prevent transmitting the disease to others** (answer)
+  - Why: A mask on the patient also helps prevent transmission to others.
+  - Remember it: Mask the source.
+- [ ] `ff1-ch16-q-43` Question (p. 808)
+  - What do gowns protect on a medical call?
+    - **Skin and uniform from spray and spatter** (answer)
+    - Feet
+    - Hearing
+    - Lungs
+  - Why: Gowns protect skin and uniform from spray and spatter, such as with trauma or childbirth.
+  - Remember it: Gown = spatter shield for body and uniform.
+- [ ] `ff1-ch16-q-44` Question (p. 808)
+  - After extreme contamination, what should a responder do?
+    - Wipe off with a towel
+    - Wait to see if symptoms appear
+    - Finish the shift first
+    - **Shower immediately and notify the infection control officer** (answer)
+  - Why: With extreme contamination, shower immediately and notify the infection control officer.
+  - Remember it: Soaked? Shower now, tell infection control.
+- [ ] `ff1-ch16-q-45` Question (p. 808)
+  - Medical equipment and nondisposable PPE that contacted a patient should be treated as what?
+    - **Contaminated** (answer)
+    - Clean
+    - Disposable
+    - Recyclable
+  - Why: Anything that contacted any patient is considered contaminated and must be decontaminated.
+  - Remember it: Touched a patient = contaminated.
+- [ ] `ff1-ch16-q-46` Question (p. 809)
+  - Where should contaminated equipment be cleaned?
+    - **A designated disinfecting area, not kitchen, bathroom or living areas** (answer)
+    - The station kitchen
+    - The bathroom sink
+    - The living room
+  - Why: Clean contaminated equipment in a designated disinfecting area, never in kitchen, bathroom or living areas.
+  - Remember it: Decon has its own room, not the kitchen.
+- [ ] `ff1-ch16-q-47` Question (p. 809)
+  - What may be used to clean contaminated equipment?
+    - Gasoline
+    - Dish soap only
+    - **A bleach and water mix or a disinfectant per manufacturer instructions** (answer)
+    - Plain water only
+  - Why: Use bleach and water or an approved disinfectant following manufacturer instructions.
+  - Remember it: Decon = bleach or disinfectant by the label.
+- [ ] `ff1-ch16-q-48` Question (p. 809)
+  - What should happen to contaminated station uniforms or structural PPE?
+    - Throw them in the trash
+    - Put them in the dryer only
+    - Take them home to wash
+    - **They are not taken home or put in normal laundry** (answer)
+  - Why: Contaminated station uniforms and structural PPE are not taken home or washed in normal laundry.
+  - Remember it: Contaminated gear never goes home.
+- [ ] `ff1-ch16-q-49` Question (p. 809)
+  - Where should used needles and blades be discarded?
+    - The red glove bag
+    - **A sharps container that is closable, puncture-proof, leakproof and labeled** (answer)
+    - A paper bag
+    - Regular trash
+  - Why: Needles and blades go in closable, puncture-proof, leakproof, labeled sharps containers.
+  - Remember it: Sharp = sharps box.
+- [ ] `ff1-ch16-q-50` Question (p. 809)
+  - Which immunization is commonly recommended for firefighters?
+    - **Hepatitis B** (answer)
+    - Yellow fever only
+    - Rabies only
+    - None are recommended
+  - Why: Recommended immunizations include hepatitis B, MMR, varicella, tetanus/diphtheria, influenza and COVID-19.
+  - Remember it: Hep B shot is on the firefighter list.
+- [ ] `ff1-ch16-q-51` Question (p. 810)
+  - What is hepatitis?
+    - A lung infection
+    - **Inflammation of the liver** (answer)
+    - A skin rash
+    - A heart condition
+  - Why: Hepatitis is inflammation of the liver.
+  - Remember it: Hepat- = liver; -itis = inflamed.
+- [ ] `ff1-ch16-q-52` Question (p. 810)
+  - How is hepatitis A typically spread?
+    - Through intact skin
+    - Through the air
+    - **Through contaminated food or water** (answer)
+    - Through needles only
+  - Why: Hepatitis A spreads through contaminated food or water and is the least serious type.
+  - Remember it: Hep A = 'ate' it: food and water.
+- [ ] `ff1-ch16-q-53` Question (p. 810)
+  - Which type of hepatitis is described as the least serious, with no long-term consequences?
+    - Hepatitis C
+    - **Hepatitis A** (answer)
+    - Hepatitis B
+    - Hepatitis D
+  - Why: Hepatitis A is the least serious and has no long-term consequences.
+  - Remember it: A is the mildest of the alphabet.
+- [ ] `ff1-ch16-q-54` Question (p. 810)
+  - Which type of hepatitis can go many years without symptoms while damaging the liver?
+    - Hepatitis A
+    - Hepatitis D
+    - None
+    - **Hepatitis C** (answer)
+  - Why: Hepatitis C spreads through blood and can cause damage while the person has no symptoms for years.
+  - Remember it: Hep C = Concealed for years.
+- [ ] `ff1-ch16-q-55` Question (p. 810)
+  - Hepatitis D occurs only in people who have which other infection?
+    - MRSA
+    - Hepatitis A
+    - Tuberculosis
+    - **Hepatitis B** (answer)
+  - Why: Hepatitis D only occurs in people with hepatitis B and makes it worse.
+  - Remember it: D rides along with B.
+- [ ] `ff1-ch16-q-56` Question (p. 810)
+  - For which types of hepatitis are vaccines available?
+    - C only
+    - **A and B** (answer)
+    - None
+    - D only
+  - Why: Vaccines exist for hepatitis A and B but not for C.
+  - Remember it: Vaccines for A and B; C has none.
+- [ ] `ff1-ch16-q-57` Question (p. 810)
+  - What is the best way to combat hepatitis?
+    - Antibiotics after exposure
+    - Avoiding all patients
+    - **Handwashing and BSI procedures** (answer)
+    - Drinking more water
+  - Why: Handwashing and proper BSI are the best defense against hepatitis.
+  - Remember it: Beat hepatitis: wash and BSI.
+- [ ] `ff1-ch16-q-58` Question (p. 810)
+  - Tuberculosis is more common in which settings?
+    - Office buildings
+    - Rural single-family homes
+    - **High-density living like nursing homes and prisons** (answer)
+    - Outdoor parks
+  - Why: TB is more common where people live close together, such as nursing homes and prisons.
+  - Remember it: TB spreads where people crowd.
+- [ ] `ff1-ch16-q-59` Question (p. 810)
+  - Which is a sign of active tuberculosis?
+    - A broken bone
+    - Yellow skin
+    - **A cough lasting weeks, sometimes bringing up blood** (answer)
+    - Itchy eyes only
+  - Why: Active TB signs include fever, chills, painful breathing, cough for weeks, fatigue, weight loss and coughing up blood.
+  - Remember it: TB = the cough that won't quit.
+- [ ] `ff1-ch16-q-60` Question (p. 810)
+  - How long after a PPD skin test are TB results read?
+    - **48 to 72 hours** (answer)
+    - 1 month
+    - 2 weeks
+    - 1 hour
+  - Why: The PPD test places inactive bacteria under the skin; results come in 48 to 72 hours, and false positives occur.
+  - Remember it: PPD: check back in 2-3 days.
+- [ ] `ff1-ch16-q-61` Question (p. 811)
+  - Why does HIV pose less risk to responders than hepatitis or TB?
+    - **It survives only a short time outside the body** (answer)
+    - It spreads only by air
+    - It is always cured
+    - It does not exist in blood
+  - Why: HIV survives only a short time outside the body, so it poses less risk than hepatitis or TB.
+  - Remember it: HIV dies fast outside the body.
+- [ ] `ff1-ch16-q-62` Question (p. 811)
+  - What does MRSA stand for?
+    - Mild rash skin affliction
+    - **Methicillin-resistant Staphylococcus aureus** (answer)
+    - Multiple respiratory syndrome A
+    - Medical response safety alert
+  - Why: MRSA is methicillin-resistant Staphylococcus aureus, a multidrug-resistant organism.
+  - Remember it: MRSA = staph that shrugs off methicillin.
+- [ ] `ff1-ch16-q-63` Question (p. 811)
+  - MRSA abscesses are sometimes mistaken for what?
+    - Sunburn
+    - **Spider bites** (answer)
+    - Bruises
+    - Burns
+  - Why: MRSA abscesses can be mistaken for spider bites.
+  - Remember it: That 'spider bite' might be MRSA.
+- [ ] `ff1-ch16-q-64` Question (p. 811)
+  - To limit MRSA spread, what should be done with stethoscopes, BP cuffs and backboards?
+    - **Sanitize after each use** (answer)
+    - Replace yearly
+    - Clean once a month
+    - Store in the cab
+  - Why: Sanitize stethoscopes, blood pressure cuffs and backboards after each use.
+  - Remember it: Each use, each wipe.
+- [ ] `ff1-ch16-q-65` Question (p. 811)
+  - After an exposure, testing and treatment should follow what?
+    - **OSHA requirements and local SOPs** (answer)
+    - Personal preference
+    - Social media advice
+    - Hospital billing rules
+  - Why: Follow OSHA requirements and local SOPs for testing and treatment; results are compared to baselines.
+  - Remember it: Exposure follow-up: OSHA + SOPs.
+- [ ] `ff1-ch16-q-66` Question (p. 812)
+  - What should you do if the scene is unsafe for patient care?
+    - Wait for police only
+    - Leave the scene
+    - Treat the patient where they are
+    - **Relocate the patient before giving care** (answer)
+  - Why: If the scene is unsafe, move the patient to a safe place before giving care.
+  - Remember it: Unsafe scene? Move, then treat.
+- [ ] `ff1-ch16-q-67` Question (p. 812)
+  - What does ABC stand for in patient assessment?
+    - Assess, Bleed, Compress
+    - Alert, Blood, Cardiac
+    - **Airway, Breathing, Circulation** (answer)
+    - Ambulance, Bandage, CPR
+  - Why: ABC is Airway, Breathing, Circulation.
+  - Remember it: ABC: air in, air moves, blood moves.
+- [ ] `ff1-ch16-q-68` Question (p. 812)
+  - For an unresponsive patient who is not breathing or only gasping, what order is used?
+    - BCA
+    - No assessment
+    - **CAB: compressions come first** (answer)
+    - ABC
+  - Why: Unresponsive patients not breathing or with agonal breaths are assessed with CAB, starting compressions first.
+  - Remember it: No breath, no pulse: Compressions first (CAB).
+- [ ] `ff1-ch16-q-69` Question (p. 812)
+  - What are agonal respirations?
+    - Holding the breath
+    - **Irregular gasping breaths** (answer)
+    - Normal breathing
+    - Fast deep breathing
+  - Why: Agonal respirations are irregular gasping breaths, treated as not breathing.
+  - Remember it: Agonal = gasping, not real breathing.
+- [ ] `ff1-ch16-q-70` Question (p. 812)
+  - If a patient can talk and breathe without difficulty, what can you conclude?
+    - CPR is needed
+    - **The airway is clear** (answer)
+    - The patient is in shock
+    - The pulse is absent
+  - Why: A patient who can talk and breathe easily has a clear airway.
+  - Remember it: Talking = airway open.
+- [ ] `ff1-ch16-q-71` Question (p. 812)
+  - How do you check whether a patient is breathing?
+    - **Look at chest rise and fall, listen and feel for exhaled air near the nose** (answer)
+    - Check the pupils only
+    - Check the feet
+    - Ask a bystander
+  - Why: Put your ear near the nose, watch the chest rise and fall, and feel for exhaled air.
+  - Remember it: Look, listen, feel.
+- [ ] `ff1-ch16-q-72` Question (p. 813)
+  - Where is the pulse checked on an infant?
+    - Radial artery
+    - Femoral artery
+    - Carotid artery
+    - **Brachial artery** (answer)
+  - Why: For infants check the brachial pulse; for adults and children use the radial or carotid.
+  - Remember it: Infant = brachial (upper arm).
+- [ ] `ff1-ch16-q-73` Question (p. 813)
+  - If no radial pulse is found on an adult, what should you do?
+    - Declare the patient pulseless
+    - Elevate the legs
+    - Start an IV
+    - **Check the carotid pulse** (answer)
+  - Why: The radial pulse needs stronger blood flow than the carotid, so check the carotid before deciding there is no pulse.
+  - Remember it: No wrist pulse? Check the neck.
+- [ ] `ff1-ch16-q-74` Question (p. 813)
+  - What is clinical death?
+    - Fainting
+    - Organs irreversibly damaged
+    - A coma
+    - **The heart has stopped and the patient is not breathing** (answer)
+  - Why: Clinical death is when the heart stops and breathing stops.
+  - Remember it: Clinical death = heart and breath stopped, still a chance.
+- [ ] `ff1-ch16-q-75` Question (p. 814)
+  - What is biological death?
+    - When breathing slows
+    - **When organs are irreversibly damaged and the patient cannot be revived** (answer)
+    - When the heart briefly stops
+    - When the patient faints
+  - Why: Biological death is irreversible organ damage with no chance of revival.
+  - Remember it: Biological = beyond bringing back.
+- [ ] `ff1-ch16-q-76` Question (p. 814)
+  - What is defibrillation?
+    - Giving rescue breaths
+    - Pressing on the chest
+    - Applying a tourniquet
+    - **Delivering an outside electrical stimulus to the heart** (answer)
+  - Why: Defibrillation is an outside electrical stimulus to the heart.
+  - Remember it: Defib = the shock.
+- [ ] `ff1-ch16-q-77` Question (p. 814)
+  - How does cardiocerebral resuscitation (CCR) differ from CPR?
+    - CCR uses only rescue breaths
+    - CCR uses no compressions
+    - **CCR uses continuous compressions without rescue breaths** (answer)
+    - CCR is only for infants
+  - Why: CCR uses unrelenting compressions with no rescue breaths in the first minutes after a witnessed, unexpected arrest.
+  - Remember it: CCR = Compressions, Compressions, Repeat.
+- [ ] `ff1-ch16-q-78` Question (p. 814)
+  - Who decides whether firefighters perform CPR or CCR?
+    - **The AHJ** (answer)
+    - The first bystander
+    - The patient's family
+    - The hospital billing office
+  - Why: The AHJ determines whether CPR or CCR is used.
+  - Remember it: CPR or CCR? Your AHJ picks.
+- [ ] `ff1-ch16-q-79` Question (p. 814)
+  - Which organizations set the CPR standards referenced?
+    - **American Heart Association and American Red Cross** (answer)
+    - CDC and FDA
+    - NFPA and OSHA
+    - FEMA and DOT
+  - Why: CPR standards come from the American Heart Association and the American Red Cross.
+  - Remember it: CPR rules: Heart Association + Red Cross.
+- [ ] `ff1-ch16-q-80` Question (p. 814)
+  - What does an AED do?
+    - Takes blood pressure only
+    - Performs compressions automatically
+    - Gives medication
+    - **Determines whether a shock is needed and instructs the user** (answer)
+  - Why: An AED instructs the user, decides if a shock is needed, and the user pushes the button to deliver it.
+  - Remember it: AED talks, decides, you push.
+- [ ] `ff1-ch16-q-81` Question (p. 815)
+  - When should an AED be used on a patient in cardiac arrest?
+    - Never by firefighters
+    - Only at the hospital
+    - **As soon as it is available** (answer)
+    - Only after 30 minutes of CPR
+  - Why: Use the AED as soon as it is available and follow its prompts.
+  - Remember it: AED here? Use it now.
+- [ ] `ff1-ch16-q-82` Question (p. 815)
+  - If an AED arrives while CPR is in progress, what should happen?
+    - Remove the patient's shirt only
+    - Stop all care until the AED is explained
+    - **Attach the AED and continue care, following its prompts** (answer)
+    - Ignore the AED
+  - Why: Attach the AED, continue care and follow the prompts after it analyzes.
+  - Remember it: AED arrives: attach and keep going.
+- [ ] `ff1-ch16-q-83` Question (p. 815)
+  - Chest compressions work by squeezing the heart between which two structures?
+    - The lungs and the liver
+    - **The sternum and the spine** (answer)
+    - The collarbones
+    - The ribs and the stomach
+  - Why: Compressions squeeze the heart between the sternum and the spine.
+  - Remember it: Heart sandwich: sternum on top, spine below.
+- [ ] `ff1-ch16-q-84` Question (p. 815)
+  - Which is a sign that CPR should not be started?
+    - The patient has no pulse
+    - The patient is unresponsive
+    - The patient is not breathing
+    - **Rigor mortis and lividity** (answer)
+  - Why: Do not start CPR with signs of irreversible death such as rigor mortis and lividity, decomposition or wounds incompatible with life.
+  - Remember it: Stiff and pooled blood = too late for CPR.
+- [ ] `ff1-ch16-q-85` Question (p. 816)
+  - If an adult in cardiac arrest is found on a bed, what should you do before compressions?
+    - **Move the patient to the floor** (answer)
+    - Raise the bed
+    - Sit the patient up
+    - Compress on the bed
+  - Why: Compressions need a hard surface, so move the patient from a bed to the floor.
+  - Remember it: Soft bed, weak CPR: get them on the floor.
+- [ ] `ff1-ch16-q-86` Question (p. 816)
+  - How long should you take to check an adult's carotid pulse before starting compressions?
+    - No check is done
+    - 1 minute
+    - **Within 10 seconds** (answer)
+    - 2 minutes
+  - Why: Check the carotid pulse within 10 seconds; if none, start compressions.
+  - Remember it: Pulse check: 10 seconds max.
+- [ ] `ff1-ch16-q-87` Question (p. 816)
+  - Where are the hands placed for adult chest compressions?
+    - On the stomach
+    - On the collarbone
+    - **In the center of the chest between the nipples** (answer)
+    - On the left side of the ribs
+  - Why: Place one hand on top of the other in the center of the chest between the nipples.
+  - Remember it: Bullseye: center chest, nipple line.
+- [ ] `ff1-ch16-q-88` Question (p. 816)
+  - How deep should adult chest compressions be?
+    - About 1 inch
+    - 4 inches
+    - As deep as possible
+    - **2 to 2.4 inches (50 to 60 mm)** (answer)
+  - Why: Adult compressions should depress the sternum 2 to 2.4 inches (50 to 60 mm), no farther.
+  - Remember it: Adult: two-ish inches.
+- [ ] `ff1-ch16-q-89` Question (p. 816)
+  - What body position should the rescuer use for adult compressions?
+    - Standing up
+    - **Straight arms, locked elbows, shoulders directly over hands** (answer)
+    - Bent elbows, shoulders behind hands
+    - Kneeling far from the patient
+  - Why: Straighten the arms, lock the elbows and keep the shoulders directly over the hands.
+  - Remember it: Lock and stack: elbows straight, shoulders over hands.
+- [ ] `ff1-ch16-q-90` Question (p. 817)
+  - What compression rate is used for adults, children and infants?
+    - 80 to 100 per minute
+    - 140 to 160 per minute
+    - 60 to 80 per minute
+    - **100 to 120 per minute** (answer)
+  - Why: Compressions are delivered at 100 to 120 per minute for all ages.
+  - Remember it: 100-120: every age, same beat.
+- [ ] `ff1-ch16-q-91` Question (p. 817)
+  - Why should the chest recoil completely between compressions?
+    - To prevent rib fractures
+    - **To let the heart fill with blood** (answer)
+    - To check the pulse
+    - To rest the rescuer
+  - Why: Full recoil lets the heart refill; keep elbows locked and hands in place.
+  - Remember it: Let it rise so the heart refills.
+- [ ] `ff1-ch16-q-92` Question (p. 817)
+  - Why should rescuers rotate who performs compressions?
+    - To check the pulse
+    - To share credit
+    - Because the AED says so
+    - **To prevent exhaustion** (answer)
+  - Why: Rotate compressors as needed to prevent exhaustion.
+  - Remember it: Tired hands, weak pumps: switch.
+- [ ] `ff1-ch16-q-93` Question (p. 817)
+  - What should be used when performing mouth-to-mouth resuscitation?
+    - Gloves only
+    - A towel
+    - **A barrier device such as a pocket mask or one-way valve mask** (answer)
+    - Nothing
+  - Why: Use a personal protective barrier device such as a pocket mask or one-way valve mask.
+  - Remember it: Breaths through a barrier.
+- [ ] `ff1-ch16-q-94` Question (p. 817)
+  - If you feel ribs break during compressions, what should you do?
+    - **Continue; it is common and a sign of quality compressions** (answer)
+    - Press harder
+    - Switch to the stomach
+    - Stop CPR immediately
+  - Why: Breaking ribs is common and a sign of quality compressions, so keep going.
+  - Remember it: Crack means you're deep enough: keep going.
+- [ ] `ff1-ch16-q-95` Question (p. 818)
+  - Chest compressions for children apply to which age range?
+    - Over 18
+    - Ages 12 to 18
+    - Birth to 6 months
+    - **Ages 1 to about 12** (answer)
+  - Why: Child compressions apply to ages 1 to about 12.
+  - Remember it: Child CPR: 1 to 12.
+- [ ] `ff1-ch16-q-96` Question (p. 818)
+  - For a smaller child, how many hands are used for compressions?
+    - A fist
+    - Two fingers
+    - Two hands always
+    - **One hand** (answer)
+  - Why: Smaller children get one-handed compressions; larger children can get two hands like adults.
+  - Remember it: Small kid, one hand.
+- [ ] `ff1-ch16-q-97` Question (p. 818)
+  - How deep should compressions be on a child?
+    - Half an inch
+    - **About one-third of the chest depth, about 2 inches (50 mm)** (answer)
+    - One-half of the chest depth
+    - 4 inches
+  - Why: Compress a child's chest about one-third of its depth, about 2 inches (50 mm).
+  - Remember it: Child: one-third, about 2 inches.
+- [ ] `ff1-ch16-q-98` Question (p. 818)
+  - In child CPR, how often are two rescue breaths given?
+    - Every 100 compressions
+    - Every 10 compressions
+    - **Every 30 compressions** (answer)
+    - Never
+  - Why: Give two breaths every thirty compressions.
+  - Remember it: 30 and 2.
+- [ ] `ff1-ch16-q-99` Question (p. 818)
+  - What is the most common cause of cardiac arrest in infants?
+    - **Airway obstruction** (answer)
+    - Burns
+    - Heart disease
+    - Drowning
+  - Why: Most infant cardiac arrests are caused by airway obstructions, so check the mouth first.
+  - Remember it: Infant arrest? Think airway first.
 

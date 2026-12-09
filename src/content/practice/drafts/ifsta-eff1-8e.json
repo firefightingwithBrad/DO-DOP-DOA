@@ -29118,5 +29118,4773 @@
     ],
     "answerId": "a",
     "explanation": "Shower immediately and clean gear and apparatus interiors afterward."
+  },
+  {
+    "id": "ff1-ch16-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 801"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under NFPA 1010, who is responsible for training firefighters to an EMS level?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The local hospital"
+      },
+      {
+        "id": "b",
+        "text": "The authority having jurisdiction (AHJ)"
+      },
+      {
+        "id": "c",
+        "text": "Each firefighter individually"
+      },
+      {
+        "id": "d",
+        "text": "The state EMS director only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The AHJ is responsible for training firefighters to one of the EMS levels."
+  },
+  {
+    "id": "ff1-ch16-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 801"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When a firefighter arrives at a medical call, which is part of the first actions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Driving the patient to the hospital"
+      },
+      {
+        "id": "b",
+        "text": "Starting an IV"
+      },
+      {
+        "id": "c",
+        "text": "Size-up and evaluating scene safety"
+      },
+      {
+        "id": "d",
+        "text": "Calling the patient's family"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "On arrival a firefighter sizes up the scene, checks safety and recognizes the need for more advanced care."
+  },
+  {
+    "id": "ff1-ch16-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum EMS level of care for entry-level firefighters?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "First aid provider"
+      },
+      {
+        "id": "b",
+        "text": "EMT"
+      },
+      {
+        "id": "c",
+        "text": "Advanced EMT"
+      },
+      {
+        "id": "d",
+        "text": "Paramedic"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "First aid provider is the minimum EMS level for entry-level firefighters."
+  },
+  {
+    "id": "ff1-ch16-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which skill is part of first aid provider training?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Starting IV fluids"
+      },
+      {
+        "id": "b",
+        "text": "Giving narcotics"
+      },
+      {
+        "id": "c",
+        "text": "Intubation"
+      },
+      {
+        "id": "d",
+        "text": "AED operations"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "First aid providers are trained in infection control, CPR, CCR, AED operations, bleeding control and shock control."
+  },
+  {
+    "id": "ff1-ch16-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary function of an emergency medical responder (medical first responder)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Supervise paramedics"
+      },
+      {
+        "id": "b",
+        "text": "Maintain life until more highly trained personnel arrive"
+      },
+      {
+        "id": "c",
+        "text": "Perform surgery in the field"
+      },
+      {
+        "id": "d",
+        "text": "Transport patients to the hospital"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The EMR keeps the patient alive until more highly trained personnel arrive; EMRs usually don't transport."
+  },
+  {
+    "id": "ff1-ch16-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Are emergency medical responders usually responsible for transporting patients to the hospital?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Usually not"
+      },
+      {
+        "id": "b",
+        "text": "Yes, always"
+      },
+      {
+        "id": "c",
+        "text": "Only for cardiac arrest"
+      },
+      {
+        "id": "d",
+        "text": "Only at night"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "EMRs have basic training and equipment and are usually not responsible for patient transport."
+  },
+  {
+    "id": "ff1-ch16-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which level of EMS provider generally provides basic life support (BLS) in most jurisdictions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Medical control physician"
+      },
+      {
+        "id": "b",
+        "text": "Emergency medical technician (EMT)"
+      },
+      {
+        "id": "c",
+        "text": "First aid provider"
+      },
+      {
+        "id": "d",
+        "text": "Paramedic"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In most jurisdictions the EMT provides basic life support."
+  },
+  {
+    "id": "ff1-ch16-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which task is generally expected of an EMT but not listed for a first aid provider?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Using suction and oxygen to support breathing"
+      },
+      {
+        "id": "b",
+        "text": "Calling dispatch"
+      },
+      {
+        "id": "c",
+        "text": "Wearing gloves"
+      },
+      {
+        "id": "d",
+        "text": "Handwashing"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "EMTs use equipment such as suction and oxygen, obtain vital signs and immobilize fractures."
+  },
+  {
+    "id": "ff1-ch16-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which EMS level provides the highest level of patient care?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Advanced EMT"
+      },
+      {
+        "id": "b",
+        "text": "EMT"
+      },
+      {
+        "id": "c",
+        "text": "Emergency medical responder"
+      },
+      {
+        "id": "d",
+        "text": "Paramedic"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Paramedics provide the highest level of patient care in EMS."
+  },
+  {
+    "id": "ff1-ch16-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which skill is performed by paramedics rather than EMTs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Taking off soiled gloves"
+      },
+      {
+        "id": "b",
+        "text": "Managing an airway including intubation"
+      },
+      {
+        "id": "c",
+        "text": "Checking scene safety"
+      },
+      {
+        "id": "d",
+        "text": "Applying direct pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Paramedic skills include airway management with intubation and giving IV fluids and narcotics per orders."
+  },
+  {
+    "id": "ff1-ch16-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are chest compressions performed on an infant?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With the heel of one hand"
+      },
+      {
+        "id": "b",
+        "text": "With the thumb only"
+      },
+      {
+        "id": "c",
+        "text": "With both hands"
+      },
+      {
+        "id": "d",
+        "text": "With the index and middle fingers of one hand"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Infant compressions use the index and middle fingers of one hand."
+  },
+  {
+    "id": "ff1-ch16-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How deep are infant chest compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 0.5 inch"
+      },
+      {
+        "id": "b",
+        "text": "About 2.4 inches"
+      },
+      {
+        "id": "c",
+        "text": "About 3 inches"
+      },
+      {
+        "id": "d",
+        "text": "About 1.5 inches (38 mm), one-third of the torso"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Compress an infant's chest one-third the depth of the torso, about 1.5 inches (38 mm)."
+  },
+  {
+    "id": "ff1-ch16-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What age is considered an infant for CPR?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Under 1 year old"
+      },
+      {
+        "id": "b",
+        "text": "Under 12 years old"
+      },
+      {
+        "id": "c",
+        "text": "Under 3 years old"
+      },
+      {
+        "id": "d",
+        "text": "Under 5 years old"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An infant is a patient less than one year old."
+  },
+  {
+    "id": "ff1-ch16-q-103",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the main way to tell that CPR or CCR is working?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bystanders leave"
+      },
+      {
+        "id": "b",
+        "text": "The rescuer is tired"
+      },
+      {
+        "id": "c",
+        "text": "The AED turns off"
+      },
+      {
+        "id": "d",
+        "text": "The patient regains consciousness or begins to move"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The main sign of success is the patient regaining consciousness or moving."
+  },
+  {
+    "id": "ff1-ch16-q-104",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Once CPR or CCR is started, which event allows it to stop?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The rescuer gets bored"
+      },
+      {
+        "id": "b",
+        "text": "A medical control physician instructs you to stop"
+      },
+      {
+        "id": "c",
+        "text": "A bystander asks"
+      },
+      {
+        "id": "d",
+        "text": "Ten minutes pass"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Continue until the patient moves, has a pulse, breathes, care is handed to someone with more training, or a medical control physician says stop."
+  },
+  {
+    "id": "ff1-ch16-q-105",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is definitive care?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Comprehensive care for a broad range of injuries beyond initial assessment and resuscitation"
+      },
+      {
+        "id": "b",
+        "text": "The first aid given at the scene"
+      },
+      {
+        "id": "c",
+        "text": "A bandage"
+      },
+      {
+        "id": "d",
+        "text": "CPR only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Definitive care is comprehensive care beyond initial assessment and resuscitation, given at a care facility."
+  },
+  {
+    "id": "ff1-ch16-q-106",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When stopping CPR without patient response, what should rescuers remember about family and bystanders?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ask them to leave immediately"
+      },
+      {
+        "id": "b",
+        "text": "Ignore them"
+      },
+      {
+        "id": "c",
+        "text": "Have them do compressions"
+      },
+      {
+        "id": "d",
+        "text": "They may be angry or emotional; speak calmly"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Family may react with anger or emotion; speak calmly and keep their feelings in mind."
+  },
+  {
+    "id": "ff1-ch16-q-107",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the two types of bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Red and blue"
+      },
+      {
+        "id": "b",
+        "text": "Fast and slow"
+      },
+      {
+        "id": "c",
+        "text": "External and internal"
+      },
+      {
+        "id": "d",
+        "text": "Major and minor"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Bleeding is either external or internal."
+  },
+  {
+    "id": "ff1-ch16-q-108",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of wound is made by scraping the skin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Amputation"
+      },
+      {
+        "id": "b",
+        "text": "Laceration"
+      },
+      {
+        "id": "c",
+        "text": "Abrasion"
+      },
+      {
+        "id": "d",
+        "text": "Puncture"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "An abrasion is a scraping wound; a laceration is a cut and a puncture is a piercing wound."
+  },
+  {
+    "id": "ff1-ch16-q-109",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of wound is a cut in the skin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bruise"
+      },
+      {
+        "id": "b",
+        "text": "Abrasion"
+      },
+      {
+        "id": "c",
+        "text": "Puncture"
+      },
+      {
+        "id": "d",
+        "text": "Laceration"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A laceration is a cutting wound."
+  },
+  {
+    "id": "ff1-ch16-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When a paramedic is out of contact with a physician, what should guide treatment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The patient's family"
+      },
+      {
+        "id": "b",
+        "text": "Standard of care protocols"
+      },
+      {
+        "id": "c",
+        "text": "The fire chief's preference"
+      },
+      {
+        "id": "d",
+        "text": "Bystander advice"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Paramedics use proper judgment and standard of care protocols when out of contact with a physician."
+  },
+  {
+    "id": "ff1-ch16-q-110",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Arterial blood is bright red because of what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Carbon dioxide"
+      },
+      {
+        "id": "b",
+        "text": "Its low pressure"
+      },
+      {
+        "id": "c",
+        "text": "Its large amount of oxygen"
+      },
+      {
+        "id": "d",
+        "text": "Waste products"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Arterial blood carries a large amount of oxygen, making it bright red."
+  },
+  {
+    "id": "ff1-ch16-q-111",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Arterial bleeding typically looks like what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clear fluid"
+      },
+      {
+        "id": "b",
+        "text": "Dark red, slow flow"
+      },
+      {
+        "id": "c",
+        "text": "Bright red, spurting or pulsing with each heartbeat"
+      },
+      {
+        "id": "d",
+        "text": "A slow ooze"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Arterial bleeding is bright red and spurts or pulses with each heart contraction."
+  },
+  {
+    "id": "ff1-ch16-q-112",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should there be no delay transporting a patient with arterial bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always stops on its own"
+      },
+      {
+        "id": "b",
+        "text": "It sometimes cannot be stopped without surgery"
+      },
+      {
+        "id": "c",
+        "text": "It is not serious"
+      },
+      {
+        "id": "d",
+        "text": "The ambulance is faster than CPR"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Some arterial bleeding can only be stopped by surgery, so transport without delay."
+  },
+  {
+    "id": "ff1-ch16-q-113",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is venous bleeding usually easier to control than arterial bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Veins carry more oxygen"
+      },
+      {
+        "id": "b",
+        "text": "Blood moves through veins in a slow, steady flow"
+      },
+      {
+        "id": "c",
+        "text": "Veins have no blood"
+      },
+      {
+        "id": "d",
+        "text": "Veins are bigger"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Veins carry blood back to the heart in a slow, steady flow, so venous bleeding is easier to control."
+  },
+  {
+    "id": "ff1-ch16-q-114",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What color is venous blood compared with arterial blood?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Much darker"
+      },
+      {
+        "id": "b",
+        "text": "The same"
+      },
+      {
+        "id": "c",
+        "text": "Clear"
+      },
+      {
+        "id": "d",
+        "text": "Brighter red"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Venous blood is much darker because its oxygen has been used by the cells."
+  },
+  {
+    "id": "ff1-ch16-q-115",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are capillaries?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Small vessels between arteries and veins where oxygen and nutrients are delivered"
+      },
+      {
+        "id": "b",
+        "text": "Heart valves"
+      },
+      {
+        "id": "c",
+        "text": "The largest arteries"
+      },
+      {
+        "id": "d",
+        "text": "Nerves"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Capillaries connect arteries and veins and exchange oxygen, nutrients and waste with cells."
+  },
+  {
+    "id": "ff1-ch16-q-116",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the main concern with capillary bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It causes shock in minutes"
+      },
+      {
+        "id": "b",
+        "text": "It cannot stop"
+      },
+      {
+        "id": "c",
+        "text": "Infection, so it should be cleaned and bandaged"
+      },
+      {
+        "id": "d",
+        "text": "It spurts"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Capillary bleeding often oozes and may stop on its own, but the wound should be cleaned and bandaged to prevent infection."
+  },
+  {
+    "id": "ff1-ch16-q-117",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What minimum PPE should be worn when treating uncontrolled bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "Gloves and eye protection"
+      },
+      {
+        "id": "c",
+        "text": "Helmet only"
+      },
+      {
+        "id": "d",
+        "text": "SCBA"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Wear gloves and eye protection at a minimum for uncontrolled bleeding."
+  },
+  {
+    "id": "ff1-ch16-q-118",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who introduced the Stop the Bleed program in 2017?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "FEMA"
+      },
+      {
+        "id": "b",
+        "text": "NFPA"
+      },
+      {
+        "id": "c",
+        "text": "The American Heart Association"
+      },
+      {
+        "id": "d",
+        "text": "The American College of Surgeons"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The American College of Surgeons introduced Stop the Bleed in 2017."
+  },
+  {
+    "id": "ff1-ch16-q-119",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under the Stop the Bleed program, which bleeding treatment was dropped?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Elevation"
+      },
+      {
+        "id": "b",
+        "text": "Direct pressure"
+      },
+      {
+        "id": "c",
+        "text": "Packing the wound"
+      },
+      {
+        "id": "d",
+        "text": "Tourniquets"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Elevation was dropped and tourniquet use received more emphasis."
+  },
+  {
+    "id": "ff1-ch16-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What training does a paramedic position require?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Online video only"
+      },
+      {
+        "id": "b",
+        "text": "On-the-job only"
+      },
+      {
+        "id": "c",
+        "text": "Classroom only"
+      },
+      {
+        "id": "d",
+        "text": "Classroom, practical instruction and a field internship"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Paramedic training requires classroom and practical instruction plus a field internship."
+  },
+  {
+    "id": "ff1-ch16-q-120",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under Stop the Bleed, what is the number one cause of preventable death from trauma?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Burns"
+      },
+      {
+        "id": "b",
+        "text": "Smoke inhalation"
+      },
+      {
+        "id": "c",
+        "text": "Falls"
+      },
+      {
+        "id": "d",
+        "text": "Uncontrolled bleeding"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Uncontrolled bleeding is the leading cause of preventable trauma death."
+  },
+  {
+    "id": "ff1-ch16-q-121",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Without a trauma kit, how does a rescuer control bleeding under Stop the Bleed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use clean clothes to pack the wound and bind it"
+      },
+      {
+        "id": "b",
+        "text": "Wait for EMS"
+      },
+      {
+        "id": "c",
+        "text": "Pour water on it"
+      },
+      {
+        "id": "d",
+        "text": "Use a belt as a tourniquet only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Without a kit, use available clean clothes to pack and bind the wound."
+  },
+  {
+    "id": "ff1-ch16-q-122",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the first and most commonly used method to control bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tourniquet"
+      },
+      {
+        "id": "b",
+        "text": "Direct pressure"
+      },
+      {
+        "id": "c",
+        "text": "Ice"
+      },
+      {
+        "id": "d",
+        "text": "Elevation"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Direct pressure is the first and most common bleeding control method."
+  },
+  {
+    "id": "ff1-ch16-q-123",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If blood soaks through a dressing, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rinse the wound"
+      },
+      {
+        "id": "b",
+        "text": "Remove it and start over"
+      },
+      {
+        "id": "c",
+        "text": "Stop applying pressure"
+      },
+      {
+        "id": "d",
+        "text": "Add more dressings on top without removing the soiled ones"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Add dressings on top without removing the soaked ones, and keep pressure on."
+  },
+  {
+    "id": "ff1-ch16-q-124",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For a major wound, what is done before applying pressure with both hands?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Apply ice"
+      },
+      {
+        "id": "b",
+        "text": "Elevate the limb"
+      },
+      {
+        "id": "c",
+        "text": "Pack the wound with dressing"
+      },
+      {
+        "id": "d",
+        "text": "Clean the wound with alcohol"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Pack (stuff) the wound with gauze, hemostatic gauze or clean cloth, then press with both hands."
+  },
+  {
+    "id": "ff1-ch16-q-125",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 822"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For severe or arterial bleeding, when should direct pressure be applied?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Immediately with a gloved hand"
+      },
+      {
+        "id": "b",
+        "text": "Only after a tourniquet"
+      },
+      {
+        "id": "c",
+        "text": "After finding dressings"
+      },
+      {
+        "id": "d",
+        "text": "After transport"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Apply direct pressure with a gloved hand immediately; add dressings once they are ready."
+  },
+  {
+    "id": "ff1-ch16-q-126",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 822"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far above the wound should a tourniquet be placed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Directly on the wound"
+      },
+      {
+        "id": "b",
+        "text": "Below the wound"
+      },
+      {
+        "id": "c",
+        "text": "2 to 3 inches (50 to 77 mm) above the wound"
+      },
+      {
+        "id": "d",
+        "text": "12 inches above"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Place the tourniquet 2 to 3 inches above the wound, not around a joint."
+  },
+  {
+    "id": "ff1-ch16-q-127",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 822"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should a tourniquet NOT be placed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the thigh"
+      },
+      {
+        "id": "b",
+        "text": "Above the wound"
+      },
+      {
+        "id": "c",
+        "text": "On the upper arm"
+      },
+      {
+        "id": "d",
+        "text": "Around a joint"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Do not place a tourniquet around a joint; if needed, go above the joint."
+  },
+  {
+    "id": "ff1-ch16-q-128",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 822"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the rod used to tighten a tourniquet called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Splint"
+      },
+      {
+        "id": "b",
+        "text": "Windlass"
+      },
+      {
+        "id": "c",
+        "text": "Clamp"
+      },
+      {
+        "id": "d",
+        "text": "Dressing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A rod, called a windlass, is inserted and twisted until bleeding stops."
+  },
+  {
+    "id": "ff1-ch16-q-129",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 822"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After applying a tourniquet, what must be recorded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The time it was applied"
+      },
+      {
+        "id": "b",
+        "text": "The weather"
+      },
+      {
+        "id": "c",
+        "text": "The color of the tourniquet"
+      },
+      {
+        "id": "d",
+        "text": "The patient's address"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Note the time the tourniquet was applied, on the tourniquet or the patient's forehead."
+  },
+  {
+    "id": "ff1-ch16-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which describes the role of the advanced EMT?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Same duties as a first aid provider"
+      },
+      {
+        "id": "b",
+        "text": "More intensive duties for acute management and transport of critically injured or ill patients"
+      },
+      {
+        "id": "c",
+        "text": "Only drives the ambulance"
+      },
+      {
+        "id": "d",
+        "text": "Only does paperwork"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Advanced EMTs have more training and equipment for acute management and transport of critically ill or injured patients."
+  },
+  {
+    "id": "ff1-ch16-q-130",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is internal bleeding dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Body spaces can hold a lot of blood before there is any sign"
+      },
+      {
+        "id": "b",
+        "text": "It stops on its own"
+      },
+      {
+        "id": "c",
+        "text": "It never causes shock"
+      },
+      {
+        "id": "d",
+        "text": "It is always visible"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Body spaces can hold a large amount of blood before the problem shows."
+  },
+  {
+    "id": "ff1-ch16-q-131",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a sign of possible internal bleeding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Warm, dry skin"
+      },
+      {
+        "id": "b",
+        "text": "A runny nose from allergies"
+      },
+      {
+        "id": "c",
+        "text": "Normal stool"
+      },
+      {
+        "id": "d",
+        "text": "Vomit that looks like coffee grounds"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Signs include bruising of the torso, bleeding from openings, bloody stool or urine, rigid abdomen, coffee-ground vomit and cool, pale, clammy skin."
+  },
+  {
+    "id": "ff1-ch16-q-132",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should patients with signs of internal bleeding be treated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Have them walk around"
+      },
+      {
+        "id": "b",
+        "text": "Send them home"
+      },
+      {
+        "id": "c",
+        "text": "Treat for shock and transport immediately by ambulance"
+      },
+      {
+        "id": "d",
+        "text": "Give them food"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Treat for shock and transport immediately by ambulance."
+  },
+  {
+    "id": "ff1-ch16-q-133",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is shock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An electrical injury only"
+      },
+      {
+        "id": "b",
+        "text": "A fever"
+      },
+      {
+        "id": "c",
+        "text": "A strong emotional reaction"
+      },
+      {
+        "id": "d",
+        "text": "The body cannot supply enough blood to vital organs"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Shock is when the body can't supply enough blood to vital organs to keep them working."
+  },
+  {
+    "id": "ff1-ch16-q-134",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which are the most common types of shock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Anaphylactic, emotional and chemical"
+      },
+      {
+        "id": "b",
+        "text": "Hypovolemic, cardiogenic and neurogenic"
+      },
+      {
+        "id": "c",
+        "text": "Respiratory, metabolic and spinal"
+      },
+      {
+        "id": "d",
+        "text": "Septic, thermal and electric"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The most common types are hypovolemic, cardiogenic and neurogenic."
+  },
+  {
+    "id": "ff1-ch16-q-135",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Anaphylactic shock is caused by what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Head injury"
+      },
+      {
+        "id": "b",
+        "text": "Heart attack"
+      },
+      {
+        "id": "c",
+        "text": "Severe allergic reaction"
+      },
+      {
+        "id": "d",
+        "text": "Severe infection"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Anaphylactic shock comes from a severe allergic reaction."
+  },
+  {
+    "id": "ff1-ch16-q-136",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Hypovolemic shock is described as what kind of issue?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A volume issue"
+      },
+      {
+        "id": "b",
+        "text": "A pump issue"
+      },
+      {
+        "id": "c",
+        "text": "A container issue"
+      },
+      {
+        "id": "d",
+        "text": "An infection issue"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Hypovolemic shock is a volume issue: the amount of blood is substantially reduced."
+  },
+  {
+    "id": "ff1-ch16-q-137",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of shock accounts for the majority of shock cases?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hypovolemic"
+      },
+      {
+        "id": "b",
+        "text": "Septic"
+      },
+      {
+        "id": "c",
+        "text": "Anaphylactic"
+      },
+      {
+        "id": "d",
+        "text": "Neurogenic"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Most shock is due to hypovolemia."
+  },
+  {
+    "id": "ff1-ch16-q-138",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Cardiogenic shock is described as what kind of issue?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An allergy issue"
+      },
+      {
+        "id": "b",
+        "text": "A pump issue"
+      },
+      {
+        "id": "c",
+        "text": "A volume issue"
+      },
+      {
+        "id": "d",
+        "text": "A container issue"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In cardiogenic shock the heart can't pump enough blood: a pump issue."
+  },
+  {
+    "id": "ff1-ch16-q-139",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Neurogenic shock is described as what kind of issue?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A breathing issue"
+      },
+      {
+        "id": "b",
+        "text": "A pump issue"
+      },
+      {
+        "id": "c",
+        "text": "A container issue"
+      },
+      {
+        "id": "d",
+        "text": "A volume issue"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Neurogenic shock is a container issue: vessels overexpand and blood pressure drops."
+  },
+  {
+    "id": "ff1-ch16-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Since about when has EMS had formal recognition in the United States?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The 1880s"
+      },
+      {
+        "id": "b",
+        "text": "The 1920s"
+      },
+      {
+        "id": "c",
+        "text": "The 1960s"
+      },
+      {
+        "id": "d",
+        "text": "The 2000s"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "EMS has only had formal recognition since the 1960s, though the fire service has long provided emergency care."
+  },
+  {
+    "id": "ff1-ch16-q-140",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are common causes of neurogenic shock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Food allergies"
+      },
+      {
+        "id": "b",
+        "text": "Blood loss from a cut"
+      },
+      {
+        "id": "c",
+        "text": "Severe infection"
+      },
+      {
+        "id": "d",
+        "text": "Spinal trauma and head injuries"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Neurogenic shock commonly results from spinal trauma and head injuries."
+  },
+  {
+    "id": "ff1-ch16-q-141",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Septic shock results from what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A severe infection"
+      },
+      {
+        "id": "b",
+        "text": "Dehydration"
+      },
+      {
+        "id": "c",
+        "text": "An insect sting"
+      },
+      {
+        "id": "d",
+        "text": "A broken leg"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sepsis is the result of a severe infection."
+  },
+  {
+    "id": "ff1-ch16-q-142",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is tachycardia?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "High fever"
+      },
+      {
+        "id": "b",
+        "text": "Slow breathing"
+      },
+      {
+        "id": "c",
+        "text": "Rapid heart rate"
+      },
+      {
+        "id": "d",
+        "text": "Low blood sugar"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tachycardia is a rapid heart rate, a sign of shock."
+  },
+  {
+    "id": "ff1-ch16-q-143",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is tachypnea?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Slow pulse"
+      },
+      {
+        "id": "b",
+        "text": "Dilated pupils"
+      },
+      {
+        "id": "c",
+        "text": "Rapid breathing"
+      },
+      {
+        "id": "d",
+        "text": "Rapid heart rate"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tachypnea is rapid breathing, a sign of shock."
+  },
+  {
+    "id": "ff1-ch16-q-144",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which skin condition is a sign of shock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dry, flushed skin"
+      },
+      {
+        "id": "b",
+        "text": "Hot, red skin"
+      },
+      {
+        "id": "c",
+        "text": "Pale, cool or moist skin"
+      },
+      {
+        "id": "d",
+        "text": "Normal warm skin"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Shock signs include pale, cool or moist skin."
+  },
+  {
+    "id": "ff1-ch16-q-145",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Confusion in a patient in shock is also called what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lividity"
+      },
+      {
+        "id": "b",
+        "text": "Altered mental status"
+      },
+      {
+        "id": "c",
+        "text": "Agonal respirations"
+      },
+      {
+        "id": "d",
+        "text": "Tachypnea"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Confusion is also known as altered mental status."
+  },
+  {
+    "id": "ff1-ch16-q-146",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 825"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should transport of a shock patient never be delayed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Paramedics cannot treat shock"
+      },
+      {
+        "id": "b",
+        "text": "Transport to a hospital is in most cases the best treatment for shock"
+      },
+      {
+        "id": "c",
+        "text": "Shock always resolves on scene"
+      },
+      {
+        "id": "d",
+        "text": "Hospitals require it"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Transport to a hospital is in most cases the best treatment, so advanced treatments should not delay it."
+  },
+  {
+    "id": "ff1-ch16-q-147",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 825"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a shock patient be positioned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sitting up"
+      },
+      {
+        "id": "b",
+        "text": "Standing"
+      },
+      {
+        "id": "c",
+        "text": "Face down"
+      },
+      {
+        "id": "d",
+        "text": "Lying on their back with feet elevated"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Position the patient on their back with feet elevated to support blood flow to vital organs."
+  },
+  {
+    "id": "ff1-ch16-q-148",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 825"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a blanket placed over a shock patient?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To maintain body temperature and prevent hypothermia"
+      },
+      {
+        "id": "b",
+        "text": "To hide injuries"
+      },
+      {
+        "id": "c",
+        "text": "To keep them from moving"
+      },
+      {
+        "id": "d",
+        "text": "To absorb blood"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Cover the patient with a blanket to hold body temperature and prevent hypothermia."
+  },
+  {
+    "id": "ff1-ch16-q-149",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 825"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When can oxygen be given to a shock patient?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always without question"
+      },
+      {
+        "id": "b",
+        "text": "Only after transport"
+      },
+      {
+        "id": "c",
+        "text": "Never"
+      },
+      {
+        "id": "d",
+        "text": "If within local protocols"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Oxygen should be provided if it is within local protocols."
+  },
+  {
+    "id": "ff1-ch16-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 803"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can fire department personnel often reach a medical call before EMS units?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire apparatus have bigger engines"
+      },
+      {
+        "id": "b",
+        "text": "Hospitals delay ambulances"
+      },
+      {
+        "id": "c",
+        "text": "EMS units are not allowed to use lights"
+      },
+      {
+        "id": "d",
+        "text": "There are usually more fire stations and apparatus than ambulances"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Most areas have many fire stations and apparatus but few ambulances, so the fire department often arrives first."
+  },
+  {
+    "id": "ff1-ch16-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In fire service-based EMS, how is ambulance staffing typically provided?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By hospital nurses"
+      },
+      {
+        "id": "b",
+        "text": "By firefighters cross-trained as EMTs, advanced EMTs or paramedics"
+      },
+      {
+        "id": "c",
+        "text": "By volunteers with no training"
+      },
+      {
+        "id": "d",
+        "text": "By police officers"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fire service-based EMS is usually staffed by firefighters cross-trained as EMTs, AEMTs or paramedics."
+  },
+  {
+    "id": "ff1-ch16-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is third-service EMS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hospital-owned ambulances"
+      },
+      {
+        "id": "b",
+        "text": "An organization separate from fire and police with its own administration and personnel"
+      },
+      {
+        "id": "c",
+        "text": "Air ambulances only"
+      },
+      {
+        "id": "d",
+        "text": "Ambulances run by the fire department"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Third-service EMS is separate from fire and police, with its own administration and personnel."
+  },
+  {
+    "id": "ff1-ch16-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In hospital-based EMS, where are patients typically transported?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To the contracted hospital"
+      },
+      {
+        "id": "b",
+        "text": "To a clinic only"
+      },
+      {
+        "id": "c",
+        "text": "To any hospital the patient chooses"
+      },
+      {
+        "id": "d",
+        "text": "To the fire station"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "In hospital-based EMS, personnel work at the hospital and patients usually go to that contracted hospital."
+  },
+  {
+    "id": "ff1-ch16-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where the fire department does not provide ambulance service, what is especially important?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never going on medical calls"
+      },
+      {
+        "id": "b",
+        "text": "Buying an ambulance"
+      },
+      {
+        "id": "c",
+        "text": "Training regularly with EMS personnel and keeping a good working relationship"
+      },
+      {
+        "id": "d",
+        "text": "Avoiding EMS crews"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Firefighters should train regularly with EMS and keep a good working relationship with them."
+  },
+  {
+    "id": "ff1-ch16-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What U.S. law regulates protected health information (PHI)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ADA"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1500"
+      },
+      {
+        "id": "c",
+        "text": "HIPAA"
+      },
+      {
+        "id": "d",
+        "text": "OSHA"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "HIPAA regulates the use, distribution and storage of PHI, with civil and criminal penalties."
+  },
+  {
+    "id": "ff1-ch16-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When are fire departments typically required to follow HIPAA regulations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only during fires"
+      },
+      {
+        "id": "b",
+        "text": "Only if they have a hospital"
+      },
+      {
+        "id": "c",
+        "text": "Never"
+      },
+      {
+        "id": "d",
+        "text": "When they provide medical care and bill electronically for services"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Departments that provide medical care and bill electronically are typically required to follow HIPAA."
+  },
+  {
+    "id": "ff1-ch16-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What penalties does HIPAA establish for noncompliance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "Only a warning letter"
+      },
+      {
+        "id": "c",
+        "text": "Civil and criminal penalties"
+      },
+      {
+        "id": "d",
+        "text": "Loss of driving privileges"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "HIPAA establishes civil and criminal penalties for noncompliance."
+  },
+  {
+    "id": "ff1-ch16-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A department bound by HIPAA must have which position?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A public information officer only"
+      },
+      {
+        "id": "b",
+        "text": "A designated privacy officer who provides compliance training"
+      },
+      {
+        "id": "c",
+        "text": "A hospital liaison"
+      },
+      {
+        "id": "d",
+        "text": "A safety officer for vehicles"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "HIPAA-bound departments must have a designated privacy officer who provides compliance training."
+  },
+  {
+    "id": "ff1-ch16-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With whom should a patient's PHI be shared without the patient's consent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Neighbors"
+      },
+      {
+        "id": "b",
+        "text": "Anyone who asks"
+      },
+      {
+        "id": "c",
+        "text": "Reporters"
+      },
+      {
+        "id": "d",
+        "text": "Only those with a legitimate need, such as EMS and hospital staff"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Share PHI only with those who have a legitimate need, like EMS personnel and hospital staff; other releases need patient consent."
+  },
+  {
+    "id": "ff1-ch16-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are pathogens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Types of PPE"
+      },
+      {
+        "id": "b",
+        "text": "Organisms that carry disease and can cause infection"
+      },
+      {
+        "id": "c",
+        "text": "Blood vessels"
+      },
+      {
+        "id": "d",
+        "text": "Cleaning chemicals"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Pathogens are organisms that carry disease and can cause infection; they live in body fluids."
+  },
+  {
+    "id": "ff1-ch16-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do airborne pathogens enter the body?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only through needles"
+      },
+      {
+        "id": "b",
+        "text": "Only through food"
+      },
+      {
+        "id": "c",
+        "text": "By inhaling an infected person's saliva from breathing, talking, coughing or sneezing"
+      },
+      {
+        "id": "d",
+        "text": "Through the feet"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Airborne pathogens enter by inhalation of saliva droplets from breathing, talking, coughing or sneezing."
+  },
+  {
+    "id": "ff1-ch16-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a route of exposure to communicable disease?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The eyes, nose or mouth"
+      },
+      {
+        "id": "b",
+        "text": "Intact skin on the back"
+      },
+      {
+        "id": "c",
+        "text": "Fingernails that are trimmed"
+      },
+      {
+        "id": "d",
+        "text": "Hair"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Exposure routes include open wounds, cuts and sores, and contact with the eyes, nose or mouth."
+  },
+  {
+    "id": "ff1-ch16-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does body substance isolation (BSI) include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Handwashing, proper PPE use, and proper disposal or cleaning of soiled items"
+      },
+      {
+        "id": "b",
+        "text": "Only wearing gloves"
+      },
+      {
+        "id": "c",
+        "text": "Only vaccines"
+      },
+      {
+        "id": "d",
+        "text": "Only isolating the patient"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "BSI includes handwashing, proper PPE use, and proper disposal or cleaning of soiled items."
+  },
+  {
+    "id": "ff1-ch16-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which agencies are named as good sources for setting BSI procedures?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Local newspapers"
+      },
+      {
+        "id": "b",
+        "text": "The NFL and NBA"
+      },
+      {
+        "id": "c",
+        "text": "The CDC and Canadian provincial health authorities"
+      },
+      {
+        "id": "d",
+        "text": "The DOT and FAA"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The U.S. CDC and Canadian provincial health authorities are good sources for BSI procedures."
+  },
+  {
+    "id": "ff1-ch16-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 806"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How long should hands be washed to ensure thorough cleaning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 seconds"
+      },
+      {
+        "id": "b",
+        "text": "At least 30 seconds"
+      },
+      {
+        "id": "c",
+        "text": "5 minutes"
+      },
+      {
+        "id": "d",
+        "text": "10 seconds"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hands should be washed with warm water and soap for at least 30 seconds, including between fingers, under nails, wrists and forearms."
+  },
+  {
+    "id": "ff1-ch16-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 806"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When handwashing facilities are not available on a call, what should be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "Alcohol-based hand cleaning solution"
+      },
+      {
+        "id": "c",
+        "text": "Bleach"
+      },
+      {
+        "id": "d",
+        "text": "Plain water"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "When handwashing isn't possible, use an alcohol-based hand cleaner, especially after patient care."
+  },
+  {
+    "id": "ff1-ch16-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 806"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is it good practice to clean your hands with alcohol solution?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Before entering the apparatus passenger compartment"
+      },
+      {
+        "id": "b",
+        "text": "Only at the end of the shift"
+      },
+      {
+        "id": "c",
+        "text": "Only before eating"
+      },
+      {
+        "id": "d",
+        "text": "Never"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Clean hands with alcohol solution before entering the passenger compartment of the apparatus."
+  },
+  {
+    "id": "ff1-ch16-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When choosing PPE for a medical call, which approach is recommended?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wear as little as possible"
+      },
+      {
+        "id": "b",
+        "text": "It is better to wear too much than not enough"
+      },
+      {
+        "id": "c",
+        "text": "Wear only a helmet"
+      },
+      {
+        "id": "d",
+        "text": "Let the patient choose"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "When selecting PPE it is better to wear too much than not enough; follow department SOPs."
+  },
+  {
+    "id": "ff1-ch16-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do many jurisdictions supply vinyl or other non-latex gloves?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Some patients and providers are allergic to latex"
+      },
+      {
+        "id": "b",
+        "text": "They are cheaper"
+      },
+      {
+        "id": "c",
+        "text": "Latex is too thick"
+      },
+      {
+        "id": "d",
+        "text": "Latex melts"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Some patients and providers have latex allergies, so non-latex gloves are often used."
+  },
+  {
+    "id": "ff1-ch16-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should you do when moving from one patient to another?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep the same gloves"
+      },
+      {
+        "id": "b",
+        "text": "Remove the old gloves and put on a clean pair"
+      },
+      {
+        "id": "c",
+        "text": "Wash the gloves while wearing them"
+      },
+      {
+        "id": "d",
+        "text": "Take the gloves off and work bare-handed"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Change to a clean pair of gloves before treating the next patient."
+  },
+  {
+    "id": "ff1-ch16-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are soiled gloves removed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pull them off by the fingertips"
+      },
+      {
+        "id": "b",
+        "text": "Place two clean fingers on the inside of the glove and peel it off"
+      },
+      {
+        "id": "c",
+        "text": "Cut them off"
+      },
+      {
+        "id": "d",
+        "text": "Rinse them first"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Remove soiled gloves by placing two clean fingers inside the glove and peeling it off."
+  },
+  {
+    "id": "ff1-ch16-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should gloves soiled with blood or body fluids be discarded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the apparatus floor"
+      },
+      {
+        "id": "b",
+        "text": "Regular trash can"
+      },
+      {
+        "id": "c",
+        "text": "In the patient's bag"
+      },
+      {
+        "id": "d",
+        "text": "A sealed biohazard container, typically red with a red liner"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Soiled gloves go in a sealed biohazard container, usually red with a red disposable liner."
+  },
+  {
+    "id": "ff1-ch16-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which does NOT provide suitable eye protection for emergency medical use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Prescription glasses with accessories"
+      },
+      {
+        "id": "b",
+        "text": "Safety glasses"
+      },
+      {
+        "id": "c",
+        "text": "Helmet shields and Bourke eye shields"
+      },
+      {
+        "id": "d",
+        "text": "Combination mask and eye shield"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Helmet shields and Bourke eye shields are not suitable eye protection for medical use."
+  },
+  {
+    "id": "ff1-ch16-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is eye protection necessary on a medical call?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never"
+      },
+      {
+        "id": "b",
+        "text": "Only during CPR"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      },
+      {
+        "id": "d",
+        "text": "When blood or other body fluids can be splashed, sprayed or spattered"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Eyes are a route for disease, so wear eye protection when fluids could splash, spray or spatter."
+  },
+  {
+    "id": "ff1-ch16-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a patient is suspected of having tuberculosis, what type of respirator should responders wear?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No mask"
+      },
+      {
+        "id": "b",
+        "text": "N-95 respirator"
+      },
+      {
+        "id": "c",
+        "text": "SCBA only"
+      },
+      {
+        "id": "d",
+        "text": "Surgical mask"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "For TB, responders wear N-95 respirators that block at least 95% of airborne particles."
+  },
+  {
+    "id": "ff1-ch16-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must be done for an N-95 respirator to work properly?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It must be worn loosely"
+      },
+      {
+        "id": "b",
+        "text": "It must be washed first"
+      },
+      {
+        "id": "c",
+        "text": "It must be fit-tested to ensure a proper seal"
+      },
+      {
+        "id": "d",
+        "text": "It must be worn with goggles over it"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "N-95 respirators must be fit-tested to ensure a proper seal."
+  },
+  {
+    "id": "ff1-ch16-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a mask be placed on a patient suspected of an airborne disease?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To help them sleep"
+      },
+      {
+        "id": "b",
+        "text": "To measure breathing"
+      },
+      {
+        "id": "c",
+        "text": "To keep the patient warm"
+      },
+      {
+        "id": "d",
+        "text": "To help prevent transmitting the disease to others"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A mask on the patient also helps prevent transmission to others."
+  },
+  {
+    "id": "ff1-ch16-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do gowns protect on a medical call?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Skin and uniform from spray and spatter"
+      },
+      {
+        "id": "b",
+        "text": "Feet"
+      },
+      {
+        "id": "c",
+        "text": "Hearing"
+      },
+      {
+        "id": "d",
+        "text": "Lungs"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Gowns protect skin and uniform from spray and spatter, such as with trauma or childbirth."
+  },
+  {
+    "id": "ff1-ch16-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After extreme contamination, what should a responder do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wipe off with a towel"
+      },
+      {
+        "id": "b",
+        "text": "Wait to see if symptoms appear"
+      },
+      {
+        "id": "c",
+        "text": "Finish the shift first"
+      },
+      {
+        "id": "d",
+        "text": "Shower immediately and notify the infection control officer"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "With extreme contamination, shower immediately and notify the infection control officer."
+  },
+  {
+    "id": "ff1-ch16-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Medical equipment and nondisposable PPE that contacted a patient should be treated as what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Contaminated"
+      },
+      {
+        "id": "b",
+        "text": "Clean"
+      },
+      {
+        "id": "c",
+        "text": "Disposable"
+      },
+      {
+        "id": "d",
+        "text": "Recyclable"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Anything that contacted any patient is considered contaminated and must be decontaminated."
+  },
+  {
+    "id": "ff1-ch16-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 809"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should contaminated equipment be cleaned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A designated disinfecting area, not kitchen, bathroom or living areas"
+      },
+      {
+        "id": "b",
+        "text": "The station kitchen"
+      },
+      {
+        "id": "c",
+        "text": "The bathroom sink"
+      },
+      {
+        "id": "d",
+        "text": "The living room"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Clean contaminated equipment in a designated disinfecting area, never in kitchen, bathroom or living areas."
+  },
+  {
+    "id": "ff1-ch16-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 809"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may be used to clean contaminated equipment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline"
+      },
+      {
+        "id": "b",
+        "text": "Dish soap only"
+      },
+      {
+        "id": "c",
+        "text": "A bleach and water mix or a disinfectant per manufacturer instructions"
+      },
+      {
+        "id": "d",
+        "text": "Plain water only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use bleach and water or an approved disinfectant following manufacturer instructions."
+  },
+  {
+    "id": "ff1-ch16-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 809"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should happen to contaminated station uniforms or structural PPE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Throw them in the trash"
+      },
+      {
+        "id": "b",
+        "text": "Put them in the dryer only"
+      },
+      {
+        "id": "c",
+        "text": "Take them home to wash"
+      },
+      {
+        "id": "d",
+        "text": "They are not taken home or put in normal laundry"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Contaminated station uniforms and structural PPE are not taken home or washed in normal laundry."
+  },
+  {
+    "id": "ff1-ch16-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 809"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should used needles and blades be discarded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The red glove bag"
+      },
+      {
+        "id": "b",
+        "text": "A sharps container that is closable, puncture-proof, leakproof and labeled"
+      },
+      {
+        "id": "c",
+        "text": "A paper bag"
+      },
+      {
+        "id": "d",
+        "text": "Regular trash"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Needles and blades go in closable, puncture-proof, leakproof, labeled sharps containers."
+  },
+  {
+    "id": "ff1-ch16-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 809"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which immunization is commonly recommended for firefighters?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hepatitis B"
+      },
+      {
+        "id": "b",
+        "text": "Yellow fever only"
+      },
+      {
+        "id": "c",
+        "text": "Rabies only"
+      },
+      {
+        "id": "d",
+        "text": "None are recommended"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Recommended immunizations include hepatitis B, MMR, varicella, tetanus/diphtheria, influenza and COVID-19."
+  },
+  {
+    "id": "ff1-ch16-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is hepatitis?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A lung infection"
+      },
+      {
+        "id": "b",
+        "text": "Inflammation of the liver"
+      },
+      {
+        "id": "c",
+        "text": "A skin rash"
+      },
+      {
+        "id": "d",
+        "text": "A heart condition"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hepatitis is inflammation of the liver."
+  },
+  {
+    "id": "ff1-ch16-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is hepatitis A typically spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Through intact skin"
+      },
+      {
+        "id": "b",
+        "text": "Through the air"
+      },
+      {
+        "id": "c",
+        "text": "Through contaminated food or water"
+      },
+      {
+        "id": "d",
+        "text": "Through needles only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Hepatitis A spreads through contaminated food or water and is the least serious type."
+  },
+  {
+    "id": "ff1-ch16-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of hepatitis is described as the least serious, with no long-term consequences?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hepatitis C"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis A"
+      },
+      {
+        "id": "c",
+        "text": "Hepatitis B"
+      },
+      {
+        "id": "d",
+        "text": "Hepatitis D"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hepatitis A is the least serious and has no long-term consequences."
+  },
+  {
+    "id": "ff1-ch16-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of hepatitis can go many years without symptoms while damaging the liver?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hepatitis A"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis D"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "Hepatitis C"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hepatitis C spreads through blood and can cause damage while the person has no symptoms for years."
+  },
+  {
+    "id": "ff1-ch16-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Hepatitis D occurs only in people who have which other infection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "MRSA"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis A"
+      },
+      {
+        "id": "c",
+        "text": "Tuberculosis"
+      },
+      {
+        "id": "d",
+        "text": "Hepatitis B"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hepatitis D only occurs in people with hepatitis B and makes it worse."
+  },
+  {
+    "id": "ff1-ch16-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For which types of hepatitis are vaccines available?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "C only"
+      },
+      {
+        "id": "b",
+        "text": "A and B"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "D only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Vaccines exist for hepatitis A and B but not for C."
+  },
+  {
+    "id": "ff1-ch16-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the best way to combat hepatitis?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Antibiotics after exposure"
+      },
+      {
+        "id": "b",
+        "text": "Avoiding all patients"
+      },
+      {
+        "id": "c",
+        "text": "Handwashing and BSI procedures"
+      },
+      {
+        "id": "d",
+        "text": "Drinking more water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Handwashing and proper BSI are the best defense against hepatitis."
+  },
+  {
+    "id": "ff1-ch16-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Tuberculosis is more common in which settings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Office buildings"
+      },
+      {
+        "id": "b",
+        "text": "Rural single-family homes"
+      },
+      {
+        "id": "c",
+        "text": "High-density living like nursing homes and prisons"
+      },
+      {
+        "id": "d",
+        "text": "Outdoor parks"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "TB is more common where people live close together, such as nursing homes and prisons."
+  },
+  {
+    "id": "ff1-ch16-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a sign of active tuberculosis?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A broken bone"
+      },
+      {
+        "id": "b",
+        "text": "Yellow skin"
+      },
+      {
+        "id": "c",
+        "text": "A cough lasting weeks, sometimes bringing up blood"
+      },
+      {
+        "id": "d",
+        "text": "Itchy eyes only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Active TB signs include fever, chills, painful breathing, cough for weeks, fatigue, weight loss and coughing up blood."
+  },
+  {
+    "id": "ff1-ch16-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How long after a PPD skin test are TB results read?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "48 to 72 hours"
+      },
+      {
+        "id": "b",
+        "text": "1 month"
+      },
+      {
+        "id": "c",
+        "text": "2 weeks"
+      },
+      {
+        "id": "d",
+        "text": "1 hour"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The PPD test places inactive bacteria under the skin; results come in 48 to 72 hours, and false positives occur."
+  },
+  {
+    "id": "ff1-ch16-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 811"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does HIV pose less risk to responders than hepatitis or TB?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It survives only a short time outside the body"
+      },
+      {
+        "id": "b",
+        "text": "It spreads only by air"
+      },
+      {
+        "id": "c",
+        "text": "It is always cured"
+      },
+      {
+        "id": "d",
+        "text": "It does not exist in blood"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "HIV survives only a short time outside the body, so it poses less risk than hepatitis or TB."
+  },
+  {
+    "id": "ff1-ch16-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 811"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does MRSA stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mild rash skin affliction"
+      },
+      {
+        "id": "b",
+        "text": "Methicillin-resistant Staphylococcus aureus"
+      },
+      {
+        "id": "c",
+        "text": "Multiple respiratory syndrome A"
+      },
+      {
+        "id": "d",
+        "text": "Medical response safety alert"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "MRSA is methicillin-resistant Staphylococcus aureus, a multidrug-resistant organism."
+  },
+  {
+    "id": "ff1-ch16-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 811"
+    },
+    "reviewStatus": "draft",
+    "prompt": "MRSA abscesses are sometimes mistaken for what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sunburn"
+      },
+      {
+        "id": "b",
+        "text": "Spider bites"
+      },
+      {
+        "id": "c",
+        "text": "Bruises"
+      },
+      {
+        "id": "d",
+        "text": "Burns"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "MRSA abscesses can be mistaken for spider bites."
+  },
+  {
+    "id": "ff1-ch16-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 811"
+    },
+    "reviewStatus": "draft",
+    "prompt": "To limit MRSA spread, what should be done with stethoscopes, BP cuffs and backboards?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sanitize after each use"
+      },
+      {
+        "id": "b",
+        "text": "Replace yearly"
+      },
+      {
+        "id": "c",
+        "text": "Clean once a month"
+      },
+      {
+        "id": "d",
+        "text": "Store in the cab"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sanitize stethoscopes, blood pressure cuffs and backboards after each use."
+  },
+  {
+    "id": "ff1-ch16-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 811"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After an exposure, testing and treatment should follow what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "OSHA requirements and local SOPs"
+      },
+      {
+        "id": "b",
+        "text": "Personal preference"
+      },
+      {
+        "id": "c",
+        "text": "Social media advice"
+      },
+      {
+        "id": "d",
+        "text": "Hospital billing rules"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Follow OSHA requirements and local SOPs for testing and treatment; results are compared to baselines."
+  },
+  {
+    "id": "ff1-ch16-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should you do if the scene is unsafe for patient care?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wait for police only"
+      },
+      {
+        "id": "b",
+        "text": "Leave the scene"
+      },
+      {
+        "id": "c",
+        "text": "Treat the patient where they are"
+      },
+      {
+        "id": "d",
+        "text": "Relocate the patient before giving care"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the scene is unsafe, move the patient to a safe place before giving care."
+  },
+  {
+    "id": "ff1-ch16-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does ABC stand for in patient assessment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Assess, Bleed, Compress"
+      },
+      {
+        "id": "b",
+        "text": "Alert, Blood, Cardiac"
+      },
+      {
+        "id": "c",
+        "text": "Airway, Breathing, Circulation"
+      },
+      {
+        "id": "d",
+        "text": "Ambulance, Bandage, CPR"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "ABC is Airway, Breathing, Circulation."
+  },
+  {
+    "id": "ff1-ch16-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For an unresponsive patient who is not breathing or only gasping, what order is used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "BCA"
+      },
+      {
+        "id": "b",
+        "text": "No assessment"
+      },
+      {
+        "id": "c",
+        "text": "CAB: compressions come first"
+      },
+      {
+        "id": "d",
+        "text": "ABC"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Unresponsive patients not breathing or with agonal breaths are assessed with CAB, starting compressions first."
+  },
+  {
+    "id": "ff1-ch16-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are agonal respirations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Holding the breath"
+      },
+      {
+        "id": "b",
+        "text": "Irregular gasping breaths"
+      },
+      {
+        "id": "c",
+        "text": "Normal breathing"
+      },
+      {
+        "id": "d",
+        "text": "Fast deep breathing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Agonal respirations are irregular gasping breaths, treated as not breathing."
+  },
+  {
+    "id": "ff1-ch16-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a patient can talk and breathe without difficulty, what can you conclude?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "CPR is needed"
+      },
+      {
+        "id": "b",
+        "text": "The airway is clear"
+      },
+      {
+        "id": "c",
+        "text": "The patient is in shock"
+      },
+      {
+        "id": "d",
+        "text": "The pulse is absent"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A patient who can talk and breathe easily has a clear airway."
+  },
+  {
+    "id": "ff1-ch16-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you check whether a patient is breathing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Look at chest rise and fall, listen and feel for exhaled air near the nose"
+      },
+      {
+        "id": "b",
+        "text": "Check the pupils only"
+      },
+      {
+        "id": "c",
+        "text": "Check the feet"
+      },
+      {
+        "id": "d",
+        "text": "Ask a bystander"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Put your ear near the nose, watch the chest rise and fall, and feel for exhaled air."
+  },
+  {
+    "id": "ff1-ch16-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 813"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the pulse checked on an infant?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Radial artery"
+      },
+      {
+        "id": "b",
+        "text": "Femoral artery"
+      },
+      {
+        "id": "c",
+        "text": "Carotid artery"
+      },
+      {
+        "id": "d",
+        "text": "Brachial artery"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "For infants check the brachial pulse; for adults and children use the radial or carotid."
+  },
+  {
+    "id": "ff1-ch16-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 813"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If no radial pulse is found on an adult, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Declare the patient pulseless"
+      },
+      {
+        "id": "b",
+        "text": "Elevate the legs"
+      },
+      {
+        "id": "c",
+        "text": "Start an IV"
+      },
+      {
+        "id": "d",
+        "text": "Check the carotid pulse"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The radial pulse needs stronger blood flow than the carotid, so check the carotid before deciding there is no pulse."
+  },
+  {
+    "id": "ff1-ch16-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 813"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is clinical death?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fainting"
+      },
+      {
+        "id": "b",
+        "text": "Organs irreversibly damaged"
+      },
+      {
+        "id": "c",
+        "text": "A coma"
+      },
+      {
+        "id": "d",
+        "text": "The heart has stopped and the patient is not breathing"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Clinical death is when the heart stops and breathing stops."
+  },
+  {
+    "id": "ff1-ch16-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is biological death?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When breathing slows"
+      },
+      {
+        "id": "b",
+        "text": "When organs are irreversibly damaged and the patient cannot be revived"
+      },
+      {
+        "id": "c",
+        "text": "When the heart briefly stops"
+      },
+      {
+        "id": "d",
+        "text": "When the patient faints"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Biological death is irreversible organ damage with no chance of revival."
+  },
+  {
+    "id": "ff1-ch16-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is defibrillation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Giving rescue breaths"
+      },
+      {
+        "id": "b",
+        "text": "Pressing on the chest"
+      },
+      {
+        "id": "c",
+        "text": "Applying a tourniquet"
+      },
+      {
+        "id": "d",
+        "text": "Delivering an outside electrical stimulus to the heart"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Defibrillation is an outside electrical stimulus to the heart."
+  },
+  {
+    "id": "ff1-ch16-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does cardiocerebral resuscitation (CCR) differ from CPR?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "CCR uses only rescue breaths"
+      },
+      {
+        "id": "b",
+        "text": "CCR uses no compressions"
+      },
+      {
+        "id": "c",
+        "text": "CCR uses continuous compressions without rescue breaths"
+      },
+      {
+        "id": "d",
+        "text": "CCR is only for infants"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "CCR uses unrelenting compressions with no rescue breaths in the first minutes after a witnessed, unexpected arrest."
+  },
+  {
+    "id": "ff1-ch16-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who decides whether firefighters perform CPR or CCR?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The AHJ"
+      },
+      {
+        "id": "b",
+        "text": "The first bystander"
+      },
+      {
+        "id": "c",
+        "text": "The patient's family"
+      },
+      {
+        "id": "d",
+        "text": "The hospital billing office"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The AHJ determines whether CPR or CCR is used."
+  },
+  {
+    "id": "ff1-ch16-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which organizations set the CPR standards referenced?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "American Heart Association and American Red Cross"
+      },
+      {
+        "id": "b",
+        "text": "CDC and FDA"
+      },
+      {
+        "id": "c",
+        "text": "NFPA and OSHA"
+      },
+      {
+        "id": "d",
+        "text": "FEMA and DOT"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "CPR standards come from the American Heart Association and the American Red Cross."
+  },
+  {
+    "id": "ff1-ch16-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does an AED do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Takes blood pressure only"
+      },
+      {
+        "id": "b",
+        "text": "Performs compressions automatically"
+      },
+      {
+        "id": "c",
+        "text": "Gives medication"
+      },
+      {
+        "id": "d",
+        "text": "Determines whether a shock is needed and instructs the user"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "An AED instructs the user, decides if a shock is needed, and the user pushes the button to deliver it."
+  },
+  {
+    "id": "ff1-ch16-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 815"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should an AED be used on a patient in cardiac arrest?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never by firefighters"
+      },
+      {
+        "id": "b",
+        "text": "Only at the hospital"
+      },
+      {
+        "id": "c",
+        "text": "As soon as it is available"
+      },
+      {
+        "id": "d",
+        "text": "Only after 30 minutes of CPR"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use the AED as soon as it is available and follow its prompts."
+  },
+  {
+    "id": "ff1-ch16-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 815"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If an AED arrives while CPR is in progress, what should happen?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove the patient's shirt only"
+      },
+      {
+        "id": "b",
+        "text": "Stop all care until the AED is explained"
+      },
+      {
+        "id": "c",
+        "text": "Attach the AED and continue care, following its prompts"
+      },
+      {
+        "id": "d",
+        "text": "Ignore the AED"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Attach the AED, continue care and follow the prompts after it analyzes."
+  },
+  {
+    "id": "ff1-ch16-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 815"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Chest compressions work by squeezing the heart between which two structures?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The lungs and the liver"
+      },
+      {
+        "id": "b",
+        "text": "The sternum and the spine"
+      },
+      {
+        "id": "c",
+        "text": "The collarbones"
+      },
+      {
+        "id": "d",
+        "text": "The ribs and the stomach"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Compressions squeeze the heart between the sternum and the spine."
+  },
+  {
+    "id": "ff1-ch16-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 815"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a sign that CPR should not be started?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The patient has no pulse"
+      },
+      {
+        "id": "b",
+        "text": "The patient is unresponsive"
+      },
+      {
+        "id": "c",
+        "text": "The patient is not breathing"
+      },
+      {
+        "id": "d",
+        "text": "Rigor mortis and lividity"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Do not start CPR with signs of irreversible death such as rigor mortis and lividity, decomposition or wounds incompatible with life."
+  },
+  {
+    "id": "ff1-ch16-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 816"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If an adult in cardiac arrest is found on a bed, what should you do before compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Move the patient to the floor"
+      },
+      {
+        "id": "b",
+        "text": "Raise the bed"
+      },
+      {
+        "id": "c",
+        "text": "Sit the patient up"
+      },
+      {
+        "id": "d",
+        "text": "Compress on the bed"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Compressions need a hard surface, so move the patient from a bed to the floor."
+  },
+  {
+    "id": "ff1-ch16-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 816"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How long should you take to check an adult's carotid pulse before starting compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No check is done"
+      },
+      {
+        "id": "b",
+        "text": "1 minute"
+      },
+      {
+        "id": "c",
+        "text": "Within 10 seconds"
+      },
+      {
+        "id": "d",
+        "text": "2 minutes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Check the carotid pulse within 10 seconds; if none, start compressions."
+  },
+  {
+    "id": "ff1-ch16-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 816"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where are the hands placed for adult chest compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the stomach"
+      },
+      {
+        "id": "b",
+        "text": "On the collarbone"
+      },
+      {
+        "id": "c",
+        "text": "In the center of the chest between the nipples"
+      },
+      {
+        "id": "d",
+        "text": "On the left side of the ribs"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Place one hand on top of the other in the center of the chest between the nipples."
+  },
+  {
+    "id": "ff1-ch16-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 816"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How deep should adult chest compressions be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 1 inch"
+      },
+      {
+        "id": "b",
+        "text": "4 inches"
+      },
+      {
+        "id": "c",
+        "text": "As deep as possible"
+      },
+      {
+        "id": "d",
+        "text": "2 to 2.4 inches (50 to 60 mm)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Adult compressions should depress the sternum 2 to 2.4 inches (50 to 60 mm), no farther."
+  },
+  {
+    "id": "ff1-ch16-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 816"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What body position should the rescuer use for adult compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Standing up"
+      },
+      {
+        "id": "b",
+        "text": "Straight arms, locked elbows, shoulders directly over hands"
+      },
+      {
+        "id": "c",
+        "text": "Bent elbows, shoulders behind hands"
+      },
+      {
+        "id": "d",
+        "text": "Kneeling far from the patient"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Straighten the arms, lock the elbows and keep the shoulders directly over the hands."
+  },
+  {
+    "id": "ff1-ch16-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 817"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What compression rate is used for adults, children and infants?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "80 to 100 per minute"
+      },
+      {
+        "id": "b",
+        "text": "140 to 160 per minute"
+      },
+      {
+        "id": "c",
+        "text": "60 to 80 per minute"
+      },
+      {
+        "id": "d",
+        "text": "100 to 120 per minute"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Compressions are delivered at 100 to 120 per minute for all ages."
+  },
+  {
+    "id": "ff1-ch16-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 817"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should the chest recoil completely between compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To prevent rib fractures"
+      },
+      {
+        "id": "b",
+        "text": "To let the heart fill with blood"
+      },
+      {
+        "id": "c",
+        "text": "To check the pulse"
+      },
+      {
+        "id": "d",
+        "text": "To rest the rescuer"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Full recoil lets the heart refill; keep elbows locked and hands in place."
+  },
+  {
+    "id": "ff1-ch16-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 817"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should rescuers rotate who performs compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To check the pulse"
+      },
+      {
+        "id": "b",
+        "text": "To share credit"
+      },
+      {
+        "id": "c",
+        "text": "Because the AED says so"
+      },
+      {
+        "id": "d",
+        "text": "To prevent exhaustion"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Rotate compressors as needed to prevent exhaustion."
+  },
+  {
+    "id": "ff1-ch16-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 817"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be used when performing mouth-to-mouth resuscitation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gloves only"
+      },
+      {
+        "id": "b",
+        "text": "A towel"
+      },
+      {
+        "id": "c",
+        "text": "A barrier device such as a pocket mask or one-way valve mask"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use a personal protective barrier device such as a pocket mask or one-way valve mask."
+  },
+  {
+    "id": "ff1-ch16-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 817"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you feel ribs break during compressions, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Continue; it is common and a sign of quality compressions"
+      },
+      {
+        "id": "b",
+        "text": "Press harder"
+      },
+      {
+        "id": "c",
+        "text": "Switch to the stomach"
+      },
+      {
+        "id": "d",
+        "text": "Stop CPR immediately"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Breaking ribs is common and a sign of quality compressions, so keep going."
+  },
+  {
+    "id": "ff1-ch16-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Chest compressions for children apply to which age range?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Over 18"
+      },
+      {
+        "id": "b",
+        "text": "Ages 12 to 18"
+      },
+      {
+        "id": "c",
+        "text": "Birth to 6 months"
+      },
+      {
+        "id": "d",
+        "text": "Ages 1 to about 12"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Child compressions apply to ages 1 to about 12."
+  },
+  {
+    "id": "ff1-ch16-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For a smaller child, how many hands are used for compressions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A fist"
+      },
+      {
+        "id": "b",
+        "text": "Two fingers"
+      },
+      {
+        "id": "c",
+        "text": "Two hands always"
+      },
+      {
+        "id": "d",
+        "text": "One hand"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Smaller children get one-handed compressions; larger children can get two hands like adults."
+  },
+  {
+    "id": "ff1-ch16-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How deep should compressions be on a child?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Half an inch"
+      },
+      {
+        "id": "b",
+        "text": "About one-third of the chest depth, about 2 inches (50 mm)"
+      },
+      {
+        "id": "c",
+        "text": "One-half of the chest depth"
+      },
+      {
+        "id": "d",
+        "text": "4 inches"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Compress a child's chest about one-third of its depth, about 2 inches (50 mm)."
+  },
+  {
+    "id": "ff1-ch16-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In child CPR, how often are two rescue breaths given?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every 100 compressions"
+      },
+      {
+        "id": "b",
+        "text": "Every 10 compressions"
+      },
+      {
+        "id": "c",
+        "text": "Every 30 compressions"
+      },
+      {
+        "id": "d",
+        "text": "Never"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Give two breaths every thirty compressions."
+  },
+  {
+    "id": "ff1-ch16-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common cause of cardiac arrest in infants?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Airway obstruction"
+      },
+      {
+        "id": "b",
+        "text": "Burns"
+      },
+      {
+        "id": "c",
+        "text": "Heart disease"
+      },
+      {
+        "id": "d",
+        "text": "Drowning"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Most infant cardiac arrests are caused by airway obstructions, so check the mouth first."
   }
 ]

@@ -19710,5 +19710,3461 @@
     ],
     "answerId": "b",
     "explanation": "Windowless buildings usually require mechanical ventilation; HVAC may help if designed for it or controlled manually."
+  },
+  {
+    "id": "ff1-ch13-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 564"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does supply hose do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Carries water from the pump to the nozzle"
+      },
+      {
+        "id": "b",
+        "text": "Carries water from a hydrant or other source to the pumping apparatus"
+      },
+      {
+        "id": "c",
+        "text": "Feeds sprinkler heads"
+      },
+      {
+        "id": "d",
+        "text": "Drafts water from a lake only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Supply hose moves water from the source, such as a hydrant, to the pumper."
+  },
+  {
+    "id": "ff1-ch13-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 564"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is fire hose size identified?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By its outside diameter"
+      },
+      {
+        "id": "b",
+        "text": "By its length"
+      },
+      {
+        "id": "c",
+        "text": "By its jacket color"
+      },
+      {
+        "id": "d",
+        "text": "By its internal diameter"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hose size refers to the internal diameter, which must not be less than the labeled size."
+  },
+  {
+    "id": "ff1-ch13-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 564"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What section lengths is fire hose commonly cut to in North America?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "25 or 75 ft"
+      },
+      {
+        "id": "b",
+        "text": "10 ft"
+      },
+      {
+        "id": "c",
+        "text": "50 or 100 ft (15 or 30 m)"
+      },
+      {
+        "id": "d",
+        "text": "200 ft"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Hose is commonly cut into 50 or 100 ft (15 or 30 m) lengths, with 50 ft the most common."
+  },
+  {
+    "id": "ff1-ch13-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 566"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should soft-sleeve intake hose not be used for drafting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is too heavy"
+      },
+      {
+        "id": "b",
+        "text": "It has no couplings"
+      },
+      {
+        "id": "c",
+        "text": "It is too short"
+      },
+      {
+        "id": "d",
+        "text": "It collapses under the vacuum of drafting"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Soft-sleeve hose connects the pumper to a pressurized source and is not designed for drafting."
+  },
+  {
+    "id": "ff1-ch13-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 566"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a hard-suction hose marked \"FOR VACUUM USE ONLY\" indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It may be used on hydrants"
+      },
+      {
+        "id": "b",
+        "text": "It must not be used on a pressurized hydrant"
+      },
+      {
+        "id": "c",
+        "text": "It is for supply lines"
+      },
+      {
+        "id": "d",
+        "text": "It is out of service"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hose labeled for vacuum use only is for drafting and must not be connected to a pressurized hydrant."
+  },
+  {
+    "id": "ff1-ch13-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 567"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a threaded hose coupling, where are the male threads?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nowhere"
+      },
+      {
+        "id": "b",
+        "text": "On the exterior of the coupling"
+      },
+      {
+        "id": "c",
+        "text": "On both ends"
+      },
+      {
+        "id": "d",
+        "text": "Inside the swivel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Male threads are on the outside; female threads are on the inside of the swivel."
+  },
+  {
+    "id": "ff1-ch13-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 567"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the Higbee cut?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A cut in the hose jacket"
+      },
+      {
+        "id": "b",
+        "text": "A gasket"
+      },
+      {
+        "id": "c",
+        "text": "A type of roof cut"
+      },
+      {
+        "id": "d",
+        "text": "A flattened end of the first thread that prevents cross-threading"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The Higbee cut is a blunt start to the thread that prevents cross-threading; a notch on the lug marks it."
+  },
+  {
+    "id": "ff1-ch13-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 567"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of the Higbee indicator?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shows hose size"
+      },
+      {
+        "id": "b",
+        "text": "A notch on the coupling's exterior that marks where the Higbee cut begins"
+      },
+      {
+        "id": "c",
+        "text": "Marks the male end"
+      },
+      {
+        "id": "d",
+        "text": "Shows test date"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The Higbee indicator notch lines up couplings so the threads start correctly."
+  },
+  {
+    "id": "ff1-ch13-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 567"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if the gasket is missing from a female coupling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The coupling will not thread"
+      },
+      {
+        "id": "b",
+        "text": "Pressure increases"
+      },
+      {
+        "id": "c",
+        "text": "Nothing"
+      },
+      {
+        "id": "d",
+        "text": "The connection will leak"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The gasket in the female coupling seals the connection; without it the coupling leaks."
+  },
+  {
+    "id": "ff1-ch13-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 568"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can overtightening a threaded coupling with spanner wrenches be a problem?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It cross-threads hose"
+      },
+      {
+        "id": "b",
+        "text": "It can damage the gasket"
+      },
+      {
+        "id": "c",
+        "text": "It voids testing"
+      },
+      {
+        "id": "d",
+        "text": "It shortens hose"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Couplings are tightened hand-tight; overtightening can damage the gasket."
+  },
+  {
+    "id": "ff1-ch13-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 625"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of fog streams?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shorter reach, more affected by wind, and can push air into the fire if used incorrectly"
+      },
+      {
+        "id": "b",
+        "text": "Long reach"
+      },
+      {
+        "id": "c",
+        "text": "Too little surface area"
+      },
+      {
+        "id": "d",
+        "text": "They can't cool gases"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fog streams have shorter reach, are wind-affected and can disturb thermal layering or push air into the fire."
+  },
+  {
+    "id": "ff1-ch13-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 625"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a straight stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A broken stream"
+      },
+      {
+        "id": "b",
+        "text": "A semisolid stream produced by a fog nozzle"
+      },
+      {
+        "id": "c",
+        "text": "A master stream"
+      },
+      {
+        "id": "d",
+        "text": "A solid stream from a smooth bore"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A straight stream is a semisolid pattern from a fog nozzle, similar to a solid stream."
+  },
+  {
+    "id": "ff1-ch13-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 626"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which four factors limit the reach of a hose stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heat, smoke, light and sound"
+      },
+      {
+        "id": "b",
+        "text": "Size, color, length and weight"
+      },
+      {
+        "id": "c",
+        "text": "Pump, hose, nozzle and agent"
+      },
+      {
+        "id": "d",
+        "text": "Gravity, velocity loss, air friction (drag) and wind"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Gravity, velocity loss, air friction and wind limit reach."
+  },
+  {
+    "id": "ff1-ch13-q-103",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 627"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is the minimum number of firefighters needed for any attack line during interior structural operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two"
+      },
+      {
+        "id": "b",
+        "text": "One"
+      },
+      {
+        "id": "c",
+        "text": "Four"
+      },
+      {
+        "id": "d",
+        "text": "Three"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Two firefighters are the minimum for handling attack lines during interior operations."
+  },
+  {
+    "id": "ff1-ch13-q-104",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 627"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where does the backup firefighter position on a small hoseline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the other side"
+      },
+      {
+        "id": "b",
+        "text": "Ahead of the nozzle"
+      },
+      {
+        "id": "c",
+        "text": "At the pump"
+      },
+      {
+        "id": "d",
+        "text": "About 3 ft (1 m) behind the nozzle operator"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The backup is about 3 ft behind the nozzle operator, holding the hose against the waist."
+  },
+  {
+    "id": "ff1-ch13-q-105",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 628"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does the reaction of a fog nozzle change from straight stream to wide fog?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It decreases as the pattern widens"
+      },
+      {
+        "id": "b",
+        "text": "It disappears"
+      },
+      {
+        "id": "c",
+        "text": "It increases"
+      },
+      {
+        "id": "d",
+        "text": "It stays the same"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Reaction is highest on straight stream and decreases as the pattern widens."
+  },
+  {
+    "id": "ff1-ch13-q-106",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 629"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should master streams be aimed to enter an opening at an upward angle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "So the stream deflects off the ceiling and rains down on the fire"
+      },
+      {
+        "id": "b",
+        "text": "To avoid windows"
+      },
+      {
+        "id": "c",
+        "text": "To reach the roof"
+      },
+      {
+        "id": "d",
+        "text": "To save water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An upward angle deflects the stream off the ceiling so droplets rain down on the fire."
+  },
+  {
+    "id": "ff1-ch13-q-107",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 630"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is added water weight from master streams a concern?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It ruins the pump"
+      },
+      {
+        "id": "b",
+        "text": "It increases the potential for structural collapse"
+      },
+      {
+        "id": "c",
+        "text": "It freezes"
+      },
+      {
+        "id": "d",
+        "text": "It cools too fast"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Water accumulating in a structure adds weight and increases collapse potential."
+  },
+  {
+    "id": "ff1-ch13-q-108",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 630"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum flow of a master stream device?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "350 gpm (1,400 L/min)"
+      },
+      {
+        "id": "b",
+        "text": "500 gpm"
+      },
+      {
+        "id": "c",
+        "text": "1,000 gpm"
+      },
+      {
+        "id": "d",
+        "text": "150 gpm"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Master stream devices flow a minimum of 350 gpm."
+  },
+  {
+    "id": "ff1-ch13-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 569"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are rocker lugs rounded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To hold gaskets"
+      },
+      {
+        "id": "b",
+        "text": "So they don't catch on objects when hose is dragged"
+      },
+      {
+        "id": "c",
+        "text": "For heavier hose"
+      },
+      {
+        "id": "d",
+        "text": "To look better"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Rocker lugs are rounded to keep couplings from snagging; one scalloped lug serves as the Higbee indicator."
+  },
+  {
+    "id": "ff1-ch13-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 570"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is a Storz coupling connected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clamped with a strap"
+      },
+      {
+        "id": "b",
+        "text": "Threaded clockwise several turns"
+      },
+      {
+        "id": "c",
+        "text": "Pushed straight on"
+      },
+      {
+        "id": "d",
+        "text": "Matched and turned about one-third of a turn"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Storz (sexless) couplings connect with a partial turn, about one-third of a turn."
+  },
+  {
+    "id": "ff1-ch13-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 570"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an advantage of nonthreaded couplings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They need double-male adapters"
+      },
+      {
+        "id": "b",
+        "text": "They connect quickly and cannot cross-thread"
+      },
+      {
+        "id": "c",
+        "text": "They never need adapters at hydrants"
+      },
+      {
+        "id": "d",
+        "text": "They never leak"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Nonthreaded couplings are quick to connect, can't cross-thread and need no double-male or double-female adapters."
+  },
+  {
+    "id": "ff1-ch13-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 570"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of nonthreaded couplings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are slower"
+      },
+      {
+        "id": "b",
+        "text": "They need gaskets on both sides"
+      },
+      {
+        "id": "c",
+        "text": "They only fit small hose"
+      },
+      {
+        "id": "d",
+        "text": "They can uncouple suddenly if not fully connected"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "An incomplete connection can uncouple under pressure; hydrants often need adapters and debris can give a false seal."
+  },
+  {
+    "id": "ff1-ch13-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 571"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How often must fire hose be service-tested under NFPA 1962?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Before first use and at least annually"
+      },
+      {
+        "id": "b",
+        "text": "Every five years"
+      },
+      {
+        "id": "c",
+        "text": "Only after damage"
+      },
+      {
+        "id": "d",
+        "text": "Monthly"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Hose is service-tested before being placed in service and at least annually."
+  },
+  {
+    "id": "ff1-ch13-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 571"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should woven-jacket hose with oil on it be cleaned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline"
+      },
+      {
+        "id": "b",
+        "text": "Bleach"
+      },
+      {
+        "id": "c",
+        "text": "Solvent"
+      },
+      {
+        "id": "d",
+        "text": "Mild soap or detergent and water, scrubbed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Oil is removed with mild soap or detergent and scrubbing, then rinsed with clear water."
+  },
+  {
+    "id": "ff1-ch13-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 572"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hose must be thoroughly dried before being reloaded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hard intake hose"
+      },
+      {
+        "id": "b",
+        "text": "Rubber booster hose"
+      },
+      {
+        "id": "c",
+        "text": "Synthetic jacket hose"
+      },
+      {
+        "id": "d",
+        "text": "Woven-jacket hose with natural fibers"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Natural-fiber woven-jacket hose must be dried to prevent mildew; rubber and synthetic types can be reloaded wet."
+  },
+  {
+    "id": "ff1-ch13-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 574"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should hose be stored out of direct sunlight?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It warms the water"
+      },
+      {
+        "id": "b",
+        "text": "It is required for testing"
+      },
+      {
+        "id": "c",
+        "text": "It fades the color"
+      },
+      {
+        "id": "d",
+        "text": "UV light damages hose"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Ultraviolet light damages fire hose, so store it away from direct sunlight."
+  },
+  {
+    "id": "ff1-ch13-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 574"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When rolling hose for storage, where is the male coupling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It doesn't matter"
+      },
+      {
+        "id": "b",
+        "text": "Outside the roll"
+      },
+      {
+        "id": "c",
+        "text": "Removed"
+      },
+      {
+        "id": "d",
+        "text": "Inside the roll, protecting its threads"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hose is rolled with the male end inside to protect its threads."
+  },
+  {
+    "id": "ff1-ch13-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 575"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can mechanical damage from water hammer be prevented?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use smaller hose"
+      },
+      {
+        "id": "b",
+        "text": "Shut valves quickly"
+      },
+      {
+        "id": "c",
+        "text": "Open and close nozzles, valves and hydrants slowly"
+      },
+      {
+        "id": "d",
+        "text": "Pump at maximum pressure"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Opening and closing valves slowly prevents water hammer that can damage hose and equipment."
+  },
+  {
+    "id": "ff1-ch13-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 575"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a chafing block protect against?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Abrasion from vibration against hard surfaces"
+      },
+      {
+        "id": "b",
+        "text": "Chemicals"
+      },
+      {
+        "id": "c",
+        "text": "Freezing"
+      },
+      {
+        "id": "d",
+        "text": "Heat"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Chafing blocks protect hose from abrasion caused by vibration, especially near pumpers."
+  },
+  {
+    "id": "ff1-ch13-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 576"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a form of thermal damage to fire hose?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mildew"
+      },
+      {
+        "id": "b",
+        "text": "Corrosion of couplings"
+      },
+      {
+        "id": "c",
+        "text": "Acid"
+      },
+      {
+        "id": "d",
+        "text": "Charring, melting or dehydration of the lining"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Excessive heat can char or melt the jacket and dry out the lining."
+  },
+  {
+    "id": "ff1-ch13-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 577"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can mildew damage be prevented on hose that hasn't been used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Spray it with oil"
+      },
+      {
+        "id": "b",
+        "text": "Never unload it"
+      },
+      {
+        "id": "c",
+        "text": "Reload it periodically, folding at different points"
+      },
+      {
+        "id": "d",
+        "text": "Store it wet"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Hose not unloaded for a long time should be reloaded and folded at different points."
+  },
+  {
+    "id": "ff1-ch13-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 577"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far from the curb or gutter should hose be placed to avoid chemical damage?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10 ft"
+      },
+      {
+        "id": "b",
+        "text": "It doesn't matter"
+      },
+      {
+        "id": "c",
+        "text": "2 to 4 ft (0.6 to 1.2 m)"
+      },
+      {
+        "id": "d",
+        "text": "Directly in the gutter"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Lay hose 2 to 4 ft away from curbs and gutters, where chemicals collect."
+  },
+  {
+    "id": "ff1-ch13-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 577"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be used to clean hose exposed to acid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline"
+      },
+      {
+        "id": "b",
+        "text": "Vinegar"
+      },
+      {
+        "id": "c",
+        "text": "Bleach"
+      },
+      {
+        "id": "d",
+        "text": "Baking soda (bicarbonate of soda) and water"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Scrub with a mixture of bicarbonate of soda and water to neutralize acid."
+  },
+  {
+    "id": "ff1-ch13-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 578"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is hanging hose in a drying tower too long harmful?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It changes color"
+      },
+      {
+        "id": "b",
+        "text": "It stretches"
+      },
+      {
+        "id": "c",
+        "text": "It can weaken the lining where the hose bends over the peg"
+      },
+      {
+        "id": "d",
+        "text": "It freezes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Hose left too long can weaken at the fold over the peg."
+  },
+  {
+    "id": "ff1-ch13-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 579"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where does a straight roll begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the middle"
+      },
+      {
+        "id": "b",
+        "text": "At either end"
+      },
+      {
+        "id": "c",
+        "text": "At the male coupling, rolling toward the female"
+      },
+      {
+        "id": "d",
+        "text": "At the female coupling"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A straight roll starts at the male end so the male threads are protected inside."
+  },
+  {
+    "id": "ff1-ch13-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 579"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an advantage of the donut roll?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is the slowest"
+      },
+      {
+        "id": "b",
+        "text": "It protects only the male"
+      },
+      {
+        "id": "c",
+        "text": "It needs two people"
+      },
+      {
+        "id": "d",
+        "text": "Couplings are protected and both are accessible, and it rolls out with fewer twists"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The donut roll gives access to both couplings and deploys quickly with fewer twists."
+  },
+  {
+    "id": "ff1-ch13-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 580"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hose size works best for the twin donut roll?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 in"
+      },
+      {
+        "id": "b",
+        "text": "2.5 in"
+      },
+      {
+        "id": "c",
+        "text": "1.5 or 1.75 in"
+      },
+      {
+        "id": "d",
+        "text": "3 in"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The twin donut roll works best on 1.5 or 1.75 in hose and is compact for carrying."
+  },
+  {
+    "id": "ff1-ch13-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 580"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What minimum amount of supply hose does NFPA 1900 require on a pumper?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "800 ft (240 m) of 2.5 in or larger"
+      },
+      {
+        "id": "b",
+        "text": "1,000 ft of LDH"
+      },
+      {
+        "id": "c",
+        "text": "200 ft"
+      },
+      {
+        "id": "d",
+        "text": "400 ft of 1.5 in"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA 1900 requires at least 800 ft of 2.5 in or larger supply hose and 400 ft of attack hose."
+  },
+  {
+    "id": "ff1-ch13-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 580"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do hose beds have slats?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To allow air circulation and prevent mildew"
+      },
+      {
+        "id": "b",
+        "text": "To hold couplings"
+      },
+      {
+        "id": "c",
+        "text": "To mark lengths"
+      },
+      {
+        "id": "d",
+        "text": "To save weight"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Slats let air circulate through the hose load to prevent mildew."
+  },
+  {
+    "id": "ff1-ch13-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 581"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three most common supply hose loads?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Skid, reverse and forward"
+      },
+      {
+        "id": "b",
+        "text": "Flat, accordion and combination"
+      },
+      {
+        "id": "c",
+        "text": "Straight, donut and twin donut"
+      },
+      {
+        "id": "d",
+        "text": "Minuteman, triple layer and horseshoe"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The flat, accordion and combination loads are the most common supply loads."
+  },
+  {
+    "id": "ff1-ch13-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 582"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of the horseshoe load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It never wears"
+      },
+      {
+        "id": "b",
+        "text": "It is best for LDH"
+      },
+      {
+        "id": "c",
+        "text": "It is too flat"
+      },
+      {
+        "id": "d",
+        "text": "Hose lays out in a wavy, snakelike pattern"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Horseshoe loads lay out wavy, are hard to shoulder-carry and are not used for LDH."
+  },
+  {
+    "id": "ff1-ch13-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 583"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a Dutchman in a hose load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A double-female adapter"
+      },
+      {
+        "id": "b",
+        "text": "A hose strap"
+      },
+      {
+        "id": "c",
+        "text": "A short fold or reverse bend that changes a coupling's position"
+      },
+      {
+        "id": "d",
+        "text": "A type of nozzle"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A Dutchman is a short fold that moves a coupling so it won't flip over or sit at a bend."
+  },
+  {
+    "id": "ff1-ch13-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 584"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How tightly should hose be loaded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bunched at the front"
+      },
+      {
+        "id": "b",
+        "text": "Loosely enough to slide a gloved hand between folds"
+      },
+      {
+        "id": "c",
+        "text": "Wet"
+      },
+      {
+        "id": "d",
+        "text": "As tight as possible"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hose should not be packed so tight that a gloved hand can't fit between folds."
+  },
+  {
+    "id": "ff1-ch13-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 584"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which load is easiest to load and best suited for LDH?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Accordion"
+      },
+      {
+        "id": "b",
+        "text": "Flat load"
+      },
+      {
+        "id": "c",
+        "text": "Minuteman"
+      },
+      {
+        "id": "d",
+        "text": "Horseshoe"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The flat load is easiest, suits any supply hose and is best for LDH."
+  },
+  {
+    "id": "ff1-ch13-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 585"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a feature of the accordion load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hose is preconnected"
+      },
+      {
+        "id": "b",
+        "text": "Hose is rolled"
+      },
+      {
+        "id": "c",
+        "text": "Hose lies on edge in adjacent folds that are easy to shoulder-carry"
+      },
+      {
+        "id": "d",
+        "text": "Hose lies flat"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "In the accordion load hose stands on edge in adjacent folds, easy to pick up for a shoulder carry."
+  },
+  {
+    "id": "ff1-ch13-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 585"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is a combination load connected between beds?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With a double-female adapter"
+      },
+      {
+        "id": "b",
+        "text": "With a reducer"
+      },
+      {
+        "id": "c",
+        "text": "With a wye"
+      },
+      {
+        "id": "d",
+        "text": "It isn't connected"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A combination load in a split bed allows forward and reverse lays, connected with a double-female adapter."
+  },
+  {
+    "id": "ff1-ch13-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 586"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How long are preconnected attack lines typically?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 to 250 ft (15 to 75 m)"
+      },
+      {
+        "id": "b",
+        "text": "10 to 50 ft"
+      },
+      {
+        "id": "c",
+        "text": "1,000 ft"
+      },
+      {
+        "id": "d",
+        "text": "300 to 500 ft"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Preconnects are typically 50 to 250 ft and connected to a discharge."
+  },
+  {
+    "id": "ff1-ch13-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 587"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does \"clearing the bed\" mean?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fully pulling the preconnect from the bed before it is charged"
+      },
+      {
+        "id": "b",
+        "text": "Checking couplings"
+      },
+      {
+        "id": "c",
+        "text": "Washing the bed"
+      },
+      {
+        "id": "d",
+        "text": "Removing all hose"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The whole preconnect should be pulled clear of the bed before charging."
+  },
+  {
+    "id": "ff1-ch13-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which preconnect load is designed for one firefighter to pull?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Triple layer load"
+      },
+      {
+        "id": "b",
+        "text": "Combination"
+      },
+      {
+        "id": "c",
+        "text": "Accordion"
+      },
+      {
+        "id": "d",
+        "text": "Horseshoe"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The triple layer load is folded into three layers and can be pulled by one person."
+  },
+  {
+    "id": "ff1-ch13-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a drawback of the minuteman load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It can't be shoulder carried"
+      },
+      {
+        "id": "b",
+        "text": "It is too slow"
+      },
+      {
+        "id": "c",
+        "text": "It drags hose on the ground"
+      },
+      {
+        "id": "d",
+        "text": "It can be awkward with SCBA and may collapse if in a single stack"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The minuteman is carried on the shoulder but can be awkward with SCBA and may collapse if loaded as a single stack."
+  },
+  {
+    "id": "ff1-ch13-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 588"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are booster lines not appropriate for interior or vehicle fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They don't provide enough water volume"
+      },
+      {
+        "id": "b",
+        "text": "They freeze"
+      },
+      {
+        "id": "c",
+        "text": "They are too long"
+      },
+      {
+        "id": "d",
+        "text": "They are too heavy"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Booster lines lack the flow needed for interior or vehicle fires."
+  },
+  {
+    "id": "ff1-ch13-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 589"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do hose diameter and length affect friction loss?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only length matters"
+      },
+      {
+        "id": "b",
+        "text": "Larger and shorter = more loss"
+      },
+      {
+        "id": "c",
+        "text": "Smaller diameter and longer lay = more friction loss"
+      },
+      {
+        "id": "d",
+        "text": "They have no effect"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Friction loss rises with smaller hose and longer lays."
+  },
+  {
+    "id": "ff1-ch13-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 590"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which action reduces friction loss?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Using larger hose or parallel lines and removing kinks"
+      },
+      {
+        "id": "b",
+        "text": "Adding adapters"
+      },
+      {
+        "id": "c",
+        "text": "Sharp bends"
+      },
+      {
+        "id": "d",
+        "text": "Using longer lines"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Larger hose, parallel lines and fewer kinks reduce friction loss."
+  },
+  {
+    "id": "ff1-ch13-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 590"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the effect of a nozzle positioned above the pump?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pressure gain"
+      },
+      {
+        "id": "b",
+        "text": "No effect"
+      },
+      {
+        "id": "c",
+        "text": "More flow"
+      },
+      {
+        "id": "d",
+        "text": "Pressure loss"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Elevation above the pump causes a pressure loss; below the pump, a gain."
+  },
+  {
+    "id": "ff1-ch13-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 591"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which water source is the most dependable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rain"
+      },
+      {
+        "id": "b",
+        "text": "Fire hydrants"
+      },
+      {
+        "id": "c",
+        "text": "Swimming pools"
+      },
+      {
+        "id": "d",
+        "text": "Ponds"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hydrants are typically the most dependable water source."
+  },
+  {
+    "id": "ff1-ch13-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 592"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a dry-barrel hydrant designed for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sprinklers"
+      },
+      {
+        "id": "b",
+        "text": "Drafting"
+      },
+      {
+        "id": "c",
+        "text": "Climates with freezing weather; the valve is below the frost line and the barrel drains"
+      },
+      {
+        "id": "d",
+        "text": "Warm climates"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Dry-barrel hydrants keep water below the frost line and drain after use."
+  },
+  {
+    "id": "ff1-ch13-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 592"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the large outlet on a hydrant called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Siamese"
+      },
+      {
+        "id": "b",
+        "text": "Stem"
+      },
+      {
+        "id": "c",
+        "text": "Steamer or pumper outlet"
+      },
+      {
+        "id": "d",
+        "text": "Gate"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The large pumper outlet nozzle (steamer connection) is 4 or 4.5 in."
+  },
+  {
+    "id": "ff1-ch13-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 593"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What feature distinguishes a wet-barrel hydrant?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is for drafting"
+      },
+      {
+        "id": "b",
+        "text": "Water is in the barrel at all times and each outlet has its own valve"
+      },
+      {
+        "id": "c",
+        "text": "It's always dry"
+      },
+      {
+        "id": "d",
+        "text": "It needs a pump"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Wet-barrel hydrants hold water at all times and have a valve at each outlet."
+  },
+  {
+    "id": "ff1-ch13-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 593"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a dry hydrant used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sprinklers"
+      },
+      {
+        "id": "b",
+        "text": "Pressurized supply"
+      },
+      {
+        "id": "c",
+        "text": "Storage"
+      },
+      {
+        "id": "d",
+        "text": "Drafting from a static source"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Dry hydrants are nonpressurized pipes used for drafting from static sources."
+  },
+  {
+    "id": "ff1-ch13-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 593"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Water bubbling around the base of a fully opened dry-barrel hydrant indicates what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Freezing"
+      },
+      {
+        "id": "b",
+        "text": "A broken component; report it"
+      },
+      {
+        "id": "c",
+        "text": "Normal operation"
+      },
+      {
+        "id": "d",
+        "text": "Low pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Bubbling at the base suggests a broken component that should be reported."
+  },
+  {
+    "id": "ff1-ch13-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 594"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tool has a pentagonal opening for operating hydrant stems?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rubber mallet"
+      },
+      {
+        "id": "b",
+        "text": "Gate valve"
+      },
+      {
+        "id": "c",
+        "text": "Spanner wrench"
+      },
+      {
+        "id": "d",
+        "text": "Hydrant wrench"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The hydrant wrench has a pentagonal head to fit the operating nut."
+  },
+  {
+    "id": "ff1-ch13-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 594"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a four-way hydrant valve allow?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Drafting"
+      },
+      {
+        "id": "b",
+        "text": "A second pumper to boost pressure without interrupting flow"
+      },
+      {
+        "id": "c",
+        "text": "Hydrant to be shut"
+      },
+      {
+        "id": "d",
+        "text": "Foam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A hydrant valve allows the supply line to be charged first and later boosted by a pumper without stopping water."
+  },
+  {
+    "id": "ff1-ch13-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 595"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should a hose clamp be placed on a supply line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Inside the pumper"
+      },
+      {
+        "id": "b",
+        "text": "At the nozzle"
+      },
+      {
+        "id": "c",
+        "text": "At least 20 ft (6 m) behind the apparatus, about 5 ft (1.5 m) from a coupling on the supply side"
+      },
+      {
+        "id": "d",
+        "text": "At the coupling"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Clamp at least 20 ft behind the apparatus and about 5 ft from a coupling on the supply side."
+  },
+  {
+    "id": "ff1-ch13-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 595"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a firefighter stand to one side when applying a hose clamp?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The handle can snap open"
+      },
+      {
+        "id": "b",
+        "text": "To see better"
+      },
+      {
+        "id": "c",
+        "text": "It's quieter"
+      },
+      {
+        "id": "d",
+        "text": "For balance only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Stand to the side; the handle may suddenly snap."
+  },
+  {
+    "id": "ff1-ch13-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 596"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a dry-barrel hydrant be fully opened?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To prevent freezing in summer"
+      },
+      {
+        "id": "b",
+        "text": "To save time"
+      },
+      {
+        "id": "c",
+        "text": "A partly open valve leaves the drain open and can erode the soil"
+      },
+      {
+        "id": "d",
+        "text": "To check pressure"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fully open, the drain closes; partly open, water escapes through the drain and erodes the soil."
+  },
+  {
+    "id": "ff1-ch13-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 596"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can you check that a dry-barrel hydrant is draining?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Place your palm over the discharge and feel for a vacuum"
+      },
+      {
+        "id": "b",
+        "text": "Look at the cap"
+      },
+      {
+        "id": "c",
+        "text": "Tap it"
+      },
+      {
+        "id": "d",
+        "text": "Listen for water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Placing a palm over the outlet should produce a slight vacuum as the barrel drains."
+  },
+  {
+    "id": "ff1-ch13-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 598"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a strainer placed on the drafting end of hard-suction hose?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To keep debris out of the pump"
+      },
+      {
+        "id": "b",
+        "text": "To measure depth"
+      },
+      {
+        "id": "c",
+        "text": "To float the hose"
+      },
+      {
+        "id": "d",
+        "text": "To increase flow"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Intake strainers keep debris from entering the pump."
+  },
+  {
+    "id": "ff1-ch13-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 598"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the two types of portable water tanks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Plastic and glass"
+      },
+      {
+        "id": "b",
+        "text": "Pressurized and vacuum"
+      },
+      {
+        "id": "c",
+        "text": "Square folding metal-frame tanks and round self-supporting floating-collar tanks"
+      },
+      {
+        "id": "d",
+        "text": "Fixed and mobile"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Portable tanks include square folding metal-frame and round self-supporting floating-collar types."
+  },
+  {
+    "id": "ff1-ch13-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 599"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a jet siphon used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Filling hydrants"
+      },
+      {
+        "id": "b",
+        "text": "Drafting"
+      },
+      {
+        "id": "c",
+        "text": "Foam"
+      },
+      {
+        "id": "d",
+        "text": "Transferring water between portable tanks"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A jet siphon connected to a 1.5 in discharge moves water between portable tanks."
+  },
+  {
+    "id": "ff1-ch13-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 600"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of hose bridges or ramps?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hold hose up to ladders"
+      },
+      {
+        "id": "b",
+        "text": "Protect hose from vehicles driving over it"
+      },
+      {
+        "id": "c",
+        "text": "Drain hose"
+      },
+      {
+        "id": "d",
+        "text": "Store hose"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hose bridges and ramps prevent vehicles from compressing and damaging hose."
+  },
+  {
+    "id": "ff1-ch13-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 602"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is a ball valve open?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the ball faces up"
+      },
+      {
+        "id": "b",
+        "text": "Always"
+      },
+      {
+        "id": "c",
+        "text": "When the handle is in line with the hose"
+      },
+      {
+        "id": "d",
+        "text": "When the handle is at right angles to the hose"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Ball valves are open when the handle is in line with the hose and closed when at right angles."
+  },
+  {
+    "id": "ff1-ch13-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 602"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a clapper valve do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Controls nozzle pattern"
+      },
+      {
+        "id": "b",
+        "text": "Allows water to flow in one direction only"
+      },
+      {
+        "id": "c",
+        "text": "Divides a line"
+      },
+      {
+        "id": "d",
+        "text": "Lowers pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Clapper valves in siamese appliances and FDCs allow flow one direction and prevent backflow."
+  },
+  {
+    "id": "ff1-ch13-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 602"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a wye appliance do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Divides one hoseline into two or more lines"
+      },
+      {
+        "id": "b",
+        "text": "Adapts threads"
+      },
+      {
+        "id": "c",
+        "text": "Boosts pressure"
+      },
+      {
+        "id": "d",
+        "text": "Combines lines into one"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A wye divides a single line into multiple lines."
+  },
+  {
+    "id": "ff1-ch13-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 602"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a siamese appliance do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Divides one line into two"
+      },
+      {
+        "id": "b",
+        "text": "Strains debris"
+      },
+      {
+        "id": "c",
+        "text": "Shuts off water"
+      },
+      {
+        "id": "d",
+        "text": "Combines two or more hoselines into one"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A siamese combines multiple lines into one, usually with two female inlets and one male outlet."
+  },
+  {
+    "id": "ff1-ch13-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 603"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a water thief?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A broken hydrant"
+      },
+      {
+        "id": "b",
+        "text": "A wye with an added larger outlet, used to tap water from a supply line"
+      },
+      {
+        "id": "c",
+        "text": "A hose clamp"
+      },
+      {
+        "id": "d",
+        "text": "A cellar nozzle"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The water thief is like a wye with a larger outlet, letting crews take water from a large line."
+  },
+  {
+    "id": "ff1-ch13-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 603"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the difference between an adapter and a reducer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A reducer increases size"
+      },
+      {
+        "id": "b",
+        "text": "An adapter connects couplings of the same diameter but different thread types; a reducer connects a smaller line to a larger one"
+      },
+      {
+        "id": "c",
+        "text": "An adapter divides flow"
+      },
+      {
+        "id": "d",
+        "text": "They are the same"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Adapters join same-size couplings with different threads; reducers join different sizes."
+  },
+  {
+    "id": "ff1-ch13-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 603"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a forward lay, which way is hose laid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From the water source toward the incident"
+      },
+      {
+        "id": "b",
+        "text": "Uphill only"
+      },
+      {
+        "id": "c",
+        "text": "Around the building"
+      },
+      {
+        "id": "d",
+        "text": "From the fire to the water source"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A forward lay goes from the water source toward the fire."
+  },
+  {
+    "id": "ff1-ch13-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 604"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the main advantage of a forward lay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It needs no hydrant"
+      },
+      {
+        "id": "b",
+        "text": "It uses less hose"
+      },
+      {
+        "id": "c",
+        "text": "The pumper stays at the fire scene with its equipment"
+      },
+      {
+        "id": "d",
+        "text": "It's fastest for drafting"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "With a forward lay, the pumper remains at the scene where its hose and tools are available."
+  },
+  {
+    "id": "ff1-ch13-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 606"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a reverse lay, which direction is hose laid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hydrant to fire"
+      },
+      {
+        "id": "b",
+        "text": "Along the street"
+      },
+      {
+        "id": "c",
+        "text": "From the incident to the water source"
+      },
+      {
+        "id": "d",
+        "text": "Toward exposures"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A reverse lay goes from the fire back to the water source."
+  },
+  {
+    "id": "ff1-ch13-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 606"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of a reverse lay?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is slow to supply water"
+      },
+      {
+        "id": "b",
+        "text": "It needs no pumper"
+      },
+      {
+        "id": "c",
+        "text": "It delays initial fire attack while tools and attack hose are removed"
+      },
+      {
+        "id": "d",
+        "text": "It requires drafting"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Crews must remove tools and attack hose before the pumper goes to the water source, delaying attack."
+  },
+  {
+    "id": "ff1-ch13-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 608"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is it unsafe to enter a burning building with an uncharged hoseline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's heavier"
+      },
+      {
+        "id": "b",
+        "text": "It kinks less"
+      },
+      {
+        "id": "c",
+        "text": "An uncharged line provides no protection if conditions worsen"
+      },
+      {
+        "id": "d",
+        "text": "It's against code"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Charged lines are required to enter burning buildings; uncharged lines offer no protection."
+  },
+  {
+    "id": "ff1-ch13-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 608"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before entering a structure with a hoseline, why open the nozzle fully?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To scare the fire"
+      },
+      {
+        "id": "b",
+        "text": "To cool the doorway"
+      },
+      {
+        "id": "c",
+        "text": "To test pressure only"
+      },
+      {
+        "id": "d",
+        "text": "To bleed air from the line and check adequate flow"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Opening the nozzle bleeds air and confirms adequate water flow."
+  },
+  {
+    "id": "ff1-ch13-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 609"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should an uncharged hoseline be laid when advancing up a stairway?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Across the landing"
+      },
+      {
+        "id": "b",
+        "text": "Against the outside wall, keeping stairs clear"
+      },
+      {
+        "id": "c",
+        "text": "Over the railing only"
+      },
+      {
+        "id": "d",
+        "text": "Down the center"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Lay hose against the outside wall to keep stairs clear and avoid kinks."
+  },
+  {
+    "id": "ff1-ch13-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 610"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should firefighters connect to a standpipe in a multistory building?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the fire floor always"
+      },
+      {
+        "id": "b",
+        "text": "One floor below the fire floor (or on the fire floor if in an enclosed stairway)"
+      },
+      {
+        "id": "c",
+        "text": "Two floors above"
+      },
+      {
+        "id": "d",
+        "text": "At the ground floor only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Crews normally connect one floor below the fire floor."
+  },
+  {
+    "id": "ff1-ch13-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 611"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what building height do most codes require standpipes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two stories"
+      },
+      {
+        "id": "b",
+        "text": "Three stories and higher"
+      },
+      {
+        "id": "c",
+        "text": "Ten stories"
+      },
+      {
+        "id": "d",
+        "text": "Only high-rises over 75 ft"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Building codes generally require standpipes in structures three stories and higher."
+  },
+  {
+    "id": "ff1-ch13-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 612"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How many firefighters should be on each section of a ladder when advancing hose up it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any number"
+      },
+      {
+        "id": "b",
+        "text": "Three"
+      },
+      {
+        "id": "c",
+        "text": "Only one person per section"
+      },
+      {
+        "id": "d",
+        "text": "Two per section"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Only one person is allowed on each section to avoid overloading the ladder."
+  },
+  {
+    "id": "ff1-ch13-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 614"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a smooth bore nozzle's pattern differ from a fog nozzle's?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fog makes only solid streams"
+      },
+      {
+        "id": "b",
+        "text": "Smooth bore makes a solid stream; fog makes fog or straight streams"
+      },
+      {
+        "id": "c",
+        "text": "They are identical"
+      },
+      {
+        "id": "d",
+        "text": "Smooth bore makes fog"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Smooth bore nozzles produce solid streams; adjustable fog nozzles produce fog or straight streams."
+  },
+  {
+    "id": "ff1-ch13-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 614"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a reason water is an effective extinguishing agent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's expensive"
+      },
+      {
+        "id": "b",
+        "text": "It is toxic"
+      },
+      {
+        "id": "c",
+        "text": "It's flammable"
+      },
+      {
+        "id": "d",
+        "text": "It has greater heat-absorbing capacity than most other agents"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Water is available, inexpensive and absorbs large amounts of heat, especially converting to steam."
+  },
+  {
+    "id": "ff1-ch13-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 615"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how much does water expand when it turns to steam at 212°F (100°C)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,700 times"
+      },
+      {
+        "id": "b",
+        "text": "5,000 times"
+      },
+      {
+        "id": "c",
+        "text": "100 times"
+      },
+      {
+        "id": "d",
+        "text": "10 times"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Water expands about 1,700 times when converted to steam."
+  },
+  {
+    "id": "ff1-ch13-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 615"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does a fog pattern absorb heat faster than a solid stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It flows more"
+      },
+      {
+        "id": "b",
+        "text": "Smaller droplets expose more surface area"
+      },
+      {
+        "id": "c",
+        "text": "It's hotter"
+      },
+      {
+        "id": "d",
+        "text": "It's denser"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Breaking water into droplets increases surface area, so it absorbs heat and becomes steam faster."
+  },
+  {
+    "id": "ff1-ch13-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 616"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What nozzle pressure is typically used for smooth bore handlines?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "150 psi"
+      },
+      {
+        "id": "b",
+        "text": "100 psi"
+      },
+      {
+        "id": "c",
+        "text": "80 psi"
+      },
+      {
+        "id": "d",
+        "text": "50 psi (350 kPa)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Smooth bore handlines are usually operated at 50 psi; master streams at 80 psi."
+  },
+  {
+    "id": "ff1-ch13-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 616"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a disadvantage of smooth bore nozzles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They need high pressure"
+      },
+      {
+        "id": "b",
+        "text": "They clog easily"
+      },
+      {
+        "id": "c",
+        "text": "They can't be used with foam"
+      },
+      {
+        "id": "d",
+        "text": "They can't produce different patterns and hoselines may kink due to low pressure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Smooth bores can't change patterns and the lower pressure can let hose kink."
+  },
+  {
+    "id": "ff1-ch13-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 618"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a constant pressure (automatic) fog nozzle do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lets the operator set gpm manually"
+      },
+      {
+        "id": "b",
+        "text": "Keeps pressure constant through a range of discharge rates"
+      },
+      {
+        "id": "c",
+        "text": "Keeps flow constant at all patterns"
+      },
+      {
+        "id": "d",
+        "text": "Only flows 50 gpm"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Automatic nozzles adjust the flow to maintain a relatively constant nozzle pressure."
+  },
+  {
+    "id": "ff1-ch13-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 618"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a constant gallonage fog nozzle do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Changes flow with pattern"
+      },
+      {
+        "id": "b",
+        "text": "Discharges a constant rate through all patterns at a designated pressure"
+      },
+      {
+        "id": "c",
+        "text": "Adjusts pressure automatically"
+      },
+      {
+        "id": "d",
+        "text": "Only produces straight streams"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A constant gallonage nozzle flows the same rate across all patterns at its designated pressure."
+  },
+  {
+    "id": "ff1-ch13-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 618"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should flow adjustments be made in small increments?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To avoid abrupt changes in nozzle reaction that can throw firefighters off balance"
+      },
+      {
+        "id": "b",
+        "text": "To save water"
+      },
+      {
+        "id": "c",
+        "text": "To prevent freezing"
+      },
+      {
+        "id": "d",
+        "text": "For the pump's sake only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Small changes prevent abrupt changes in reaction force."
+  },
+  {
+    "id": "ff1-ch13-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what pressure are most fog nozzles designed to operate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 psi"
+      },
+      {
+        "id": "b",
+        "text": "150 psi"
+      },
+      {
+        "id": "c",
+        "text": "200 psi"
+      },
+      {
+        "id": "d",
+        "text": "100 psi (700 kPa)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Most fog nozzles operate at 100 psi; low-pressure versions operate at 75, 50 or 45 psi."
+  },
+  {
+    "id": "ff1-ch13-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a piercing nozzle used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Penetrating walls, block or lightweight steel to reach concealed fires"
+      },
+      {
+        "id": "b",
+        "text": "Drafting"
+      },
+      {
+        "id": "c",
+        "text": "Long-range streams"
+      },
+      {
+        "id": "d",
+        "text": "Master streams"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Piercing nozzles are driven through materials to spray water into concealed spaces."
+  },
+  {
+    "id": "ff1-ch13-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a cellar nozzle do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Distributes water in a circular pattern through a hole into a cellar or attic"
+      },
+      {
+        "id": "b",
+        "text": "Drafts water"
+      },
+      {
+        "id": "c",
+        "text": "Pierces floors"
+      },
+      {
+        "id": "d",
+        "text": "Fights vehicle fires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A cellar nozzle's rotating head distributes water in a circular pattern from above."
+  },
+  {
+    "id": "ff1-ch13-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How often should nozzles be inspected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never"
+      },
+      {
+        "id": "b",
+        "text": "After each use and at least annually"
+      },
+      {
+        "id": "c",
+        "text": "Monthly only"
+      },
+      {
+        "id": "d",
+        "text": "Every five years"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Nozzles are inspected after each use and at least annually."
+  },
+  {
+    "id": "ff1-ch13-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 620"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should nozzles be stored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Disassembled"
+      },
+      {
+        "id": "b",
+        "text": "Wet"
+      },
+      {
+        "id": "c",
+        "text": "With the bale open"
+      },
+      {
+        "id": "d",
+        "text": "With the control valve bale in the closed position"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Store nozzles with the bale closed; never drop or drag them."
+  },
+  {
+    "id": "ff1-ch13-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 621"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What advantage does a slide valve have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It does not cause turbulence"
+      },
+      {
+        "id": "b",
+        "text": "It's lighter"
+      },
+      {
+        "id": "c",
+        "text": "It controls patterns"
+      },
+      {
+        "id": "d",
+        "text": "It's cheaper"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Slide valves let the operator control flow without causing turbulence."
+  },
+  {
+    "id": "ff1-ch13-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 621"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where are rotary control valves commonly found?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smooth bore nozzles"
+      },
+      {
+        "id": "b",
+        "text": "Rotary control fog nozzles, often in standpipe cabinets for occupant use"
+      },
+      {
+        "id": "c",
+        "text": "Master streams"
+      },
+      {
+        "id": "d",
+        "text": "Cellar nozzles"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Rotary control valves are found only on rotary control fog nozzles, common in occupant-use standpipe cabinets."
+  },
+  {
+    "id": "ff1-ch13-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 622"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What flow rate separates handline streams from master streams?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "350 gpm (1,400 L/min)"
+      },
+      {
+        "id": "b",
+        "text": "1,000 gpm"
+      },
+      {
+        "id": "c",
+        "text": "100 gpm"
+      },
+      {
+        "id": "d",
+        "text": "50 gpm"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Handline streams are under 350 gpm; master streams are over 350 gpm."
+  },
+  {
+    "id": "ff1-ch13-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 622"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What nozzle pressures are common for master streams?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 psi"
+      },
+      {
+        "id": "b",
+        "text": "20-40 psi"
+      },
+      {
+        "id": "c",
+        "text": "150-200 psi"
+      },
+      {
+        "id": "d",
+        "text": "80-100 psi (560-700 kPa)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Master stream nozzle pressures of 80 to 100 psi are common."
+  },
+  {
+    "id": "ff1-ch13-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 623"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What four elements are needed for an effective hose stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water, foam, air and steam"
+      },
+      {
+        "id": "b",
+        "text": "Agent, pump, hose and nozzle"
+      },
+      {
+        "id": "c",
+        "text": "Pump, hydrant, ladder and nozzle"
+      },
+      {
+        "id": "d",
+        "text": "Pressure, gravity, wind and heat"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "An effective stream needs an agent, a pump, hose and a nozzle."
+  },
+  {
+    "id": "ff1-ch13-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 624"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must solid streams not be used on energized electrical equipment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They're weak"
+      },
+      {
+        "id": "b",
+        "text": "They're too short"
+      },
+      {
+        "id": "c",
+        "text": "Solid streams can conduct electricity to the firefighter"
+      },
+      {
+        "id": "d",
+        "text": "They freeze"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Do not use solid streams on energized electrical equipment."
+  },
+  {
+    "id": "ff1-ch13-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 624"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the breakover point of a solid stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Where it loses forward velocity and falls into spray"
+      },
+      {
+        "id": "b",
+        "text": "Where pressure is highest"
+      },
+      {
+        "id": "c",
+        "text": "Where it hits the fire"
+      },
+      {
+        "id": "d",
+        "text": "Where it starts"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The breakover point is where the stream loses velocity and falls into showers."
   }
 ]

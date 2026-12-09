@@ -5,3 +5,4748 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
 `npm run review -- approve --by "Your Name" <id>` (or `--chapter N` for a whole chapter).
 
 
+## Chapter 1
+
+- [ ] `ff1-ch01-q-01` Question (p. 8)
+  - Who usually sets the fire service mission for a community through a law or ordinance?
+    - The state fire marshal's office alone
+    - The National Fire Protection Association
+    - The local firefighters' union
+    - **The authority having jurisdiction (AHJ)** (answer)
+  - Why: The AHJ decides which services its citizens need and creates the fire service to meet that need.
+  - Remember it: AHJ = the Authority who Has the Job of deciding: the people in charge write the ordinance that sets your mission.
+- [ ] `ff1-ch01-q-02` Question (p. 8)
+  - A department that responds to fires, EMS calls, hazmat spills, technical rescues and disasters is using what approach?
+    - A unified command approach
+    - A single-mission approach
+    - **An all-hazard concept** (answer)
+    - A mutual-aid approach
+  - Why: Many modern departments take an all-hazard approach and provide a wide range of services.
+  - Remember it: ALL hazards, ALL calls: if it is an emergency, the all-hazard department shows up.
+- [ ] `ff1-ch01-q-03` Question (p. 9)
+  - What is the most common organizational structure in fire departments?
+    - Matrix, with two bosses for every member
+    - Flat, with no ranks
+    - **Scalar, an unbroken series of steps from top to bottom** (answer)
+    - Circular, with rotating leadership
+  - Why: A scalar structure runs in an uninterrupted series of steps, with the chief at the top and firefighters at the base.
+  - Remember it: Scalar sounds like stair: one unbroken staircase from the chief down to the firefighters.
+- [ ] `ff1-ch01-q-04` Question (p. 9)
+  - What does the chain of command describe?
+    - The list of mutual-aid companies
+    - The sequence of steps in an SOP
+    - The order in which apparatus leave the station
+    - **The formal line of authority, responsibility and communication** (answer)
+  - Why: Chain of command is the formal line of authority, responsibility and communication within an organization.
+  - Remember it: Picture a chain hanging from the chief's hand: each link passes authority down and communication back up.
+- [ ] `ff1-ch01-q-05` Question (p. 10)
+  - Unity of command means that each firefighter:
+    - **Reports directly to just one supervisor** (answer)
+    - Reports to every officer on scene
+    - Reports only to the fire chief
+    - Can choose which officer to follow
+  - Why: Under unity of command, every employee reports to one supervisor, and the line ultimately ends at the fire chief.
+  - Remember it: UNITY = ONE: one firefighter, one boss.
+- [ ] `ff1-ch01-q-06` Question (p. 10)
+  - What span of control is generally considered optimum?
+    - Two
+    - Ten
+    - **Five** (answer)
+    - Twelve
+  - Why: Span of control typically runs from three to seven, with five considered optimum.
+  - Remember it: Count the fingers on one hand: five is the sweet spot, anywhere from three to seven works.
+- [ ] `ff1-ch01-q-07` Question (p. 10)
+  - Which reason for division of labor is given for the fire service?
+    - **To prevent duplication of effort** (answer)
+    - To let members skip training
+    - To reduce the number of officers
+    - To increase span of control
+  - Why: Division of labor is used to assign responsibility, give specific clear-cut tasks and prevent duplication of effort.
+  - Remember it: Divide the labor so no two people do the same job twice.
+- [ ] `ff1-ch01-q-08` Question (p. 11)
+  - What is the main staffing difference between a career department and a volunteer department?
+    - Career departments never respond to EMS calls
+    - Volunteer departments always have more apparatus
+    - Volunteer departments cannot be publicly funded
+    - **Career departments are continuously staffed; volunteer departments are not** (answer)
+  - Why: Career departments are typically staffed around the clock, while volunteer departments are not continuously staffed and respond when needed.
+  - Remember it: Career = crew in the station 24/7. Volunteer = paged from home when the call comes in.
+- [ ] `ff1-ch01-q-09` Question (p. 11)
+  - In Canada, a department staffed by both career and volunteer firefighters is called a:
+    - Hybrid department
+    - **Composite department** (answer)
+    - Mutual-aid department
+    - Auxiliary department
+  - Why: A combination department is known as a composite department in Canada.
+  - Remember it: Combination in the U.S., Composite in Canada: both start with C-O-M.
+- [ ] `ff1-ch01-q-10` Question (p. 11)
+  - What is the basic unit of fire fighting operations?
+    - A battalion
+    - A district
+    - A shift
+    - **A company** (answer)
+  - Why: A company is an apparatus and its firefighters, led by a company officer.
+  - Remember it: Company = one rig, one crew, one officer: the building block everything else stacks on.
+- [ ] `ff1-ch01-q-11` Question (p. 11)
+  - Which company's duties include forcible entry, ventilation, salvage, overhaul and providing access to upper levels?
+    - Hazardous materials company
+    - Engine company
+    - Mobile water supply company
+    - **Truck (ladder) company** (answer)
+  - Why: Truck or ladder companies handle forcible entry, search and rescue, ventilation, salvage, overhaul, utilities and upper-level access.
+  - Remember it: Truck = tools and ladders: they open it up, climb it and clean it up.
+- [ ] `ff1-ch01-q-12` Question (p. 12)
+  - Which company type may also serve as the rapid intervention crew (RIC)?
+    - Mobile water supply company
+    - ARFF company
+    - **Rescue company** (answer)
+    - Wildland company
+  - Why: Rescue companies search for and remove victims, may handle specialized rescue, and may serve as the RIC.
+  - Remember it: Rescue rescues everyone, even firefighters: the rescue company can be your RIC.
+- [ ] `ff1-ch01-q-13` Question (p. 12)
+  - Firefighters who provide administrative and logistical support, such as finance or training, are called:
+    - Line personnel
+    - Mutual-aid personnel
+    - Auxiliary personnel
+    - **Staff personnel** (answer)
+  - Why: Line personnel deliver services to the public; staff personnel support them in areas such as finance, maintenance and training.
+  - Remember it: Line = front line with the public. Staff = support staff behind the line.
+- [ ] `ff1-ch01-q-14` Question (p. 12)
+  - Which NFPA standard sets the professional qualifications for Firefighter I and Firefighter II?
+    - NFPA 1021
+    - NFPA 1550
+    - **NFPA 1010** (answer)
+    - NFPA 1582
+  - Why: NFPA 1010, Standard on Professional Qualifications for Firefighters, sets the criteria for both levels.
+  - Remember it: Ten-ten (1010) is where a firefighter's career begins.
+- [ ] `ff1-ch01-q-15` Question (p. 13)
+  - Which standard sets the medical requirements for fire department candidates?
+    - NFPA 1041
+    - NFPA 1033
+    - NFPA 1006
+    - **NFPA 1582** (answer)
+  - Why: Medical requirements come from NFPA 1582, Standard on Comprehensive Occupational Medical Program for Fire Departments.
+  - Remember it: Medical = 1582: think 'one doctor, 582 checkups.'
+- [ ] `ff1-ch01-q-16` Question (p. 13)
+  - Fire inspectors, plans examiners and public information officers are covered by which standard?
+    - NFPA 1140
+    - NFPA 1021
+    - **NFPA 1030** (answer)
+    - NFPA 470
+  - Why: Fire prevention positions, including inspectors, plans examiners, educators, marshals and PIOs, fall under NFPA 1030.
+  - Remember it: 1030 = prevention: stop the fire 30 steps before it starts.
+- [ ] `ff1-ch01-q-17` Question (p. 14)
+  - Besides NFPA 1010, firefighters must meet the hazardous materials requirements of which standard?
+    - **NFPA 470** (answer)
+    - NFPA 1550
+    - NFPA 101
+    - NFPA 1582
+  - Why: NFPA 1010 also requires firefighters to meet the hazmat requirements of NFPA 470.
+  - Remember it: Hazmat = 470: four-seven-zero, the haz-zero standard.
+- [ ] `ff1-ch01-q-18` Question (p. 14)
+  - What is the primary difference between a Firefighter I and a Firefighter II?
+    - A Firefighter I may assume command of an incident
+    - **A Firefighter I works under the direct supervision of a Firefighter II or company officer** (answer)
+    - A Firefighter II only works on wildland fires
+    - A Firefighter II does not need hazmat training
+  - Why: Firefighter I works under direct supervision; Firefighter II can coordinate other firefighters and may assume and transfer command within ICS.
+  - Remember it: I = In someone's sight: the Firefighter I always works under a supervisor.
+- [ ] `ff1-ch01-q-19` Question (p. 16)
+  - Who monitors operational safety at emergency incidents?
+    - The fire marshal
+    - The plans examiner
+    - **The incident safety officer** (answer)
+    - The health and safety officer
+  - Why: The incident safety officer watches operational safety at incidents; the health and safety officer runs the department's health and safety program.
+  - Remember it: ISO is on the Incident Scene. HSO handles Health at the Station Overall.
+- [ ] `ff1-ch01-q-20` Question (p. 16)
+  - Which officer is responsible for all operations within the department?
+    - **The fire chief** (answer)
+    - The fire marshal
+    - The battalion chief
+    - The training officer
+  - Why: The fire chief is responsible for every operation in the department.
+  - Remember it: The buck stops at the top of the staircase: the chief owns all of it.
+- [ ] `ff1-ch01-q-21` Question (p. 19)
+  - How do SOGs differ from SOPs?
+    - SOPs are optional, SOGs are mandatory
+    - There is no difference
+    - SOGs are only for EMS calls
+    - **SOGs allow some leeway, while SOPs are hard and fast** (answer)
+  - Why: Standard operating guidelines give firefighters some flexibility in certain situations; standard operating procedures are firm.
+  - Remember it: G = Guideline = Give a little. P = Procedure = Precise.
+- [ ] `ff1-ch01-q-22` Question (p. 19)
+  - Why are unwritten policies, also called organizational norms, a concern?
+    - They cannot be changed
+    - They are always illegal
+    - They only apply to officers
+    - **They can lead to dangerous outcomes and legal liability** (answer)
+  - Why: If clear written policies are not created, unwritten practices can produce dangerous consequences and legal liability.
+  - Remember it: If it is not written, it is not defended: unwritten rules leave the door open to danger and lawsuits.
+- [ ] `ff1-ch01-q-23` Question (p. 20)
+  - What are the three incident priorities a Firefighter I helps the team meet?
+    - **Life safety, incident stabilization, property conservation** (answer)
+    - Rescue, ventilation, overhaul
+    - Command, control, communication
+    - Speed, accuracy, cost
+  - Why: Firefighters work toward life safety, incident stabilization and property conservation, in that order.
+  - Remember it: L-I-P: Life, Incident, Property. Save the people, stop the problem, save the stuff.
+- [ ] `ff1-ch01-q-24` Question (p. 21)
+  - What is the highest risk factor firefighters face?
+    - Falls from ladders
+    - **Sudden cardiac arrest** (answer)
+    - Burns
+    - Vehicle collisions
+  - Why: Sudden cardiac arrest from overexertion, poor health habits or stress is the highest risk factor.
+  - Remember it: The biggest killer is inside your chest, not inside the fire: guard your heart.
+- [ ] `ff1-ch01-q-25` Question (p. 21)
+  - The 16 Firefighter Life Safety Initiatives are also known as:
+    - Two In, Two Out
+    - Safety First
+    - **Everyone Goes Home** (answer)
+    - Fire Is Everyone's Fight
+  - Why: The National Fallen Firefighters Foundation developed the initiatives in 2004; they are also known as Everyone Goes Home.
+  - Remember it: Sixteen initiatives, one goal: everyone goes home.
+- [ ] `ff1-ch01-q-26` Question (p. 22)
+  - Which organization started the annual Fire Fighter Safety Stand Down?
+    - OSHA
+    - USFA
+    - **IAFC** (answer)
+    - NFPA
+  - Why: The International Association of Fire Chiefs started the Safety Stand Down in 2005; it is usually held the third week in June.
+  - Remember it: The Chiefs call the Stand Down: IAFC, every June.
+- [ ] `ff1-ch01-q-27` Question (p. 25)
+  - According to NFPA 1550, which practice applies in the apparatus cab during movement?
+    - Firefighters must wear SCBA
+    - **Firefighters must not wear helmets** (answer)
+    - Firefighters may stand if belted
+    - Firefighters may ride on the tailboard
+  - Why: All occupants wear seat belts and firefighters must not wear helmets in the cab while the apparatus is moving.
+  - Remember it: Belt on, helmet off while the wheels are rolling.
+- [ ] `ff1-ch01-q-28` Question (p. 25)
+  - When does NFPA 1550 require full PPE including SCBA?
+    - Only during training
+    - Only during overhaul
+    - Any time a firefighter is on duty
+    - **When operating in an IDLH or hazardous atmosphere** (answer)
+  - Why: Everyone operating in an immediately dangerous to life and health (IDLH) atmosphere must be in full PPE with SCBA.
+  - Remember it: IDLH = I Don't Leave my Helmet, or my mask, behind.
+- [ ] `ff1-ch01-q-29` Question (p. 33)
+  - Skin absorption of contaminants rises by what amount for every 5-degree rise in temperature?
+    - **400 percent** (answer)
+    - 10 percent
+    - 100 percent
+    - 50 percent
+  - Why: Absorption rates go up 400 percent for every 5-degree increase in temperature.
+  - Remember it: Five degrees hotter, four hundred percent more soaked in: heat opens the door wide.
+- [ ] `ff1-ch01-q-30` Question (p. 33)
+  - Which is a recommended practice to limit chemical exposure after a fire?
+    - Wear contaminated gear in the rehab area
+    - Wait until the next shift to shower
+    - **Remove contaminated gear before entering rehab and wash hands and neck promptly** (answer)
+    - Store turnouts in your personal vehicle
+  - Why: Recommendations include doffing contaminated gear before rehab, keeping turnouts out of the cab and living areas, and washing hands and neck right after the fire.
+  - Remember it: Dirty gear stays out: off before rehab, out of the cab, off your skin fast.
+## Chapter 2
+
+- [ ] `ff1-ch02-q-01` Question (p. 41)
+  - Who initiates the incident management system that responders operate under at an emergency?
+    - The first arriving engine company
+    - **The authority having jurisdiction (AHJ)** (answer)
+    - The local police department
+    - The state emergency management office
+  - Why: Responders initiate and operate under the IMS that the AHJ has adopted whenever they respond.
+  - Remember it: The AHJ picks the playbook; every crew runs the same plays.
+- [ ] `ff1-ch02-q-02` Question (p. 41)
+  - Which of these is part of maintaining situational awareness on the fireground?
+    - **Staying observant about changing conditions on the scene** (answer)
+    - Following orders without watching conditions
+    - Focusing only on your assigned tool
+    - Leaving hazard reporting to the IC
+  - Why: Situational awareness means recognizing hazards, staying observant of changing conditions and evaluating changes against safety practices.
+  - Remember it: Eyes up, head on a swivel: notice it, track it, report it.
+- [ ] `ff1-ch02-q-03` Question (p. 42)
+  - When mounting or dismounting an apparatus, how many points of contact should you keep?
+    - Four
+    - Two
+    - **Three** (answer)
+    - One
+  - Why: Maintain three points of contact while mounting and dismounting, face the apparatus and grip handholds.
+  - Remember it: Two hands and a foot, or two feet and a hand: always three touching the truck.
+- [ ] `ff1-ch02-q-04` Question (p. 42)
+  - What is the correct way to exit an apparatus cab?
+    - Exit on whichever side is closest to the scene
+    - Slide down the side panel
+    - Jump down face first
+    - **Back out using the handholds and steps** (answer)
+  - Why: Back out of the cab using the handholds and steps; exiting face first creates a serious trip or fall hazard.
+  - Remember it: Climb in like a ladder, climb out like a ladder: always facing the truck.
+- [ ] `ff1-ch02-q-05` Question (p. 42)
+  - If possible, on which side of the apparatus should you dismount at a roadway incident?
+    - **The side not exposed to oncoming traffic** (answer)
+    - The side facing oncoming traffic
+    - Whichever side has the shortest step
+    - The rear of the vehicle
+  - Why: Whenever possible, mount and dismount on the side of the vehicle that is not exposed to traffic.
+  - Remember it: Get out on the safe side: put the truck between you and the traffic.
+- [ ] `ff1-ch02-q-06` Question (p. 43)
+  - Which is a safe practice for riding in an apparatus?
+    - Leaving the cab door unlatched for a quick exit
+    - **Being seated and belted before the apparatus moves** (answer)
+    - Standing on the tailboard for short trips
+    - Wearing your helmet in the cab
+  - Why: Be seated and belted before the apparatus moves, wear hearing protection, secure loose items and close doors and safety gates.
+  - Remember it: Click before you roll: seat belt first, wheels second.
+- [ ] `ff1-ch02-q-07` Question (p. 44)
+  - Why should scene control tape or rope not be tied to a vehicle?
+    - Tape can damage the paint
+    - Vehicles conduct electricity
+    - **Vehicles often have to be moved as the incident progresses** (answer)
+    - Vehicles are too low to the ground
+  - Why: Tie control lines to a stationary object, because vehicles frequently need to move during the incident.
+  - Remember it: Tie it to something that stays put; the trucks are going to roll.
+- [ ] `ff1-ch02-q-08` Question (p. 44)
+  - Which control zone is limited to personnel directly tasked with mitigating the problem?
+    - **Hot zone** (answer)
+    - Warm zone
+    - Cold zone
+    - Staging zone
+  - Why: Only personnel directly mitigating the problem may enter the hot (restricted) zone, the most critical area of the scene.
+  - Remember it: Hot zone = hands-on zone: only the people fixing the problem go in.
+- [ ] `ff1-ch02-q-09` Question (p. 44)
+  - Personnel who provide lighting and fire protection directly supporting the crews in the hot zone work in the:
+    - **Warm zone** (answer)
+    - Cold zone
+    - Crowd-control zone
+    - Rehab zone
+  - Why: The warm (limited access) zone sits just outside the hot zone and directly supports the work inside it.
+  - Remember it: Warm is next to hot: the support crew standing right outside the fire.
+- [ ] `ff1-ch02-q-10` Question (p. 44)
+  - Which would you expect to find in the cold zone?
+    - The crews actively fighting the fire
+    - **The incident command post and rehab area** (answer)
+    - The hazardous materials spill
+    - The decontamination corridor only
+  - Why: The cold (support) zone may hold the ICP, RICs, PIO, rehab and staging areas.
+  - Remember it: Cold zone = cool down zone: command, rehab and staging sit back where it is safe.
+- [ ] `ff1-ch02-q-11` Question (p. 45)
+  - What does the outer boundary of the cold zone serve as?
+    - The hot zone entry point
+    - The decontamination line
+    - The location of the RIC
+    - **The crowd-control line for the public** (answer)
+  - Why: The outer edge of the cold zone is the control line that keeps the general public back.
+  - Remember it: The cold zone's outer edge is the public's front row: they stop there.
+- [ ] `ff1-ch02-q-12` Question (p. 46)
+  - Which lights are wired directly to an apparatus generator and often mounted on telescoping poles?
+    - **Fixed lights** (answer)
+    - Junction lights
+    - Battery-powered hand lights
+    - Portable lights
+  - Why: Fixed lights are mounted on the vehicle, wired to its generator or electrical system, and often raised on telescoping poles.
+  - Remember it: Fixed lights are fixed to the truck: they ride with it and plug into it.
+- [ ] `ff1-ch02-q-13` Question (p. 46)
+  - On many battery-powered LED lights, what happens when you use a higher brightness setting?
+    - **Run time goes down** (answer)
+    - The battery recharges faster
+    - Run time goes up
+    - Nothing changes
+  - Why: Higher illumination settings reduce how long the battery lasts.
+  - Remember it: Brighter burns faster: crank it up, and it runs out sooner.
+- [ ] `ff1-ch02-q-14` Question (p. 46)
+  - What does an inverter do on an apparatus?
+    - Raises the light tower
+    - **Converts 12- or 24-volt DC into 110- or 220-volt AC** (answer)
+    - Starts the vehicle generator
+    - Converts AC into DC for the radio
+  - Why: An inverter changes the vehicle's 12- or 24-volt DC into 110- or 220-volt AC for small loads.
+  - Remember it: Inverter inverts the current: DC in, AC out.
+- [ ] `ff1-ch02-q-15` Question (p. 46)
+  - Which is a disadvantage of powering lights through an apparatus inverter?
+    - **Limited power supply and constant apparatus exhaust** (answer)
+    - It cannot power any tools
+    - Very loud operation
+    - Poor fuel efficiency
+  - Why: Inverters are fuel efficient and quiet, but they require constant apparatus exhaust and give limited power and mobility.
+  - Remember it: Quiet and thrifty, but tethered and puny: the inverter's trade-off.
+- [ ] `ff1-ch02-q-16` Question (p. 46)
+  - What is the most common power source used by emergency services personnel?
+    - Hydraulic pumps
+    - **Generators** (answer)
+    - Solar panels
+    - Inverters
+  - Why: Generators are the most common power source in emergency services.
+  - Remember it: When the scene needs power, the generator is the go-to.
+- [ ] `ff1-ch02-q-17` Question (p. 46)
+  - Which device provides several outlets fed from a single power inlet?
+    - An adapter
+    - **A junction box** (answer)
+    - An inverter
+    - A GFCI
+  - Why: Junction boxes supply multiple outlets or connections from one inlet from the power source.
+  - Remember it: Junction = where roads meet: one line comes in, many go out.
+- [ ] `ff1-ch02-q-18` Question (p. 47)
+  - Why should portable generators not be run inside enclosed spaces?
+    - They use too much fuel indoors
+    - They cannot be grounded indoors
+    - They overheat the lights
+    - **They can create an ignition hazard and a hazardous atmosphere** (answer)
+  - Why: Running a generator in an enclosed space can create an ignition hazard, a hazardous atmosphere, and can contaminate a fire scene under investigation.
+  - Remember it: Generators breathe out poison: keep them outside, in the open air.
+- [ ] `ff1-ch02-q-19` Question (p. 47)
+  - What can happen if you connect more lights than a power source can support?
+    - The lights get brighter
+    - The generator automatically adds power
+    - Nothing, the generator limits itself
+    - **Breakers may trip, shutting off power, and equipment can be damaged** (answer)
+  - Why: Overtaxing a power source gives poor lighting, can damage lights or the generator, and may trip breakers.
+  - Remember it: Too many plugs, and the breaker bugs out: everything goes dark.
+- [ ] `ff1-ch02-q-20` Question (p. 48)
+  - Which is a reason an accountability system can save your life?
+    - **It tells the IC who may be missing if your SCBA fails or you become trapped** (answer)
+    - It assigns your apparatus for the shift
+    - It tracks your overtime hours
+    - It records your training certifications
+  - Why: If the IC does not know who is inside, there is no way to know if someone is trapped or missing until it is too late.
+  - Remember it: If they don't know you went in, they won't know you didn't come out.
+- [ ] `ff1-ch02-q-21` Question (p. 48)
+  - In a passport system, where do firefighters' passports go when they enter the hazard area?
+    - On the dashboard of their apparatus
+    - In their coat pocket
+    - **To their supervisor or an Accountability Officer, who attaches them to a control board** (answer)
+    - To the PIO
+  - Why: Firefighters hand their passports to a supervisor or Accountability Officer, who attaches them to a control board, and collect them on leaving the IDLH.
+  - Remember it: Hand over your passport to cross the border into the IDLH; take it back when you come home.
+- [ ] `ff1-ch02-q-22` Question (p. 49)
+  - In an SCBA tag system, the expected exit time is based on what?
+    - The time the fire was reported
+    - The IC's estimate
+    - **The air pressure in the lowest-reading SCBA on the team** (answer)
+    - The largest cylinder on the team
+  - Why: The Accountability Officer records entry time and an expected exit time based on the lowest-reading SCBA in the team.
+  - Remember it: The team leaves on the weakest tank: lowest air sets the clock.
+- [ ] `ff1-ch02-q-23` Question (p. 49)
+  - What must happen for any accountability system to be effective?
+    - It must be electronic
+    - It must be used only at large fires
+    - **It must be properly implemented and used by everyone at the incident** (answer)
+    - It must be used only by officers
+  - Why: Accountability systems only work when they are properly implemented and used by all personnel at the incident.
+  - Remember it: A system nobody uses is no system at all.
+- [ ] `ff1-ch02-q-24` Question (p. 49)
+  - At a night roadway incident, what is a recommended practice for apparatus headlights?
+    - Leave all headlights on high beam
+    - Point headlights at oncoming traffic
+    - **Turn off headlights unless they are lighting the work area or warning motorists** (answer)
+    - Flash headlights continuously
+  - Why: Turn off lights that face approaching traffic, and headlights unless they illuminate the work area or warn drivers of an unexpected vehicle.
+  - Remember it: Don't blind the drivers you are trying to warn.
+- [ ] `ff1-ch02-q-25` Question (p. 50)
+  - At a vehicle crash with a fuel spill, firefighters standing by with a charged handline should wear:
+    - **Full PPE and SCBA** (answer)
+    - Station uniform and a vest
+    - Wildland PPE
+    - Turnout coat only
+  - Why: Firefighters standing by with a charged handline at a fuel spill should be in full PPE and SCBA.
+  - Remember it: Fuel on the ground? Full gear on the firefighter.
+- [ ] `ff1-ch02-q-26` Question (p. 51)
+  - What is the first priority when a vehicle strikes a pole and brings down a high-voltage line?
+    - Move the line with a pike pole
+    - **Secure the scene** (answer)
+    - Begin extrication immediately
+    - Cut the line
+  - Why: The first priority is to secure the scene; the electric company shuts off power, and only then does it become an extrication.
+  - Remember it: Secure first, rescue second: the wire is the boss until the power company kills it.
+- [ ] `ff1-ch02-q-27` Question (p. 51)
+  - The energized area around a downed power line, where voltage drops as it spreads outward, is called the:
+    - Hot zone
+    - Flow path
+    - Arc zone
+    - **Ground gradient** (answer)
+  - Why: Current flows outward from the point of contact, dropping voltage progressively; this area is the ground gradient.
+  - Remember it: Gradient = a slope: voltage rolls downhill from where the wire touches.
+- [ ] `ff1-ch02-q-28` Question (p. 51)
+  - Which guidelines describe the minimum requirements for establishing traffic control zones?
+    - NIMS-ICS
+    - **TIMS** (answer)
+    - NIOSH
+    - CISM
+  - Why: The Traffic Incident Management System (TIMS) guidelines set the minimum requirements for traffic control zones.
+  - Remember it: TIMS = Traffic: the T is for traffic.
+- [ ] `ff1-ch02-q-29` Question (p. 51)
+  - When using apparatus to protect a roadway scene, responders should close at least:
+    - No lanes, to keep traffic moving
+    - **One lane next to the scene** (answer)
+    - All lanes in both directions
+    - Only the shoulder
+  - Why: Apparatus, signs and cones are deployed to close at least one lane next to the scene.
+  - Remember it: One lane of buffer between the crew and the cars, at minimum.
+- [ ] `ff1-ch02-q-30` Question (p. 52)
+  - Which is one of the six major organizational functions of NIMS-ICS?
+    - Ventilation
+    - **Logistics** (answer)
+    - Rescue
+    - Extrication
+  - Why: The six functions are Command, Operations, Planning, Logistics, Finance/Administration and Intelligence/Investigations.
+  - Remember it: C-O-P-L-F-I: Command Of Planning, Logistics, Finance, Intel... and Operations.
+- [ ] `ff1-ch02-q-31` Question (p. 53)
+  - Which NIMS-ICS courses are listed for entry-level responders?
+    - IS-800 only
+    - ICS-200 only
+    - ICS-300 and ICS-400
+    - **IS-700 and ICS-100** (answer)
+  - Why: Entry-level responders take FEMA IS-700 and ICS-100.
+  - Remember it: Start at 100: the first ICS course is ICS-100, plus IS-700.
+- [ ] `ff1-ch02-q-32` Question (p. 54)
+  - Command Staff, who report directly to the Incident Commander, include the:
+    - **Public information officer, safety officer and liaison officer** (answer)
+    - Operations Section Chief
+    - Division supervisors
+    - Logistics Section Chief
+  - Why: The PIO, safety officer and liaison officer make up the Command Staff and report directly to the IC.
+  - Remember it: Command Staff = the IC's PSL: PIO, Safety, Liaison.
+- [ ] `ff1-ch02-q-33` Question (p. 54)
+  - What is the difference between a division and a group?
+    - A division is functional; a group is geographic
+    - **A division is geographic; a group is functional** (answer)
+    - They are the same
+    - Groups are only used for EMS
+  - Why: A division covers a geographic area; a group covers a functional assignment, such as ventilation, regardless of location.
+  - Remember it: Division = Dirt (a place). Group = a job Given.
+- [ ] `ff1-ch02-q-34` Question (p. 54)
+  - Which level of command describes the specific tasks assigned to companies or individuals?
+    - Strategic level
+    - **Task level** (answer)
+    - Tactical level
+    - Branch level
+  - Why: The task level describes the specific tasks needed to meet tactical-level requirements and assigns them.
+  - Remember it: Strategy = goal, tactics = objective, task = the job in your hands.
+- [ ] `ff1-ch02-q-35` Question (p. 55)
+  - Who is responsible for establishing the incident command post and the incident action plan?
+    - The Logistics Section Chief
+    - The PIO
+    - The ISO
+    - **The Incident Commander** (answer)
+  - Why: The IC establishes the ICP and formulates the IAP, among other duties; anything not delegated stays with the IC.
+  - Remember it: The IC owns everything not handed off, starting with the plan and the post.
+- [ ] `ff1-ch02-q-36` Question (p. 55)
+  - OSHA requires the appointment of a Safety Officer at which type of incident?
+    - EMS calls
+    - Vehicle fires
+    - **Hazardous materials incidents** (answer)
+    - All structure fires
+  - Why: OSHA requires a Safety Officer to be appointed at hazmat incidents.
+  - Remember it: Hazmat = mandatory Safety Officer, by OSHA rule.
+- [ ] `ff1-ch02-q-37` Question (p. 56)
+  - Which is a duty of the Incident Safety Officer?
+    - Talking to the media
+    - **Altering, suspending or terminating unsafe activity** (answer)
+    - Tracking incident costs
+    - Ordering supplies
+  - Why: The ISO can alter, suspend or terminate unsafe activities and conducts safety briefings, among other duties.
+  - Remember it: The ISO holds the red light: stop, change or end anything unsafe.
+- [ ] `ff1-ch02-q-38` Question (p. 57)
+  - Where should the incident command post be located if possible?
+    - Inside the hot zone
+    - Downhill, downwind and downstream
+    - **Uphill, upwind and upstream** (answer)
+    - On the crowd-control line
+  - Why: The ICP should be in a safe location, uphill, upwind and upstream if possible, and easy to identify.
+  - Remember it: UP, UP, UP: hill, wind and stream all flow away from command.
+- [ ] `ff1-ch02-q-39` Question (p. 58)
+  - Who manages the Staging Area at an incident?
+    - The Liaison Officer
+    - **The Staging Area manager, reporting to the Operations Section Chief** (answer)
+    - The Planning Section Chief
+    - The PIO
+  - Why: The Staging Area manager reports to the Operations Section Chief and keeps responders and equipment ready nearby.
+  - Remember it: Staging feeds Operations: the bench players wait for the Ops coach.
+- [ ] `ff1-ch02-q-40` Question (p. 58)
+  - Which section gathers and analyzes information and helps develop the incident action plan for the next operational period?
+    - Operations
+    - Logistics
+    - Finance/Administration
+    - **Planning** (answer)
+  - Why: The Planning Section gathers, assimilates, analyzes and processes information and helps write the IAP.
+  - Remember it: Planning plans: it turns information into the next plan.
+- [ ] `ff1-ch02-q-41` Question (p. 59)
+  - Under IMS, who assumes Command of an incident initially?
+    - The fire chief, always
+    - The police officer on scene
+    - **The first person on scene or ranking individual of the first company** (answer)
+    - The dispatcher
+  - Why: The first person on scene, or the ranking person of the first company, assumes Command until someone higher-ranking or more qualified takes it.
+  - Remember it: First in, first in charge, until someone better qualified takes the handoff.
+- [ ] `ff1-ch02-q-42` Question (p. 60)
+  - When Command is transferred, what must the former IC do?
+    - **Announce the change to all responders** (answer)
+    - Leave the scene immediately
+    - Nothing, the new IC handles it
+    - Transfer only by written memo
+  - Why: The change of command should be announced over the radio so everyone knows who is issuing orders.
+  - Remember it: New voice on the radio? Announce it, so nobody follows the wrong boss.
+- [ ] `ff1-ch02-q-43` Question (p. 60)
+  - Unified Command is used when:
+    - The IC is off duty
+    - **Multiple agencies or jurisdictions share authority and responsibility at an incident** (answer)
+    - There are no injuries
+    - Only one company is on scene
+  - Why: Unified Command lets agencies with overlapping authority and responsibility manage a multijurisdictional incident together.
+  - Remember it: Unified = united: many agencies, one command team.
+## Chapter 3
+
+- [ ] `ff1-ch03-q-01` Question (p. 69)
+  - Where are nonemergency calls to a fire department generally routed?
+    - Always to the 9-1-1 center
+    - To law enforcement
+    - To the nearest engine company
+    - **To the department division best able to handle them, such as fire prevention** (answer)
+  - Why: Nonemergency calls come in on conventional or business lines and go to the division that can best handle them.
+  - Remember it: Business line, business office: nonemergency calls go to the right desk, not the emergency floor.
+- [ ] `ff1-ch03-q-02` Question (p. 69)
+  - A central location that takes all emergency calls and routes each one to fire, EMS or law enforcement dispatchers is a:
+    - **Public Safety Answering Point (PSAP)** (answer)
+    - Mobile data terminal
+    - Base station
+    - Fire station watch room
+  - Why: A PSAP is a central answering point that routes calls to the right fire, emergency medical or law enforcement dispatcher.
+  - Remember it: PSAP = the Public's Single Answering Point: one door in, then sent to the right room.
+- [ ] `ff1-ch03-q-03` Question (p. 70)
+  - What does Enhanced 9-1-1 give the dispatcher?
+    - A video feed of the scene
+    - The caller's medical history
+    - **The caller's location** (answer)
+    - The caller's insurance information
+  - Why: Enhanced 9-1-1 provides the caller's location; landline routers use a database tied to the phone number.
+  - Remember it: Enhanced = Exactly where: E9-1-1 shows the dispatcher the caller's location.
+- [ ] `ff1-ch03-q-04` Question (p. 70)
+  - Next Generation 911 (NG911) moves 9-1-1 from landline infrastructure to:
+    - Satellite radio
+    - **Internet-protocol infrastructure** (answer)
+    - Citizens band radio
+    - Pager networks
+  - Why: NG911 transfers the system to internet-protocol infrastructure so it can handle texts, photos, video and better mobile location.
+  - Remember it: Next Gen rides the internet: texts, pictures and video come through.
+- [ ] `ff1-ch03-q-05` Question (p. 70)
+  - What is FirstNet?
+    - A public website for reporting fires
+    - A training program for dispatchers
+    - A brand of portable radio
+    - **A nationwide wireless network dedicated to emergency response** (answer)
+  - Why: FirstNet is a protected nationwide wireless network for first responders that keeps them connected even when regular networks are down.
+  - Remember it: FirstNet is for First responders: their own network when everyone else's jams.
+- [ ] `ff1-ch03-q-06` Question (p. 71)
+  - What is a known weakness of wired telegraph circuit fire alarm boxes?
+    - They require a password
+    - They cannot be used by citizens
+    - **They send only location, not the nature of the emergency, and are known for false alarms** (answer)
+    - They only work during the day
+  - Why: Telegraph boxes transmit a location code only, not what is happening, and are notorious for false alarms.
+  - Remember it: The box says WHERE, never WHAT, and often 'nowhere at all.'
+- [ ] `ff1-ch03-q-07` Question (p. 71)
+  - Which communications center equipment helps receive calls from individuals with hearing impairments?
+    - AVL receivers
+    - Tone generators
+    - **TDD, TTY and text phones** (answer)
+    - Base station radios
+  - Why: Telecommunications Devices for the Deaf, teletypes and text phones let centers take calls from people with hearing impairments.
+  - Remember it: Type it, don't speak it: TDD and TTY let callers text the emergency.
+- [ ] `ff1-ch03-q-08` Question (p. 72)
+  - What do automatic vehicle location (AVL) systems help dispatchers do?
+    - Track hydrant pressure
+    - Translate languages
+    - Record phone calls
+    - **Send the closest available unit** (answer)
+  - Why: AVL receivers track department vehicles so dispatch can send the closest available unit.
+  - Remember it: AVL = A Vehicle Locator: find the nearest rig and send it.
+- [ ] `ff1-ch03-q-09` Question (p. 72)
+  - Which NFPA standard outlines minimum requirements for receiving, processing and dispatching emergency calls?
+    - NFPA 1550
+    - **NFPA 1225** (answer)
+    - NFPA 1010
+    - NFPA 1582
+  - Why: NFPA 1225, Standard for Emergency Services Communications, covers how calls are received, processed and dispatched.
+  - Remember it: 1225 handles the 9-1-1s: the dispatch standard.
+- [ ] `ff1-ch03-q-10` Question (p. 72)
+  - Which is one of the pieces of information a dispatcher should gather from an emergency caller?
+    - The caller's insurance company
+    - The caller's date of birth
+    - **The type and location of the emergency** (answer)
+    - The caller's employer
+  - Why: Dispatchers collect the type and location of the emergency, the number and location of people involved, and the caller's name, location and callback number.
+  - Remember it: What, where, who, and how to call back.
+- [ ] `ff1-ch03-q-11` Question (p. 73)
+  - What should the dispatcher provide if a caller is at immediate risk?
+    - The incident number
+    - A callback number
+    - The fire chief's name
+    - **Life safety directions** (answer)
+  - Why: If the caller is in immediate danger, the dispatcher gives life safety directions.
+  - Remember it: Caller in danger? Tell them how to stay alive until help arrives.
+- [ ] `ff1-ch03-q-12` Question (p. 73)
+  - Why does dispatch speed matter?
+    - It is required for billing
+    - It lowers dispatch costs
+    - It reduces radio traffic
+    - **Delay increases the potential severity of injuries and damage** (answer)
+  - Why: The longer an emergency goes unmitigated, the worse injuries and damage can become, so prompt dispatch improves outcomes.
+  - Remember it: Every second on the phone is a second the fire grows.
+- [ ] `ff1-ch03-q-13` Question (p. 73)
+  - Mobile Data Terminals (MDTs) are an example of which type of alarm notification?
+    - Manual
+    - **Electronic** (answer)
+    - Audible
+    - Visual
+  - Why: Electronic notifications include computer screens, radios with tone alerts, pagers, mobile apps and MDTs or MCTs.
+  - Remember it: Data terminal = a screen = electronic.
+- [ ] `ff1-ch03-q-14` Question (p. 73)
+  - When departments share a dispatch frequency, how should firefighters ideally set their pagers?
+    - To monitor all traffic
+    - Turned off until called
+    - **To the alert setting, to avoid hearing unwanted radio traffic** (answer)
+    - To vibrate only
+  - Why: Setting pagers to alert mode means they only sound for your own department's codes.
+  - Remember it: Alert mode = only your call wakes you up.
+- [ ] `ff1-ch03-q-15` Question (p. 74)
+  - Where are community sirens and air horns commonly mounted?
+    - **On water towers, radio towers and tall buildings** (answer)
+    - On fire apparatus only
+    - In the PSAP
+    - Inside each home
+  - Why: Sirens, whistles and air horns are mounted high on water towers, radio towers and tall buildings so everyone can hear them.
+  - Remember it: Mount it high so the whole town hears it.
+- [ ] `ff1-ch03-q-16` Question (p. 74)
+  - Once the dispatch transmission ends, what do assigned units do?
+    - Switch to a nonemergency channel
+    - Wait for a second dispatch
+    - Call the caller back
+    - **Confirm receipt according to local protocol** (answer)
+  - Why: Assigned units confirm receipt of the information, and the telecommunications center then confirms notification and assignment.
+  - Remember it: Heard it? Say so: units confirm, then dispatch confirms back.
+- [ ] `ff1-ch03-q-17` Question (p. 75)
+  - Which agency regulates all radio communication in the United States?
+    - The NFPA
+    - **The FCC** (answer)
+    - OSHA
+    - The USFA
+  - Why: The Federal Communications Commission regulates U.S. radio communication and issues radio licenses to fire departments.
+  - Remember it: FCC = Federal Control of Channels.
+- [ ] `ff1-ch03-q-18` Question (p. 75)
+  - What does NIMS require for radio communication?
+    - 10-codes
+    - **Clear text (plain English)** (answer)
+    - Morse code
+    - Department-specific signals only
+  - Why: NIMS requires clear text, plain English, rather than agency-specific codes such as 10-codes.
+  - Remember it: Say it plain: clear text, no secret codes.
+- [ ] `ff1-ch03-q-19` Question (p. 75)
+  - Sending personal or unauthorized messages over a fire department radio channel is:
+    - Allowed if brief
+    - Acceptable during slow shifts
+    - Only a department policy issue
+    - **A federal offense** (answer)
+  - Why: It is a federal offense to send personal or other unauthorized messages over a designated fire department radio channel.
+  - Remember it: Personal chatter on the fire channel is a federal matter.
+- [ ] `ff1-ch03-q-20` Question (p. 75)
+  - Radios used in fixed locations such as fire stations and telecommunications centers are called:
+    - Repeaters
+    - Portable radios
+    - **Base station radios** (answer)
+    - Mobile radios
+  - Why: Fixed-location radios are base station radios, with stable powerful transmitters and interference-resistant receivers.
+  - Remember it: Base = home base: the radio that never leaves the building.
+- [ ] `ff1-ch03-q-21` Question (p. 76)
+  - How do mobile radios compare with other radio types?
+    - **Better than portables but less powerful than fixed-location radios** (answer)
+    - The weakest of all radios
+    - Identical to portable radios
+    - More powerful than base stations
+  - Why: Mobile radios, mounted in vehicles, outperform portables but are less powerful than base stations.
+  - Remember it: Middle child: mobile sits between the base station and the portable.
+- [ ] `ff1-ch03-q-22` Question (p. 77)
+  - Portable radios used in combustible atmospheres must be:
+    - Set to high power
+    - Waterproof only
+    - Kept in a pocket
+    - **Intrinsically safe** (answer)
+  - Why: Radios used in combustible atmospheres must be intrinsically safe so they cannot ignite the atmosphere.
+  - Remember it: Intrinsically safe = it can't be the spark.
+- [ ] `ff1-ch03-q-23` Question (p. 78)
+  - What is direct (simplex) communication?
+    - **Straight-line travel of radio signals from one radio to another** (answer)
+    - Radio signals relayed through a tower
+    - Text messaging through an MDT
+    - Communication through a telephone line
+  - Why: Direct communication is the straight-line travel of a signal between radios; the same channel can be used by distant groups.
+  - Remember it: Direct = point to point, radio to radio, no middleman.
+- [ ] `ff1-ch03-q-24` Question (p. 78)
+  - Why might a radio not let you talk immediately after you key it on a repeated system?
+    - Your microphone is broken
+    - The battery is low
+    - Repeaters only work at night
+    - **The repeater system may need a moment before the radio is ready** (answer)
+  - Why: With more users on a repeated system, keying the microphone may not allow immediate talk; the radio may tone until it is ready.
+  - Remember it: Repeater = relay: wait for the baton before you run.
+- [ ] `ff1-ch03-q-25` Question (p. 78)
+  - Which is listed as a barrier to radio transmissions?
+    - Clear weather
+    - Fresh batteries
+    - **Dead zones** (answer)
+    - Short distances
+  - Why: Main limitations include distance, physical barriers, dead zones, interference and ambient noise.
+  - Remember it: Radio enemies D-P-D-I-A: Distance, Physical barriers, Dead zones, Interference, Ambient noise.
+- [ ] `ff1-ch03-q-26` Question (p. 79)
+  - What can static and broken messages indicate?
+    - A new channel has been assigned
+    - The repeater is working perfectly
+    - **The receiver is near the limit of the transmission range** (answer)
+    - The radio is set too loud
+  - Why: Static and broken messages indicate the receiver is near the limit of the transmission range.
+  - Remember it: Crackle = the edge of range.
+- [ ] `ff1-ch03-q-27` Question (p. 79)
+  - Where can a firefighter often improve reception inside a dead zone?
+    - In an elevator
+    - **Near an outside wall, roof, window or doorway** (answer)
+    - Deep in a basement
+    - Behind a concrete column
+  - Why: Moving toward an outside wall, roof, window or doorway can improve reception in a dead zone.
+  - Remember it: Head for the outside: windows and doors let the signal in.
+- [ ] `ff1-ch03-q-28` Question (p. 79)
+  - Which is a way to overcome ambient noise when transmitting?
+    - Shout louder into the microphone
+    - **Move away from noise-emitting equipment** (answer)
+    - Remove your facepiece
+    - Turn up apparatus sirens
+  - Why: Turn off unneeded warning devices, move away from noise sources, use amplification devices and shield the microphone from wind.
+  - Remember it: Noise wins? Walk away from it before you talk.
+- [ ] `ff1-ch03-q-29` Question (p. 80)
+  - In the Standard Communication Model, what is the reaction of the receiver to the message and its tone called?
+    - Encoding
+    - The medium
+    - **Feedback to the sender** (answer)
+    - Interference
+  - Why: Feedback to the sender is the receiver's reaction, which lets the sender confirm the message was understood.
+  - Remember it: Feedback flows back: the receiver's answer returns to the sender.
+- [ ] `ff1-ch03-q-30` Question (p. 80)
+  - Why should you wait a second or two after keying the microphone before speaking?
+    - Because it is required by the FCC
+    - **So the signal can establish a connection and the start of your message isn't cut off** (answer)
+    - To save battery
+    - To let the IC talk first
+  - Why: Speaking immediately after keying often cuts off the start of the message, forcing a repeat.
+  - Remember it: Key, pause, then talk: or your first words fall off the front.
+- [ ] `ff1-ch03-q-31` Question (p. 81)
+  - What are the ABCs of good radio communication?
+    - Always Be Calm
+    - Alert, Broadcast, Confirm
+    - **Accurate, Brief and Concise** (answer)
+    - Ask, Brief, Check
+  - Why: Transmissions should be accurate, brief and concise.
+  - Remember it: A-B-C: Accurate, Brief, Concise.
+- [ ] `ff1-ch03-q-32` Question (p. 81)
+  - When in an IDLH atmosphere, what should you never do to talk on the radio?
+    - Use clear text
+    - Use the lapel microphone
+    - Speak slowly
+    - **Remove your SCBA facepiece** (answer)
+  - Why: Never remove your SCBA facepiece to talk into the microphone.
+  - Remember it: Mask stays on, always: talk through it, not around it.
+- [ ] `ff1-ch03-q-33` Question (p. 81)
+  - How would the word 'HOSE' be spelled using the phonetic alphabet?
+    - Henry Ocean Sugar Easy
+    - Hawk Oscar Sam Edward
+    - **Hotel Oscar Sierra Echo** (answer)
+    - Hotel Ocean Sierra Echo
+  - Why: The phonetic alphabet uses Hotel for H, Oscar for O, Sierra for S and Echo for E.
+  - Remember it: Hotel, Oscar, Sierra, Echo: check into the HOSE hotel.
+- [ ] `ff1-ch03-q-34` Question (p. 81)
+  - How does an emergency traffic broadcast begin?
+    - With a 10-code
+    - With the unit's location
+    - **With a clear statement such as 'Dispatch, Engine One, Emergency Traffic!'** (answer)
+    - With a long tone from the portable
+  - Why: Emergency traffic starts with a clear statement so all listeners pay attention and stay off the air.
+  - Remember it: Call it out loud: 'Emergency Traffic!' clears the air for you.
+## Chapter 4
+
+- [ ] `ff1-ch04-q-01` Question (p. 89)
+  - Locally adopted building codes regulate a building's construction type based on which factors?
+    - Its age, color and height
+    - The owner's insurance carrier
+    - The number of doors and windows
+    - **Its intended use (occupancy), size and whether it has automatic sprinklers** (answer)
+  - Why: Codes set the construction type based on occupancy classification, structure size and whether there is automatic fire suppression.
+  - Remember it: Use, size, sprinklers: what it's for, how big it is, and whether it can douse itself.
+- [ ] `ff1-ch04-q-02` Question (p. 90)
+  - Which two model building codes do most U.S. jurisdictions follow?
+    - NFPA 1010 and NFPA 1550
+    - NFPA 70 and NFPA 101
+    - **NFPA 5000 and the ICC International Building Code** (answer)
+    - The HUD code and the NBC
+  - Why: Most U.S. jurisdictions follow NFPA 5000, Building Construction and Safety Code, or the ICC International Building Code.
+  - Remember it: Five thousand or the I-B-C: the two big rulebooks for building.
+- [ ] `ff1-ch04-q-03` Question (p. 90)
+  - Why can a renovated older building be more dangerous during a fire?
+    - Renovations always add sprinklers
+    - Renovated buildings never change occupancy
+    - **It may hide large voids, removed structural members or extra loads it was not designed for** (answer)
+    - Renovations make roofs easier to cut
+  - Why: Renovations may create hidden voids, remove load-carrying members, add loads from new uses or roof structures, and make buildings tighter so they become ventilation-limited faster.
+  - Remember it: Remodel = remix: the building you see may not be the building that was designed.
+- [ ] `ff1-ch04-q-04` Question (p. 91)
+  - Which construction type is considered the most collapse resistant?
+    - Type III (ordinary)
+    - Type V (wood frame)
+    - **Type I (fire-resistive)** (answer)
+    - Type II (noncombustible)
+  - Why: Type I construction gives the highest level of protection from fire spread and structural collapse.
+  - Remember it: Type ONE is number ONE for standing up to fire.
+- [ ] `ff1-ch04-q-05` Question (p. 91)
+  - Which statement about Type I buildings is accurate?
+    - They have no compartments
+    - Their roofs are easy to penetrate
+    - They are fireproof
+    - **They are fire resistant, but contents and finishes can still produce enough heat to weaken the structure** (answer)
+  - Why: Type I structures are fire resistant, not fireproof; combustible contents can generate enough heat over time to weaken them.
+  - Remember it: Resistant is not proof: the box holds, but what's inside can still cook it.
+- [ ] `ff1-ch04-q-06` Question (p. 91)
+  - Which condition might firefighters face during a fire in a Type I building?
+    - Wood framing that burns through quickly
+    - Balloon-frame channels
+    - Roofs that are quick to open
+    - **Heat held in compartments, roofs hard to penetrate and windows that don't open** (answer)
+  - Why: In Type I buildings, compartments retain heat, roofs are hard to penetrate and nonoperating windows make ventilation difficult.
+  - Remember it: Concrete box: holds the heat, hard to cut, windows sealed shut.
+- [ ] `ff1-ch04-q-07` Question (p. 92)
+  - How do Type II buildings compare with Type I?
+    - Type II is always wood frame
+    - Type II is more fire resistant
+    - Type II is made of heavy timber
+    - **Type II materials don't add to the fuel load, but they have lower fire-resistance ratings and fail sooner** (answer)
+  - Why: Type II materials do not contribute to the fuel load, but steel components have lower fire-resistance ratings and fail sooner, so Type II is more prone to collapse.
+  - Remember it: Type TWO: noncombustible TOO, but it gives up sooner than ONE.
+- [ ] `ff1-ch04-q-08` Question (p. 92)
+  - Type III (ordinary) construction is defined by:
+    - **Noncombustible or limited-combustible exterior walls with interior members fully or partly of wood** (answer)
+    - Wood exterior walls
+    - Large-dimension laminated timber
+    - Steel framing throughout
+  - Why: Type III has noncombustible exterior walls while interior walls, columns, beams, floors and roofs are wholly or partly wood.
+  - Remember it: Brick outside, wood inside: the classic main-street building.
+- [ ] `ff1-ch04-q-09` Question (p. 92)
+  - In Type III construction, what slows fire spread through the void spaces in wooden channels?
+    - **Fire stops installed in the void** (answer)
+    - Open web joists
+    - Drywall on the roof
+    - Vinyl siding
+  - Why: Fire stops installed in the voids slow fire spread through the concealed channels.
+  - Remember it: Fire STOPS stop fire from running up the hidden channels.
+- [ ] `ff1-ch04-q-10` Question (p. 93)
+  - In Type IV (heavy timber) construction, what reduces heat penetration into the beams?
+    - Steel plates
+    - **The char layer on the timber** (answer)
+    - Gypsum board
+    - Paint
+  - Why: When heavy timber burns, its char layer slows heat from reaching the inside of the beam.
+  - Remember it: Charcoal armor: the burned skin protects the big timber's core.
+- [ ] `ff1-ch04-q-11` Question (p. 94)
+  - Why does Type IV construction help prevent unseen fire travel?
+    - It has many concealed voids
+    - It uses wood I-beams
+    - **Its interior elements are solid or laminated wood with no concealed spaces** (answer)
+    - It has vinyl siding
+  - Why: Interior floors, walls and roofs are solid or laminated wood with no concealed spaces, so fire has no hidden paths.
+  - Remember it: No hiding spots: heavy timber leaves fire out in the open.
+- [ ] `ff1-ch04-q-12` Question (p. 94)
+  - In a Type V building with a brick veneer, what supports the structural load?
+    - A steel skeleton
+    - Concrete columns
+    - **The wood framing** (answer)
+    - The brick veneer
+  - Why: In Type V, exterior load-bearing walls are wood; a veneer of brick or stucco adds little fire protection or structural support.
+  - Remember it: Brick face, wood bones: the framing carries the weight in Type V.
+- [ ] `ff1-ch04-q-13` Question (p. 95)
+  - A nominal 2 x 4 board actually measures about:
+    - 1 x 3 inches
+    - 2 x 4 inches
+    - 2 1/2 x 4 1/2 inches
+    - **1 1/2 x 3 1/2 inches** (answer)
+  - Why: Lumber is named by nominal size; a 2 x 4 actually measures about 1 1/2 by 3 1/2 inches.
+  - Remember it: Shave a half inch off each side: 2 x 4 becomes 1.5 x 3.5.
+- [ ] `ff1-ch04-q-14` Question (p. 95)
+  - Why is vinyl siding a concern during a fire?
+    - It is fire resistant
+    - It prevents ventilation
+    - It conducts electricity
+    - **It adds petroleum-based fuel, gives off toxic smoke and melts to expose combustible sheathing** (answer)
+  - Why: Vinyl siding is another petroleum-based fuel; it gives off dense toxic smoke and melts away, exposing combustible insulation or sheathing.
+  - Remember it: Vinyl = plastic: it burns, it smokes, and it melts off to feed the fire behind it.
+- [ ] `ff1-ch04-q-15` Question (p. 97)
+  - How do plywood I-beams behave under fire conditions compared with solid lumber?
+    - They do not burn
+    - They last much longer
+    - They behave identically
+    - **They fail and burn more rapidly** (answer)
+  - Why: Plywood I-beams fail and burn more rapidly than solid lumber.
+  - Remember it: Thin waist, quick fail: the I-beam's skinny web gives up first.
+- [ ] `ff1-ch04-q-16` Question (p. 97)
+  - In balloon frame construction, why can a basement fire suddenly appear in the attic?
+    - Floors are poured concrete
+    - **Exterior wall studs run continuously from foundation to roof, creating open vertical channels** (answer)
+    - Balloon frames have no attic
+    - The walls are filled with concrete
+  - Why: Studs run continuously from the foundation to the roof, so fire can travel unchecked up the wall channels.
+  - Remember it: Balloon = one long tube: fire floats straight up from basement to attic.
+- [ ] `ff1-ch04-q-17` Question (p. 97)
+  - In platform framing, how is each floor built?
+    - Studs run continuously to the roof
+    - It has no floors
+    - Floors are hung from the roof
+    - **Each floor is built as a platform that the next level's walls are erected on** (answer)
+  - Why: Platform (Western) framing builds each story on a platform, with the next floor's walls erected on top.
+  - Remember it: Platform = stack of decks: each floor is a stage for the next.
+- [ ] `ff1-ch04-q-18` Question (p. 98)
+  - Manufactured (mobile) homes are built to which code instead of the model building codes?
+    - **The HUD code** (answer)
+    - NFPA 5000
+    - The IBC
+    - The National Building Code of Canada
+  - Why: Manufactured homes are built to the U.S. Department of Housing and Urban Development (HUD) code, which preempts local codes.
+  - Remember it: Mobile homes follow HUD: the housing department's rulebook.
+- [ ] `ff1-ch04-q-19` Question (p. 98)
+  - Why might a manufactured home built before 1976 be more dangerous during a fire?
+    - It has no windows
+    - **It has less fire resistance than newer homes** (answer)
+    - It is fully sprinklered
+    - It is made of concrete
+  - Why: Factory-built homes built before 1976 have less fire resistance than those built after.
+  - Remember it: Pre-'76, less fire fix.
+- [ ] `ff1-ch04-q-20` Question (p. 99)
+  - How does the National Building Code of Canada classify construction?
+    - Wood, steel and concrete
+    - Light, medium and heavy
+    - **Combustible, noncombustible and heavy timber** (answer)
+    - Type I through Type V
+  - Why: The NBC uses three types: combustible, noncombustible and heavy timber construction.
+  - Remember it: Canada counts to three: burns, doesn't burn, or big timber.
+- [ ] `ff1-ch04-q-21` Question (p. 100)
+  - A load-bearing wall shared by two adjacent structures is a:
+    - Curtain wall
+    - Partition wall
+    - Fire wall
+    - **Party wall** (answer)
+  - Why: A party wall is a load-bearing wall shared by two adjacent structures.
+  - Remember it: A party wall is shared by both neighbors at the party.
+- [ ] `ff1-ch04-q-22` Question (p. 101)
+  - What is the purpose of a fire wall?
+    - To support the roof only
+    - To hold insulation
+    - **To separate adjoining structures or occupancy classifications and slow fire spread between them** (answer)
+    - To provide a means of egress
+  - Why: Fire walls separate two adjoining structures or occupancy classifications to slow fire spread from one to the other.
+  - Remember it: Fire wall = firebreak inside the building.
+- [ ] `ff1-ch04-q-23` Question (p. 102)
+  - Which walls are generally the most difficult to penetrate during forcible entry?
+    - **Exterior walls and fire walls** (answer)
+    - Hollow-core walls
+    - Interior partition walls
+    - Drywall closets
+  - Why: Exterior walls and fire walls are the most difficult to penetrate when forcing entry or escaping.
+  - Remember it: Built to keep weather and fire out, so they keep you out too.
+- [ ] `ff1-ch04-q-24` Question (p. 103)
+  - For basement access, an opening is generally defined as one that would allow:
+    - A child to fit through
+    - Light to enter
+    - **An average-size firefighter in full PPE to enter or remove a victim** (answer)
+    - Smoke to escape
+  - Why: Access means a window, door or vent that would allow an average-size firefighter in full PPE to enter the basement or remove a victim.
+  - Remember it: If a fully geared firefighter can't fit, it doesn't count as access.
+- [ ] `ff1-ch04-q-25` Question (p. 103)
+  - With a basement that has no exterior access, how might suppression be done?
+    - From an aerial ladder
+    - **From the top of the interior stairs, or by punching a hole through the floor or band board** (answer)
+    - Through large ground-level doors
+    - Only by flooding with foam
+  - Why: With no exterior access, attack from the top of the stairs or punch through the floor or band board.
+  - Remember it: No outside door? Go down the stairs or make your own hole.
+- [ ] `ff1-ch04-q-26` Question (p. 104)
+  - Why should firefighters avoid leaving pressurized stairwell doors open?
+    - It is a code violation only
+    - Open doors trigger sprinklers
+    - The doors will lock behind them
+    - **Pressurization systems become ineffective if doors are left open** (answer)
+  - Why: High-rise stairwell pressurization systems keep smoke out but are rendered ineffective if stairwell doors are left open.
+  - Remember it: An open door lets the pressure out and the smoke in.
+- [ ] `ff1-ch04-q-27` Question (p. 105)
+  - What is the best policy regarding old exterior fire escapes during operations?
+    - Never use ladders
+    - **Use interior stairs if available, then ground ladders and aerials** (answer)
+    - Load them with hoselines
+    - Use them first for all evacuations
+  - Why: Old fire escapes may not support the load; use interior stairs, then ground ladders and aerial devices, to reach upper floors.
+  - Remember it: Old iron can't be trusted: stairs first, ladders next, fire escape last.
+- [ ] `ff1-ch04-q-28` Question (p. 105)
+  - What is the primary function of a roof?
+    - To support HVAC equipment
+    - **To protect the structure and contents from weather** (answer)
+    - To provide ventilation openings
+    - To hold solar panels
+  - Why: A roof's primary function is to protect the structure and its contents from the effects of weather.
+  - Remember it: Roof = umbrella: keep the weather off what's below.
+- [ ] `ff1-ch04-q-29` Question (p. 109)
+  - Gusset plates in a wood truss penetrate the wood only about:
+    - **3/8 inch** (answer)
+    - 2 inches
+    - 4 inches
+    - All the way through
+  - Why: Gusset plates (gang nails) penetrate about 3/8 inch; as the wood burns, they fall out and the truss loses support.
+  - Remember it: Three-eighths of an inch is all that holds it: burn that away, and the truss lets go.
+- [ ] `ff1-ch04-q-30` Question (p. 110)
+  - How can lightweight steel trusses be protected from fire?
+    - **Enclosing them in gypsum wallboard or spraying on fire-resistant material** (answer)
+    - Covering them in vinyl
+    - Adding more gusset plates
+    - Painting them red
+  - Why: Lightweight steel trusses can be protected by enclosing them in gypsum board or coating each one with spray-on fire-resistant material.
+  - Remember it: Wrap it or spray it: drywall or fireproof coating.
+- [ ] `ff1-ch04-q-31` Question (p. 111)
+  - Why are lightweight concrete roofs difficult during vertical ventilation?
+    - They are very thin
+    - They are always pitched
+    - They melt quickly
+    - **They are extremely difficult to penetrate** (answer)
+  - Why: Lightweight concrete roofs are usually finished with felt and tar and are extremely difficult to penetrate when ventilating.
+  - Remember it: Concrete on top = saws struggle: plan another way out for the smoke.
+- [ ] `ff1-ch04-q-32` Question (p. 113)
+  - What load does a green (living) roof add to a structure?
+    - No added load
+    - Only wind load
+    - A live load that moves
+    - **A dead load from the soil, which may be 10 to 150 pounds per square foot** (answer)
+  - Why: A rooftop garden adds a dead load; the soil can weigh from about 10 to 150 pounds per square foot.
+  - Remember it: Garden on top = tons of dirt sitting still: dead load.
+- [ ] `ff1-ch04-q-33` Question (p. 113)
+  - Even with building power shut off, photovoltaic panels can still:
+    - Drain the building's battery
+    - Cool the roof
+    - **Produce electricity whenever light reaches them** (answer)
+    - Shut themselves off
+  - Why: PV panels keep producing electricity whenever light is available, even from apparatus lights.
+  - Remember it: Sun or spotlight, PV keeps making power.
+- [ ] `ff1-ch04-q-34` Question (p. 114)
+  - According to UL research on PV systems, what can reduce panel output to near zero?
+    - Fire fighting foam
+    - Water spray
+    - Light-colored tarps
+    - **Heavy, densely woven fabric and dark plastic films** (answer)
+  - Why: Heavy densely woven fabric and dark plastic films reduce PV output to near zero; foam should not be relied on to block light.
+  - Remember it: Black it out completely: heavy, dark covers stop the panels, foam doesn't.
+- [ ] `ff1-ch04-q-35` Question (p. 115)
+  - Why should firefighters not enter the void space of a rain roof to cut through the original roof?
+    - The void is too cold
+    - **They can become trapped, overcome by trapped smoke or fall through the weakened original roof** (answer)
+    - It is illegal
+    - It wastes saw fuel
+  - Why: In the void, firefighters can be trapped, overcome by heat and smoke, fall through the weakened roof or be caught in an extreme fire event.
+  - Remember it: A roof inside a roof is a trap, not a work space.
+- [ ] `ff1-ch04-q-36` Question (p. 117)
+  - Why are sliding doors no longer allowed as part of a means of egress?
+    - They cannot be locked
+    - **They slow the travel of people through the opening** (answer)
+    - They are too heavy
+    - They are made of glass
+  - Why: Sliding doors are no longer allowed as egress because they slow people passing through.
+  - Remember it: Slide = slow: no sliding doors on the way out.
+- [ ] `ff1-ch04-q-37` Question (p. 117)
+  - What should happen before responders pass under a vertical door whose counterbalance may be damaged?
+    - It should be painted
+    - Nothing, they are safe
+    - **It should be blocked** (answer)
+    - It should be closed
+  - Why: Vertical doors are heavy; if the counterbalance or lift system is damaged, block the door before anyone passes under it.
+  - Remember it: Heavy door overhead? Block it before you walk under it.
+- [ ] `ff1-ch04-q-38` Question (p. 118)
+  - How are modern revolving doors designed to help in an emergency?
+    - **Their wings collapse under pressure to a book-fold position** (answer)
+    - They lock automatically
+    - They are removed by the fire department
+    - They spin faster
+  - Why: Most revolving doors use a collapsing mechanism that lets the wings fold open like a book when pushed in opposite directions.
+  - Remember it: Push opposite ways, and the wings fold like a book.
+- [ ] `ff1-ch04-q-39` Question (p. 119)
+  - Which wood door is the best fire barrier?
+    - **Solid-core door** (answer)
+    - Panel door
+    - Louvered door
+    - Hollow-core door
+  - Why: Solid-core doors are better fire barriers than panel or hollow-core doors.
+  - Remember it: Solid all the way through holds fire back the longest.
+- [ ] `ff1-ch04-q-40` Question (p. 119)
+  - Building codes require glass doors to be made of:
+    - **Tempered glass** (answer)
+    - Stained glass
+    - Plate glass
+    - Wired glass
+  - Why: Glass doors must be tempered glass, which resists breakage.
+  - Remember it: Tempered = toughened: code-required for glass doors.
+- [ ] `ff1-ch04-q-41` Question (p. 121)
+  - How does an overhead rolling steel fire door usually close?
+    - Manually by occupants only
+    - By a hydraulic pump
+    - It never closes on its own
+    - **By gravity when a fusible link melts** (answer)
+  - Why: Overhead rolling steel fire doors ordinarily close by gravity when a fusible link melts.
+  - Remember it: Heat melts the link, gravity drops the door.
+- [ ] `ff1-ch04-q-42` Question (p. 121)
+  - What common occupant behavior makes fire doors inoperable?
+    - Painting them
+    - **Wedging them open** (answer)
+    - Locking them
+    - Adding signs
+  - Why: Fire doors are often rendered inoperable because occupants wedge them open.
+  - Remember it: A wedge turns a fire door into just a doorway.
+- [ ] `ff1-ch04-q-43` Question (p. 122)
+  - A horizontal sliding fire door made of metal sheets over a wood core is commonly called a:
+    - Solid-core door
+    - **Tin-clad door** (answer)
+    - Pocket door
+    - Flush door
+  - Why: Fire doors of terneplate over wood are commonly called tin-clad doors, although the metal is not pure tin.
+  - Remember it: Wood wearing a tin coat: the tin-clad door.
+- [ ] `ff1-ch04-q-44` Question (p. 122)
+  - What is an advantage of fusible links over smoke detectors for closing fire doors?
+    - They detect smoke
+    - They react faster
+    - They need no heat to operate
+    - **They are inexpensive, rugged and easy to maintain** (answer)
+  - Why: Fusible links are inexpensive, rugged and easy to maintain, but they respond to heat more slowly than smoke detectors.
+  - Remember it: Cheap and tough, but slow: the fusible link waits for heat.
+- [ ] `ff1-ch04-q-45` Question (p. 123)
+  - Which part of a window frame is its lowest horizontal member?
+    - The sash
+    - **The sill** (answer)
+    - The side jamb
+    - The head jamb
+  - Why: The sill is the lowest horizontal member of the window frame and supports the hardware and sash.
+  - Remember it: Sill sits at the bottom, like a windowsill you rest a plant on.
+- [ ] `ff1-ch04-q-46` Question (p. 124)
+  - A window with two sashes that can each move vertically is a:
+    - **Double-hung window** (answer)
+    - Jalousie window
+    - Single-hung window
+    - Casement window
+  - Why: A double-hung window has two sashes that move past each other vertically.
+  - Remember it: Double-hung: two sashes, both can hang and move.
+- [ ] `ff1-ch04-q-47` Question (p. 125)
+  - Which window type has many narrow, overlapping glass sections that swing outward?
+    - **Jalousie** (answer)
+    - Pivoting
+    - Awning
+    - Projecting
+  - Why: Jalousie windows have many narrow glass sections, about 4 inches wide, that open outward together.
+  - Remember it: Jalousie = jumble of louvers: many slim glass slats.
+- [ ] `ff1-ch04-q-48` Question (p. 125)
+  - Why must security bars or grilles be removed early during interior operations?
+    - They are expensive
+    - They set off alarms
+    - **They can prevent escape of trapped occupants and firefighters needing rapid egress** (answer)
+    - They block light
+  - Why: Security bars can prevent escape and slow access, so they should be removed or disabled when interior operations begin.
+  - Remember it: Bars keep bad guys out and firefighters in: take them off early.
+## Chapter 5
+
+- [ ] `ff1-ch05-q-01` Question (p. 133)
+  - All fires involve a heat-producing chemical reaction between a fuel and:
+    - **An oxidizer, most commonly oxygen in the air** (answer)
+    - Water
+    - Nitrogen
+    - Carbon dioxide
+  - Why: Fire is a reaction between some type of fuel and an oxidizer, most commonly oxygen in the air.
+  - Remember it: Fuel needs a partner to dance: the oxidizer, usually the oxygen all around us.
+- [ ] `ff1-ch05-q-02` Question (p. 133)
+  - Which statement about oxidizers is correct?
+    - They are highly combustible
+    - They always put fires out
+    - They are only found in laboratories
+    - **They are not combustible but support combustion** (answer)
+  - Why: Oxidizers are not combustible themselves, but they support or enhance combustion.
+  - Remember it: Oxidizers don't burn, they cheer the burning on.
+- [ ] `ff1-ch05-q-03` Question (p. 134)
+  - Water boiling into steam is an example of a:
+    - Oxidation reaction
+    - **Physical change** (answer)
+    - Chemical reaction
+    - Exothermic reaction
+  - Why: A physical change alters size, shape or appearance without changing the substance's chemical makeup, like water freezing or boiling.
+  - Remember it: Ice, water or steam, it's still H2O: that's physical, not chemical.
+- [ ] `ff1-ch05-q-04` Question (p. 135)
+  - Which unit is defined as the heat needed to raise the temperature of 1 pound of water by 1 degree Fahrenheit?
+    - **British thermal unit (Btu)** (answer)
+    - Joule
+    - Kilowatt
+    - Watt
+  - Why: A Btu is the heat required to raise 1 pound of water 1 degree Fahrenheit; 1,055 joules equal 1 Btu.
+  - Remember it: British = pounds and Fahrenheit: one pound, one degree, one Btu.
+- [ ] `ff1-ch05-q-05` Question (p. 136)
+  - Converting water to steam is what kind of reaction?
+    - Pyrolytic
+    - Oxidizing
+    - **Endothermic** (answer)
+    - Exothermic
+  - Why: Endothermic reactions absorb energy; turning water into steam absorbs heat, which is why it is used to control fires.
+  - Remember it: ENDO = ENergy gOes IN: steam soaks up the fire's heat.
+- [ ] `ff1-ch05-q-06` Question (p. 136)
+  - What does the fire tetrahedron add to the fire triangle?
+    - **An uninhibited chemical chain reaction** (answer)
+    - Smoke
+    - Nitrogen
+    - Water
+  - Why: The tetrahedron adds the uninhibited chemical chain reaction needed for flaming combustion.
+  - Remember it: Triangle has three sides; the tetrahedron's fourth is the chain reaction.
+- [ ] `ff1-ch05-q-07` Question (p. 136)
+  - The chemical decomposition of a solid fuel by heat, releasing flammable vapors, is called:
+    - Conduction
+    - Vaporization
+    - **Pyrolysis** (answer)
+    - Condensation
+  - Why: In solids, off-gassing is a chemical change called pyrolysis; in liquids, it is a physical change called vaporization.
+  - Remember it: Pyro-lysis = fire-splitting: heat breaks the solid apart into gas.
+- [ ] `ff1-ch05-q-08` Question (p. 137)
+  - What is the most common form of ignition?
+    - **Piloted ignition** (answer)
+    - Autoignition
+    - Spontaneous ignition
+    - Chemical flame inhibition
+  - Why: Piloted ignition occurs when a fuel-air mixture meets an external heat source such as a spark or flame.
+  - Remember it: Piloted = a pilot light: an outside flame lights it.
+- [ ] `ff1-ch05-q-09` Question (p. 137)
+  - How does a substance's autoignition temperature compare with its piloted ignition temperature?
+    - It is always lower
+    - **It is always higher** (answer)
+    - There is no relationship
+    - They are the same
+  - Why: The AIT is always higher than the piloted ignition temperature because there is no outside spark or flame.
+  - Remember it: No spark helping? It has to get hotter on its own: AIT is always higher.
+- [ ] `ff1-ch05-q-10` Question (p. 139)
+  - Which are the three components of smoke?
+    - Oxygen, nitrogen and argon
+    - Heat, light and sound
+    - Water, steam and ash
+    - **Gases, vapor and solid particulates** (answer)
+  - Why: Smoke is an aerosol of gases, vapor and solid particulates.
+  - Remember it: Smoke = G-V-P: Gases, Vapor, Particulates.
+- [ ] `ff1-ch05-q-11` Question (p. 139)
+  - Why is combustion in a structure fire usually incomplete?
+    - Structures are always sprinklered
+    - There is too much oxygen
+    - **Fuel is mixed with limited air and is not all consumed** (answer)
+    - Wood cannot burn completely
+  - Why: In structure fires, limited air means not all fuel is consumed; unburned fuel rises as smoke that can still burn.
+  - Remember it: Not enough air to finish the job: smoke is leftover fuel.
+- [ ] `ff1-ch05-q-12` Question (p. 141)
+  - Carbon monoxide combines with hemoglobin roughly how much more effectively than oxygen?
+    - 20 times
+    - 2 times
+    - **200 times** (answer)
+    - 2,000 times
+  - Why: CO combines with the blood's hemoglobin about 200 times more effectively than oxygen does.
+  - Remember it: CO cuts in line 200 times faster than oxygen.
+- [ ] `ff1-ch05-q-13` Question (p. 141)
+  - How much more toxic is hydrogen cyanide (HCN) than carbon monoxide?
+    - **35 times** (answer)
+    - 100 times
+    - Twice as toxic
+    - 10 times
+  - Why: HCN is 35 times more toxic than CO and prevents the body from using oxygen at the cellular level.
+  - Remember it: H-C-N, 3-5 times ten: thirty-five times worse than CO.
+- [ ] `ff1-ch05-q-14` Question (p. 141)
+  - Which common household material produces a significant amount of HCN when it burns?
+    - Glass
+    - Concrete
+    - Steel
+    - **Polyurethane foam** (answer)
+  - Why: Burning polyurethane foam, found in many furnishings, produces significant HCN.
+  - Remember it: Foam cushions breathe out cyanide when they burn.
+- [ ] `ff1-ch05-q-15` Question (p. 142)
+  - How does carbon dioxide (CO2) affect a person in a fire atmosphere?
+    - **It displaces oxygen and increases the respiratory rate** (answer)
+    - It improves breathing
+    - It is highly toxic like HCN
+    - It has no effect
+  - Why: CO2 displaces oxygen, and as a respiratory stimulant it increases breathing rate, so victims take in more toxic gases.
+  - Remember it: CO2 makes you breathe faster, pulling in more poison.
+- [ ] `ff1-ch05-q-16` Question (p. 142)
+  - Firefighters should treat smoke with the same respect as any other flammable gas because:
+    - Smoke contains no oxygen
+    - Smoke cannot ignite
+    - Smoke is always cool
+    - **Smoke is fuel and can burn or explode** (answer)
+  - Why: Smoke contains unburned fuel in solid and gaseous form, so it can burn or explode.
+  - Remember it: Smoke is fuel you can see.
+- [ ] `ff1-ch05-q-17` Question (p. 142)
+  - Gases flow from areas of:
+    - Cold to hot only
+    - Low pressure to high pressure
+    - Top to bottom only
+    - **High pressure to low pressure** (answer)
+  - Why: Gases always flow from higher pressure to lower pressure areas.
+  - Remember it: Pressure rolls downhill: high to low, every time.
+- [ ] `ff1-ch05-q-18` Question (p. 143)
+  - What is the standard SI unit of power?
+    - Btu
+    - Joule
+    - Calorie
+    - **Watt** (answer)
+  - Why: Power is measured in watts; one watt equals one joule per second.
+  - Remember it: Watt = what rate: joules per second.
+- [ ] `ff1-ch05-q-19` Question (p. 143)
+  - Heat release rate (HRR) describes:
+    - The speed of smoke
+    - The temperature of a fire
+    - **The energy released per unit of time as a fuel burns** (answer)
+    - The size of a room
+  - Why: HRR is the energy released per unit of time and depends on the type, quantity and orientation of fuel.
+  - Remember it: HRR = how fast the fire pays out its energy.
+- [ ] `ff1-ch05-q-20` Question (p. 144)
+  - Ten candles burning together versus one candle at the same temperature have:
+    - One-tenth the HRR
+    - No HRR
+    - **Ten times the HRR** (answer)
+    - The same HRR
+  - Why: Ten candles burn at the same temperature as one, but their combined HRR is ten times greater.
+  - Remember it: Same flame temperature, ten times the output: temperature isn't the whole story.
+- [ ] `ff1-ch05-q-21` Question (p. 144)
+  - What is the most common source of heat in combustion reactions?
+    - Electrical energy
+    - Mechanical energy
+    - Nuclear energy
+    - **Chemical energy** (answer)
+  - Why: Chemical energy is the most common source of heat in combustion reactions.
+  - Remember it: Chemistry cooks most fires.
+- [ ] `ff1-ch05-q-22` Question (p. 145)
+  - Linseed oil-soaked rags thrown in a pile can ignite through:
+    - **Self-heating leading to spontaneous ignition** (answer)
+    - Friction
+    - Arcing
+    - Radiation from the sun
+  - Why: The oil oxidizes and generates heat in the rag pile; without airflow, heat builds until the cloth reaches its autoignition temperature.
+  - Remember it: Oily rags heat themselves in a pile: no match needed.
+- [ ] `ff1-ch05-q-23` Question (p. 146)
+  - Why does a CO2 extinguisher cylinder feel cool when discharged?
+    - **Expanding gas absorbs heat** (answer)
+    - The handle is insulated
+    - The gas is refrigerated
+    - It contains ice
+  - Why: When compressed gas expands, it absorbs heat, cooling the cylinder.
+  - Remember it: Squeeze gas and it warms; let it expand and it chills.
+- [ ] `ff1-ch05-q-24` Question (p. 147)
+  - Heat transfer through direct contact between solid objects is:
+    - **Conduction** (answer)
+    - Radiation
+    - Convection
+    - Entrainment
+  - Why: Conduction transfers heat through and between solids by direct contact.
+  - Remember it: Conduction = Contact.
+- [ ] `ff1-ch05-q-25` Question (p. 147)
+  - Which material is the poorest conductor of heat, making it a good insulator?
+    - Concrete
+    - **Air** (answer)
+    - Copper
+    - Steel
+  - Why: Air conducts the least heat of these substances, so it serves as a very good insulator.
+  - Remember it: Air barely passes heat along: that's why insulation traps it.
+- [ ] `ff1-ch05-q-26` Question (p. 148)
+  - Heat transfer by the movement of hot smoke and fire gases is:
+    - **Convection** (answer)
+    - Conduction
+    - Radiation
+    - Pyrolysis
+  - Why: Convection is heat transfer through the circulation of a fluid, liquid or gas.
+  - Remember it: Convection = Current: heat riding moving air or gas.
+- [ ] `ff1-ch05-q-27` Question (p. 149)
+  - Which heat transfer method needs no intervening medium?
+    - Convection
+    - **Radiation** (answer)
+    - Conduction
+    - Entrainment
+  - Why: Radiation is energy transmitted as electromagnetic waves without an intervening medium, like the sun's heat through space.
+  - Remember it: Radiation travels like sunshine: straight through empty space.
+- [ ] `ff1-ch05-q-28` Question (p. 149)
+  - How do dark, rough surfaces respond to radiant heat compared to light, smooth ones?
+    - They are unaffected
+    - They cool faster
+    - **They absorb more heat** (answer)
+    - They reflect more heat
+  - Why: Dark materials absorb and emit heat more effectively; smooth, polished surfaces reflect more.
+  - Remember it: Black shirt in the sun: dark absorbs.
+- [ ] `ff1-ch05-q-29` Question (p. 150)
+  - Radiant heat can damage which SCBA component, according to NIST testing?
+    - Harness
+    - Cylinder valve
+    - Backplate
+    - **Facepiece lens** (answer)
+  - Why: Radiant heat can damage PPE; SCBA facepiece lenses are susceptible to failure from radiated heat.
+  - Remember it: Your face shield faces the fire: radiant heat targets the lens.
+- [ ] `ff1-ch05-q-30` Question (p. 151)
+  - At about what temperature does human skin begin to feel pain?
+    - **111°F** (answer)
+    - 162°F
+    - 98.6°F
+    - 212°F
+  - Why: Skin begins to feel pain at about 111°F (44°C).
+  - Remember it: One-eleven, ouch begins.
+- [ ] `ff1-ch05-q-31` Question (p. 151)
+  - Compared with wood, synthetic materials from petroleum products generally:
+    - Do not burn
+    - Release less heat
+    - Burn only when wet
+    - **Have higher heats of combustion and HRR per mass** (answer)
+  - Why: Synthetics have higher heats of combustion and generate higher heat release rates than wood on a per-mass basis.
+  - Remember it: Plastic burns hotter than wood: petroleum in, energy out.
+- [ ] `ff1-ch05-q-32` Question (p. 152)
+  - A gas with a vapor density greater than 1, such as propane, will:
+    - Rise
+    - Stay perfectly mixed
+    - **Sink and collect in low areas** (answer)
+    - Disappear instantly
+  - Why: Air has a vapor density of 1; gases heavier than 1 sink, gases lighter than 1 rise.
+  - Remember it: Over one, it goes down. Under one, it goes up.
+- [ ] `ff1-ch05-q-33` Question (p. 153)
+  - A liquid with a specific gravity less than 1, such as gasoline, will:
+    - Evaporate instantly
+    - Mix completely with water
+    - **Float on water** (answer)
+    - Sink in water
+  - Why: Water has a specific gravity of 1; liquids less than 1 float on water.
+  - Remember it: Less than one floats on top.
+- [ ] `ff1-ch05-q-34` Question (p. 153)
+  - What is the flash point of a liquid?
+    - The temperature at which it boils
+    - **The minimum temperature at which it gives off enough vapor to ignite but not sustain combustion** (answer)
+    - The temperature at which it sustains combustion
+    - The temperature at which it freezes
+  - Why: At the flash point, vapors ignite briefly but do not sustain combustion; the fire point is where burning continues.
+  - Remember it: Flash = a flash in the pan. Fire point = it keeps burning.
+- [ ] `ff1-ch05-q-35` Question (p. 154)
+  - Why are polar solvents such as alcohols a challenge for firefighters?
+    - They cannot burn
+    - They are always cold
+    - **They mix with water and can break down regular foam blankets** (answer)
+    - They float on water
+  - Why: Polar solvents mix readily with water and degrade many foams, so alcohol-resistant foam should be used.
+  - Remember it: Alcohol mixes with water and eats regular foam: use alcohol-resistant.
+- [ ] `ff1-ch05-q-36` Question (p. 155)
+  - Which form of wood ignites most easily?
+    - A whole tree
+    - Boards
+    - A log
+    - **Sawdust** (answer)
+  - Why: The higher the surface-to-mass ratio, the easier ignition becomes; sawdust has the highest.
+  - Remember it: Small and fluffy catches fast: sawdust beats the log.
+- [ ] `ff1-ch05-q-37` Question (p. 156)
+  - How does fuel orientation affect fire spread?
+    - **Vertical fuel spreads fire faster than horizontal fuel** (answer)
+    - Orientation has no effect
+    - Horizontal fuel spreads fire fastest
+    - Fire cannot spread on vertical surfaces
+  - Why: Fire spreads faster on vertically oriented fuel because heat rises and preheats the material above.
+  - Remember it: Fire climbs walls fast: vertical burns quicker.
+- [ ] `ff1-ch05-q-38` Question (p. 157)
+  - At what oxygen concentration is an atmosphere considered oxygen deficient, requiring SCBA?
+    - **Below 19.5 percent** (answer)
+    - Below 23.5 percent
+    - Below 21 percent
+    - Below 10 percent
+  - Why: Atmospheres below 19.5 percent oxygen are oxygen deficient and require respiratory protection such as SCBA.
+  - Remember it: Nineteen-five, mask to survive.
+- [ ] `ff1-ch05-q-39` Question (p. 157)
+  - At what oxygen concentration is an atmosphere considered oxygen-enriched?
+    - Above 50 percent
+    - Above 19.5 percent
+    - **Above 23.5 percent** (answer)
+    - Above 21 percent
+  - Why: Above 23.5 percent oxygen, the atmosphere is enriched and presents an increased fire risk.
+  - Remember it: Twenty-three-five, fire comes alive.
+- [ ] `ff1-ch05-q-40` Question (p. 157)
+  - The range between the lower and upper flammable limits is called the:
+    - **Flammable range** (answer)
+    - Specific gravity
+    - Flash point
+    - Fire point
+  - Why: A mixture burns only within its flammable range; below the LFL it is too lean, above the UFL too rich.
+  - Remember it: Too lean, too rich, or just right: only the middle burns.
+- [ ] `ff1-ch05-q-41` Question (p. 158)
+  - Which substance has the widest flammable range of those listed?
+    - Propane, 2.1-9.5 percent
+    - Gasoline, 1.4-7.4 percent
+    - **Carbon monoxide, 12-75 percent** (answer)
+    - Methane, 5-15 percent
+  - Why: Carbon monoxide's flammable range of 12 to 75 percent is far wider than these other fuels.
+  - Remember it: CO burns across a huge window: twelve all the way to seventy-five.
+- [ ] `ff1-ch05-q-42` Question (p. 159)
+  - In which condition do all compartment fires begin?
+    - Fully developed
+    - **Fuel-limited** (answer)
+    - Decay
+    - Ventilation-limited
+  - Why: All compartment fires begin in the incipient stage as fuel-limited fires.
+  - Remember it: Every fire starts small and fuel-limited.
+- [ ] `ff1-ch05-q-43` Question (p. 160)
+  - What are the four stages of fire development in order?
+    - Smoldering, flaming, rollover, flashover
+    - Growth, incipient, decay, fully developed
+    - Ignition, flashover, backdraft, decay
+    - **Incipient, growth, fully developed, decay** (answer)
+  - Why: Fires progress through incipient, growth, fully developed and decay stages.
+  - Remember it: I Go Fight Daily: Incipient, Growth, Fully developed, Decay.
+- [ ] `ff1-ch05-q-44` Question (p. 161)
+  - During the incipient stage, which is generally true?
+    - The fire has entered decay
+    - Occupants cannot escape
+    - **Occupants may escape and the fire may be extinguished with a portable extinguisher** (answer)
+    - The room has flashed over
+  - Why: In the incipient stage the fire has not greatly affected the environment, so occupants can escape and small fires can be handled with an extinguisher or small hoseline.
+  - Remember it: Incipient = infant fire: small enough to handle with an extinguisher.
+- [ ] `ff1-ch05-q-45` Question (p. 162)
+  - A fire burning in the corner of a room can entrain air from how many sides?
+    - **Two** (answer)
+    - Four
+    - One
+    - Three
+  - Why: A fire in the middle of a room entrains air from all sides, near a wall from three, and in a corner from only two, producing taller flames and faster spread.
+  - Remember it: Corner fire: two walls, two sides of air, tallest flames.
+- [ ] `ff1-ch05-q-46` Question (p. 163)
+  - The space between an air intake and an exhaust outlet that hot gases and air move through is the:
+    - **Flow path** (answer)
+    - Neutral plane
+    - Ceiling jet
+    - Thermal layer
+  - Why: A flow path is the volume between an inlet and an exhaust that lets heat and smoke move.
+  - Remember it: Flow path = the highway from the air door to the smoke door.
+- [ ] `ff1-ch05-q-47` Question (p. 164)
+  - Isolated flames moving through the hot gas layer are an indicator of:
+    - Decay
+    - Incipient fire
+    - **Flashover** (answer)
+    - Fuel-limited conditions
+  - Why: Isolated flames in the hot gas layer are sometimes an immediate indicator of flashover.
+  - Remember it: Fire dancing in the smoke = flashover knocking.
+- [ ] `ff1-ch05-q-48` Question (p. 164)
+  - What is the neutral plane?
+    - **The interface between the hot gas layer and cooler air** (answer)
+    - The roof
+    - The location of the fire
+    - The floor of the compartment
+  - Why: The interface between hot gases and cooler air is the neutral plane, where pressure is neither higher nor lower.
+  - Remember it: Neutral plane = the line where the smoke stops and the clear air starts.
+- [ ] `ff1-ch05-q-49` Question (p. 165)
+  - What can happen when firefighters suddenly open a door to a ventilation-limited fire?
+    - The fire always goes out
+    - Nothing happens
+    - Smoke turns white
+    - **The HRR increases rapidly with the new oxygen** (answer)
+  - Why: Introducing a new source of oxygen to a ventilation-limited fire can cause a rapid increase in fire growth and HRR.
+  - Remember it: Starving fire + fresh air = fast, hot growth.
+- [ ] `ff1-ch05-q-50` Question (p. 166)
+  - About what gas temperature is reached in a room at flashover?
+    - 2,000°F (1,093°C)
+    - 600°F (316°C)
+    - 212°F (100°C)
+    - **1,100°F (593°C)** (answer)
+  - Why: As flashover occurs, gas temperatures in the room reach about 1,100°F (593°C).
+  - Remember it: Flashover: eleven hundred degrees.
+- [ ] `ff1-ch05-q-51` Question (p. 166)
+  - Rollover is best described as:
+    - A backdraft
+    - **Unburned fire gases at the ceiling igniting and propagating through the hot gas layer** (answer)
+    - A firefighter rolling out a hoseline
+    - Water turning to steam
+  - Why: Rollover is the ignition of unburned fire gases accumulated at the ceiling; it often precedes flashover.
+  - Remember it: Flames roll across the ceiling before the whole room goes.
+- [ ] `ff1-ch05-q-52` Question (p. 168)
+  - A very low neutral plane, viewed from outside, may indicate:
+    - **Conditions approaching backdraft, or a fire below you** (answer)
+    - Early fire development
+    - A fuel-limited fire
+    - The fire is out
+  - Why: A very low neutral plane may indicate backdraft conditions or that the fire is below you.
+  - Remember it: Smoke down to the floor? Backdraft or basement: stop and think.
+- [ ] `ff1-ch05-q-53` Question (p. 169)
+  - Which is an air flow indicator of a potential backdraft?
+    - **High velocity air intake** (answer)
+    - Low velocity smoke
+    - Bright visible flames
+    - Clear windows
+  - Why: Backdraft indicators include high velocity air intake, pulsing smoke, smoke-stained windows, high heat and little visible flame.
+  - Remember it: Air rushing IN is the fire inhaling: backdraft warning.
+- [ ] `ff1-ch05-q-54` Question (p. 170)
+  - A smoke explosion differs from a backdraft because it:
+    - Only happens outdoors
+    - Requires water
+    - Never causes damage
+    - **Involves premixed fuel and air igniting, possibly away from the fire** (answer)
+  - Why: A smoke explosion occurs when smoke and air are already mixed in the flammable range and meet an ignition source, possibly in an area away from the fire.
+  - Remember it: Pre-mixed and waiting: smoke explosions don't need the door opened.
+- [ ] `ff1-ch05-q-55` Question (p. 171)
+  - According to the text, what is the only way to transition a ventilation-limited fully developed fire to fuel-limited?
+    - Wait for decay
+    - **Extinguish the burning fuel** (answer)
+    - Open more windows
+    - Close all doors
+  - Why: Additional ventilation alone will not make the fire fuel-limited; extinguishing the burning fuel is the only mechanism.
+  - Remember it: More air won't fix it: water on the fuel will.
+- [ ] `ff1-ch05-q-56` Question (p. 173)
+  - Before further ventilation of a ventilation-limited decay fire, firefighters should:
+    - Cut a roof hole immediately
+    - Leave the building
+    - **Cool the hot fire gases** (answer)
+    - Open every window
+  - Why: Firefighters should cool hot gases before ventilating or immediately after forcible entry to avoid igniting gases with fresh air.
+  - Remember it: Cool the gas, then open the path.
+- [ ] `ff1-ch05-q-57` Question (p. 174)
+  - Which factor influences how ambient air moves toward the seat of a fire?
+    - The time of day
+    - **Size of the ventilation opening** (answer)
+    - Color of the walls
+    - The type of apparatus
+  - Why: Factors include the size of the opening, the length of the flow path, obstructions and elevation differences.
+  - Remember it: Bigger door, shorter path, fewer obstacles: faster air to the fire.
+- [ ] `ff1-ch05-q-58` Question (p. 175)
+  - Why is it dangerous for firefighters to be in the exhaust portion of a flow path?
+    - It is too cold
+    - Visibility is perfect
+    - **Hot gases flowing there create intense convective heat transfer** (answer)
+    - Radios don't work there
+  - Why: In the exhaust flow, increased velocity and turbulence of hot gases raise convective heat transfer, which may not be survivable even in PPE.
+  - Remember it: Exhaust side = blast side: never stand in the chimney.
+- [ ] `ff1-ch05-q-59` Question (p. 177)
+  - Wind-driven fire conditions can occur at wind speeds as low as:
+    - 25 mph
+    - **10 mph** (answer)
+    - 50 mph
+    - 5 mph
+  - Why: Wind-driven conditions can occur in any type of structure with wind as low as 10 mph (16 km/h).
+  - Remember it: Ten miles per hour can turn a hallway into a blowtorch.
+- [ ] `ff1-ch05-q-60` Question (p. 177)
+  - Using door control to limit air to the fire is an example of:
+    - Chemical flame inhibition
+    - Fuel removal
+    - Temperature reduction
+    - **Oxygen exclusion** (answer)
+  - Why: Oxygen exclusion, such as door control, reduces the air available to the fire.
+  - Remember it: Close the door, starve the fire: oxygen exclusion.
+- [ ] `ff1-ch05-q-61` Question (p. 183)
+  - Compared with legacy construction, modern single-family homes often have:
+    - More operable windows
+    - Smaller compartments
+    - **Open floor plans, high ceilings and synthetic insulation** (answer)
+    - No lightweight components
+  - Why: Modern homes feature open floor plans, high ceilings, lightweight components, sealed windows and synthetic materials.
+  - Remember it: Modern = open, tall, sealed and synthetic.
+- [ ] `ff1-ch05-q-62` Question (p. 185)
+  - How does a large compartment volume affect fire development?
+    - **Fire normally develops more slowly than in a small compartment** (answer)
+    - No effect
+    - Fire cannot develop
+    - Fire develops faster
+  - Why: A larger volume of air and greater distance radiated heat must travel slow development, though more air supports a larger fire.
+  - Remember it: Big room, slower build, but more air to grow a bigger fire.
+- [ ] `ff1-ch05-q-63` Question (p. 186)
+  - Unprotected steel trusses can fail after how much fire exposure?
+    - **5 to 10 minutes** (answer)
+    - 1 hour
+    - 30 seconds
+    - Several hours
+  - Why: Engineered steel and wooden trusses can fail after 5 to 10 minutes of exposure.
+  - Remember it: Lightweight trusses: five to ten minutes, then down.
+- [ ] `ff1-ch05-q-64` Question (p. 186)
+  - About what is the critical temperature for steel trusses?
+    - 2,000°F (1,093°C)
+    - **1,000°F (538°C)** (answer)
+    - 1,500°F (816°C)
+    - 400°F (204°C)
+  - Why: For steel trusses, about 1,000°F (538°C) is the critical temperature at which they begin to weaken.
+  - Remember it: Steel softens at a thousand.
+- [ ] `ff1-ch05-q-65` Question (p. 186)
+  - Why are floors above basement fires especially dangerous with engineered joists?
+    - They always sag first
+    - They are easy to see from below
+    - **They may fail with no visible indication from above** (answer)
+    - They never burn
+  - Why: Engineered joists burn faster and may fail with no indication on the floor surface above.
+  - Remember it: Looks solid on top, burned through underneath: sound and probe.
+- [ ] `ff1-ch05-q-66` Question (p. 187)
+  - What common code deficiency exists in bowstring truss roofs built before the late 1960s?
+    - Too much tensile strength
+    - No top chord
+    - They are made of concrete
+    - **Bottom chord members with inadequate tensile strength** (answer)
+  - Why: Bowstring truss roofs built before the late 1960s commonly have bottom chords with inadequate tensile strength under current codes.
+  - Remember it: Old bowstring, weak string: the bottom chord can't hold.
+- [ ] `ff1-ch05-q-67` Question (p. 187)
+  - Why are buildings under construction subject to rapid fire spread?
+    - They are made of steel
+    - They have sprinklers
+    - They are always vacant
+    - **Protective features such as gypsum board and suppression systems are not yet in place** (answer)
+  - Why: Partially completed buildings lack protective features, and exposed wood framing acts like a vertical lumberyard.
+  - Remember it: Unfinished building = open lumberyard.
+## Chapter 6
+
+- [ ] `ff1-ch06-q-01` Question (p. 197)
+  - Before you enter a hazardous environment, who should give your PPE a quick inspection?
+    - The PIO
+    - **Your supervisor, the incident safety officer or another firefighter** (answer)
+    - The apparatus driver only
+    - No one, it is your own responsibility only
+  - Why: A supervisor, ISO or another firefighter should quickly inspect your PPE to make sure it is properly donned and working.
+  - Remember it: Buddy check before you go in: a second set of eyes on your gear.
+- [ ] `ff1-ch06-q-02` Question (p. 198)
+  - Which NFPA standard covers the design of structural fire fighting PPE, SCBA and PASS?
+    - NFPA 1404
+    - NFPA 1851
+    - NFPA 1977
+    - **NFPA 1970** (answer)
+  - Why: NFPA 1970 covers design and construction of structural and proximity PPE, SCBA and PASS devices.
+  - Remember it: 1970 = the gear's birth certificate: how it's built.
+- [ ] `ff1-ch06-q-03` Question (p. 198)
+  - Which NFPA standard addresses selection, care and maintenance of structural PPE?
+    - NFPA 1977
+    - NFPA 1582
+    - NFPA 1970
+    - **NFPA 1851** (answer)
+  - Why: NFPA 1851 covers selection, care and maintenance of structural and proximity fire fighting ensembles.
+  - Remember it: 1851 = care and cleaning: keep the gear alive.
+- [ ] `ff1-ch06-q-04` Question (p. 198)
+  - Why must firefighters not wear clothing made of non-fire-resistant synthetics like nylon or polyester?
+    - **They can melt and stick to the skin, causing serious burns** (answer)
+    - They are uncomfortable
+    - They are too heavy
+    - They trap cold
+  - Why: Non-fire-resistant synthetic materials can shrink and melt onto the skin, causing serious burns.
+  - Remember it: Synthetics melt like plastic wrap onto your skin.
+- [ ] `ff1-ch06-q-05` Question (p. 199)
+  - What is recommended for underwear worn under PPE?
+    - Spandex for flexibility
+    - Polyester blends
+    - **100 percent natural fibers** (answer)
+    - Nylon for durability
+  - Why: Underwear made of 100 percent natural fibers is recommended.
+  - Remember it: Natural under the gear: cotton won't melt.
+- [ ] `ff1-ch06-q-06` Question (p. 199)
+  - Where should contaminated station uniforms be laundered?
+    - At a public laundromat
+    - **At the station in a designated machine or by an AHJ-approved contractor** (answer)
+    - At home
+    - In the apparatus bay sink
+  - Why: Never take uniforms home or wash them in public machines; launder them at the station or through an approved contractor.
+  - Remember it: Contaminants stay at work: wash at the station, never at home.
+- [ ] `ff1-ch06-q-07` Question (p. 200)
+  - Which is suggested guidance to reduce exposure to chemicals used in turnout gear?
+    - **Limit wearing turnout gear as much as possible and keep it clean** (answer)
+    - Keep gear in the living areas
+    - Wear gear during meals
+    - Store gear in your car trunk
+  - Why: Limit wearing turnouts, keep them clean, and keep them out of living areas, car trunks and the apparatus cab when possible.
+  - Remember it: Wear it when you need it, clean it, and keep it out of where you live.
+- [ ] `ff1-ch06-q-08` Question (p. 201)
+  - What can happen if you sew extra hooks or loops onto your protective coat?
+    - **It may void the manufacturer's warranty and reduce protection** (answer)
+    - Nothing, it is allowed
+    - It is required by NFPA 1970
+    - It improves protection
+  - Why: Altering PPE can endanger your life, void the warranty and affect workers' compensation benefits.
+  - Remember it: Don't DIY your turnouts: alterations void protection and warranty.
+- [ ] `ff1-ch06-q-09` Question (p. 202)
+  - How does protective clothing affect the body during strenuous work?
+    - **It traps body heat and moisture, raising heart rate and core temperature** (answer)
+    - It lowers heart rate
+    - It has no effect
+    - It cools the body
+  - Why: Protective clothing prevents heat from leaving the body, increasing heart rate, core and skin temperature and physiological stress.
+  - Remember it: Turnouts are an oven both ways: they keep the fire out and your heat in.
+- [ ] `ff1-ch06-q-10` Question (p. 203)
+  - Why should you fold down your helmet ear flaps even when wearing a protective hood?
+    - It is only for appearance
+    - To hold the helmet on
+    - To hear better
+    - **For added protection of ears and neck** (answer)
+  - Why: Ear flaps should be down for full protection of the ears and neck even if a hood is worn.
+  - Remember it: Flaps down, always: double up on ear protection.
+- [ ] `ff1-ch06-q-11` Question (p. 203)
+  - On many helmets, what is often indicated by the color of the shell?
+    - **The firefighter's rank** (answer)
+    - The manufacturer
+    - The type of fire
+    - The firefighter's age
+  - Why: Shell color often indicates rank, per department SOPs.
+  - Remember it: Color = rank: you can spot the officer by the lid.
+- [ ] `ff1-ch06-q-12` Question (p. 203)
+  - According to NFPA 1550, what is the primary eye protection during fire fighting operations?
+    - The helmet faceshield
+    - **The SCBA facepiece** (answer)
+    - Goggles
+    - Safety glasses
+  - Why: Faceshields and goggles are secondary eye protection; during fire fighting, the SCBA facepiece is primary.
+  - Remember it: Faceshield is backup; the mask is the main shield.
+- [ ] `ff1-ch06-q-13` Question (p. 204)
+  - When donning a protective hood with SCBA, what should you secure first?
+    - The hood
+    - **The SCBA facepiece, then pull the hood up** (answer)
+    - The helmet
+    - The coat collar
+  - Why: Secure the facepiece first, then pull the hood up so the facepiece seal isn't compromised.
+  - Remember it: Mask first, hood second: don't let the hood break the seal.
+- [ ] `ff1-ch06-q-14` Question (p. 205)
+  - What are the three components of a structural fire fighting protective coat?
+    - Kevlar, nylon and rubber
+    - Shell, liner and reflective trim
+    - Cotton, wool and leather
+    - **Outer shell, moisture barrier and thermal barrier** (answer)
+  - Why: NFPA 1970 requires an outer shell, a moisture barrier and a thermal barrier.
+  - Remember it: Shell, Moisture, Thermal: Stop Moist Temperatures.
+- [ ] `ff1-ch06-q-15` Question (p. 206)
+  - What is the purpose of a drag rescue device (DRD)?
+    - To hang the coat
+    - To hold a radio
+    - **A harness and hand loop at the neck so rescuers can drag a downed firefighter** (answer)
+    - To carry tools
+  - Why: The DRD is a harness and hand loop at the back of the neck used to grab and drag a downed firefighter.
+  - Remember it: DRD = Drag Rescue Device: a handle built in to pull you out.
+- [ ] `ff1-ch06-q-16` Question (p. 207)
+  - Which feature must structural fire fighting boots have?
+    - **Steel inner sole and steel or reinforced toe cap** (answer)
+    - Plastic soles
+    - Leather laces only
+    - Open heels
+  - Why: Boots must have a steel inner sole and a steel or reinforced toe cap and protect the lower leg.
+  - Remember it: Steel underneath and steel up front.
+- [ ] `ff1-ch06-q-17` Question (p. 207)
+  - When does a PASS device alarm activate automatically?
+    - When the radio is keyed
+    - **When the firefighter is motionless for more than 30 seconds** (answer)
+    - When the firefighter runs
+    - After 5 minutes in the structure
+  - Why: The PASS activates when a firefighter is motionless for more than 30 seconds, or when the emergency button is pressed.
+  - Remember it: Thirty seconds still, the PASS starts screaming.
+- [ ] `ff1-ch06-q-18` Question (p. 207)
+  - How loud must a PASS alarm be and for how long must it sound?
+    - **At least 92 dBA, continuously for at least one hour** (answer)
+    - Any volume for 10 minutes
+    - At least 120 dBA for 30 seconds
+    - At least 60 dBA for 5 minutes
+  - Why: The alarm must be at least 92 dBA and continue for at least one hour.
+  - Remember it: Ninety-two decibels, sixty minutes.
+- [ ] `ff1-ch06-q-19` Question (p. 209)
+  - What does the PASS pre-alarm do?
+    - Calls dispatch
+    - **Sounds a different tone when the user has been motionless, so the full alarm can be prevented** (answer)
+    - Shuts off the SCBA
+    - Turns on lights
+  - Why: PASS devices have a pre-alarm with a distinct tone so a moving user can cancel it before the full alarm.
+  - Remember it: Pre-alarm = 'Hey, you okay?' Move to cancel.
+- [ ] `ff1-ch06-q-20` Question (p. 209)
+  - Above what noise level do U.S. departments generally need hearing protection on the apparatus?
+    - 75 decibels
+    - 60 decibels
+    - **90 decibels** (answer)
+    - 120 decibels
+  - Why: Departments must provide hearing protection when exposure exceeds 90 decibels in the U.S. (85 in Canada).
+  - Remember it: U.S. 90, Canada 85: earmuffs on.
+- [ ] `ff1-ch06-q-21` Question (p. 210)
+  - How high must wildland fire boots be?
+    - 4 inches
+    - **At least 8 inches** (answer)
+    - 12 inches
+    - 6 inches
+  - Why: Wildland boots must be at least 8 inches (200 mm) high, with lug or grip-tread soles.
+  - Remember it: Eight inches up to guard against embers in the brush.
+- [ ] `ff1-ch06-q-22` Question (p. 210)
+  - Why are steel-toed boots not recommended for wildland fire fighting?
+    - They are too heavy
+    - They are not waterproof
+    - They slip on grass
+    - **Steel toes absorb and retain heat** (answer)
+  - Why: Steel toes in safety boots absorb and retain heat, so they are not recommended for wildland work.
+  - Remember it: Steel soaks up heat: bad on a hot hillside.
+- [ ] `ff1-ch06-q-23` Question (p. 211)
+  - When should a firefighter not wear a high-visibility vest over PPE?
+    - **While fire fighting or doing hazardous materials control** (answer)
+    - At night
+    - In daylight
+    - On highways
+  - Why: Wear vests over PPE when possible but not while fire fighting or performing hazmat activities; don the vest afterward.
+  - Remember it: Vest for traffic, not for flames.
+- [ ] `ff1-ch06-q-24` Question (p. 212)
+  - What is the minimum overlap between coat and trousers when bending over at 90 degrees?
+    - Half an inch
+    - 1 inch
+    - **2 inches (50 mm)** (answer)
+    - 6 inches
+  - Why: Coat and trousers must overlap by at least 2 inches (50 mm) at the waist when bending to 90 degrees.
+  - Remember it: Two inches of overlap, bent at the waist.
+- [ ] `ff1-ch06-q-25` Question (p. 212)
+  - Why should PPE be dry before entering a fire?
+    - Wet gear won't fasten
+    - Water damages the reflective trim
+    - Wet PPE is heavier
+    - **Moisture in the shell and liner can transfer heat rapidly, causing steam burns** (answer)
+  - Why: Moisture in the shell and liner can transfer heat rapidly and cause steam burns.
+  - Remember it: Wet gear turns into a steamer.
+- [ ] `ff1-ch06-q-26` Question (p. 213)
+  - At what skin temperature do second-degree burns start?
+    - 152°F (66.7°C)
+    - 118°F (47.8°C)
+    - **131°F (55°C)** (answer)
+    - 212°F (100°C)
+  - Why: First-degree burns start at about 118°F, second-degree at about 131°F and third-degree at about 152°F skin temperature.
+  - Remember it: 118, 131, 152: one, two, three degrees of burn.
+- [ ] `ff1-ch06-q-27` Question (p. 214)
+  - When should you inspect your PPE?
+    - Only when it looks dirty
+    - Only once a year
+    - **At the start of each shift, after every use, after cleaning or repair, and periodically** (answer)
+    - Only after a fire
+  - Why: Inspect PPE at the start of each shift, after every use, after washing, repair or decon, and on a periodic basis.
+  - Remember it: Shift start, after use, after wash, and on the calendar.
+- [ ] `ff1-ch06-q-28` Question (p. 215)
+  - Which three types of PPE cleaning does NFPA 1851 define?
+    - Field, station, factory
+    - Daily, weekly, monthly
+    - **Preliminary exposure reduction, advanced cleaning and specialized cleaning** (answer)
+    - Rinse, scrub, dry
+  - Why: NFPA 1851 defines preliminary exposure reduction, advanced cleaning and specialized cleaning.
+  - Remember it: P-A-S: Preliminary, Advanced, Specialized.
+- [ ] `ff1-ch06-q-29` Question (p. 215)
+  - Why do many departments provide each firefighter with two sets of PPE?
+    - To meet uniform rules
+    - **So a clean set is available while the contaminated set is laundered** (answer)
+    - For training only
+    - So one can be decorated
+  - Why: A second set lets the first be laundered after an incident while the firefighter stays protected; wearing clean PPE reduces cancer risk.
+  - Remember it: One on, one in the wash.
+- [ ] `ff1-ch06-q-30` Question (p. 216)
+  - Where should PPE never be stored?
+    - In a closable bag for transport
+    - In a designated gear room
+    - **Where it can contact vehicle exhaust or in living and sleeping quarters** (answer)
+    - In a ventilated locker
+  - Why: Don't take protective clothing into living or sleeping quarters and don't store it where it contacts vehicle exhaust.
+  - Remember it: Keep the gear out of the bedroom and out of the exhaust.
+- [ ] `ff1-ch06-q-31` Question (p. 217)
+  - What is the primary type of respiratory protection used in the fire service?
+    - Dust mask
+    - Air-purifying respirator
+    - Surgical mask
+    - **Atmosphere-supplying respirator** (answer)
+  - Why: ASRs supply breathable air and are the primary respiratory protection in the fire service.
+  - Remember it: Fire service brings its own air: ASR.
+- [ ] `ff1-ch06-q-32` Question (p. 217)
+  - What is the most common cause of oxygen-deficient atmospheres?
+    - Leaking pipes
+    - Air conditioning
+    - Rain
+    - **Combustion** (answer)
+  - Why: Combustion consumes oxygen and produces toxic gases, making it the most common cause of oxygen deficiency.
+  - Remember it: Fire eats oxygen.
+- [ ] `ff1-ch06-q-33` Question (p. 218)
+  - At roughly what oxygen level does dizziness, headache and rapid fatigue occur?
+    - Below 6 percent
+    - **12-14 percent** (answer)
+    - 15-19 percent
+    - 19.5 percent
+  - Why: At about 12 to 14 percent oxygen, dizziness, headache and rapid fatigue set in.
+  - Remember it: Twelve to fourteen: head spins, body quits.
+- [ ] `ff1-ch06-q-34` Question (p. 219)
+  - Why can't APRs or PAPRs be used in oxygen-deficient atmospheres?
+    - They don't fit with helmets
+    - They are too heavy
+    - They are too loud
+    - **They only filter the surrounding air and do not supply oxygen** (answer)
+  - Why: APRs filter ambient air but cannot protect against oxygen deficiency or toxic gases.
+  - Remember it: A filter can't make oxygen that isn't there.
+- [ ] `ff1-ch06-q-35` Question (p. 221)
+  - At a hazmat incident, where should you remain until a risk analysis is complete?
+    - Inside the hot zone
+    - As close as possible
+    - **A safe distance uphill, upwind and upstream** (answer)
+    - Downhill and downwind
+  - Why: Remain at a safe distance uphill, upwind and upstream until the risk analysis is complete.
+  - Remember it: Up, up, up: hill, wind and stream.
+- [ ] `ff1-ch06-q-36` Question (p. 221)
+  - Which respiratory protection is used against airborne pathogens on medical calls?
+    - Bandanas
+    - **HEPA filter masks** (answer)
+    - Surgical masks
+    - Nothing is needed
+  - Why: HEPA filters protect against airborne pathogens; surgical masks are not approved for this.
+  - Remember it: HEPA catches the germs; surgical masks don't count.
+- [ ] `ff1-ch06-q-37` Question (p. 222)
+  - How does open-circuit SCBA differ from closed-circuit SCBA?
+    - There is no difference
+    - Open-circuit uses pure oxygen
+    - **Open-circuit vents exhaled air outside; closed-circuit recycles it** (answer)
+    - Closed-circuit is used in all structure fires
+  - Why: Open-circuit SCBA uses compressed air and vents exhaled air outside; closed-circuit (rebreather) scrubs and reuses it.
+  - Remember it: Open = breath goes out the door. Closed = breath goes round and round.
+- [ ] `ff1-ch06-q-38` Question (p. 223)
+  - Which statement about SCBA cylinder rated duration is correct?
+    - **Rated duration does not indicate the actual time the cylinder will provide air** (answer)
+    - Cylinders have no rating
+    - Rated duration is always longer in real use
+    - A 30-minute cylinder always lasts 30 minutes
+  - Why: Actual air time depends on the wearer and the work; the rated duration is not the actual working time.
+  - Remember it: The label says 30 minutes; your work decides how long.
+- [ ] `ff1-ch06-q-39` Question (p. 224)
+  - What does the SCBA bypass valve do?
+    - Releases exhaled air
+    - Fills the cylinder
+    - **Sends air directly to the facepiece if the regulator fails** (answer)
+    - Shuts off the PASS
+  - Why: The bypass valve provides a direct flow of air to the facepiece if the regulator fails.
+  - Remember it: Bypass = go around the broken regulator.
+- [ ] `ff1-ch06-q-40` Question (p. 225)
+  - What is the purpose of the nose cup in an SCBA facepiece?
+    - **To deflect exhalations away from the lens and reduce fogging** (answer)
+    - To filter smoke
+    - To improve speaking
+    - To hold the regulator
+  - Why: The nose cup deflects exhaled breath from the lens to reduce fogging.
+  - Remember it: Nose cup keeps your breath off the window.
+- [ ] `ff1-ch06-q-41` Question (p. 225)
+  - How often must SCBA facepiece fit testing be conducted?
+    - **Annually** (answer)
+    - Every five years
+    - Only when hired
+    - Never
+  - Why: OSHA requires qualitative or quantitative fit testing at least annually.
+  - Remember it: Fit test every year.
+- [ ] `ff1-ch06-q-42` Question (p. 225)
+  - What does NFPA 1550 say about facial hair and SCBA?
+    - It is left to the firefighter
+    - Beards are allowed if trimmed
+    - Only mustaches are banned
+    - **It prohibits facial hair that prevents a complete seal** (answer)
+  - Why: Beards or facial hair that prevent a complete seal between the facepiece and the face are prohibited.
+  - Remember it: Hair under the seal = air leaks out.
+- [ ] `ff1-ch06-q-43` Question (p. 226)
+  - If the remote pressure gauge and regulator gauge disagree, which reading should you use?
+    - **The lower reading** (answer)
+    - Neither, guess
+    - The higher reading
+    - The average
+  - Why: Always use the lower of the two readings.
+  - Remember it: When gauges argue, trust the pessimist.
+- [ ] `ff1-ch06-q-44` Question (p. 226)
+  - At about what percentage of cylinder capacity does a modern EOSTI activate?
+    - **33 percent** (answer)
+    - 10 percent
+    - 5 percent
+    - 50 percent
+  - Why: The EOSTI alarm warns when the cylinder reaches about 33 percent on modern units (older models 25 percent).
+  - Remember it: One-third left: time to get out.
+- [ ] `ff1-ch06-q-45` Question (p. 227)
+  - Where is the RIC universal air connection located?
+    - On the PASS
+    - On the facepiece
+    - **Within 4 inches of the cylinder outlet** (answer)
+    - On the waist belt
+  - Why: The RIC UAC is within 4 inches (100 mm) of the cylinder outlet so air can be transferred regardless of manufacturer.
+  - Remember it: Four inches from the outlet, one fitting fits all.
+- [ ] `ff1-ch06-q-46` Question (p. 230)
+  - About how much does an SCBA typically weigh?
+    - 50 to 60 pounds
+    - **25 to 35 pounds** (answer)
+    - 5 to 10 pounds
+    - Over 80 pounds
+  - Why: SCBA units average 25 to 35 pounds (11 to 16 kg), reducing endurance.
+  - Remember it: Thirty pounds on your back.
+- [ ] `ff1-ch06-q-47` Question (p. 230)
+  - NFPA 1852 recommends an SCBA cylinder be filled to no less than what percent before donning?
+    - 75 percent
+    - 50 percent
+    - 100 percent exactly
+    - **90 percent** (answer)
+  - Why: Check the cylinder is full; NFPA 1852 recommends no less than 90 percent of capacity.
+  - Remember it: Ninety or more, out the door.
+- [ ] `ff1-ch06-q-48` Question (p. 231)
+  - How must seat-mounted SCBA be held in place according to NFPA 1900?
+    - **By a mechanical latching device** (answer)
+    - Loose in the seat
+    - With bungee cords
+    - By the firefighter's hand
+  - Why: NFPA 1900 requires seat-mounted SCBA to be held in place by a mechanical latching device.
+  - Remember it: Latch it down so it can't fly in a crash.
+- [ ] `ff1-ch06-q-49` Question (p. 232)
+  - Why shouldn't the facepiece be connected to the regulator during storage?
+    - **It prevents checking the facepiece seal during donning** (answer)
+    - It damages the lens
+    - It sets off the PASS
+    - It wastes air
+  - Why: Keeping the regulator attached prevents firefighters from checking the face seal while donning.
+  - Remember it: Store them apart so you can check the seal.
+- [ ] `ff1-ch06-q-50` Question (p. 232)
+  - When should you connect your regulator and breathe cylinder air while riding to a call?
+    - Only at night
+    - **Never while seated in the apparatus** (answer)
+    - When the siren is on
+    - As soon as you are seated
+  - Why: Never connect the regulator and breathe cylinder air while seated in the apparatus; it depletes your supply.
+  - Remember it: Save your air for the fire, not the ride.
+- [ ] `ff1-ch06-q-51` Question (p. 233)
+  - When tightening facepiece straps, how should you pull them?
+    - Forward over the face
+    - One at a time, top first
+    - Straight out to the sides
+    - **Evenly and simultaneously to the rear** (answer)
+  - Why: Pull opposing straps evenly to the rear; pulling outward can damage them. Tighten lower, then temple, then top.
+  - Remember it: Pull back, not out: lower, temple, top.
+- [ ] `ff1-ch06-q-52` Question (p. 234)
+  - Before entering an IDLH atmosphere, what should you estimate?
+    - The number of hoselines
+    - **Your point of no return based on air supply, pressure and mission** (answer)
+    - The building's age
+    - The fire's temperature
+  - Why: Check cylinder pressure and estimate your point of no return based on air supply and mission objective.
+  - Remember it: Know when you must turn around before you go in.
+- [ ] `ff1-ch06-q-53` Question (p. 234)
+  - Is radio contact sufficient communication between team members in an IDLH atmosphere?
+    - Only for officers
+    - **No, members must stay in physical, voice or visual contact** (answer)
+    - Only with good batteries
+    - Yes
+  - Why: Radio contact is not sufficient; team members must remain in physical, voice or visual contact.
+  - Remember it: See, hear or touch your partner: the radio alone doesn't count.
+- [ ] `ff1-ch06-q-54` Question (p. 234)
+  - When should you exit the IDLH atmosphere?
+    - When the low-air alarm sounds
+    - Only when ordered
+    - When the cylinder is empty
+    - **Before the low-air alarm activates, to avoid using the reserve** (answer)
+  - Why: Exit before the low-air alarm so you don't use the reserve air supply.
+  - Remember it: Leave before the bell: the reserve is for emergencies.
+- [ ] `ff1-ch06-q-55` Question (p. 235)
+  - Which is an emergency exit indicator?
+    - Need to replace a cylinder
+    - **Activation of the SCBA low-pressure alarm** (answer)
+    - Assignment completed
+    - The situation is stabilized
+  - Why: Emergency exit indicators include low-pressure alarm activation, SCBA failure, withdrawal orders, environmental changes and new hazards.
+  - Remember it: Alarm, failure, orders, conditions: emergency exit.
+- [ ] `ff1-ch06-q-56` Question (p. 236)
+  - What is the most basic method for reducing air consumption?
+    - Breathe as fast as possible
+    - **Inhale naturally through the nose and exhale forcefully through the mouth** (answer)
+    - Hold your breath
+    - Breathe only through the mouth
+  - Why: Controlled breathing is inhaling naturally through the nose and exhaling forcefully through the mouth.
+  - Remember it: In by the nose, out hard through the mouth.
+- [ ] `ff1-ch06-q-57` Question (p. 236)
+  - Which is a recommended egress practice in an IDLH atmosphere?
+    - Take a new path out
+    - Always use windows
+    - Wait for rescue
+    - **Exit the same path you entered, following hoselines or search lines if needed** (answer)
+  - Why: Exiting the way you entered reduces the chance of getting lost; hoselines and search lines can guide you.
+  - Remember it: Out the way you came in.
+- [ ] `ff1-ch06-q-58` Question (p. 237)
+  - Under the clean cab concept, what should happen to PPE and SCBA after an incident?
+    - They ride in the passenger compartment
+    - They are worn back to the station
+    - **They are not transported in the cab and are stored in a separate compartment** (answer)
+    - They are left at the scene
+  - Why: PPE and SCBA are kept out of the passenger compartment and moved in an exterior compartment or sealed bags.
+  - Remember it: Dirty gear rides outside the cab.
+- [ ] `ff1-ch06-q-59` Question (p. 237)
+  - During doffing after field reduction, what do you do while still on air?
+    - Remove your boots
+    - Remove your gloves
+    - Drink water
+    - **Remove the backpack assembly** (answer)
+  - Why: After field reduction, remove the backpack while remaining on air, then remove the coat, then hood and facepiece together.
+  - Remember it: Pack off while still breathing tank air.
+- [ ] `ff1-ch06-q-60` Question (p. 239)
+  - What should you do after returning to the station from a contaminated environment?
+    - Eat first
+    - **Shower as soon as possible** (answer)
+    - Wait until end of shift
+    - Nothing
+  - Why: Shower immediately after returning to the station or as soon as possible per SOPs.
+  - Remember it: Back at the station? Straight to the shower.
+- [ ] `ff1-ch06-q-61` Question (p. 239)
+  - How often at minimum must SCBA be inspected according to the text?
+    - Yearly
+    - **Daily or weekly, never exceeding one week, and after each use** (answer)
+    - Only after fires
+    - Monthly
+  - Why: Inspections are typically daily, weekly or after use, and the period between them must never exceed one week.
+  - Remember it: Never go more than a week without checking your air.
+- [ ] `ff1-ch06-q-62` Question (p. 240)
+  - During SCBA inspection, what should you check on the cylinder label?
+    - The color
+    - The serial number only
+    - **The hydrostatic test date** (answer)
+    - The fill station name
+  - Why: Check the hydrostatic test date label to see if the cylinder is due for testing.
+  - Remember it: Hydro date: is this bottle still legal?
+- [ ] `ff1-ch06-q-63` Question (p. 241)
+  - Why shouldn't you dry an SCBA facepiece lens with paper towels?
+    - They are too absorbent
+    - **They scratch the facepiece lens** (answer)
+    - They spread germs
+    - They leave lint
+  - Why: Paper towels scratch the lens; use a lint-free cloth or air dry.
+  - Remember it: Paper scratches: use lint-free or let it air dry.
+- [ ] `ff1-ch06-q-64` Question (p. 242)
+  - Which is a rule for refilling SCBA cylinders?
+    - **Place the cylinder in a shielded fill station and fill slowly** (answer)
+    - Fill past capacity for extra air
+    - Skip the hydrostatic date check
+    - Fill quickly to save time
+  - Why: Check the hydro date, inspect, wear hearing and eye protection, use a shielded station and fill slowly to avoid overheating.
+  - Remember it: Shield it, slow it, don't overfill it.
+- [ ] `ff1-ch06-q-65` Question (p. 243)
+  - Firefighter Breathing Air Replenishment Systems (FBARS) are commonly required in buildings taller than:
+    - **75 feet** (answer)
+    - 25 feet
+    - 50 feet
+    - 150 feet
+  - Why: Many municipalities require FBARS in new buildings taller than 75 feet (25 m).
+  - Remember it: Over 75 feet, air comes through the walls.
+- [ ] `ff1-ch06-q-66` Question (p. 244)
+  - When should an SCBA cylinder be exchanged during daily inspection?
+    - At 50 percent
+    - Never
+    - Only when empty
+    - **When it contains less than 90 percent of capacity** (answer)
+  - Why: Exchange the cylinder if it contains less than 90 percent of capacity during daily or weekly inspection.
+  - Remember it: Under ninety? Swap it out.
+## Chapter 7
+
+- [ ] `ff1-ch07-q-01` Question (p. 274)
+  - Which of these is a common combination rating for portable fire extinguishers?
+    - Class A-D
+    - Class C-D
+    - **Class A-B-C** (answer)
+    - Class B-K
+  - Why: The three most common combinations are Class A-B-C, A-B and B-C.
+  - Remember it: ABC is the classic all-rounder on the wall.
+- [ ] `ff1-ch07-q-02` Question (p. 274)
+  - A 4-A rated extinguisher can extinguish a fire how much larger than a 1-A extinguisher?
+    - **4 times larger** (answer)
+    - 10 times larger
+    - Twice as large
+    - The same size
+  - Why: A Class A fire that is 4 times larger than a 1-A fire can be handled by a 4-A extinguisher.
+  - Remember it: The number multiplies: 4-A = four times the 1-A fire.
+- [ ] `ff1-ch07-q-03` Question (p. 274)
+  - Who conducts the tests that the extinguisher rating system is based on?
+    - NFPA and OSHA
+    - **Underwriters Laboratories (UL) and UL Canada (ULC)** (answer)
+    - The fire department
+    - The manufacturer alone
+  - Why: Ratings are based on tests by UL and ULC to determine extinguishing capability for each size and type of fire.
+  - Remember it: UL tests it, the label shows it.
+- [ ] `ff1-ch07-q-04` Question (p. 275)
+  - What does a Class C rating indicate about an extinguisher?
+    - It has a numerical capacity
+    - It is for cooking oil
+    - It is for metals
+    - **Its agent is nonconductive** (answer)
+  - Why: Class C has no numerical rating; tests determine that the agent does not conduct electricity.
+  - Remember it: C = Current won't Conduct back to you.
+- [ ] `ff1-ch07-q-05` Question (p. 275)
+  - What is the geometric shape and color symbol for Class B fires?
+    - **Red square** (answer)
+    - Yellow star
+    - Green triangle
+    - Blue circle
+  - Why: Class B flammable liquids and gases are shown with a red square.
+  - Remember it: B is a red Box: a square of gas cans.
+- [ ] `ff1-ch07-q-06` Question (p. 275)
+  - Which symbol identifies Class D combustible metals?
+    - Red square
+    - Blue circle
+    - Green triangle
+    - **Yellow star** (answer)
+  - Why: Class D uses a yellow star.
+  - Remember it: D for Dazzling: magnesium burns like a yellow star.
+- [ ] `ff1-ch07-q-07` Question (p. 276)
+  - How much water does each 1-A rating represent in a Class A extinguisher?
+    - 2 1/2 gallons
+    - 5 gallons
+    - **1 1/4 gallons (5 L)** (answer)
+    - 1/2 gallon
+  - Why: Each 1-A requires 1 1/4 gallons (5 L) of water, so a 2-A needs 2 1/2 gallons.
+  - Remember it: One-A, one-and-a-quarter gallons.
+- [ ] `ff1-ch07-q-08` Question (p. 276)
+  - Which fuel is a Class A material?
+    - Cooking oil
+    - Gasoline
+    - **Wood** (answer)
+    - Magnesium
+  - Why: Class A fires involve ordinary combustibles like textiles, paper, plastics, rubber and wood.
+  - Remember it: A = Ash: if it leaves ash, it's Class A.
+- [ ] `ff1-ch07-q-09` Question (p. 278)
+  - A Class B rating number represents the approximate area a nonexpert can extinguish of:
+    - Electrical fire
+    - Wood fire
+    - Metal fire
+    - **Flammable liquid fire** (answer)
+  - Why: The B number is the approximate square footage of flammable liquid fire a nonexpert operator can put out; 1 square foot per point.
+  - Remember it: B = Barrel of fuel: 20-B handles about 20 square feet.
+- [ ] `ff1-ch07-q-10` Question (p. 278)
+  - Why shouldn't water-based extinguishers be used on Class C fires before the power is shut off?
+    - **Water-based agents may conduct electrical current** (answer)
+    - Water spreads the fire
+    - Water damages the extinguisher
+    - Water is too cold
+  - Why: Water and water-based agents may conduct electricity, so they should not be used until the power is off.
+  - Remember it: Water + electricity = shock.
+- [ ] `ff1-ch07-q-11` Question (p. 278)
+  - Once power to an electrical fire is shut off, how is the fire treated?
+    - **As a Class A or B fire** (answer)
+    - Still as Class C
+    - As Class K
+    - As Class D
+  - Why: With the power turned off or disconnected, firefighters can treat the fire as Class A or B.
+  - Remember it: Kill the power, and C becomes A or B.
+- [ ] `ff1-ch07-q-12` Question (p. 279)
+  - How can you identify a magnesium fire?
+    - **Bright white emissions** (answer)
+    - Black smoke only
+    - Blue smoke
+    - No flame
+  - Why: Magnesium fires are identified by the bright white emissions during combustion.
+  - Remember it: Magnesium flashes bright white, like a camera flash.
+- [ ] `ff1-ch07-q-13` Question (p. 279)
+  - What can happen if water is applied to a Class D fire?
+    - **The fire can react violently and spatter molten metal** (answer)
+    - Nothing
+    - It turns to foam
+    - It extinguishes the fire quickly
+  - Why: Water or water-based agents on Class D fires can make them react violently and emit bits of molten metal.
+  - Remember it: Water on burning metal = metal shrapnel.
+- [ ] `ff1-ch07-q-14` Question (p. 279)
+  - What type of extinguisher works best on Class D fires?
+    - CO2
+    - Water mist
+    - Dry chemical
+    - **Dry powder** (answer)
+  - Why: Class D dry powder extinguishers work best; don't confuse dry powder with dry chemical.
+  - Remember it: D for Dry powder: metals need powder, not chemical.
+- [ ] `ff1-ch07-q-15` Question (p. 280)
+  - What process do Class K wet chemical agents use to extinguish cooking oil fires?
+    - Oxygen exclusion
+    - **Saponification, turning fatty acids into soapy foam** (answer)
+    - Pyrolysis
+    - Vaporization
+  - Why: Saponification converts fatty acids into a soapy film that smothers the fire.
+  - Remember it: K = Kitchen soap: saponification makes suds on the grease.
+- [ ] `ff1-ch07-q-16` Question (p. 280)
+  - Which extinguishing method interrupts the chemical chain reaction?
+    - **Chemical flame inhibition** (answer)
+    - Cooling
+    - Smothering
+    - Dilution
+  - Why: Chemical flame inhibition interrupts the chemical chain reaction in the burning process.
+  - Remember it: Break the chain, stop the flame.
+- [ ] `ff1-ch07-q-17` Question (p. 280)
+  - How must water-type extinguishers be protected below 40°F (4°C)?
+    - By covering in plastic
+    - They need no protection
+    - By keeping them upside down
+    - **With antifreeze or warm storage** (answer)
+  - Why: Protect water-type extinguishers from freezing by adding antifreeze or storing them in warm areas.
+  - Remember it: Below forty, keep the water warm or antifrozen.
+- [ ] `ff1-ch07-q-18` Question (p. 281)
+  - What is the primary extinguishing method of a water extinguisher?
+    - Chain inhibition
+    - Oxygen depletion
+    - **Cooling** (answer)
+    - Vapor suppression
+  - Why: Water's primary method is cooling, with oxygen depletion secondary.
+  - Remember it: Water cools.
+- [ ] `ff1-ch07-q-19` Question (p. 282)
+  - How does a pressure-cartridge extinguisher work?
+    - It is always pressurized
+    - It uses gravity
+    - The operator pumps a handle
+    - **A separate cartridge of inert gas is punctured to pressurize the container** (answer)
+  - Why: The operator punctures a cartridge seal and the expellant pressurizes the container, forcing the agent out.
+  - Remember it: Puncture the cartridge, pressure the tank.
+- [ ] `ff1-ch07-q-20` Question (p. 282)
+  - Pump-type water extinguishers are mainly used for:
+    - **Ground cover fires** (answer)
+    - Kitchen fires
+    - Metal fires
+    - Electrical fires
+  - Why: Pump-type water extinguishers are mainly for ground cover fires, often carried as backpacks.
+  - Remember it: Backpack pump for the brush.
+- [ ] `ff1-ch07-q-21` Question (p. 282)
+  - Stored-pressure water extinguishers are also called:
+    - Dry chemical units
+    - **Air-pressurized water (APW) extinguishers** (answer)
+    - Cartridge units
+    - Halon units
+  - Why: They are also called APW or pressurized water (PW) extinguishers.
+  - Remember it: APW = Air Pressurized Water.
+- [ ] `ff1-ch07-q-22` Question (p. 283)
+  - Why can water-mist extinguishers be used on energized electrical equipment?
+    - **They use deionized water that does not conduct electricity** (answer)
+    - They are low pressure
+    - They are foam
+    - They use salt water
+  - Why: Deionized water has impurities removed, so the fine spray won't conduct electricity.
+  - Remember it: Deionized = de-shocked.
+- [ ] `ff1-ch07-q-23` Question (p. 283)
+  - Stored-pressure wet chemical extinguishers are intended for:
+    - Wildland fires
+    - Class C fires only
+    - **Class K fires** (answer)
+    - Class D fires
+  - Why: They are intended for Class K cooking fires using potassium-based agents.
+  - Remember it: Wet chemical, Kitchen fire.
+- [ ] `ff1-ch07-q-24` Question (p. 284)
+  - How should you apply AFFF foam to a fuel spill to avoid disturbing the blanket?
+    - **Let it rain gently onto the surface or deflect it off a nearby object** (answer)
+    - Stir the fuel first
+    - Spray directly into the fuel
+    - Use a straight stream
+  - Why: Don't apply foam directly into the fuel; let it fall gently or deflect it off an object.
+  - Remember it: Rain it down gently, don't dig it in.
+- [ ] `ff1-ch07-q-25` Question (p. 285)
+  - AFFF extinguishers are not suitable for:
+    - Static pools of flammable liquid
+    - Class B fires
+    - **Class C, D or K fires and fuel under pressure** (answer)
+    - Small fuel spills
+  - Why: AFFF is not suitable for Class C, D or K fires, flowing fuel from an elevated point, or pressurized fuel spray.
+  - Remember it: AFFF likes still puddles, not flowing or sparking fires.
+- [ ] `ff1-ch07-q-26` Question (p. 285)
+  - Why have Halons been replaced by halogenated alternatives like Halotron?
+    - Halons were ineffective
+    - Halons froze
+    - **Halons damage the ozone layer** (answer)
+    - Halons were too expensive
+  - Why: Halons were very effective but damage the ozone layer; Halotron is an EPA-approved alternative.
+  - Remember it: Halon hurt the ozone, so Halotron took over.
+- [ ] `ff1-ch07-q-27` Question (p. 285)
+  - What is a limitation of CO2 extinguishers?
+    - They freeze easily
+    - They leave heavy residue
+    - They conduct electricity
+    - **They have a limited reach and wind disperses the agent** (answer)
+  - Why: CO2 discharges a gas with limited reach and wind disperses it.
+  - Remember it: CO2 is a short puff of gas the wind steals.
+- [ ] `ff1-ch07-q-28` Question (p. 286)
+  - Why should you not touch the horn of a CO2 extinguisher during discharge?
+    - It's hot
+    - **Static electricity can build up and the horn becomes extremely cold** (answer)
+    - It's sharp
+    - It will fall off
+  - Why: A static charge can build on the horn, creating an ignition hazard and shock risk, and it gets very cold.
+  - Remember it: Hands off the horn: static and frostbite.
+- [ ] `ff1-ch07-q-29` Question (p. 286)
+  - Which agent is in multipurpose A-B-C dry chemical extinguishers?
+    - Sodium chloride
+    - Potassium acetate
+    - **Monoammonium phosphate** (answer)
+    - Sodium bicarbonate
+  - Why: Multipurpose dry chemical units use monoammonium phosphate.
+  - Remember it: Mono-ammonium = multi-purpose.
+- [ ] `ff1-ch07-q-30` Question (p. 286)
+  - About how much pressure is stored in a stored-pressure dry chemical extinguisher?
+    - 100 psi
+    - **200 psi** (answer)
+    - 1,000 psi
+    - 50 psi
+  - Why: The agent tank is pressurized to about 200 psi (1,400 kPa).
+  - Remember it: Two hundred psi in the red can.
+- [ ] `ff1-ch07-q-31` Question (p. 287)
+  - When pressurizing a cartridge-type dry chemical extinguisher, what must you avoid?
+    - Wearing gloves
+    - **Placing your head or body above the top of the extinguisher** (answer)
+    - Standing still
+    - Holding it upright
+  - Why: Do not place your head or body above the top; if the fill cap is not screwed on properly, it can be forcibly ejected.
+  - Remember it: Never over the top: the cap can launch.
+- [ ] `ff1-ch07-q-32` Question (p. 288)
+  - How deep should a layer of dry powder be applied over a burning metal fire on a surface?
+    - **1 to 2 inches** (answer)
+    - 1 foot
+    - 6 inches
+    - 1/4 inch
+  - Why: Cover the burning metal with 1 to 2 inches (25 to 50 mm) of powder and add more if hot spots develop.
+  - Remember it: One to two inches of blanket on the burning metal.
+- [ ] `ff1-ch07-q-33` Question (p. 289)
+  - Why are CO2 or clean agent extinguishers used on sensitive computer equipment?
+    - They are heavier
+    - They work on metal
+    - **Dry chemical leaves residue that can do more damage than the fire** (answer)
+    - They are cheaper
+  - Why: Dry chemicals leave a residue on electronics that may cause more damage than the fire itself.
+  - Remember it: Clean agent leaves no mess on electronics.
+- [ ] `ff1-ch07-q-34` Question (p. 289)
+  - What does the PASS method stand for when using an extinguisher?
+    - Push, Activate, Shoot, Spray
+    - **Pull, Aim, Squeeze, Sweep** (answer)
+    - Pull, Activate, Squeeze, Stop
+    - Point, Aim, Spray, Stop
+  - Why: Pull the pin, Aim at the base, Squeeze the handles, Sweep side to side.
+  - Remember it: Pull, Aim, Squeeze, Sweep.
+- [ ] `ff1-ch07-q-35` Question (p. 289)
+  - How should you approach a fire with a portable extinguisher?
+    - From downwind
+    - From any direction
+    - From directly above
+    - **From upwind, with the wind at your back** (answer)
+  - Why: Approach from upwind, with the wind at your back, and uphill if possible.
+  - Remember it: Wind at your back, fire in front.
+- [ ] `ff1-ch07-q-36` Question (p. 289)
+  - During the quick visual inspection before using an extinguisher, what do you check?
+    - Manufacturer date only
+    - Paint color
+    - Label language
+    - **External condition, hose/nozzle, weight and pressure gauge** (answer)
+  - Why: Check for damage, hose and nozzle condition, that it feels full, and that the gauge is in the operable range.
+  - Remember it: Body, hose, heft, gauge.
+## Chapter 8
+
+- [ ] `ff1-ch08-q-01` Question (p. 299)
+  - For what purpose is life safety rope designed?
+    - Hoisting tools only
+    - **Rescue and other emergency operations that support people** (answer)
+    - Cordoning off areas
+    - Securing unstable objects
+  - Why: Life safety rope is used only for rescue and emergency operations, or in training to raise, lower or support people.
+  - Remember it: Life safety rope carries lives, never just tools.
+- [ ] `ff1-ch08-q-02` Question (p. 299)
+  - According to NFPA 2500, what is the only acceptable construction for life safety rope?
+    - **Block creel construction using continuous filament virgin fiber** (answer)
+    - Braided rope
+    - Laid rope
+    - Natural fiber rope
+  - Why: Only rope of block creel construction with continuous filament virgin fiber for load-bearing elements is suitable for life safety.
+  - Remember it: Block creel, one continuous fiber: the only rope trusted with a life.
+- [ ] `ff1-ch08-q-03` Question (p. 300)
+  - Which is a criterion for reusing life safety rope under NFPA 2500?
+    - It is older than ten years
+    - It has been exposed to an impact load
+    - **No abrasion or visible damage** (answer)
+    - It has been in a fire
+  - Why: Rope may be reused if it shows no abrasion or damage, no heat or flame exposure, no impact load and no harmful chemical exposure.
+  - Remember it: Clean, cool, unshocked and unscuffed: then it can save another life.
+- [ ] `ff1-ch08-q-04` Question (p. 300)
+  - What must happen to a life safety rope that has been subjected to an impact load?
+    - **Remove it from service, and destroy or downgrade it to utility rope** (answer)
+    - Tag it for training only
+    - Wash it and reuse it
+    - Store it for six months
+  - Why: A rope that has been impact loaded, fails inspection or is suspect must be removed from life safety service and destroyed or downgraded.
+  - Remember it: One hard shock and it's retired from life safety.
+- [ ] `ff1-ch08-q-05` Question (p. 300)
+  - Does NFPA have standards addressing utility rope?
+    - **No, NFPA does not have standards for utility rope** (answer)
+    - Yes, NFPA 1970
+    - Yes, NFPA 1010
+    - Yes, NFPA 2500
+  - Why: NFPA does not have standards for utility rope; it should still be inspected regularly.
+  - Remember it: Utility rope has no NFPA rulebook, just good inspection habits.
+- [ ] `ff1-ch08-q-06` Question (p. 301)
+  - What is a disadvantage of synthetic fiber rope?
+    - **It melts when exposed to heat** (answer)
+    - It cannot be cleaned
+    - It is very heavy
+    - It rots quickly
+  - Why: Synthetic fibers melt when exposed to heat, though they resist rot, mildew and shrinkage.
+  - Remember it: Synthetic melts like plastic.
+- [ ] `ff1-ch08-q-07` Question (p. 301)
+  - Why shouldn't natural fiber rope be used for life safety?
+    - It is too strong
+    - **It deteriorates with wetting and drying, mildew and chemicals** (answer)
+    - It is too stiff
+    - It is too expensive
+  - Why: Natural fiber rope degrades from mildew, repeated wetting and drying and chemicals, so it is not used for life safety.
+  - Remember it: Natural rots: keep it for utility work only.
+- [ ] `ff1-ch08-q-08` Question (p. 301)
+  - In kernmantle rope, about how much of the rope's strength comes from the core?
+    - 100 percent
+    - 25 percent
+    - **75 percent** (answer)
+    - 50 percent
+  - Why: The kern, usually nylon, accounts for about 75 percent of the rope's strength; the sheath protects it.
+  - Remember it: Kern carries three-quarters: the core is the muscle.
+- [ ] `ff1-ch08-q-09` Question (p. 302)
+  - What is the difference between dynamic and static rope?
+    - Dynamic is natural fiber
+    - Static is used for falls
+    - There is no difference
+    - **Dynamic stretches to absorb shock; static stretches very little** (answer)
+  - Why: Dynamic rope stretches to absorb falls; static rope has little stretch and is used for rescue and hoisting.
+  - Remember it: Dynamic = bungee-ish. Static = stays put.
+- [ ] `ff1-ch08-q-10` Question (p. 302)
+  - Under NFPA 2500, low-stretch rope must not elongate more than what percent at 10 percent of breaking strength?
+    - 50 percent
+    - **10 percent** (answer)
+    - 5 percent
+    - 25 percent
+  - Why: Low-stretch rope cannot elongate more than 10 percent when tested under a load equal to 10 percent of its breaking strength.
+  - Remember it: Ten and ten: 10 percent load, no more than 10 percent stretch.
+- [ ] `ff1-ch08-q-11` Question (p. 302)
+  - Which is a disadvantage of laid (twisted) rope?
+    - **It is susceptible to abrasion and an object being raised tends to spin** (answer)
+    - It is too stiff to tie
+    - It cannot be made of natural fibers
+    - It is hard to inspect
+  - Why: Laid rope abrades easily, loads tend to spin with the twist, and damage immediately affects its strength.
+  - Remember it: Twisted rope twists your load and wears fast.
+- [ ] `ff1-ch08-q-12` Question (p. 303)
+  - Braid-on-braid rope is sometimes confused with kernmantle because:
+    - Both are laid
+    - Both are natural fiber
+    - **Both are jacketed** (answer)
+    - Both have no core
+  - Why: Both have a sheath over a core, but braid-on-braid has a braided core while kernmantle has a strand core.
+  - Remember it: Both wear jackets, but look inside: braid-on-braid has a braid.
+- [ ] `ff1-ch08-q-13` Question (p. 303)
+  - How often should unused rope be inspected?
+    - Every five years
+    - **At least once a year** (answer)
+    - Only before use
+    - Every month
+  - Why: Inspect all ropes after each use and unused ropes at least once a year, documenting it in the rope log.
+  - Remember it: Used? Inspect now. Unused? At least yearly.
+- [ ] `ff1-ch08-q-14` Question (p. 304)
+  - What may a soft spot found in a kernmantle rope indicate?
+    - Nothing, it is normal
+    - The rope is new
+    - **Possible core damage** (answer)
+    - The rope needs washing only
+  - Why: Soft spots can come from knots or bends, but if found, inspect the sheath; damaged sheath likely means a damaged core.
+  - Remember it: Soft spot = check the core.
+- [ ] `ff1-ch08-q-15` Question (p. 305)
+  - Rope stored near rust may lose how much of its strength if the rust is halfway through?
+    - 25 percent
+    - 10 percent
+    - None
+    - **Up to half** (answer)
+  - Why: If rust is halfway through the rope, it may have lost as much as half its strength.
+  - Remember it: Rust half through, strength half gone.
+- [ ] `ff1-ch08-q-16` Question (p. 305)
+  - Sharp angles, bends and knots in a rope can reduce its strength by as much as:
+    - 75 percent
+    - 10 percent
+    - 25 percent
+    - **50 percent** (answer)
+  - Why: Sharp angles, bends and knots can reduce rope strength by as much as 50 percent.
+  - Remember it: A sharp bend can cut your rope's strength in half.
+- [ ] `ff1-ch08-q-17` Question (p. 306)
+  - Which cleaning agents should not be used on synthetic rope?
+    - Mild detergent
+    - **Bleach or strong cleansers** (answer)
+    - Fabric softener
+    - Lukewarm water
+  - Why: Do not use bleach or strong cleansers on synthetic rope.
+  - Remember it: No bleach on rope.
+- [ ] `ff1-ch08-q-18` Question (p. 306)
+  - How should a wet synthetic rope be dried?
+    - In a clothes dryer on high
+    - In the sun
+    - Over a heater
+    - **Out of direct sunlight in a hose dryer, hose tower or loosely coiled** (answer)
+  - Why: Dry ropes out of direct sunlight and away from heat; UV light can weaken them.
+  - Remember it: Dry it in the shade, not the sun.
+- [ ] `ff1-ch08-q-19` Question (p. 307)
+  - What information must a rope log include?
+    - **Label/ID, purchase date, use, maintenance, inspection and impact-load incidents** (answer)
+    - Only the color
+    - Only the length
+    - Only the purchase price
+  - Why: The log records identification, purchase, use, maintenance and inspection information and any impact loading.
+  - Remember it: The rope's diary: who, when, what happened.
+- [ ] `ff1-ch08-q-20` Question (p. 307)
+  - Where should rope be stored?
+    - In direct sunlight
+    - Near gasoline tools
+    - Wet in a bag
+    - **In a clean, dry, unheated area with freely circulating air, out of sunlight** (answer)
+  - Why: Store rope in a clean, dry, unheated area with free airflow, away from weather, sunlight and chemicals.
+  - Remember it: Cool, dry, dark and breezy.
+- [ ] `ff1-ch08-q-21` Question (p. 308)
+  - What size webbing does the fire service most commonly use?
+    - 3-inch
+    - 6-inch
+    - **One-inch** (answer)
+    - 1/2-inch
+  - Why: The fire service commonly uses one-inch (25 mm) webbing.
+  - Remember it: One inch of webbing, one tool for many jobs.
+- [ ] `ff1-ch08-q-22` Question (p. 308)
+  - Which webbing type do firefighters prefer for rescue harnesses because it is easier to tie?
+    - Laid webbing
+    - Natural webbing
+    - **Tubular spiral-weave webbing** (answer)
+    - Flat webbing
+  - Why: Tubular webbing, especially spiral weave, is easier to tie than flat webbing and is preferred for rescue.
+  - Remember it: Tubes tie better than flats.
+- [ ] `ff1-ch08-q-23` Question (p. 309)
+  - Which part of the rope is used to tie the knot?
+    - **Working end** (answer)
+    - Running part
+    - Standing part
+    - Bight
+  - Why: The working end is used to tie the knot or hitch; the running part is used for hoisting or pulling.
+  - Remember it: Working end does the work of tying.
+- [ ] `ff1-ch08-q-24` Question (p. 309)
+  - What does 'dressing' a knot mean?
+    - Coloring the knot
+    - **Tightening it until snug and removing all slack** (answer)
+    - Untying it
+    - Covering it with tape
+  - Why: Dressing a knot means tightening it and removing all slack.
+  - Remember it: Dress it neat: snug and no slack.
+- [ ] `ff1-ch08-q-25` Question (p. 310)
+  - Which is a required qualification of a fire service knot?
+    - Hard to untie
+    - **Easy to tie and untie, secure under load and keeps rope strength high** (answer)
+    - Tied with three ropes
+    - Bulky
+  - Why: Knots must be easy to tie and untie, secure under load and reduce rope strength as little as possible.
+  - Remember it: Easy on, easy off, holds tight.
+- [ ] `ff1-ch08-q-26` Question (p. 310)
+  - What are the three bends a rope undergoes when tying a knot?
+    - **Bight, loop and round turn** (answer)
+    - Hitch, knot and bend
+    - Twist, turn, pull
+    - Lay, braid and kern
+  - Why: The bight, loop and round turn are the bends that make up knots and hitches.
+  - Remember it: Bight, loop, round turn: B-L-R.
+- [ ] `ff1-ch08-q-27` Question (p. 310)
+  - What is the purpose of an overhand safety knot?
+    - **To prevent the running end from slipping back through the knot** (answer)
+    - To hoist an axe
+    - To tie webbing
+    - To join two ropes
+  - Why: An overhand safety eliminates the danger of the running end slipping back through the knot.
+  - Remember it: Safety knot = seatbelt for your main knot.
+- [ ] `ff1-ch08-q-28` Question (p. 311)
+  - Why is a clove hitch not appropriate for life safety applications?
+    - It is too hard to tie
+    - It uses too much rope
+    - It is too strong
+    - **Repeated loading and unloading can cause it to fail** (answer)
+  - Why: Repeated loading and unloading can cause a clove hitch to fail, so it is not for life safety.
+  - Remember it: Clove hitch slips when the load cycles.
+- [ ] `ff1-ch08-q-29` Question (p. 311)
+  - Which knot is the foundation for the entire family of figure-eight knots?
+    - Clove hitch
+    - Water knot
+    - Half-hitch
+    - **Figure-eight** (answer)
+  - Why: The figure-eight is the foundation knot for the whole figure-eight family and can also be a stopper knot.
+  - Remember it: Everything in the eight family starts with a simple eight.
+- [ ] `ff1-ch08-q-30` Question (p. 311)
+  - What is the figure-eight bend used for?
+    - Tying webbing
+    - Stabilizing vehicles
+    - **Joining ropes of equal diameters** (answer)
+    - Hoisting a pike pole
+  - Why: The figure-eight bend is used primarily on life safety rope to tie ropes of equal diameters together.
+  - Remember it: Bend = join two equal ropes.
+- [ ] `ff1-ch08-q-31` Question (p. 313)
+  - Which knot is preferred for joining two pieces of webbing?
+    - Figure-eight bend
+    - Clove hitch
+    - Bowline
+    - **Water knot** (answer)
+  - Why: The water knot is preferred for joining webbing; leave at least 3 inches (75 mm) of tail.
+  - Remember it: Webbing goes in the water knot, three-inch tails.
+- [ ] `ff1-ch08-q-32` Question (p. 313)
+  - Which item does OSHA prohibit hoisting?
+    - Axes
+    - Pike poles
+    - **Pressurized cylinders such as SCBA** (answer)
+    - Ladders
+  - Why: For safety, OSHA prohibits hoisting pressurized cylinders such as SCBA.
+  - Remember it: Never hoist a pressure bottle.
+- [ ] `ff1-ch08-q-33` Question (p. 313)
+  - What is the purpose of a tag line when hoisting?
+    - To attach a pulley
+    - To carry the load
+    - **A non-load-bearing line that keeps tools from spinning or snagging** (answer)
+    - To anchor the hoist
+  - Why: Tag lines are non-load-bearing and help prevent tools from spinning or snagging while being hoisted.
+  - Remember it: Tag line steers, the hoist line lifts.
+- [ ] `ff1-ch08-q-34` Question (p. 314)
+  - What is a mechanical advantage in rope work?
+    - **A pulley system that redistributes force so lifting is easier** (answer)
+    - A stronger knot
+    - A heavier rope
+    - A longer rope
+  - Why: Pulleys can make hoisting easier by creating a mechanical advantage that redistributes force.
+  - Remember it: More pulleys, less pull.
+- [ ] `ff1-ch08-q-35` Question (p. 315)
+  - Which is a general hoisting safety guideline?
+    - Work alone at heights
+    - Hoist charged hoselines with the bale open
+    - Hoist near power lines freely
+    - **Use the hand-over-hand method to keep control of the rope** (answer)
+  - Why: Use hand-over-hand to maintain control, stand balanced, work in teams and keep clear of power lines.
+  - Remember it: Hand over hand, never lose the rope.
+- [ ] `ff1-ch08-q-36` Question (p. 316)
+  - How do you hoist a ladder?
+    - Tie a clove hitch on the bottom rung
+    - Tie a water knot on the beams
+    - **Tie a figure-eight on a bight, slip it through two rungs about one-third from the top, loop it over the top, and add a tag line** (answer)
+    - Use only the tag line
+  - Why: Tie a figure-eight on a bight through two rungs about a third from the top, slip it over the top, and attach a tag line near the bottom.
+  - Remember it: One-third down, figure-eight bight, tag line on the tail.
+- [ ] `ff1-ch08-q-37` Question (p. 316)
+  - What type of rope should never be used during rescue operations?
+    - Low-stretch rope
+    - Life safety rope
+    - **Utility rope** (answer)
+    - Static kernmantle
+  - Why: Personnel should never use utility rope during rescue operations; use life safety rope instead.
+  - Remember it: Utility for tools, life safety for lives.
+- [ ] `ff1-ch08-q-38` Question (p. 317)
+  - Before using rope to stabilize an object, you must be sure that:
+    - Only one firefighter is present
+    - The rope is wet
+    - The rope is new
+    - **The rope, anchor point and knots can hold the object's weight and personnel are clear** (answer)
+  - Why: Ensure the rope and anchor can hold the weight, knots are tight with safeties, attachments are secure, and personnel are clear.
+  - Remember it: Strong rope, strong anchor, tight knots, everyone clear.
+## Chapter 9
+
+- [ ] `ff1-ch09-q-01` Question (p. 335)
+  - What is the bed section of an extension ladder?
+    - The hooks at the top
+    - The rope used to raise the fly
+    - **The lowest and widest section, always in contact with the ground** (answer)
+    - The upper section that moves
+  - Why: The bed (base or main) section is the lowest and widest section and always stays in contact with the ground or supporting surface.
+  - Remember it: Bed = where the ladder lies down: bottom section, always on the ground.
+- [ ] `ff1-ch09-q-02` Question (p. 335)
+  - What is the fly section of an extension ladder?
+    - The butt spurs
+    - The halyard
+    - The bottom section
+    - **The upper section(s) that move** (answer)
+  - Why: The fly is the upper section(s) of extension or combination ladders, the section that moves.
+  - Remember it: The fly flies up.
+- [ ] `ff1-ch09-q-03` Question (p. 336)
+  - What is the purpose of the heat sensor label on a ladder?
+    - Showing the manufacturer
+    - Marking the balance point
+    - Showing ladder length
+    - **Changing color to indicate the ladder was exposed to enough heat that it must be tested** (answer)
+  - Why: The heat sensor label changes color when the ladder has been exposed to sufficient heat, and the ladder must then be tested.
+  - Remember it: Label changes color = ladder got cooked: test before reuse.
+- [ ] `ff1-ch09-q-04` Question (p. 336)
+  - What are pawls (dogs or ladder locks)?
+    - Wheels at the butt
+    - Rope for hoisting
+    - Plates at chafing points
+    - **Devices on the fly that secure it once extended** (answer)
+  - Why: Pawls are devices attached inside the fly beams that hold the fly section in place after it has been extended.
+  - Remember it: Pawls are paws that grab the rung and hold the fly.
+- [ ] `ff1-ch09-q-05` Question (p. 337)
+  - What do stops on an extension ladder do?
+    - **Prevent the fly section from being extended too far** (answer)
+    - Protect chafing points
+    - Lock the hooks
+    - Hold the halyard
+  - Why: Stops are wooden or metal pieces that prevent the fly section from extending too far.
+  - Remember it: Stops stop the fly from flying off.
+- [ ] `ff1-ch09-q-06` Question (p. 338)
+  - How many types of ground ladders does the fire service typically use?
+    - Seven
+    - Ten
+    - Three
+    - **Five** (answer)
+  - Why: The fire service typically uses five types: single, roof, folding, extension and combination.
+  - Remember it: Five ladder types: Single, Roof, Folding, Extension, Combination.
+- [ ] `ff1-ch09-q-07` Question (p. 338)
+  - What defines a roof ladder?
+    - A ladder with a staypole
+    - A ladder that folds in half
+    - A ladder with no rungs
+    - **A single ladder with folding hooks that anchor over a roof ridge** (answer)
+  - Why: Roof ladders are single ladders equipped with folding hooks that anchor over the ridge of a pitched roof.
+  - Remember it: Roof ladder hooks the ridge like a coat hanger.
+- [ ] `ff1-ch09-q-08` Question (p. 338)
+  - Folding ladders are commonly used to access:
+    - Fourth-story windows
+    - Aerial platforms
+    - **Attics or crawl spaces** (answer)
+    - High-rise roofs
+  - Why: Folding ladders are lightweight and used to access attics or crawl spaces; their compact size helps in narrow hallways.
+  - Remember it: Folding ladder fits the attic hatch.
+- [ ] `ff1-ch09-q-09` Question (p. 340)
+  - Combination ladders are commonly how long?
+    - 24 feet
+    - 35 feet
+    - **10 feet** (answer)
+    - 4 feet
+  - Why: Combination ladders range from 8 to 16 feet, with 10 feet the most common.
+  - Remember it: Combo ladder: ten feet is typical.
+- [ ] `ff1-ch09-q-10` Question (p. 340)
+  - Which NFPA standard covers use, maintenance and service testing of in-service ground ladders?
+    - **NFPA 1932** (answer)
+    - NFPA 1851
+    - NFPA 1550
+    - NFPA 1960
+  - Why: NFPA 1932 covers use, maintenance and service testing of in-service ground ladders.
+  - Remember it: 1932 = care of ladders in service.
+- [ ] `ff1-ch09-q-11` Question (p. 340)
+  - When must ground ladders be inspected according to NFPA 1932?
+    - **After each use and on a monthly basis** (answer)
+    - Once a year
+    - Every five years
+    - Only after fires
+  - Why: Ground ladders must be inspected after each use and monthly.
+  - Remember it: After use and every month.
+- [ ] `ff1-ch09-q-12` Question (p. 341)
+  - What must happen to a ladder whose heat sensor label has changed color?
+    - Use it only for training
+    - **Remove it from service for testing** (answer)
+    - Nothing
+    - Repaint it
+  - Why: Any ladder exposed to direct flame, high heat or a changed heat label is unsafe and must be removed from service for testing.
+  - Remember it: Label changed? Ladder's out until tested.
+- [ ] `ff1-ch09-q-13` Question (p. 341)
+  - Why shouldn't wooden ladders be painted?
+    - **Paint can conceal damage to the wood** (answer)
+    - It's too expensive
+    - It reduces grip
+    - Paint is flammable
+  - Why: Wooden ladders should not be painted because paint can hide damage.
+  - Remember it: Paint hides the cracks.
+- [ ] `ff1-ch09-q-14` Question (p. 342)
+  - According to NFPA 1960, where must the designated ladder length be marked?
+    - On the halyard
+    - On the fly only
+    - **On each beam within 12 inches of the butt plate** (answer)
+    - On the top rung
+  - Why: The designated length must be marked on each beam within 12 inches (300 mm) of the butt plate.
+  - Remember it: Length is written near the feet, within a foot of the butt.
+- [ ] `ff1-ch09-q-15` Question (p. 342)
+  - At what temperature are ladder heat-sensor labels preset?
+    - 212°F
+    - 500°F
+    - 1,000°F
+    - **300°F (149°C)** (answer)
+  - Why: Heat sensor labels are preset to 300°F (149°C) and have an expiration date.
+  - Remember it: Three hundred degrees trips the label.
+- [ ] `ff1-ch09-q-16` Question (p. 343)
+  - When inspecting an extension ladder halyard cable, it should be taut when the ladder is:
+    - Fully extended
+    - Raised to 75 degrees
+    - Laid flat
+    - **In the bedded position** (answer)
+  - Why: Check that the halyard cable is taut when the ladder is bedded, ensuring proper synchronization of the upper sections.
+  - Remember it: Bedded and taut: the cable should be snug at rest.
+- [ ] `ff1-ch09-q-17` Question (p. 344)
+  - When must ground ladders be service tested?
+    - Every ten years
+    - **Before service, annually and after exposure to high heat or rough use** (answer)
+    - Never
+    - Only when new
+  - Why: Service test before placing in service, annually and after high heat or rough treatment, among other reasons.
+  - Remember it: Before service, every year, and after any abuse.
+- [ ] `ff1-ch09-q-18` Question (p. 344)
+  - What is the recommended way to clean a ladder?
+    - High-pressure washer and bleach
+    - Gasoline
+    - **A soft bristle brush and running water, with mild soap for oil** (answer)
+    - Sandpaper
+  - Why: Use a soft bristle brush and running water; remove tar, oil or grease with mild soap or approved solvents.
+  - Remember it: Soft brush, running water, mild soap.
+- [ ] `ff1-ch09-q-19` Question (p. 345)
+  - Painting a ladder is permitted only:
+    - On the rungs
+    - Anywhere on the beams
+    - **Within 18 inches of the tip and butt for identification or visibility** (answer)
+    - Never at all
+  - Why: Paint ladders only for identification or visibility, and only within 18 inches (450 mm) of the tip and butt.
+  - Remember it: Paint only the ends: 18 inches top and bottom.
+- [ ] `ff1-ch09-q-20` Question (p. 345)
+  - What is the minimum safe distance for raising a ladder near electrical wires?
+    - 5 feet
+    - **10 feet (3 m)** (answer)
+    - 3 feet
+    - 25 feet
+  - Why: Do not raise any ladder within 10 feet (3 m) of electrical wires.
+  - Remember it: Ten feet from the wires.
+- [ ] `ff1-ch09-q-21` Question (p. 346)
+  - How should you lift a ladder to avoid injury?
+    - Lift with your back
+    - **Bend your knees, keep your back straight and lift with your legs** (answer)
+    - Lift with arms only
+    - Twist while lifting
+  - Why: Bend your knees, keep your back straight and lift with your legs, not your back or arms.
+  - Remember it: Legs lift, back stays straight.
+- [ ] `ff1-ch09-q-22` Question (p. 346)
+  - Why must you never slide down a ladder feet first or head first?
+    - **It is unsafe and may cause serious injury or death** (answer)
+    - It's against fire code only
+    - It's slower
+    - It damages rungs
+  - Why: Sliding down a ladder either feet first or head first, even in an emergency, is unsafe and may result in serious injury or death.
+  - Remember it: Climb down, don't slide down.
+- [ ] `ff1-ch09-q-23` Question (p. 347)
+  - Why must ladders always be treated as conductive near power lines?
+    - Only metal ladders conduct
+    - Wood is an insulator
+    - **All ladders conduct electricity, especially when wet** (answer)
+    - Fiberglass never conducts
+  - Why: All ladders conduct electricity, especially when wet, regardless of construction material.
+  - Remember it: Every ladder is a lightning rod when wet.
+- [ ] `ff1-ch09-q-24` Question (p. 348)
+  - Metal and fiberglass extension ladders are generally designed to be used with the fly:
+    - **Out, away from the structure** (answer)
+    - Removed
+    - Down
+    - In
+  - Why: Modern metal and fiberglass ladders are designed with the fly out; wooden ladders with rungs in the truss rail are used fly in.
+  - Remember it: Metal and fiberglass: fly out. Wood: fly in.
+- [ ] `ff1-ch09-q-25` Question (p. 349)
+  - A residential story averages about how high from floor to floor?
+    - 6 feet
+    - **10 feet (3 m)** (answer)
+    - 15 feet
+    - 20 feet
+  - Why: A residential story averages about 10 feet (3 m) floor to floor, with about 3 feet to the windowsill.
+  - Remember it: Ten feet a floor at home.
+- [ ] `ff1-ch09-q-26` Question (p. 349)
+  - According to Table 9.1, what ladder length is generally appropriate for a second-story roof?
+    - 20 to 28 feet
+    - **28 to 35 feet** (answer)
+    - Over 50 feet
+    - 16 to 20 feet
+  - Why: A second-story roof calls for a 28 to 35 foot ladder per the selection guide.
+  - Remember it: Second roof: twenty-eight to thirty-five.
+- [ ] `ff1-ch09-q-27` Question (p. 349)
+  - How far should a ladder extend above a roof edge for footing and a handhold?
+    - One rung
+    - Ten rungs
+    - It should be flush
+    - **At least three to five rungs** (answer)
+  - Why: Extend the ladder a minimum of three to five rungs beyond the roof edge to provide a footing and handhold.
+  - Remember it: Three to five rungs above the roof line.
+- [ ] `ff1-ch09-q-28` Question (p. 349)
+  - Is a ladder's reach the same as its designated length?
+    - **No, reach is less because ladders are set at an angle** (answer)
+    - Yes, always
+    - Only for single ladders
+    - Reach is greater
+  - Why: Reach is less than designated length because ladders are set at about 75 degrees; extension ladders may be as much as 6 inches shorter.
+  - Remember it: A leaning ladder can't reach as high as its label.
+- [ ] `ff1-ch09-q-29` Question (p. 350)
+  - For ladders 35 feet or less, reach is approximately how much less than designated length?
+    - 2 feet
+    - **1 foot (300 mm)** (answer)
+    - 6 inches
+    - 5 feet
+  - Why: For lengths of 35 feet or less, reach is about 1 foot less; over 35 feet, about 2 feet less.
+  - Remember it: 35 or under: lose a foot. Over 35: lose two.
+- [ ] `ff1-ch09-q-30` Question (p. 352)
+  - When multiple firefighters work on a roof, how many means of egress are required?
+    - None if a ladder is present
+    - Three
+    - **At least two** (answer)
+    - One
+  - Why: At least two means of egress are required, so at least two ground ladders should be raised in separate locations.
+  - Remember it: Two ways off the roof, always.
+- [ ] `ff1-ch09-q-31` Question (p. 352)
+  - How should roof ladders be carried?
+    - Hooks pointing up
+    - With hooks open
+    - Hooks first
+    - **With hooks closed** (answer)
+  - Why: Carry roof ladders with the hooks closed.
+  - Remember it: Hooks closed when carrying.
+- [ ] `ff1-ch09-q-32` Question (p. 353)
+  - When two firefighters place a ladder, who usually determines the butt placement?
+    - **The firefighter nearest the butt** (answer)
+    - The driver
+    - The officer
+    - The firefighter at the tip
+  - Why: Usually the firefighter at the butt makes the decision, typically the one on the right side when two are at the butt.
+  - Remember it: Butt end decides butt placement.
+- [ ] `ff1-ch09-q-33` Question (p. 354)
+  - What is the recommended angle of inclination for most ground ladder situations?
+    - 45 degrees
+    - 60 degrees
+    - **Approximately 75 degrees** (answer)
+    - 90 degrees
+  - Why: The desired angle is approximately 75 degrees, giving stability, less stress and an optimal climbing angle.
+  - Remember it: Seventy-five degrees: the sweet spot.
+- [ ] `ff1-ch09-q-34` Question (p. 354)
+  - Where should the ladder tip be placed to support a smoke ejector at a window?
+    - To the upwind side
+    - **Directly in front of the window with the tip on the wall above** (answer)
+    - Inside the window
+    - Above the window
+  - Why: Position the ladder directly in front of the window with the tip placed on the wall above the opening to support a smoke ejector.
+  - Remember it: Ejector needs the ladder centered, tip above the window.
+- [ ] `ff1-ch09-q-35` Question (p. 355)
+  - Which is a method for securing a ground ladder?
+    - **Heeling it or tying it in** (answer)
+    - Removing the halyard
+    - Leaning it at 45 degrees
+    - Wrapping it in hose
+  - Why: Ladders are secured by locking the fly, tying the halyard, and heeling or tying in the ladder.
+  - Remember it: Heel it or tie it.
+- [ ] `ff1-ch09-q-36` Question (p. 355)
+  - When heeling a ladder from beneath, where should you look when someone is climbing?
+    - Straight up
+    - **Forward, not up** (answer)
+    - At the truck
+    - At the ground
+  - Why: Look forward, not up, while someone climbs, to avoid debris falling into your face.
+  - Remember it: Heel and look ahead, not up.
+- [ ] `ff1-ch09-q-37` Question (p. 356)
+  - Why is tying in a ladder strongly recommended?
+    - It is faster than heeling
+    - **It prevents slipping or pulling away and frees personnel** (answer)
+    - It increases reach
+    - It adds weight
+  - Why: Tying in is simple, quick, prevents slipping or pulling away, and frees personnel from heeling.
+  - Remember it: Tie it and free a firefighter.
+- [ ] `ff1-ch09-q-38` Question (p. 357)
+  - During a two-firefighter raise, who is the heeler?
+    - The firefighter at the tip
+    - The officer
+    - The driver
+    - **The firefighter at the butt end, who places it and gives commands** (answer)
+  - Why: The firefighter at the butt (the heeler) places the ladder, determines parallel or perpendicular, and gives commands.
+  - Remember it: Heeler at the heel calls the shots.
+- [ ] `ff1-ch09-q-39` Question (p. 358)
+  - About what length of ladder typically requires at least three firefighters to raise?
+    - 24 feet
+    - 16 feet
+    - 10 feet
+    - **35 feet or longer** (answer)
+  - Why: Typically, at least three firefighters should raise ladders of 35 feet (11 m) or longer.
+  - Remember it: Thirty-five and up: three or more hands.
+- [ ] `ff1-ch09-q-40` Question (p. 359)
+  - Ground ladders shifted by one firefighter while vertical should be no longer than:
+    - 35 feet
+    - 10 feet
+    - **20 feet (6 m)** (answer)
+    - 50 feet
+  - Why: One firefighter can safely shift a ladder 20 feet (6 m) or shorter.
+  - Remember it: Solo shift: twenty feet max.
+- [ ] `ff1-ch09-q-41` Question (p. 360)
+  - While climbing a ladder, where should your eyes be focused?
+    - Behind you
+    - **Forward, with occasional glances at the tip** (answer)
+    - Down at the heeler
+    - On your feet
+  - Why: Focus your eyes forward with an occasional glance at the tip.
+  - Remember it: Eyes forward, peek at the top.
+- [ ] `ff1-ch09-q-42` Question (p. 360)
+  - When climbing, why should arms be kept straight?
+    - To hold tools
+    - To reduce weight
+    - To climb faster
+    - **It keeps your body away from the ladder and permits free knee movement** (answer)
+  - Why: Keeping arms straight holds your body away from the ladder and lets knees move freely.
+  - Remember it: Straight arms, free knees.
+- [ ] `ff1-ch09-q-43` Question (p. 360)
+  - May a leg lock be used on an aerial ladder?
+    - Yes, always
+    - Only when extended
+    - Only with a belt
+    - **No, only on ground ladders** (answer)
+  - Why: Use a leg lock only on a ground ladder, never on an aerial ladder; extending or retracting could cause serious injury.
+  - Remember it: Leg lock = ground ladders only.
+## Chapter 10
+
+- [ ] `ff1-ch10-q-01` Question (p. 389)
+  - When is forcible entry the right choice?
+    - **When normal means of access are locked or blocked** (answer)
+    - Only on commercial buildings
+    - Whenever arriving first on scene
+    - Whenever the door is wooden
+  - Why: Forcible entry is used to gain access when normal entry points are locked or blocked, and it should cause as little damage as possible.
+  - Remember it: Force only when the normal way is shut.
+- [ ] `ff1-ch10-q-02` Question (p. 389)
+  - Why must forcible entry be coordinated with fire suppression?
+    - **The opening can add air to a ventilation-limited fire** (answer)
+    - It keeps the door intact
+    - It slows the hose crew
+    - It is required for insurance
+  - Why: An opening made by forcible entry can supply air to a ventilation-limited fire, so it must be coordinated with suppression.
+  - Remember it: New opening = new air for the fire: have water ready.
+- [ ] `ff1-ch10-q-03` Question (p. 390)
+  - What does the phrase "try before you pry" remind firefighters to do?
+    - Try a second tool
+    - Test the tool first
+    - Ask the officer twice
+    - **Check whether the door or window is already unlocked before forcing it** (answer)
+  - Why: Before forcing anything, check whether the door or window will simply open.
+  - Remember it: Turn the knob before you swing the bar.
+- [ ] `ff1-ch10-q-04` Question (p. 390)
+  - Where should information about a building's lockbox be recorded?
+    - On the apparatus windshield
+    - Only in the chief's memory
+    - On the lockbox itself
+    - **In preincident plans and CAD information** (answer)
+  - Why: Lockbox locations belong in preincident plans and computer-aided dispatch information so crews know about them before arrival.
+  - Remember it: Lockbox info lives in the plan and in CAD.
+- [ ] `ff1-ch10-q-05` Question (p. 391)
+  - Forcible entry tools are grouped into which four categories?
+    - Axes, bars, hooks, saws only
+    - Hand, power, hydraulic, pneumatic
+    - Light, medium, heavy, special
+    - **Cutting, prying, pushing/pulling, striking** (answer)
+  - Why: The four categories are cutting, prying, pushing/pulling and striking tools.
+  - Remember it: Cut, Pry, Push/Pull, Strike: the four jobs a tool does.
+- [ ] `ff1-ch10-q-06` Question (p. 392)
+  - Which axe is described as the most versatile, chopping wood, shingles and siding?
+    - **Pick-head axe** (answer)
+    - Splitting maul
+    - Flat-head axe
+    - Hatchet
+  - Why: The pick-head axe is the most versatile axe and cuts wood, shingles, siding and other lightweight materials.
+  - Remember it: Pick-head = pick of the litter for versatility.
+- [ ] `ff1-ch10-q-07` Question (p. 392)
+  - What extra job can a flat-head axe do that a pick-head axe is not designed for?
+    - Cut metal
+    - Pull ceilings
+    - **Strike the bit of another tool with its flat face** (answer)
+    - Shut off gas
+  - Why: The flat striking face of the flat-head axe can be used to drive another tool such as a Halligan.
+  - Remember it: Flat head = a hammer on the back.
+- [ ] `ff1-ch10-q-08` Question (p. 393)
+  - On what material should bolt cutters NOT be used?
+    - Light bolts
+    - Hasps
+    - Chains
+    - **Case-hardened material** (answer)
+  - Why: Bolt cutters should not be used on case-hardened materials, and never on energized cables.
+  - Remember it: Hardened steel beats bolt cutters: pick another tool.
+- [ ] `ff1-ch10-q-09` Question (p. 394)
+  - What should be ready whenever a cutting torch is used?
+    - **A charged hoseline to cool slag** (answer)
+    - A pike pole
+    - A salvage cover
+    - A second torch
+  - Why: A charged hoseline should be ready to cool slag, and a torch is never used in a flammable atmosphere.
+  - Remember it: Torch makes hot slag: hoseline charged and ready.
+- [ ] `ff1-ch10-q-10` Question (p. 396)
+  - Why must a charged hoseline or extinguisher be ready when using a rotary saw?
+    - It cools the operator
+    - **The saw produces sparks** (answer)
+    - The blade overheats water
+    - It is a code requirement for all tools
+  - Why: Rotary saws throw sparks, so a charged hoseline or extinguisher should be ready.
+  - Remember it: Rotary saw = spark fountain: have water handy.
+- [ ] `ff1-ch10-q-11` Question (p. 396)
+  - Which feature does a carbide-tipped blade offer on a circular saw?
+    - **It dulls less than standard blades** (answer)
+    - It needs no guard
+    - It cuts concrete only
+    - It runs without fuel
+  - Why: Carbide-tipped blades dull less than standard blades, though some guards are not designed for them.
+  - Remember it: Carbide stays sharp.
+- [ ] `ff1-ch10-q-12` Question (p. 397)
+  - Which power saw is described as powerful, versatile and easy to control?
+    - Chain saw
+    - **Reciprocating saw** (answer)
+    - Rotary saw
+    - Hacksaw
+  - Why: The reciprocating saw is powerful, versatile and easy to control.
+  - Remember it: Recip saw: back and forth, easy to steer.
+- [ ] `ff1-ch10-q-13` Question (p. 397)
+  - What principle lets prying tools multiply force?
+    - Friction
+    - Hydraulic pressure
+    - Momentum
+    - **Lever and fulcrum; a longer handle gives more force** (answer)
+  - Why: Prying tools work as levers on a fulcrum, and a longer handle produces more force.
+  - Remember it: Longer lever, bigger push.
+- [ ] `ff1-ch10-q-14` Question (p. 398)
+  - How does a hydraulic door opener (rabbit tool) work?
+    - It pulls the hinges
+    - It cuts the lock
+    - **It is hand-pumped and pushes the door away from the frame** (answer)
+    - It drills the cylinder
+  - Why: The hydraulic door opener is a lightweight, hand-pumped tool that spreads the door away from the frame.
+  - Remember it: Rabbit tool hops the door off its frame by pumping.
+- [ ] `ff1-ch10-q-15` Question (p. 400)
+  - Pike poles and most hooks should be used only for what?
+    - Cutting
+    - Prying
+    - **Pushing and pulling** (answer)
+    - Striking
+  - Why: Pushing and pulling tools are not for prying; only the all-metal roofman's hook can be used that way.
+  - Remember it: Hooks push and pull, never pry.
+- [ ] `ff1-ch10-q-16` Question (p. 401)
+  - What tool pair is commonly called the "irons"?
+    - Bolt cutters and hacksaw
+    - Sledgehammer and K-tool
+    - Pike pole and axe
+    - **Flat-head axe and Halligan tool** (answer)
+  - Why: The flat-head axe and Halligan carried together are called the irons.
+  - Remember it: Irons = flat-head axe married to a Halligan.
+- [ ] `ff1-ch10-q-17` Question (p. 402)
+  - Why is a cheater bar on a prying tool unacceptable?
+    - It voids the warranty only
+    - It makes the tool too short
+    - It is too heavy
+    - **It applies more force than the tool was designed to take** (answer)
+  - Why: A cheater bar adds leverage beyond the tool's design, and the tool can slip, bend or break.
+  - Remember it: Cheater bar cheats the tool's limits: get a bigger tool.
+- [ ] `ff1-ch10-q-18` Question (p. 402)
+  - Before starting a cut with a rotary saw, what should the blade be doing?
+    - Turning slowly
+    - Wet
+    - **Turning at full rpm** (answer)
+    - Stopped
+  - Why: Start cuts at full rpm to prevent the blade from binding.
+  - Remember it: Full speed before you feed.
+- [ ] `ff1-ch10-q-19` Question (p. 403)
+  - How should a firefighter carry an axe?
+    - Blade forward
+    - **Blade away from the body; with a pick-head, grasp and cover the pick** (answer)
+    - Swinging at the side
+    - On the shoulder
+  - Why: Carry the axe with the blade away from the body, covering the pick of a pick-head axe; never on the shoulder.
+  - Remember it: Blade away, pick covered, never on the shoulder.
+- [ ] `ff1-ch10-q-20` Question (p. 403)
+  - Outside a building, how should a pike pole be carried?
+    - Horizontal at head height
+    - **Tool head down close to the ground** (answer)
+    - Over the shoulder
+    - Tool head up high
+  - Why: Outside, carry pike poles with the head down near the ground; inside, reposition so it is upright and close to the body.
+  - Remember it: Outside, the hook points to the ground.
+- [ ] `ff1-ch10-q-21` Question (p. 404)
+  - Why should wooden tool handles not be soaked when washed?
+    - It dulls the head
+    - **Soaking causes the wood to swell** (answer)
+    - It removes the paint
+    - It voids the warranty
+  - Why: Wash wooden handles with mild detergent but do not soak them, because the wood swells.
+  - Remember it: Wood drinks water and swells.
+- [ ] `ff1-ch10-q-22` Question (p. 404)
+  - What hazard do rags soaked with boiled linseed oil create?
+    - They stain the apparatus
+    - **They can generate enough heat to ignite** (answer)
+    - Electrical shock
+    - They corrode steel
+  - Why: Linseed-oil rags can heat up enough to start a fire, so they are laid flat to dry before disposal.
+  - Remember it: Oily rags can light themselves: lay them flat.
+- [ ] `ff1-ch10-q-23` Question (p. 404)
+  - How should the cutting edge of an axe be sharpened?
+    - With a power grinder
+    - With sandpaper
+    - It should never be sharpened
+    - **Filed by hand** (answer)
+  - Why: Cutting edges are filed by hand; grinding weakens the axe head.
+  - Remember it: Hand file, not grinder.
+- [ ] `ff1-ch10-q-24` Question (p. 405)
+  - Why should a mechanical grinder not be used to sharpen a blade edge?
+    - **Overheating can make the edge lose its temper** (answer)
+    - It is too slow
+    - It removes paint
+    - It voids the warranty
+  - Why: A grinder can overheat the metal, causing the edge to lose its temper.
+  - Remember it: Grinder heat ruins the steel's temper.
+- [ ] `ff1-ch10-q-25` Question (p. 406)
+  - Why should metal tool surfaces not be painted?
+    - **Paint hides defects** (answer)
+    - Paint is heavy
+    - Paint makes tools slippery
+    - Paint is flammable
+  - Why: Paint can hide cracks and other defects in metal tool surfaces.
+  - Remember it: Paint covers cracks you need to see.
+- [ ] `ff1-ch10-q-26` Question (p. 406)
+  - When forcing a door, what should the decision process aim for first?
+    - Fastest method regardless of damage
+    - Removing the whole door
+    - **The minimum amount of damage needed to enter** (answer)
+    - Breaking the nearest window
+  - Why: Begin with the method that causes the minimum damage necessary, scaled to the emergency.
+  - Remember it: Least damage that still gets you in.
+- [ ] `ff1-ch10-q-27` Question (p. 406)
+  - Why might removing hinge pins fail on high-security doors?
+    - **High-security hinges are designed to prevent pin removal** (answer)
+    - There are no hinges
+    - The pins are inside the wall
+    - The pins are welded
+  - Why: High-security doors use hinges designed so the pins cannot be removed.
+  - Remember it: Security hinges keep their pins.
+- [ ] `ff1-ch10-q-28` Question (p. 407)
+  - Who has master keys for rapid-entry lockboxes?
+    - Any tenant
+    - Locksmiths
+    - The utility company
+    - **Emergency responders such as the fire department and police** (answer)
+  - Why: Special key blanks are not available to locksmiths; emergency responders hold a master key for their jurisdiction.
+  - Remember it: Lockbox master key = fire and police only.
+- [ ] `ff1-ch10-q-29` Question (p. 407)
+  - When may a firefighter prop a forced door open?
+    - Never
+    - Always, to help ventilation
+    - **Only if closing it would block a means of egress** (answer)
+    - Only during overhaul
+  - Why: Controlling the door limits the flow path; propping it is acceptable only when a closed door would block egress.
+  - Remember it: Control the door; prop only to keep the exit open.
+- [ ] `ff1-ch10-q-30` Question (p. 408)
+  - Where should a firefighter stand and cut when cutting barbed wire fencing?
+    - **Beside the fence post, cutting where the wire joins the post** (answer)
+    - On the far side
+    - In the middle of the span
+    - In front of the wire
+  - Why: Wire recoils toward the next post when cut, so stand beside the post and cut at the post.
+  - Remember it: Cut at the post; the wire snaps away toward the next one.
+- [ ] `ff1-ch10-q-31` Question (p. 408)
+  - Which tool is preferred for cutting chain-link fencing?
+    - **Rotary saw** (answer)
+    - Flat-head axe
+    - Halligan
+    - Pike pole
+  - Why: Chain-link can be cut with a rotary saw; bolt cutters work but are slower.
+  - Remember it: Chain-link: saw is fast, bolt cutters are slow.
+- [ ] `ff1-ch10-q-32` Question (p. 409)
+  - Which four basic types of door locks are described?
+    - Key, card, code, chain
+    - **Mortise, cylindrical, rim, high-security** (answer)
+    - Pin, wafer, disc, lever
+    - Dead, live, spring, latch
+  - Why: Locks fall into four types: mortise latch and lock, cylindrical, rim and high-security.
+  - Remember it: My Cat Runs High: Mortise, Cylindrical, Rim, High-security.
+- [ ] `ff1-ch10-q-33` Question (p. 410)
+  - Where is a mortise lock mounted?
+    - In the floor
+    - On the interior surface
+    - **In a cavity in the edge of the door** (answer)
+    - Above the door
+  - Why: The mortise lock assembly is mounted in a cavity in the door edge.
+  - Remember it: Mortise sits in a mortise: a pocket cut in the door edge.
+- [ ] `ff1-ch10-q-34` Question (p. 410)
+  - Which lock is the most common in residential applications?
+    - Rim
+    - Multiple bolt
+    - **Cylindrical** (answer)
+    - Mortise
+  - Why: Cylindrical locks are the most common type found in residences.
+  - Remember it: Cylinders are in nearly every home.
+- [ ] `ff1-ch10-q-35` Question (p. 411)
+  - According to the text, what is the easiest way to breach a modern residential deadbolt on a wood door?
+    - Use a J-tool
+    - Cut the hinges
+    - **Force the door** (answer)
+    - Pull the cylinder
+  - Why: The easiest way to breach a modern residential deadbolt on a wood door is to force the door.
+  - Remember it: Wood door with a deadbolt: just force the door.
+- [ ] `ff1-ch10-q-36` Question (p. 412)
+  - Why can a vertical deadbolt not be defeated by spreading the door from the jamb?
+    - It has no bolt
+    - It is magnetic
+    - **Its bolt slides vertically into the receiver** (answer)
+    - It uses a chain
+  - Why: The vertical deadbolt's bolt slides vertically into its receiver, so spreading the door does not release it.
+  - Remember it: Vertical bolt drops in; spreading sideways won't pop it.
+- [ ] `ff1-ch10-q-37` Question (p. 413)
+  - How is an electromagnetic lock released?
+    - Turning the thumb knob
+    - **Shutting off the power** (answer)
+    - Cutting the hinges
+    - Pulling the cylinder
+  - Why: An electric current holds the armature to the magnet; cutting power releases the door.
+  - Remember it: No power, no magnet, door opens.
+- [ ] `ff1-ch10-q-38` Question (p. 413)
+  - What makes a heavy-duty padlock harder to force?
+    - A short shackle only
+    - **Shackles over 1/4 inch, case-hardened steel and toe-and-heel locking** (answer)
+    - A plastic cover
+    - Brass body
+  - Why: Heavy-duty padlocks have shackles thicker than 1/4 inch (6 mm), case-hardened steel and toe-and-heel locking.
+  - Remember it: Thick, hard, locked at both ends: heavy-duty.
+- [ ] `ff1-ch10-q-39` Question (p. 414)
+  - Why is a delay between forcing a door and starting interior attack dangerous?
+    - The door may relock
+    - **Air keeps entering and the fire can grow** (answer)
+    - Crews get tired
+    - Hose freezes
+  - Why: The longer the opening exists without attack or search, the more oxygen the fire receives.
+  - Remember it: Open door, clock ticking, fire breathing.
+- [ ] `ff1-ch10-q-40` Question (p. 415)
+  - Why is breaking glass treated as a ventilation decision?
+    - It is quiet
+    - Glass is expensive
+    - **Once broken it cannot be undone, so the opening ventilates the fire** (answer)
+    - It requires an officer
+  - Why: Broken glass cannot be unbroken; that doorway becomes a ventilation opening for the rest of the operation.
+  - Remember it: Broken glass stays broken: you just ventilated.
+- [ ] `ff1-ch10-q-41` Question (p. 415)
+  - If you can see the hinges of a swinging door, which way does it swing?
+    - **Toward you** (answer)
+    - It slides
+    - Both ways
+    - Away from you
+  - Why: Visible hinges mean the door swings toward you; hidden hinges mean it swings away.
+  - Remember it: See the hinges, it swings to you.
+- [ ] `ff1-ch10-q-42` Question (p. 416)
+  - How can a single firefighter force a typical inward-swinging door?
+    - With bolt cutters
+    - **With a Halligan tool** (answer)
+    - With a shove knife only
+    - With a pike pole
+  - Why: One firefighter can pry an inward-swinging door with a Halligan; two use a Halligan and flat-head axe.
+  - Remember it: Inward door: Halligan, plus an axe if there are two of you.
+- [ ] `ff1-ch10-q-43` Question (p. 416)
+  - Why should crews avoid removing an outward-swinging door entirely?
+    - **They lose the ability to control air flow through the opening** (answer)
+    - It is heavy
+    - It is illegal
+    - It damages hose
+  - Why: Removing the door means it cannot be closed to control the air and smoke flow.
+  - Remember it: No door left = no flow control.
+- [ ] `ff1-ch10-q-44` Question (p. 417)
+  - How should tempered plate glass be broken when there is no alternative?
+    - Use a pike pole from far away
+    - Strike the center with a sledge
+    - **Place a salvage cover over it and strike a bottom corner with the pick of an axe** (answer)
+    - Kick it
+  - Why: Wearing full PPE, place a salvage cover against the glass and strike a bottom corner with the pick of a pick-head axe.
+  - Remember it: Cover it, then hit the low corner.
+- [ ] `ff1-ch10-q-45` Question (p. 418)
+  - What happens if firefighters try to spread a sliding glass door from its frame?
+    - Nothing
+    - The lock releases
+    - It slides open
+    - **The glass can shatter uncontrollably** (answer)
+  - Why: Spreading a sliding door from its frame can shatter the glass.
+  - Remember it: Spread a slider and the glass explodes.
+- [ ] `ff1-ch10-q-46` Question (p. 419)
+  - Which method is preferred for commercial doors, residential security locks and padlocks?
+    - **Through-the-lock** (answer)
+    - Wall breaching
+    - Glass breaking
+    - Hinge removal
+  - Why: The through-the-lock method is preferred for these locks because it is effective and does minimal damage when done correctly.
+  - Remember it: Through the lock = in through the keyhole, little damage.
+- [ ] `ff1-ch10-q-47` Question (p. 419)
+  - Through-the-lock entry is a two-step process. What are the steps?
+    - **Remove the lock cylinder, then insert a key tool to operate the mechanism** (answer)
+    - Drill and kick
+    - Pry and strike
+    - Cut and pull the door
+  - Why: Removing the cylinder is only half the job; a key tool is then used to open the lock.
+  - Remember it: Pull the cylinder, then turn it with the key tool.
+- [ ] `ff1-ch10-q-48` Question (p. 419)
+  - What does the K-tool do?
+    - Shoves latches
+    - Opens panic bars
+    - Cuts padlocks
+    - **Its V-blades bite into a lock cylinder so it can be pulled** (answer)
+  - Why: The K-tool is driven behind the cylinder ring, wedging its blades in so a prying tool can pull the cylinder.
+  - Remember it: K-tool's V bites and pulls the cylinder.
+- [ ] `ff1-ch10-q-49` Question (p. 420)
+  - When is the A-tool used instead of the K-tool?
+    - On panic hardware
+    - **On locks with collars or cone-shaped protective covers** (answer)
+    - On sliding windows
+    - On padlocks
+  - Why: The A-tool cuts behind protective collars and covers to grip and pull the cylinder, but it does more damage.
+  - Remember it: A-tool for Armored cylinders.
+- [ ] `ff1-ch10-q-50` Question (p. 421)
+  - What is the J-tool designed to do?
+    - **Operate panic hardware on double-swinging doors** (answer)
+    - Pull cylinders
+    - Break glass
+    - Cut wire
+  - Why: The J-tool slips between double doors, rotates and pulls the panic bar to open the door.
+  - Remember it: J hooks the panic bar.
+- [ ] `ff1-ch10-q-51` Question (p. 421)
+  - What does a shove knife do?
+    - Removes hinges
+    - Cuts padlocks
+    - Breaks windows
+    - **Slips between the door and frame to push the latch back** (answer)
+  - Why: The shove knife's blade is inserted near the latch and pushes it so the door opens normally with little damage.
+  - Remember it: Shove the latch back.
+- [ ] `ff1-ch10-q-52` Question (p. 422)
+  - Which padlock tool is a wedge that widens the shackle until it breaks?
+    - **Duck-billed lock breaker** (answer)
+    - J-tool
+    - Hockey puck lock breaker
+    - Rabbit tool
+  - Why: The duck-billed lock breaker is wedge-shaped and is driven into the shackle to spread and break it.
+  - Remember it: Duck bill pries the shackle apart.
+- [ ] `ff1-ch10-q-53` Question (p. 423)
+  - What is often the quickest way to remove a high-security padlock?
+    - Pipe wrench
+    - **Rotary saw with a metal-cutting blade or a cutting torch** (answer)
+    - Shove knife
+    - Pike pole
+  - Why: Cutting with a rotary saw (metal blade) or a torch may be quickest; stabilize the lock and cut both sides of the shackle.
+  - Remember it: Tough padlock: saw or torch through both sides.
+- [ ] `ff1-ch10-q-54` Question (p. 423)
+  - After an overhead door is forced open, why is it blocked in the up position?
+    - To ventilate
+    - To save the motor
+    - **To prevent injury if the door's built-in control fails** (answer)
+    - For photos
+  - Why: Overhead doors are blocked open so they cannot drop on firefighters if the built-in control fails.
+  - Remember it: Block it up so it can't come down on you.
+- [ ] `ff1-ch10-q-55` Question (p. 424)
+  - Why should crews use caution when propping a fire door open?
+    - **It changes the flow path and may let fire spread** (answer)
+    - It voids inspections
+    - It breaks the hinges
+    - It may trigger alarms
+  - Why: Fire doors separate areas; propping them changes the flow path, so block them open only as needed, for example for hoselines.
+  - Remember it: Fire doors hold fire back; prop them knowing the flow changes.
+- [ ] `ff1-ch10-q-56` Question (p. 425)
+  - When using a pike pole to break a window, how should it be held?
+    - Above the window, tool pointed down
+    - Below the window, tool pointed up
+    - Directly in front of the glass
+    - **Upwind and higher than the window so glass does not slide down the handle** (answer)
+  - Why: Position yourself upwind and keep your hands higher than the window so falling glass does not slide toward you.
+  - Remember it: Hands high, upwind: glass falls away from you.
+- [ ] `ff1-ch10-q-57` Question (p. 425)
+  - Why is wire glass harder to break and remove?
+    - It is tempered
+    - It is plastic
+    - It is thicker
+    - **Embedded wire keeps it from shattering and falling out** (answer)
+  - Why: Wire glass is held together by embedded wire, so it must be chopped out with a sharp tool.
+  - Remember it: The wire holds it together.
+- [ ] `ff1-ch10-q-58` Question (p. 427)
+  - How are fixed block glass walls handled?
+    - **Forced only as a last resort, with a sledgehammer or battering ram** (answer)
+    - With a K-tool
+    - With a shove knife
+    - By sliding
+  - Why: Fixed block windows are breached only as a last resort, using a sledgehammer or battering ram.
+  - Remember it: Glass block = brick wall: last resort, big hammer.
+- [ ] `ff1-ch10-q-59` Question (p. 427)
+  - Which window type requires removing several panes and often isn't worth forcing?
+    - **Jalousie** (answer)
+    - Casement
+    - Double-hung
+    - Sliding
+  - Why: Jalousie windows have many small panes; removing the entire assembly or picking another opening is often more efficient.
+  - Remember it: Jalousie = many little slats, much work.
+- [ ] `ff1-ch10-q-60` Question (p. 428)
+  - What is breaching?
+    - Opening a lock
+    - Breaking a window
+    - **Creating a hole in a wall or floor** (answer)
+    - Removing a door
+  - Why: Breaching is making an opening in a wall or floor.
+  - Remember it: Breach = make a hole in the structure.
+- [ ] `ff1-ch10-q-61` Question (p. 428)
+  - What must be considered before breaching a load-bearing exterior wall?
+    - Time of day
+    - Distance to hydrant
+    - **Collapse risk and hidden utilities such as wires and pipes** (answer)
+    - Paint color
+  - Why: Breaching a load-bearing wall in a fire-weakened structure can cause collapse, and walls may hide wires, gas and water pipes.
+  - Remember it: Load-bearing + fire = collapse risk; walls hide utilities.
+- [ ] `ff1-ch10-q-62` Question (p. 428)
+  - Where should the first cuts be made when breaching a wood-frame wall with hand tools?
+    - At the corners
+    - At the floor
+    - **Toward the center of the opening** (answer)
+    - At the top
+  - Why: Strike and make cuts toward the center first; attacking corners first is harder and unsafe.
+  - Remember it: Start in the middle, then the edges.
+- [ ] `ff1-ch10-q-63` Question (p. 429)
+  - Which tools are fastest for breaching brick or concrete block walls?
+    - Shove knives
+    - **Power tools such as rotary saws with masonry blades or jackhammers** (answer)
+    - Pike poles
+    - K-tools
+  - Why: Power tools such as rotary saws with masonry blades and jackhammers are faster and usually need one person.
+  - Remember it: Masonry wall: power tools win.
+- [ ] `ff1-ch10-q-64` Question (p. 429)
+  - Which method is fastest for breaching poured concrete?
+    - **Chain saw with a diamond-tipped chain** (answer)
+    - Axe
+    - Hacksaw
+    - Sledgehammer
+  - Why: One of the fastest and most efficient tools for poured concrete is a chain saw equipped with a diamond-tipped chain.
+  - Remember it: Diamond chain eats concrete.
+- [ ] `ff1-ch10-q-65` Question (p. 429)
+  - When cutting into a metal wall, how big should the opening be for firefighters to pass?
+    - **At least 6 ft tall and as wide as needed** (answer)
+    - 2 ft square
+    - Only large enough for a nozzle
+    - 1 ft round
+  - Why: A square or rectangular cut at least 6 ft (2 m) tall and as wide as needed lets firefighters pass through.
+  - Remember it: Six feet tall so you can walk through.
+- [ ] `ff1-ch10-q-66` Question (p. 430)
+  - What is special about reinforced gypsum wallboard?
+    - It is transparent
+    - It is fireproof
+    - It is lighter
+    - **It looks like normal wallboard but resists breaching with hand tools** (answer)
+  - Why: Reinforced wallboard resists conventional hand tools and looks identical to other wallboard; only preincident planning reveals it.
+  - Remember it: Looks plain, fights back: know it from the preplan.
+## Chapter 11
+
+- [ ] `ff1-ch11-q-01` Question (p. 453)
+  - Which of these is a search-and-rescue condition that should be observed and reported to crew members or the supervisor?
+    - The color of the apparatus
+    - The number of hydrants on the block
+    - The age of the building's owner
+    - **Changes to the neutral plane in the structure** (answer)
+  - Why: Observations to report include fire location and extent, heat, fire behavior, visibility, neutral plane changes, smoke and known victims.
+  - Remember it: Watch the neutral plane: smoke dropping means trouble rising.
+- [ ] `ff1-ch11-q-02` Question (p. 454)
+  - Why is a hoseline useful for firefighter survival during interior operations?
+    - **It provides fire protection and a guideline back to the point of entry** (answer)
+    - It marks searched rooms
+    - It lights the way
+    - It carries air
+  - Why: A hoseline protects firefighters from rapidly progressing fire and can guide them back out.
+  - Remember it: Hoseline = shield plus a path home.
+- [ ] `ff1-ch11-q-03` Question (p. 455)
+  - Which is a psychological effect of obscured vision conditions?
+    - Better hearing
+    - Lower heart rate
+    - **Disorientation, fear, claustrophobia or panic** (answer)
+    - Improved focus
+  - Why: Obscured vision can cause disorientation, fear, claustrophobia and panic.
+  - Remember it: Dark smoke messes with the mind: Disoriented, Fearful, Claustrophobic, Panicked.
+- [ ] `ff1-ch11-q-04` Question (p. 455)
+  - Which action helps overcome the effects of obscured vision?
+    - Removing the facepiece
+    - **Remaining calm and controlling breathing** (answer)
+    - Separating from your partner
+    - Moving faster
+  - Why: Stay calm, control breathing, keep situational awareness, stay in contact with your partner, focus on the task and use your other senses.
+  - Remember it: Calm, breathe, stay with your partner.
+- [ ] `ff1-ch11-q-05` Question (p. 456)
+  - An air emergency that calls for a MAYDAY includes which situation?
+    - Your radio battery is low at rehab
+    - You change cylinders outside
+    - **The low-pressure alarm activates and you cannot immediately exit the hazard area** (answer)
+    - You finish your assignment
+  - Why: An air emergency includes running out of air, SCBA malfunction, a dislodged facepiece, or a low-pressure alarm when you cannot exit immediately.
+  - Remember it: Low-air alarm + no quick way out = MAYDAY.
+- [ ] `ff1-ch11-q-06` Question (p. 457)
+  - Why can a room with a closed hollow-core door serve as a safe haven?
+    - **Even a hollow-core door can give several minutes of protection** (answer)
+    - It has a window
+    - It is fireproof
+    - It has a sprinkler
+  - Why: A hollow-core interior door can provide several minutes of protection from heat and smoke.
+  - Remember it: Even a thin door buys minutes.
+- [ ] `ff1-ch11-q-07` Question (p. 457)
+  - What are the three key principles of air management?
+    - Fill, check, store
+    - Breathe slowly, skip breaths, share air
+    - Mask on, mask off, mask clean
+    - **Know how much air you have, know your point of no return, inform the IC if you must exit** (answer)
+  - Why: Know your air (including end-of-service-time indicator), know your point of no return, and inform the IC if you must exit.
+  - Remember it: Know your air, know your turnaround, tell the IC.
+- [ ] `ff1-ch11-q-08` Question (p. 457)
+  - When should a firefighter check the air gauge?
+    - **Before entering an IDLH atmosphere, after heavy work, at intervals and before new assignments** (answer)
+    - Once per shift
+    - Only when told
+    - Only at the low-air alarm
+  - Why: Check air before entering, when moving areas, after heavy work, at intervals, when retreating and before new assignments.
+  - Remember it: Check air at every change.
+- [ ] `ff1-ch11-q-09` Question (p. 458)
+  - Why is a cylinder's rated time (such as 30 or 45 minutes) not a reliable guide?
+    - Cylinders leak
+    - Rated time is for divers only
+    - **Air consumption varies widely between individuals and with workload** (answer)
+    - It is printed wrong
+  - Why: Consumption rates vary widely, so the rated operating time is not a reliable indicator of actual time.
+  - Remember it: The label time isn't your time.
+- [ ] `ff1-ch11-q-10` Question (p. 458)
+  - During an air emergency, how should the SCBA bypass valve be used?
+    - Never touched
+    - Removed
+    - **Opened only as needed, per local SOPs** (answer)
+    - Left open the whole time
+  - Why: Stay low, make sure the cylinder valve is fully open, and use the bypass valve only as needed.
+  - Remember it: Bypass in sips, not a stream.
+- [ ] `ff1-ch11-q-11` Question (p. 459)
+  - When sheltering in place during an emergency, which action helps rescuers find you?
+    - Turn off your light
+    - Remove your helmet
+    - Hide in a closet quietly
+    - **Shine a light through a window or overhead and activate your PASS** (answer)
+  - Why: Shine a light where it can be seen, activate your PASS, and make noise by tapping a tool.
+  - Remember it: Light up, sound off, tap a tool.
+- [ ] `ff1-ch11-q-12` Question (p. 459)
+  - Before entering an IDLH area for search, what should be true of your portable radio?
+    - **On, working and set to the correct fireground channel** (answer)
+    - Off to save battery
+    - On a dispatch channel
+    - Left on the apparatus
+  - Why: Your radio must be turned on, working properly and on the correct fireground channel.
+  - Remember it: Right channel, radio on.
+- [ ] `ff1-ch11-q-13` Question (p. 460)
+  - Where can firefighters obtain floor plan knowledge before a search?
+    - From neighbors
+    - Only from occupants on scene
+    - Social media only
+    - **Inspections, preincident surveys, architectural plans and personal observation** (answer)
+  - Why: Floor plan knowledge can come from inspections, preincident surveys, architectural plans and personal observation.
+  - Remember it: Know the layout before the smoke hides it.
+- [ ] `ff1-ch11-q-14` Question (p. 461)
+  - What do thermal imagers actually detect?
+    - Sound
+    - Objects through walls
+    - **Temperature differences on surfaces** (answer)
+    - Smoke density
+  - Why: Thermal imagers display temperature differentials on surfaces; they cannot see through objects.
+  - Remember it: TI sees surface heat, not through walls.
+- [ ] `ff1-ch11-q-15` Question (p. 462)
+  - Which is a limitation of thermal imagers?
+    - They only work outdoors
+    - They are too heavy to carry
+    - They cannot show heat
+    - **They cannot detect a person behind furniture or on the other side of a wall** (answer)
+  - Why: TIs cannot see through furniture, walls, water, glass or reflective surfaces.
+  - Remember it: Furniture and walls block the TI.
+- [ ] `ff1-ch11-q-16` Question (p. 462)
+  - How should a thermal imager be viewed during a search?
+    - As optional equipment never used
+    - As a radio
+    - As a replacement for search techniques
+    - **As an aid, not a substitute for proper search techniques** (answer)
+  - Why: TIs aid searches but do not replace proper search techniques.
+  - Remember it: TI helps; your hands still search.
+- [ ] `ff1-ch11-q-17` Question (p. 462)
+  - What should a searcher do on encountering fire in a room?
+    - **Close the door and report the condition** (answer)
+    - Open windows
+    - Ignore it
+    - Stay and search the room
+  - Why: If you encounter fire in a room, close the door and report it to your supervisor.
+  - Remember it: Fire room? Shut it and say so.
+- [ ] `ff1-ch11-q-18` Question (p. 463)
+  - When entering a room to search, why remember which way you turned?
+    - To find the next room
+    - To mark the door
+    - **To exit by turning the opposite direction** (answer)
+    - For the report
+  - Why: Remember your turn on entering; exit by turning the opposite way.
+  - Remember it: Turned left in? Turn right out.
+- [ ] `ff1-ch11-q-19` Question (p. 463)
+  - Why is fire isolation a priority during search?
+    - It saves water
+    - **Entering creates a ventilation opening, so isolating the fire compartment protects victims and firefighters** (answer)
+    - It is faster
+    - It is required by insurance
+  - Why: Entering a structure makes a ventilation opening, so isolating the compartment of origin is a high priority.
+  - Remember it: Shut the fire in; you just gave it a door.
+- [ ] `ff1-ch11-q-20` Question (p. 463)
+  - Why should firefighters avoid blocking doors open with furniture?
+    - It confuses occupants
+    - **It can contribute to fire spread** (answer)
+    - It blocks the TI
+    - It damages furniture
+  - Why: Never block a door open with furniture; it can contribute to fire spread.
+  - Remember it: A propped door feeds the fire.
+- [ ] `ff1-ch11-q-21` Question (p. 464)
+  - In the FEMA US&R marking system, what is drawn when entering a room or area?
+    - **A single diagonal slash from upper right to lower left** (answer)
+    - A circle
+    - A full X
+    - A check mark
+  - Why: A single slash shows a search is underway; a second slash forms an X when the team exits.
+  - Remember it: One slash in, X when out.
+- [ ] `ff1-ch11-q-22` Question (p. 464)
+  - How large are FEMA US&R search markings?
+    - 6 in x 6 in
+    - **2 ft x 2 ft** (answer)
+    - 10 ft x 10 ft
+    - 1 in x 1 in
+  - Why: The marks form an X about 2 ft by 2 ft (0.61 m by 0.61 m).
+  - Remember it: Two feet square, easy to see.
+- [ ] `ff1-ch11-q-23` Question (p. 465)
+  - According to many SOPs, where should a search start?
+    - At the entrance and move toward the fire
+    - On the top floor always
+    - **As close to the fire as possible and work back toward the entrance** (answer)
+    - In the basement
+  - Why: Victims nearest the fire are in greatest danger, so search starts near the fire and works back toward the entry.
+  - Remember it: Start near the fire, end at the door.
+- [ ] `ff1-ch11-q-24` Question (p. 466)
+  - Why is kneeling on one knee sometimes better than crawling on hands and knees during search?
+    - It protects the SCBA
+    - **It offers better visibility while staying low** (answer)
+    - It is faster than walking
+    - It is required by NFPA
+  - Why: Moving forward with one knee down and one knee up can give better visibility than crawling.
+  - Remember it: One knee up, eyes up.
+- [ ] `ff1-ch11-q-25` Question (p. 466)
+  - How should a firefighter move on stairs while staying low under smoke?
+    - Standing upright
+    - Feetfirst ascending, headfirst descending
+    - Backwards both ways
+    - **Headfirst ascending and feetfirst descending** (answer)
+  - Why: Go headfirst going up and feetfirst going down, keeping weight near the wall side.
+  - Remember it: Head leads up, feet lead down.
+- [ ] `ff1-ch11-q-26` Question (p. 466)
+  - Which is a likely place to find victims during a search?
+    - **Bathrooms, closets, under beds and behind furniture** (answer)
+    - Only in hallways
+    - Only on the roof
+    - Only near windows
+  - Why: Victims may be in bathrooms, tubs, showers, closets, under beds and stairs, behind furniture, attics, basements and cabinets.
+  - Remember it: Look where people hide: tubs, closets, under beds.
+- [ ] `ff1-ch11-q-27` Question (p. 467)
+  - Why might a thermal imager screen "white out"?
+    - **It detects high levels of heat** (answer)
+    - It is cold
+    - The battery is low
+    - Smoke is thin
+  - Why: The camera screen may white out when it detects high heat; allow it time to readjust.
+  - Remember it: White screen = hot room.
+- [ ] `ff1-ch11-q-28` Question (p. 468)
+  - In an oriented search, what does the team leader do?
+    - Operates the pump
+    - Waits outside
+    - **Remains anchored at the door, window or hoseline while members search** (answer)
+    - Searches every room alone
+  - Why: The leader stays at a point of orientation and keeps contact with members searching the room.
+  - Remember it: Leader is the anchor; searchers orbit.
+- [ ] `ff1-ch11-q-29` Question (p. 468)
+  - What rope is typically used for a wide-area search line?
+    - **200 ft (60 m) of 3/8-inch (10 mm) rope** (answer)
+    - Utility cord of any length
+    - 500 ft of webbing
+    - 50 ft of 1-inch rope
+  - Why: A dedicated search line is typically 200 ft (60 m) of 3/8-inch (10 mm) rope.
+  - Remember it: Search line: 200 feet, 3/8 inch.
+- [ ] `ff1-ch11-q-30` Question (p. 468)
+  - Where is the end of a wide-area search line anchored?
+    - On the roof
+    - **About 10 ft (3 m) outside the entry, about 3 ft (1 m) above the floor** (answer)
+    - Inside the first room
+    - On the apparatus
+  - Why: The line is tied off outside the entry point, about 3 ft above the floor, with a tag naming the unit.
+  - Remember it: Ten feet out, three feet up.
+- [ ] `ff1-ch11-q-31` Question (p. 469)
+  - On a wide-area search line, what do rings and knots indicate?
+    - **Distance and direction: knots toward the fire, rings toward the exit** (answer)
+    - Team identity
+    - Rope length only
+    - Air remaining
+  - Why: Knots mark distance from the entrance and direction: knots point toward the fire and the ring toward the exit.
+  - Remember it: Ring = road out; knots = toward the fire.
+- [ ] `ff1-ch11-q-32` Question (p. 470)
+  - What does VEIS stand for?
+    - **Vent, Enter, Isolate, Search** (answer)
+    - View, Evaluate, Investigate, Secure
+    - Victim, Entry, Isolation, Safety
+    - Vent, Extinguish, Inspect, Save
+  - Why: VEIS means vent, enter, isolate and search.
+  - Remember it: VEIS: Vent, Enter, Isolate, Search.
+- [ ] `ff1-ch11-q-33` Question (p. 470)
+  - When should VEIS not be used?
+    - When a ladder is available
+    - **In rooms where fire is involved or backdraft or flashover indicators exist** (answer)
+    - When there is a credible report of a victim
+    - On the second floor
+  - Why: VEIS should not be used for rooms involved with fire or showing signs of backdraft or flashover.
+  - Remember it: VEIS is for survivable rooms only.
+- [ ] `ff1-ch11-q-34` Question (p. 471)
+  - In VEIS, what is the searching firefighter's first priority after entering?
+    - Search under the bed
+    - Open more windows
+    - Call for a hoseline
+    - **Find and close the door to the room** (answer)
+  - Why: The first priority is to locate the room's door and close it, isolating the room from the fire.
+  - Remember it: Get in, shut the door, then search.
+- [ ] `ff1-ch11-q-35` Question (p. 472)
+  - How does a secondary search differ from a primary search?
+    - **It is slow and thorough, done after the fire is under control, often by different crews** (answer)
+    - It is done from outside
+    - It is fast and done during suppression
+    - It skips small rooms
+  - Why: The secondary search is a slow, thorough search after fire control, often by fresh personnel.
+  - Remember it: Primary is fast; secondary is fine-toothed.
+- [ ] `ff1-ch11-q-36` Question (p. 472)
+  - Why should SCBA remain on during the secondary search even if smoke has cleared?
+    - For radio use
+    - **Toxic gases such as CO and hydrogen cyanide may still be present** (answer)
+    - It is required for photos
+    - It is warmer
+  - Why: Even without visible smoke, carbon monoxide and hydrogen cyanide can remain.
+  - Remember it: Clear air can still be poison: mask stays on.
+- [ ] `ff1-ch11-q-37` Question (p. 473)
+  - When is sheltering in place used?
+    - **When the hazard is minor, moving victims is more dangerous, and the structure provides a protective barrier** (answer)
+    - Only in single-family homes
+    - Never
+    - Whenever there is smoke
+  - Why: Sheltering in place is used when victims are safer inside a protected area than being moved.
+  - Remember it: Stay put when inside is safer than out.
+- [ ] `ff1-ch11-q-38` Question (p. 473)
+  - Who can decide to use shelter in place?
+    - **Only the supervisor or IC** (answer)
+    - The building owner
+    - The victims
+    - Any firefighter
+  - Why: Only your supervisor or the IC can make the decision to shelter in place.
+  - Remember it: Shelter in place is the boss's call.
+- [ ] `ff1-ch11-q-39` Question (p. 474)
+  - How should a victim be pulled to minimize spinal injury in an emergency?
+    - Lifted overhead
+    - By the feet only
+    - Sideways by the arms
+    - **Along the long axis of the body, by clothing at the neck or shoulders** (answer)
+  - Why: Pull the victim along the long axis, using clothing at the neck and shoulders, and keep the head low.
+  - Remember it: Pull head-to-toe, never sideways.
+- [ ] `ff1-ch11-q-40` Question (p. 474)
+  - Which carry is not practical for unconscious adults?
+    - **Cradle-in-arms lift/carry** (answer)
+    - Extremities lift
+    - Litter carry
+    - Webbing drag
+  - Why: The cradle-in-arms carry is for children or small adults and is not practical for an unconscious adult.
+  - Remember it: Cradle is for kids and small adults.
+- [ ] `ff1-ch11-q-41` Question (p. 475)
+  - Why should a firefighter transmit the MAYDAY before activating the PASS device?
+    - **An activated PASS can prevent you from being heard on the radio** (answer)
+    - The PASS drains the radio
+    - It is required by OSHA
+    - The PASS is quiet
+  - Why: Make radio contact first; the PASS alarm can drown out your voice.
+  - Remember it: Talk first, then sound the alarm.
+- [ ] `ff1-ch11-q-42` Question (p. 476)
+  - What does the MAYDAY acronym LUNAR stand for?
+    - **Location, Unit, Name, Assignment and air, Resources needed** (answer)
+    - Line, Unit, Number, Action, Report
+    - Ladder, Unit, Nozzle, Air, Rescue
+    - Location, Urgency, Need, Air, Radio
+  - Why: LUNAR: Location, Unit, Name, Assignment and air supply, Resources needed.
+  - Remember it: LUNAR lights the way to you: Location, Unit, Name, Assignment/Air, Resources.
+- [ ] `ff1-ch11-q-43` Question (p. 476)
+  - What does the acronym LIPS stand for in a MAYDAY report?
+    - Ladder, IC, PAR, SCBA
+    - Lost, Injured, Pinned, Stuck
+    - Line, Injury, Position, Safety
+    - **Location, Identification, Problem, Survival** (answer)
+  - Why: LIPS: Location, Identification, Problem, Survival.
+  - Remember it: Your LIPS tell them: Location, ID, Problem, Survival.
+- [ ] `ff1-ch11-q-44` Question (p. 476)
+  - What happens to radio traffic once a MAYDAY is broadcast?
+    - It continues normally
+    - Everyone switches off radios
+    - Dispatch takes over all channels
+    - **All radio traffic ceases except traffic related to the MAYDAY** (answer)
+  - Why: All radio traffic stops except MAYDAY-related traffic, and the RIC is dispatched.
+  - Remember it: MAYDAY owns the channel.
+- [ ] `ff1-ch11-q-45` Question (p. 477)
+  - What are the three courses of action when a MAYDAY event occurs?
+    - **Remain in place, seek a safe haven, or escape** (answer)
+    - Call, wait, leave
+    - Ventilate, extinguish, overhaul
+    - Run, hide, fight
+  - Why: You must choose to remain in place, seek a safe haven, or escape.
+  - Remember it: Stay, shelter, or escape.
+- [ ] `ff1-ch11-q-46` Question (p. 477)
+  - Which immediate action improves survivability?
+    - **Closing doors between you and the fire** (answer)
+    - Removing gloves
+    - Opening windows above you
+    - Standing up to look around
+  - Why: Stay low, cool overhead gases with the hose stream, close doors between you and the fire, and shore with tools.
+  - Remember it: Close a door, buy time.
+- [ ] `ff1-ch11-q-47` Question (p. 478)
+  - Why is filtering air through a hood a last resort?
+    - **It does not remove toxins such as CO and HCN and exposes you to heated air** (answer)
+    - It is slow
+    - It damages the hood
+    - It is uncomfortable
+  - Why: Breaking the mask seal to filter air does not remove CO or HCN and exposes you to heated air.
+  - Remember it: A hood filter stops soot, not poison.
+- [ ] `ff1-ch11-q-48` Question (p. 478)
+  - When is escaping to a safe haven the best option?
+    - At the start of every operation
+    - When the radio fails
+    - **When imminent collapse, exhausted air supply or rapid fire development threatens, or you are ordered to abandon** (answer)
+    - Whenever tired
+  - Why: Escape to a safe haven when collapse is imminent, air is exhausted, rapid fire development is about to occur or you are ordered to abandon.
+  - Remember it: Collapse, no air, flashover, or ordered out: go.
+- [ ] `ff1-ch11-q-49` Question (p. 479)
+  - Why is the duck walk more dangerous than crawling?
+    - It uses more air
+    - It is quieter
+    - **It is only safe if you can clearly see the floor** (answer)
+    - It is slower
+  - Why: The duck walk is faster but more dangerous; use it only if you can clearly see the floor.
+  - Remember it: Duck walk only when you can see your feet.
+- [ ] `ff1-ch11-q-50` Question (p. 479)
+  - When escaping through a ground-floor window, how should you exit?
+    - Backward with SCBA on
+    - Sideways
+    - Headfirst
+    - **Feetfirst** (answer)
+  - Why: Make the frame clear of glass shards and lower yourself to the ground feetfirst.
+  - Remember it: Feet out first.
+- [ ] `ff1-ch11-q-51` Question (p. 480)
+  - What spacing between wall studs must be passed when exiting SCBA-first through a breached wall?
+    - 8 inches
+    - 36 inches
+    - **16 inches (406 mm)** (answer)
+    - 24 inches
+  - Why: Standard stud spacing is 16 inches (406 mm), requiring a reduced profile maneuver.
+  - Remember it: Sixteen inches between studs: slim down.
+- [ ] `ff1-ch11-q-52` Question (p. 480)
+  - What should a firefighter do if entangled?
+    - **Broadcast an updated situation report and back up to work free** (answer)
+    - Cut all wires, energized or not
+    - Panic and pull
+    - Remove SCBA first
+  - Why: Notify the IC, stay calm, and back up the way you came; never cut energized wires.
+  - Remember it: Tangled: report, back up, cut only dead wires.
+- [ ] `ff1-ch11-q-53` Question (p. 480)
+  - What is a rapid intervention crew (RIC)?
+    - **A crew standing by to rescue trapped or injured firefighters** (answer)
+    - A ventilation team
+    - An EMS unit
+    - A water supply crew
+  - Why: A RIC of at least two members stands ready to rescue injured or trapped firefighters.
+  - Remember it: RIC rescues our own.
+- [ ] `ff1-ch11-q-54` Question (p. 481)
+  - After a MAYDAY, why might the IC order a brief shutdown of pumps, generators and fans?
+    - To reset equipment
+    - **So crews can hear the downed firefighter's PASS device** (answer)
+    - To save fuel
+    - To end the incident
+  - Why: Shutting down noisy equipment helps crews hear the PASS alarm.
+  - Remember it: Silence the scene to hear the PASS.
+- [ ] `ff1-ch11-q-55` Question (p. 482)
+  - What is one of the first things a RIC does after locating a downed firefighter?
+    - Takes photos
+    - **Checks the firefighter's air supply** (answer)
+    - Leaves to get help
+    - Removes the facepiece
+  - Why: The RIC checks the air supply, provides a replacement cylinder if needed, silences the PASS and notifies Command.
+  - Remember it: Found them? Check air first.
+- [ ] `ff1-ch11-q-56` Question (p. 483)
+  - Why does air monitoring alone not justify removing SCBA during overhaul?
+    - Monitors are too slow
+    - Monitors only work outdoors
+    - It is against the law
+    - **Toxic gases can be more abundant during overhaul, and gas-powered PPV fans add CO** (answer)
+  - Why: During overhaul toxic gases may be more abundant than in the fully developed stage, and gasoline-powered PPV fans add CO.
+  - Remember it: Overhaul smoke still kills: keep the mask.
+- [ ] `ff1-ch11-q-57` Question (p. 484)
+  - Why must firefighters move slowly while monitoring?
+    - To avoid noise
+    - To save batteries
+    - For accuracy of radio
+    - **Instrument reaction time may be several seconds** (answer)
+  - Why: Instruments may take several seconds to respond, so moving fast can put you in danger before a reading appears.
+  - Remember it: Meter lag: walk slow.
+- [ ] `ff1-ch11-q-58` Question (p. 485)
+  - Why might a monitor show no alarm even when a hazard exists?
+    - The air is clean
+    - It is set to mute
+    - **Poor sampling, improper initialization, low battery or wrong sensor** (answer)
+    - Monitors never miss
+  - Why: Lack of an alarm does not mean no hazard; poor technique, low battery or the wrong sensor can be the cause.
+  - Remember it: No beep doesn't mean safe.
+- [ ] `ff1-ch11-q-59` Question (p. 485)
+  - At what oxygen concentration is the atmosphere considered oxygen deficient and IDLH?
+    - Below 15 percent only
+    - Below 23.5 percent
+    - **Below 19.5 percent** (answer)
+    - Below 20.9 percent
+  - Why: Below 19.5 percent oxygen the atmosphere is oxygen deficient and IDLH.
+  - Remember it: Under 19.5, mask on.
+- [ ] `ff1-ch11-q-60` Question (p. 485)
+  - Above what oxygen concentration is the atmosphere considered oxygen enriched?
+    - 20.9 percent
+    - 30 percent
+    - 19.5 percent
+    - **23.5 percent** (answer)
+  - Why: Above 23.5 percent oxygen is considered enriched and increases fire and explosion risk.
+  - Remember it: Over 23.5 = too rich, fire loves it.
+- [ ] `ff1-ch11-q-61` Question (p. 486)
+  - What does a combustible gas indicator (CGI) usually measure?
+    - Noise
+    - **Percent of the lower explosive limit (LEL)** (answer)
+    - Radiation
+    - Oxygen only
+  - Why: CGIs measure flammable gases, typically reported as a percentage of the LEL.
+  - Remember it: CGI = how close to the LEL.
+- [ ] `ff1-ch11-q-62` Question (p. 486)
+  - At what reading do most CGIs alarm?
+    - 1 percent LEL
+    - 100 percent LEL
+    - **10 percent of the LEL** (answer)
+    - 50 percent LEL
+  - Why: Most LEL meters sound an alarm at 10 percent of the LEL.
+  - Remember it: Ten percent of LEL, alarm bells.
+- [ ] `ff1-ch11-q-63` Question (p. 486)
+  - Why are CGI readings unreliable in oxygen-deficient or oxygen-enriched atmospheres?
+    - They lose calibration gas
+    - They need sunlight
+    - **The meters are designed for normal oxygen levels** (answer)
+    - They overheat
+  - Why: CGI meters will not provide accurate readings in oxygen-deficient or enriched atmospheres.
+  - Remember it: Wrong oxygen, wrong LEL reading.
+- [ ] `ff1-ch11-q-64` Question (p. 488)
+  - What does a typical four-gas monitor detect?
+    - Radiation, noise, heat and smoke
+    - Chlorine, ammonia, phosgene and HCN
+    - **LEL, oxygen, carbon monoxide and hydrogen sulfide** (answer)
+    - Methane only
+  - Why: A typical four-gas monitor reads LEL, oxygen, CO and hydrogen sulfide.
+  - Remember it: Four gas: LEL, O2, CO, H2S.
+- [ ] `ff1-ch11-q-65` Question (p. 489)
+  - What is a bump test?
+    - **A check that sensors respond to calibration gas before use** (answer)
+    - A battery test
+    - A test of the alarm volume
+    - A drop test of the monitor
+  - Why: A bump test confirms the sensors respond correctly to target gases before deployment; failure means full calibration.
+  - Remember it: Bump it with gas before you trust it.
+- [ ] `ff1-ch11-q-66` Question (p. 489)
+  - Where should fresh-air (zero) calibration be done?
+    - **In a clean-air environment, upwind and away from apparatus exhaust** (answer)
+    - Next to the fire
+    - Inside the apparatus cab
+    - Inside the hazard area
+  - Why: Fresh-air calibration is done in clean air, upwind of the incident and away from exhaust.
+  - Remember it: Zero in clean air, upwind.
+- [ ] `ff1-ch11-q-67` Question (p. 490)
+  - Why monitor at low, medium and high levels?
+    - For photos
+    - **Some gases are heavier than air and some are lighter** (answer)
+    - To exercise
+    - To check ceiling height
+  - Why: Gases may collect low or high depending on density, so check ground, waist and above-head levels.
+  - Remember it: Heavy gases sink, light ones rise: check all levels.
+- [ ] `ff1-ch11-q-68` Question (p. 490)
+  - What can reaching an action level trigger?
+    - **Removal of personnel, more monitoring, PPE changes or total evacuation** (answer)
+    - Ending the incident
+    - Turning off the meter
+    - Nothing
+  - Why: Action levels can trigger removal of personnel, additional monitoring, PPE changes or total evacuation.
+  - Remember it: Hit the action level, take action.
+## Chapter 12
+
+- [ ] `ff1-ch12-q-01` Question (p. 509)
+  - What is tactical ventilation?
+    - Breaking glass to let in light
+    - **The planned, systematic and coordinated removal of heated air, smoke and gases, replacing them with cooler, fresher air** (answer)
+    - Turning off the HVAC system
+    - Opening every window as soon as possible
+  - Why: Tactical ventilation is planned, systematic and coordinated removal of heat and smoke, replaced with cooler air.
+  - Remember it: Planned, systematic, coordinated: ventilation is a plan, not a smash.
+- [ ] `ff1-ch12-q-02` Question (p. 509)
+  - Tactical ventilation must be coordinated with what?
+    - Utility shutoff only
+    - **Fire suppression operations** (answer)
+    - Traffic control
+    - Public information
+  - Why: Ventilation must be coordinated with fire suppression to avoid unwanted consequences.
+  - Remember it: Air in, water ready: vent with the hose.
+- [ ] `ff1-ch12-q-03` Question (p. 510)
+  - What is a ventilation-limited fire?
+    - **A fire that has used most of the available oxygen and is waiting for more air to grow** (answer)
+    - A fire outside
+    - A fire with too much fuel
+    - A fire in a sprinklered building
+  - Why: When a compartment fire consumes most of the oxygen, the fire becomes ventilation-limited and waits for air to re-enter.
+  - Remember it: Vent-limited fire is holding its breath.
+- [ ] `ff1-ch12-q-04` Question (p. 510)
+  - Why are modern buildings more likely to produce ventilation-limited fires?
+    - **Stricter energy codes mean fewer leaks, so less air flows in and out** (answer)
+    - They use more metal
+    - They have no windows
+    - They are larger
+  - Why: Energy-efficient construction has fewer leaks, which limits air flow and traps heat and smoke.
+  - Remember it: Tight house, starved fire.
+- [ ] `ff1-ch12-q-05` Question (p. 510)
+  - According to Table 12.1, what effect on humans occurs at 10 to 12 percent oxygen?
+    - Normal conditions
+    - Coma in 40 seconds
+    - **Dizziness, headache and rapid fatigue** (answer)
+    - No effect
+  - Why: At 10 to 12 percent oxygen, people experience dizziness, headache and rapid fatigue.
+  - Remember it: Ten to twelve: dizzy, headache, tired.
+- [ ] `ff1-ch12-q-06` Question (p. 510)
+  - At what oxygen percentage can a coma occur in 40 seconds, followed by death?
+    - **6 percent** (answer)
+    - 19.5 percent
+    - 15 percent
+    - 12 percent
+  - Why: At 6 percent oxygen, coma occurs in 40 seconds followed by death.
+  - Remember it: Six percent: forty seconds.
+- [ ] `ff1-ch12-q-07` Question (p. 510)
+  - At what oxygen level does fire intensify according to Table 12.1?
+    - Below 8 percent
+    - 5 to 14 percent
+    - 10 percent
+    - **21 percent or more** (answer)
+  - Why: At 21 percent oxygen or more, fire intensifies; 5 to 14 percent supports only smoldering.
+  - Remember it: Over 21, fire gets fierce.
+- [ ] `ff1-ch12-q-08` Question (p. 511)
+  - What is one simple form of flow path control?
+    - Opening all doors
+    - Breaking a window
+    - Turning on fans
+    - **Keeping an exterior door closed until a charged hoseline is in place** (answer)
+  - Why: Keeping the door closed until a charged line is in place controls the flow path.
+  - Remember it: Door shut till the line's charged.
+- [ ] `ff1-ch12-q-09` Question (p. 511)
+  - What is the job of a firefighter positioned at the entry door during interior attack?
+    - Search the basement
+    - Sound the roof
+    - Operate the pump
+    - **Control the door to limit air flow until water is applied** (answer)
+  - Why: Door control firefighters keep doors as closed as possible until hoselines have cooled gases and fuels, and help pull hose.
+  - Remember it: Door person = flow path gatekeeper.
+- [ ] `ff1-ch12-q-10` Question (p. 511)
+  - Why are freelancing and unnecessary ventilation openings dangerous?
+    - **They can disrupt the ventilation strategy and cause loss of fire control** (answer)
+    - They are noisy
+    - They require paperwork
+    - They waste tools
+  - Why: Freelancing and unnecessary openings can disrupt the ventilation strategy and cause loss of control of the fire.
+  - Remember it: Random holes = random fire.
+- [ ] `ff1-ch12-q-11` Question (p. 512)
+  - At about what temperature do polycarbonate facepieces begin to soften?
+    - 1,100°F (593°C)
+    - 500°F (260°C)
+    - 135°F (57°C)
+    - **300°F (149°C)** (answer)
+  - Why: Figure 12.4 shows polycarbonate facepieces softening at about 300°F (149°C).
+  - Remember it: Three hundred: masks start to melt.
+- [ ] `ff1-ch12-q-12` Question (p. 512)
+  - Which temperature is shown as lethal for unprotected humans?
+    - 135°F (57°C)
+    - 500°F (260°C)
+    - 1,100°F (593°C)
+    - **250°F (121°C)** (answer)
+  - Why: Temperatures around 250°F (121°C) are lethal to unprotected humans.
+  - Remember it: 250 kills the unprotected.
+- [ ] `ff1-ch12-q-13` Question (p. 512)
+  - What can happen when ventilation is done without coordinated fire attack?
+    - The fire goes out
+    - Nothing
+    - **Rapid fire development such as flashover** (answer)
+    - Smoke turns white
+  - Why: Uncoordinated ventilation lets fresh air reach a ventilation-limited fire, which can produce flashover.
+  - Remember it: Air without water feeds flashover.
+- [ ] `ff1-ch12-q-14` Question (p. 513)
+  - How soon should fire attack follow ventilation?
+    - After overhaul
+    - Only after smoke clears
+    - Within an hour
+    - **Almost immediately** (answer)
+  - Why: To prevent flashover, ventilation needs to be coordinated with fire attack almost immediately.
+  - Remember it: Vent and water arrive together.
+- [ ] `ff1-ch12-q-15` Question (p. 514)
+  - Why do hot fire gases rise and exit through a ventilation opening?
+    - Fans push them
+    - They are heavier than air
+    - Water pushes them
+    - **They are less dense than cooler air and buoyant** (answer)
+  - Why: Heated gases are less dense, buoyant and move toward lower pressure, escaping the structure.
+  - Remember it: Hot gas is light: it rises and leaves.
+- [ ] `ff1-ch12-q-16` Question (p. 514)
+  - What is the primary mode of heat transfer from one compartment to another in a structure fire?
+    - **Convection** (answer)
+    - Conduction
+    - Direct contact
+    - Radiation
+  - Why: Convection is the primary mode of heat transfer between compartments, carrying heat and gases.
+  - Remember it: Convection carries heat room to room.
+- [ ] `ff1-ch12-q-17` Question (p. 515)
+  - What happens when ventilation is added to a ventilation-limited fire without water application?
+    - **Heat release increases and the fire intensifies** (answer)
+    - The fire weakens
+    - Smoke turns to steam
+    - Nothing changes
+  - Why: Adding ventilation to a ventilation-limited fire increases heat and smoke; it does not by itself improve conditions.
+  - Remember it: Air alone makes a starving fire grow.
+- [ ] `ff1-ch12-q-18` Question (p. 515)
+  - Which is a result of well-timed tactical ventilation with suppression?
+    - Lower oxygen concentration
+    - Faster fire spread
+    - **Reduced temperature and improved visibility** (answer)
+    - More toxic gases
+  - Why: Coordinated ventilation increases oxygen, reduces toxic gases and temperature, and improves visibility.
+  - Remember it: Good vent: cooler, clearer, breathable.
+- [ ] `ff1-ch12-q-19` Question (p. 516)
+  - Before tactical ventilation for interior attack, what should be in place?
+    - Overhaul crews
+    - Lighting
+    - Salvage covers
+    - **Charged hoselines and crews ready to enter** (answer)
+  - Why: Ventilation should be delayed until lines are charged and crews are ready, preventing fire spread.
+  - Remember it: No charged line, no vent.
+- [ ] `ff1-ch12-q-20` Question (p. 516)
+  - How does ventilation help during overhaul?
+    - **It clears smoke and hot gases, making the environment safer for searches and overhaul** (answer)
+    - It rekindles the fire
+    - It removes water
+    - It cools hose
+  - Why: After suppression, ventilation clears smoke and gases from the structure.
+  - Remember it: After the fire, vent to see and breathe.
+- [ ] `ff1-ch12-q-21` Question (p. 517)
+  - Unless pre-fire planning or size-up shows otherwise, what two assumptions should firefighters make about a structure fire?
+    - The building is empty and sprinklered
+    - The structure is fire-resistive and the fire is out
+    - The fire is fuel-limited and the roof is sound
+    - **The structure is lightweight construction and the fire is ventilation-limited** (answer)
+  - Why: Firefighters should assume lightweight construction and a ventilation-limited fire.
+  - Remember it: Assume light build, hungry fire.
+- [ ] `ff1-ch12-q-22` Question (p. 517)
+  - Which statement about building openings is true for ventilation planning?
+    - Doors never ventilate
+    - **All openings, such as doors and windows, allow ventilation** (answer)
+    - Only windows ventilate
+    - Only roof holes count
+  - Why: Successful ventilation recognizes that all openings, including doors and windows, allow ventilation.
+  - Remember it: Every opening is a vent.
+- [ ] `ff1-ch12-q-23` Question (p. 518)
+  - How many escape routes should roof ventilation crews have?
+    - Four
+    - **Two: a primary and a secondary** (answer)
+    - None
+    - One
+  - Why: Roof crews should have a primary and a secondary means of escape.
+  - Remember it: Two ways off the roof.
+- [ ] `ff1-ch12-q-24` Question (p. 518)
+  - What wind speed is described as able to affect fire behavior and create wind-driven fire conditions?
+    - Only above 50 mph
+    - Only hurricanes
+    - Wind has no effect
+    - **As slow as 10 mph (15 kph)** (answer)
+  - Why: Winds as slow as 10 mph (15 kph) can affect structure fires and produce wind-driven conditions.
+  - Remember it: Ten mph wind can drive a fire.
+- [ ] `ff1-ch12-q-25` Question (p. 518)
+  - What is unplanned ventilation?
+    - Fans set up in advance
+    - Roof ventilation
+    - **Openings created by window or door failure or structural failure during a fire** (answer)
+    - Ventilation ordered by the IC
+  - Why: Unplanned ventilation happens through failed windows, doors or structural members, or by fire occupants.
+  - Remember it: The building vents itself, without asking.
+- [ ] `ff1-ch12-q-26` Question (p. 519)
+  - Why can ventilating at a point below the highest part of a building be dangerous?
+    - Water will freeze
+    - **Rising gases can ignite portions of the building above the exhaust point** (answer)
+    - Smoke won't move
+    - It blocks hose
+  - Why: Heat and smoke may ignite parts of the building above the exhaust point if ventilation is below the highest point.
+  - Remember it: Vent low, fire climbs above it.
+- [ ] `ff1-ch12-q-27` Question (p. 519)
+  - How can HVAC systems affect fire operations?
+    - **They can spread smoke and products of combustion to other parts of the building** (answer)
+    - They have no effect
+    - They only cool rooms
+    - They always put fires out
+  - Why: HVAC systems can introduce outside air and spread heat and smoke through the building.
+  - Remember it: HVAC ducts move smoke like hallways.
+- [ ] `ff1-ch12-q-28` Question (p. 520)
+  - Which construction feature is a sign that a roof may fail early?
+    - Steel beams with fireproofing
+    - Concrete deck
+    - Heavy timber
+    - **Lightweight roof trusses** (answer)
+  - Why: Lightweight trusses, open floor plans with wide expanses and prior damage can contribute to roof failure.
+  - Remember it: Lightweight trusses fail fast.
+- [ ] `ff1-ch12-q-29` Question (p. 520)
+  - Why is sounding a roof not reliable in lightweight construction?
+    - The tool is too light
+    - **The decking can feel solid while the supporting members below are compromised** (answer)
+    - It is too loud
+    - Sounding damages the roof
+  - Why: In lightweight construction, sounding may not reflect the true integrity of the supports.
+  - Remember it: Solid sound, hollow support.
+- [ ] `ff1-ch12-q-30` Question (p. 521)
+  - Which is an indication of possible roof collapse?
+    - Clear skies
+    - Clean gutters
+    - Ice on the roof
+    - **Melting asphalt and sagging HVAC units** (answer)
+  - Why: Indicators include melting asphalt, smoke or fire from the roof, sagging HVAC units and a spongy roof.
+  - Remember it: Melting, sagging, spongy: get off.
+- [ ] `ff1-ch12-q-31` Question (p. 521)
+  - What should happen if the roof begins to lose integrity during roof ventilation?
+    - Keep cutting
+    - Jump on it to test
+    - **Evacuate the roof immediately and notify Command** (answer)
+    - Call for more saws
+  - Why: Personnel should evacuate the roof immediately and notify Command.
+  - Remember it: Roof going soft: out and tell Command.
+- [ ] `ff1-ch12-q-32` Question (p. 522)
+  - Which tools are common for creating ventilation openings?
+    - Salvage covers
+    - Radios
+    - Nozzles and wyes
+    - **Axes, power saws and pike poles** (answer)
+  - Why: Axes, power saws and pike poles are common tools for creating openings.
+  - Remember it: Axe, saw, pike pole make the hole.
+- [ ] `ff1-ch12-q-33` Question (p. 523)
+  - What is a wind control device (WCD)?
+    - A weather station
+    - **A heavy curtain used to cover exterior openings to limit or block wind** (answer)
+    - A nozzle
+    - A fan
+  - Why: A wind control device is a heavy curtain placed over openings to limit ventilation or prevent wind from affecting conditions.
+  - Remember it: WCD = curtain against the wind.
+- [ ] `ff1-ch12-q-34` Question (p. 524)
+  - Which three types make up horizontal ventilation?
+    - Positive, negative and neutral
+    - Manual, electric and gas
+    - Vertical, roof and trench
+    - **Natural, mechanical and hydraulic** (answer)
+  - Why: Horizontal ventilation includes natural, mechanical and hydraulic methods.
+  - Remember it: Horizontal: Natural, Mechanical, Hydraulic (NMH).
+- [ ] `ff1-ch12-q-35` Question (p. 524)
+  - For wind-assisted natural ventilation, which openings are made first?
+    - Upwind side
+    - Roof first
+    - **Downwind (low-pressure) side, then upwind** (answer)
+    - Basement first
+  - Why: Open the downwind side first to create an exhaust, then the upwind side for intake.
+  - Remember it: Open the exit downwind first, then the door upwind.
+- [ ] `ff1-ch12-q-36` Question (p. 524)
+  - What advantage does natural ventilation have?
+    - It is faster than fans
+    - It always works
+    - It needs extra fans
+    - **It requires no additional personnel or equipment** (answer)
+  - Why: Natural ventilation uses existing air currents and needs no extra personnel or equipment.
+  - Remember it: Natural costs nothing extra.
+- [ ] `ff1-ch12-q-37` Question (p. 525)
+  - What does negative-pressure ventilation do?
+    - Adds CO
+    - Seals the building
+    - Raises interior pressure
+    - **Lowers the pressure inside so fresh air moves in and smoke is pulled out** (answer)
+  - Why: Negative pressure artificially lowers interior pressure so smoke is drawn out and fresh air enters.
+  - Remember it: Negative = pull it out.
+- [ ] `ff1-ch12-q-38` Question (p. 525)
+  - Why should a fog stream never be directed into a horizontal exhaust opening while interior crews are inside?
+    - It breaks glass
+    - It freezes
+    - **It creates higher pressure that can push heat, smoke and fire back onto the crews** (answer)
+    - It wastes water
+  - Why: A fog stream into the exhaust raises pressure there and can drive products of combustion back toward the interior crews.
+  - Remember it: Never blow into the exhaust: it pushes fire back on your crew.
+- [ ] `ff1-ch12-q-39` Question (p. 525)
+  - Which is a limitation of mechanical horizontal ventilation?
+    - It cannot remove smoke
+    - It is always quiet
+    - **It depends on a power source and requires special equipment and more personnel** (answer)
+    - It needs no fuel
+  - Why: Mechanical ventilation depends on power, special equipment and more resources and personnel.
+  - Remember it: Fans need power, gear and people.
+- [ ] `ff1-ch12-q-40` Question (p. 526)
+  - Why should firefighters keep SCBA on during ventilation with gas-powered fans after suppression?
+    - It speeds the fan
+    - The fan is loud
+    - **Gas-powered fans may add carbon monoxide** (answer)
+    - It is warmer
+  - Why: Exhaust from gas-powered fans adds CO, so SCBA stays on until monitoring confirms the atmosphere is safe.
+  - Remember it: Gas fan = CO maker: mask stays on.
+- [ ] `ff1-ch12-q-41` Question (p. 526)
+  - Which is an advantage of mechanical ventilation for clearing contaminated atmospheres?
+    - It adds oxygen to the fire
+    - **It reduces smoke damage and speeds removal of contaminants** (answer)
+    - It is free
+    - It requires no planning
+  - Why: Mechanical ventilation supplements natural ventilation, controls air flow, speeds contaminant removal, reduces smoke damage and promotes good public relations.
+  - Remember it: Fans speed cleanup and spare the property.
+- [ ] `ff1-ch12-q-42` Question (p. 527)
+  - Which is the oldest type of mechanical ventilation?
+    - **Negative-pressure ventilation** (answer)
+    - Hydraulic ventilation
+    - PPA
+    - Positive-pressure ventilation
+  - Why: Negative-pressure ventilation using smoke ejectors is the oldest mechanical type.
+  - Remember it: Negative came first.
+- [ ] `ff1-ch12-q-43` Question (p. 527)
+  - Why should the opening around a smoke ejector be sealed?
+    - To hide the fan
+    - To keep rain out
+    - To reduce noise
+    - **To prevent outside air from being drawn back in and churning** (answer)
+  - Why: Sealing the area around the fan prevents air from being drawn back into the structure (churning).
+  - Remember it: Seal around the ejector so smoke doesn't loop back.
+- [ ] `ff1-ch12-q-44` Question (p. 527)
+  - Which smoke ejector safety rule is correct?
+    - Leave curtains near the blades
+    - **Turn it off when moving it** (answer)
+    - Carry it by the blades
+    - Stand in the outlet area
+  - Why: Turn off ejectors when moving them, carry by the handles, keep obstructions away and avoid the outlet area.
+  - Remember it: Off to move, hands on handles.
+- [ ] `ff1-ch12-q-45` Question (p. 527)
+  - What is positive-pressure attack (PPA)?
+    - **Using fans before suppression to create slight overpressure and push smoke out of a known exhaust** (answer)
+    - Spraying fog into the exhaust
+    - Fans after the fire is out
+    - Breaking all windows
+  - Why: PPA uses high-volume fans during the initial stages of suppression, with a known fire location and adequate exhaust.
+  - Remember it: PPA: fans push while the hose attacks.
+- [ ] `ff1-ch12-q-46` Question (p. 528)
+  - What exhaust-to-intake ratio is needed for effective PPA?
+    - Ratio doesn't matter
+    - Exactly 1 to 1
+    - **Greater than 1 to 1 (exhaust larger than intake)** (answer)
+    - Less than 1 to 1
+  - Why: PPA is only effective when the fire location is known and the exhaust is larger than the intake.
+  - Remember it: Exit bigger than entry.
+- [ ] `ff1-ch12-q-47` Question (p. 529)
+  - Why can opening additional doors during PPA make it ineffective?
+    - It shuts off the fan
+    - It cools the fan
+    - It adds pressure
+    - **It reduces the pressure inside the structure and changes the flow path** (answer)
+  - Why: Additional exhausts and opened doors lower interior pressure and can make PPA ineffective.
+  - Remember it: Extra holes leak your pressure.
+- [ ] `ff1-ch12-q-48` Question (p. 530)
+  - What is a disadvantage of positive-pressure ventilation after suppression?
+    - It only works on calm days
+    - It removes CO
+    - **It hides fire extension, and hidden fires may be accelerated** (answer)
+    - It needs no fans
+  - Why: PPV may accelerate hidden fires, so crews must check for extension before or during PPV.
+  - Remember it: PPV can fan hidden fire.
+- [ ] `ff1-ch12-q-49` Question (p. 530)
+  - Which is an advantage of PPV compared with NPV?
+    - It needs no exhaust opening
+    - It adds smoke
+    - It is always electric
+    - **Firefighters can set up blowers without entering the smoke-filled environment** (answer)
+  - Why: PPV blowers are set up outside, without entering the smoke.
+  - Remember it: PPV sets up from fresh air.
+- [ ] `ff1-ch12-q-50` Question (p. 531)
+  - Where should positive pressure be applied when ventilating a multistory building?
+    - At the top floor
+    - In the middle floor
+    - On the roof
+    - **At the lowest point, usually ground level** (answer)
+  - Why: PPV is applied at the lowest point; smoke is removed one floor at a time, starting with the most heavily charged.
+  - Remember it: Push from the bottom, clear floor by floor.
+- [ ] `ff1-ch12-q-51` Question (p. 531)
+  - When might hydraulic ventilation be used?
+    - To pressurize stairwells
+    - Only on roofs
+    - Before entering any building
+    - **When other forced ventilation is unavailable, or to clear a room after the fire is controlled** (answer)
+  - Why: Hydraulic ventilation uses a spray stream to draw smoke out an opening when other methods are unavailable.
+  - Remember it: No fan? Fog the smoke out the window.
+

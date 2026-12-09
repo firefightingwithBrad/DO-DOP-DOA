@@ -18878,5 +18878,837 @@
     ],
     "answerId": "d",
     "explanation": "Hydraulic ventilation uses a spray stream to draw smoke out an opening when other methods are unavailable."
+  },
+  {
+    "id": "ff1-ch12-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 532"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For vertical ventilation to work, where must a horizontal inlet opening be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nowhere; none is needed"
+      },
+      {
+        "id": "b",
+        "text": "At or below the level of the fire"
+      },
+      {
+        "id": "c",
+        "text": "On the opposite building"
+      },
+      {
+        "id": "d",
+        "text": "Above the roof opening"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Vertical ventilation needs a horizontal inlet at or below the fire level so fresh air can flow in."
+  },
+  {
+    "id": "ff1-ch12-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 532"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of hydraulic ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It needs fans"
+      },
+      {
+        "id": "b",
+        "text": "It cannot remove smoke"
+      },
+      {
+        "id": "c",
+        "text": "It requires a roof opening"
+      },
+      {
+        "id": "d",
+        "text": "The nozzle crew must stay in the heated, hazardous atmosphere, and it can deplete water supply"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hydraulic ventilation keeps firefighters in the contaminated area and uses water, which matters with water shuttles."
+  },
+  {
+    "id": "ff1-ch12-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 533"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When cutting a roof opening, how should firefighters position themselves relative to the wind?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Facing into the wind"
+      },
+      {
+        "id": "b",
+        "text": "With the wind at their back or side"
+      },
+      {
+        "id": "c",
+        "text": "It doesn't matter"
+      },
+      {
+        "id": "d",
+        "text": "Downwind of the opening"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Work with the wind at your back or side for protection from heat, smoke and embers."
+  },
+  {
+    "id": "ff1-ch12-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 533"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should power tools be started before roof work?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the ground, then shut off before hoisting or carrying them up"
+      },
+      {
+        "id": "b",
+        "text": "On the ladder"
+      },
+      {
+        "id": "c",
+        "text": "On the roof at the cut"
+      },
+      {
+        "id": "d",
+        "text": "Inside the building"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Start power tools on the ground to make sure they work, then shut them off before hoisting or carrying them to the roof."
+  },
+  {
+    "id": "ff1-ch12-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 534"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far should ground ladders extend above a roof edge for roof access?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One rung"
+      },
+      {
+        "id": "b",
+        "text": "At least three rungs"
+      },
+      {
+        "id": "c",
+        "text": "Even with the edge"
+      },
+      {
+        "id": "d",
+        "text": "Ten feet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Ground ladders should extend at least three rungs above the roof edge or parapet and be secured."
+  },
+  {
+    "id": "ff1-ch12-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 534"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should firefighters walk on a roof before and after ventilating?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the center of spans"
+      },
+      {
+        "id": "b",
+        "text": "Wherever is shortest"
+      },
+      {
+        "id": "c",
+        "text": "On skylights"
+      },
+      {
+        "id": "d",
+        "text": "Along load-bearing walls and the strongest points of the roof"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Walk along load-bearing walls and strong points whenever possible."
+  },
+  {
+    "id": "ff1-ch12-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 534"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does sounding a roof tell you, and what can it not tell you?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Whether the sheathing feels solid; nothing about the structural members beneath"
+      },
+      {
+        "id": "b",
+        "text": "The trusses' condition"
+      },
+      {
+        "id": "c",
+        "text": "The roof's age"
+      },
+      {
+        "id": "d",
+        "text": "The fire's exact location"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sounding gives information about the sheathing only, not about the trusses or supports below."
+  },
+  {
+    "id": "ff1-ch12-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 535"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which roofs cannot be reliably sounded?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Plywood roofs"
+      },
+      {
+        "id": "b",
+        "text": "Flat roofs only"
+      },
+      {
+        "id": "c",
+        "text": "Metal roofs only"
+      },
+      {
+        "id": "d",
+        "text": "Tile or slate roofs, or roofs with several layers of composition shingles"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Multiple shingle layers can sound solid when supports are damaged, and tile or slate cannot be sounded."
+  },
+  {
+    "id": "ff1-ch12-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 536"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How many means of egress should a roof ventilation team have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "One"
+      },
+      {
+        "id": "c",
+        "text": "Three minimum"
+      },
+      {
+        "id": "d",
+        "text": "Two"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The team leader ensures there are two means of egress from the roof."
+  },
+  {
+    "id": "ff1-ch12-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 536"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a kerf cut?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A large ventilation hole"
+      },
+      {
+        "id": "b",
+        "text": "A trench cut"
+      },
+      {
+        "id": "c",
+        "text": "A ceiling pull"
+      },
+      {
+        "id": "d",
+        "text": "A quick inspection cut the width of the saw blade"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A kerf cut is the easiest, fastest inspection cut; flames from it mean leave the area."
+  },
+  {
+    "id": "ff1-ch12-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 536"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should the team do if flames come through a kerf cut?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leave the area and do not proceed with ventilation cuts"
+      },
+      {
+        "id": "b",
+        "text": "Spray water in"
+      },
+      {
+        "id": "c",
+        "text": "Enlarge the hole"
+      },
+      {
+        "id": "d",
+        "text": "Sound the roof again"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Flames through the kerf cut mean leave the area and don't proceed."
+  },
+  {
+    "id": "ff1-ch12-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 536"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is a triangle inspection cut made?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Two parallel cuts"
+      },
+      {
+        "id": "b",
+        "text": "Three overlapping cuts forming a triangle"
+      },
+      {
+        "id": "c",
+        "text": "A circle"
+      },
+      {
+        "id": "d",
+        "text": "One long cut"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Three overlapping cuts make a triangle that gives a better view than a kerf."
+  },
+  {
+    "id": "ff1-ch12-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 537"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is the most common ventilation opening on a flat roof?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Kerf"
+      },
+      {
+        "id": "b",
+        "text": "Triangle"
+      },
+      {
+        "id": "c",
+        "text": "Trench"
+      },
+      {
+        "id": "d",
+        "text": "Square or rectangular opening"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Square or rectangular openings are most common on flat roofs."
+  },
+  {
+    "id": "ff1-ch12-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 537"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What cut is used when a truss runs through the middle of the opening?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Triangle cut"
+      },
+      {
+        "id": "b",
+        "text": "Trench cut"
+      },
+      {
+        "id": "c",
+        "text": "Kerf cut"
+      },
+      {
+        "id": "d",
+        "text": "Louver cut"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A louver cut is used when the truss is in the middle of the opening."
+  },
+  {
+    "id": "ff1-ch12-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 537"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the ventilation opening cut on a shingle-covered pitched roof?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A few inches below the peak on the downwind side"
+      },
+      {
+        "id": "b",
+        "text": "On the upwind side"
+      },
+      {
+        "id": "c",
+        "text": "At the center of the slope"
+      },
+      {
+        "id": "d",
+        "text": "At the eaves"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Cut a few inches below the peak on the downwind side, working from a roof ladder or aerial."
+  },
+  {
+    "id": "ff1-ch12-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 538"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters avoid stepping on skylights?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are alarmed"
+      },
+      {
+        "id": "b",
+        "text": "They are hot"
+      },
+      {
+        "id": "c",
+        "text": "They may not support a firefighter's weight"
+      },
+      {
+        "id": "d",
+        "text": "They are slippery"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Skylights may not support a firefighter's weight; when in doubt, assume they won't."
+  },
+  {
+    "id": "ff1-ch12-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 538"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of a trench cut?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Create a defensible line ahead of the fire's spread"
+      },
+      {
+        "id": "b",
+        "text": "Access the attic for search"
+      },
+      {
+        "id": "c",
+        "text": "Inspect the roof"
+      },
+      {
+        "id": "d",
+        "text": "Drain water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A trench (strip) cut makes a defensible line ahead of the fire where streams can stop it."
+  },
+  {
+    "id": "ff1-ch12-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 539"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How wide should a trench cut be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 ft"
+      },
+      {
+        "id": "b",
+        "text": "The width of a saw blade"
+      },
+      {
+        "id": "c",
+        "text": "4 ft (1.2 m) or more, extending the width of the building"
+      },
+      {
+        "id": "d",
+        "text": "10 ft"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A trench cut should be 4 ft (1.2 m) or more wide and run the width of the building."
+  },
+  {
+    "id": "ff1-ch12-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 539"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of a trench cut?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is quick"
+      },
+      {
+        "id": "b",
+        "text": "It needs no coordination"
+      },
+      {
+        "id": "c",
+        "text": "It can place firefighters in a dangerous position ahead of the fire"
+      },
+      {
+        "id": "d",
+        "text": "It only works in small buildings"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Trench cuts can put firefighters ahead of the fire, are labor intensive, and can spread fire if done wrong."
+  },
+  {
+    "id": "ff1-ch12-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 540"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are basement fires especially dangerous to ventilate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are likely ventilation-limited and can create a flow path through the floors above"
+      },
+      {
+        "id": "b",
+        "text": "Smoke stays in the basement"
+      },
+      {
+        "id": "c",
+        "text": "They are small"
+      },
+      {
+        "id": "d",
+        "text": "Basements have sprinklers"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Basement fires tend to be ventilation-limited; uncoordinated ventilation can create flow paths that trap firefighters above."
+  },
+  {
+    "id": "ff1-ch12-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 540"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which basement type is most likely to produce a flashover from oxygen supply limits?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One with doors"
+      },
+      {
+        "id": "b",
+        "text": "One with no exterior access"
+      },
+      {
+        "id": "c",
+        "text": "One with full exterior access"
+      },
+      {
+        "id": "d",
+        "text": "One with large windows"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Basements with no exterior access are least likely to flash over due to limited oxygen, but those with access can change fast."
+  },
+  {
+    "id": "ff1-ch12-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 541"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can a basement fire be attacked before ventilation in a windowless basement?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Piercing nozzle driven through the floor"
+      },
+      {
+        "id": "b",
+        "text": "Opening the roof"
+      },
+      {
+        "id": "c",
+        "text": "Trench cut"
+      },
+      {
+        "id": "d",
+        "text": "Fog into the stairs"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A piercing nozzle can be driven into place to reduce risk before ventilation."
+  },
+  {
+    "id": "ff1-ch12-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 542"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters use caution at a basement stairwell?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is narrow"
+      },
+      {
+        "id": "b",
+        "text": "Heat from the fire will travel up the stairwell"
+      },
+      {
+        "id": "c",
+        "text": "It is dark"
+      },
+      {
+        "id": "d",
+        "text": "It has no railing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Heat and smoke rise through the stairwell toward firefighters entering it."
+  },
+  {
+    "id": "ff1-ch12-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 543"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the stack effect in high-rise buildings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cooling of smoke"
+      },
+      {
+        "id": "b",
+        "text": "Smoke falling down shafts"
+      },
+      {
+        "id": "c",
+        "text": "Stacking hose"
+      },
+      {
+        "id": "d",
+        "text": "An upward draft through shafts that spreads smoke and hinders evacuation and ventilation"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Vertical openings create an upward draft (stack effect), spreading smoke and complicating ventilation."
+  },
+  {
+    "id": "ff1-ch12-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 543"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens when heated smoke in a high-rise cools to the temperature of the surrounding air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It stops rising, spreads horizontally and stratifies"
+      },
+      {
+        "id": "b",
+        "text": "It falls to the ground floor"
+      },
+      {
+        "id": "c",
+        "text": "It ignites"
+      },
+      {
+        "id": "d",
+        "text": "It disappears"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "When smoke cools to ambient temperature it stops rising and stratifies in layers below the top floor."
+  },
+  {
+    "id": "ff1-ch12-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 543"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are windowless buildings usually ventilated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can't be ventilated"
+      },
+      {
+        "id": "b",
+        "text": "Mechanical ventilation, often with HVAC systems controlled properly"
+      },
+      {
+        "id": "c",
+        "text": "Natural ventilation"
+      },
+      {
+        "id": "d",
+        "text": "Hydraulic only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Windowless buildings usually require mechanical ventilation; HVAC may help if designed for it or controlled manually."
   }
 ]

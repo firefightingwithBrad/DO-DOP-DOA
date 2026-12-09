@@ -16,11 +16,11 @@ import { curriculum, formatReadingLabel, getProgramGroups, getReading, getTrack,
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 
 describe('curriculum (IFSTA)', () => {
-  it('has the three Driver Operator tracks and the Firefighter I and II tracks, grouped by program', () => {
-    expect(getTracks().map((t) => t.name)).toEqual(['Driver Operator', 'Driver Operator Pumper', 'Driver Operator Aerial', 'Firefighter I', 'Firefighter II']);
+  it('lists the Firefighter I and II tracks first, then the three Driver Operator tracks, grouped by program', () => {
+    expect(getTracks().map((t) => t.name)).toEqual(['Firefighter I', 'Firefighter II', 'Driver Operator', 'Driver Operator Pumper', 'Driver Operator Aerial']);
     expect(getProgramGroups().map((g) => [g.program.name, g.tracks.map((t) => t.id)])).toEqual([
-      ['Driver Operator', ['driver-operator', 'driver-operator-pumper', 'driver-operator-aerial']],
       ['Firefighter', ['firefighter-1', 'firefighter-2']],
+      ['Driver Operator', ['driver-operator', 'driver-operator-pumper', 'driver-operator-aerial']],
     ]);
   });
 
@@ -64,8 +64,8 @@ describe('curriculum (IFSTA)', () => {
   });
 
   it('uses the specified editions, CDL section names and verified IFSTA chapter titles', () => {
-    const [ifsta, cdl] = curriculum.sources;
-    expect([ifsta.abbreviation, cdl.abbreviation]).toEqual(['IFSTA', 'CDL']);
+    expect(curriculum.sources.map((s) => s.abbreviation)).toEqual(['FF1', 'FF2', 'IFSTA', 'CDL']);
+    const [ifsta, cdl] = curriculum.sources.slice(2);
     expect(ifsta).toMatchObject({ title: 'Pumping and Aerial Apparatus Driver/Operator Handbook', edition: '4th Edition' });
     expect(cdl).toMatchObject({ title: 'Colorado Commercial Driver’s License Manual', edition: '2023 Printing' });
     const titles = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.title]));

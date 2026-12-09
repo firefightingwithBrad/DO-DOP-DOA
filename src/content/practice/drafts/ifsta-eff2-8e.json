@@ -26718,5 +26718,4037 @@
     ],
     "answerId": "c",
     "explanation": "Faster opening intervals mean the tank is overheating and pressure is rising rapidly."
+  },
+  {
+    "id": "ff2-ch05-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Whose responsibility is it to observe fire conditions on arrival and protect the scene for investigation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the fire investigator's"
+      },
+      {
+        "id": "b",
+        "text": "Only the IC's"
+      },
+      {
+        "id": "c",
+        "text": "Every firefighter's"
+      },
+      {
+        "id": "d",
+        "text": "Only law enforcement's"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "It is every firefighter's responsibility to observe conditions, recognize the origin area, note cause indicators, and protect the scene."
+  },
+  {
+    "id": "ff2-ch05-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In most jurisdictions, who has the legal responsibility to determine the origin and cause of a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The first-arriving firefighter"
+      },
+      {
+        "id": "b",
+        "text": "The fire chief"
+      },
+      {
+        "id": "c",
+        "text": "The insurance company"
+      },
+      {
+        "id": "d",
+        "text": "The property owner"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In most jurisdictions the fire chief is legally responsible and can delegate the authority."
+  },
+  {
+    "id": "ff2-ch05-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who is in the best position to observe conditions that may indicate an incendiary fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The first-arriving firefighters"
+      },
+      {
+        "id": "b",
+        "text": "The insurance adjuster"
+      },
+      {
+        "id": "c",
+        "text": "The overhaul crew the next day"
+      },
+      {
+        "id": "d",
+        "text": "The media"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "First-arriving firefighters are best positioned to observe indicators of an incendiary fire."
+  },
+  {
+    "id": "ff2-ch05-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which should first-arriving firefighters make mental notes about?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the apparatus"
+      },
+      {
+        "id": "b",
+        "text": "The weather next week"
+      },
+      {
+        "id": "c",
+        "text": "Status of doors and windows, locked or open"
+      },
+      {
+        "id": "d",
+        "text": "The owner's job title"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Notes include vehicles and people, doors and windows, forced entry, room contents, unusual fire behavior, and odors."
+  },
+  {
+    "id": "ff2-ch05-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which observation could indicate an incendiary fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A single burned cooking pot"
+      },
+      {
+        "id": "b",
+        "text": "A fire in the fireplace"
+      },
+      {
+        "id": "c",
+        "text": "A burnt-out light bulb"
+      },
+      {
+        "id": "d",
+        "text": "More than one point of origin"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Indications of unusual fire behavior or more than one point of origin should be noted."
+  },
+  {
+    "id": "ff2-ch05-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can careful overhaul accomplish for an investigation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always destroys all evidence"
+      },
+      {
+        "id": "b",
+        "text": "It proves who started the fire"
+      },
+      {
+        "id": "c",
+        "text": "It can uncover or preserve important evidence that would otherwise be lost"
+      },
+      {
+        "id": "d",
+        "text": "It replaces the investigator"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A judicious, careful overhaul may uncover or preserve important evidence."
+  },
+  {
+    "id": "ff2-ch05-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a sufficient reply to any question about the fire's cause?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "\"It was arson.\""
+      },
+      {
+        "id": "b",
+        "text": "\"The fire is under investigation.\""
+      },
+      {
+        "id": "c",
+        "text": "\"It was an electrical fire.\""
+      },
+      {
+        "id": "d",
+        "text": "\"Ask the owner.\""
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Firefighters should not express opinions about the cause; a sufficient reply is \"The fire is under investigation.\""
+  },
+  {
+    "id": "ff2-ch05-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After the fire investigator arrives, to whom should firefighters make statements?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To the media"
+      },
+      {
+        "id": "b",
+        "text": "Only to the fire investigator"
+      },
+      {
+        "id": "c",
+        "text": "To bystanders"
+      },
+      {
+        "id": "d",
+        "text": "To the property owner"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "After the investigator arrives, make statements only to them."
+  },
+  {
+    "id": "ff2-ch05-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters keep a written record of what they witnessed at the scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Anything written about the scene can be requested for use in court"
+      },
+      {
+        "id": "b",
+        "text": "To post it on social media"
+      },
+      {
+        "id": "c",
+        "text": "To sell it to the media"
+      },
+      {
+        "id": "d",
+        "text": "It is not needed"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Keep a written record; anything written about the scene can be requested in court."
+  },
+  {
+    "id": "ff2-ch05-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In many departments, what additional authority do fire investigators have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can order apparatus purchases"
+      },
+      {
+        "id": "b",
+        "text": "They are sworn peace officers authorized to carry weapons and make arrests"
+      },
+      {
+        "id": "c",
+        "text": "They set the fire budget"
+      },
+      {
+        "id": "d",
+        "text": "They command the fireground"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In many departments, fire investigators are sworn peace officers."
+  },
+  {
+    "id": "ff2-ch05-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is assisting fire investigators necessary?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only at vehicle fires"
+      },
+      {
+        "id": "b",
+        "text": "When the cause cannot be determined, there is a fatality, or an incendiary fire is suspected"
+      },
+      {
+        "id": "c",
+        "text": "Only for fires over $1 million"
+      },
+      {
+        "id": "d",
+        "text": "Never; they work alone"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Assist investigators when cause is undetermined, there's a fire fatality, or incendiary is suspected."
+  },
+  {
+    "id": "ff2-ch05-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What mission do firefighters and fire investigators share?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To assign blame"
+      },
+      {
+        "id": "b",
+        "text": "To collect insurance"
+      },
+      {
+        "id": "c",
+        "text": "To protect the public"
+      },
+      {
+        "id": "d",
+        "text": "To speed up overhaul"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Both firefighters and investigators have the same mission: to protect the public."
+  },
+  {
+    "id": "ff2-ch05-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 179"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do insurance company investigators determine?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Who gets promoted"
+      },
+      {
+        "id": "b",
+        "text": "The fire department's budget"
+      },
+      {
+        "id": "c",
+        "text": "The apparatus response order"
+      },
+      {
+        "id": "d",
+        "text": "The cause of fires, the amount of loss, and sometimes liability"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Insurance investigators determine cause, amount of loss, and sometimes liability for insured properties."
+  },
+  {
+    "id": "ff2-ch05-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 179"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When do insurance investigators generally begin their investigations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Before the fire department arrives"
+      },
+      {
+        "id": "b",
+        "text": "During the fire attack"
+      },
+      {
+        "id": "c",
+        "text": "Only a year later"
+      },
+      {
+        "id": "d",
+        "text": "After the fire has been extinguished and the fire department has left"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Insurance investigators generally begin after extinguishment and after the department leaves."
+  },
+  {
+    "id": "ff2-ch05-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 179"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should firefighters work with insurance and private investigators?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By refusing to speak to them"
+      },
+      {
+        "id": "b",
+        "text": "By sharing personal opinions"
+      },
+      {
+        "id": "c",
+        "text": "By guessing the cause"
+      },
+      {
+        "id": "d",
+        "text": "In a professional and courteous manner, giving unbiased and factual testimony"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Work professionally and courteously, providing unbiased, factual testimony."
+  },
+  {
+    "id": "ff2-ch05-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 179"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is usually an insurance adjuster's responsibility?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Command the fire scene"
+      },
+      {
+        "id": "b",
+        "text": "Perform overhaul"
+      },
+      {
+        "id": "c",
+        "text": "Interview witnesses"
+      },
+      {
+        "id": "d",
+        "text": "Arrest suspects"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Adjusters visit the site, collect reports, create diagrams, interview witnesses, and photograph the scene."
+  },
+  {
+    "id": "ff2-ch05-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What usually causes contradictory investigation conclusions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Weather conditions"
+      },
+      {
+        "id": "b",
+        "text": "Different fire apparatus"
+      },
+      {
+        "id": "c",
+        "text": "The time of day"
+      },
+      {
+        "id": "d",
+        "text": "Differing investigative methodologies or investigative oversights"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Contradictory conclusions usually come from differing methods or oversights."
+  },
+  {
+    "id": "ff2-ch05-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should the area of origin contain?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The most valuable property"
+      },
+      {
+        "id": "b",
+        "text": "The fire department connection"
+      },
+      {
+        "id": "c",
+        "text": "The precise point of origin where ignition took place"
+      },
+      {
+        "id": "d",
+        "text": "The main electrical panel"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The area of origin should contain the precise point where ignition took place."
+  },
+  {
+    "id": "ff2-ch05-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Should firefighters assume the area with the greatest damage is the area of origin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "Only in residential fires"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      },
+      {
+        "id": "d",
+        "text": "No"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Firefighters should not assume the most-damaged area is the area of origin."
+  },
+  {
+    "id": "ff2-ch05-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor is considered in determining the area of origin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire patterns"
+      },
+      {
+        "id": "b",
+        "text": "The owner's credit score"
+      },
+      {
+        "id": "c",
+        "text": "The apparatus color"
+      },
+      {
+        "id": "d",
+        "text": "The road conditions"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Origin factors include witness information, electronic data, fire patterns, fire dynamics, and the timeline."
+  },
+  {
+    "id": "ff2-ch05-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which toxic gases should always be assumed present in a fire structure after extinguishment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Carbon monoxide (CO) and hydrogen cyanide (HCN)"
+      },
+      {
+        "id": "b",
+        "text": "Oxygen and nitrogen"
+      },
+      {
+        "id": "c",
+        "text": "Helium and neon"
+      },
+      {
+        "id": "d",
+        "text": "Water vapor only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Assume potentially lethal concentrations of CO and HCN, plus harmful particulates."
+  },
+  {
+    "id": "ff2-ch05-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must firefighters wear full PPE with respiratory protection in the area of origin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To look professional"
+      },
+      {
+        "id": "b",
+        "text": "Because it is cold"
+      },
+      {
+        "id": "c",
+        "text": "Particulate hazards may remain for a significant time after extinguishment"
+      },
+      {
+        "id": "d",
+        "text": "To protect evidence from them"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Ventilation may clear gases, but particulates can remain a long time; wear full PPE and respiratory protection."
+  },
+  {
+    "id": "ff2-ch05-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can debris in the area of origin contain?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only ash with no information"
+      },
+      {
+        "id": "b",
+        "text": "The building's blueprints"
+      },
+      {
+        "id": "c",
+        "text": "The owner's insurance policy"
+      },
+      {
+        "id": "d",
+        "text": "Indications of the fire cause, such as an ignition source and a fuel source"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Debris may show ignition and fuel sources and evidence such as an incendiary device."
+  },
+  {
+    "id": "ff2-ch05-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Until permission is given, what should be minimized to protect origin and cause evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Radio communications"
+      },
+      {
+        "id": "b",
+        "text": "Use of PPE"
+      },
+      {
+        "id": "c",
+        "text": "Fire suppression and overhaul activities that could destroy evidence"
+      },
+      {
+        "id": "d",
+        "text": "Taking notes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Minimize suppression and overhaul that could destroy evidence until the IC or investigator permits."
+  },
+  {
+    "id": "ff2-ch05-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where does the search for the area of origin start?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the most heavily burned room"
+      },
+      {
+        "id": "b",
+        "text": "Outside the structure or from the unburned portion of the interior"
+      },
+      {
+        "id": "c",
+        "text": "In the attic"
+      },
+      {
+        "id": "d",
+        "text": "At the fire department connection"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The search starts outside or from the unburned portion; examine the exterior, then the interior."
+  },
+  {
+    "id": "ff2-ch05-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the area of origin cannot be accurately determined, what should firefighters do with overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delay overhaul beyond locating and extinguishing fires, protect the scene, and request an investigator"
+      },
+      {
+        "id": "b",
+        "text": "Overhaul everything immediately"
+      },
+      {
+        "id": "c",
+        "text": "Leave the scene unsecured"
+      },
+      {
+        "id": "d",
+        "text": "Remove all debris to the curb"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Delay overhaul, protect the scene, secure it, and request a fire investigator."
+  },
+  {
+    "id": "ff2-ch05-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which interior fire pattern is shown in Figure 5.5?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pyramid"
+      },
+      {
+        "id": "b",
+        "text": "Starburst"
+      },
+      {
+        "id": "c",
+        "text": "Spiral"
+      },
+      {
+        "id": "d",
+        "text": "Inverted cone"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Figure 5.5 shows V-shaped, U-shaped, hourglass, circular-shaped, and inverted cone patterns."
+  },
+  {
+    "id": "ff2-ch05-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should the preliminary scene assessment of a structure fire begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the basement"
+      },
+      {
+        "id": "b",
+        "text": "With the exterior of the structure, continuing around the scene including the roof"
+      },
+      {
+        "id": "c",
+        "text": "At the area of greatest damage"
+      },
+      {
+        "id": "d",
+        "text": "At the fire station"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The assessment begins at the exterior and continues around the whole scene, including the roof."
+  },
+  {
+    "id": "ff2-ch05-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should potential physical evidence be photographed at a fire scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With any personal phone"
+      },
+      {
+        "id": "b",
+        "text": "Only by the media"
+      },
+      {
+        "id": "c",
+        "text": "It should never be photographed"
+      },
+      {
+        "id": "d",
+        "text": "Not with personal devices such as smart phones"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Evidence should be photographed, documented, or preserved, but not with personal devices."
+  },
+  {
+    "id": "ff2-ch05-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which exterior observation should be made during scene assessment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the mailbox"
+      },
+      {
+        "id": "b",
+        "text": "The neighbor's car model"
+      },
+      {
+        "id": "c",
+        "text": "The street sign height"
+      },
+      {
+        "id": "d",
+        "text": "Fire and ventilation patterns around windows and doors and under the roof eaves"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Observe building damage, fire and ventilation patterns, and means of ingress and egress."
+  },
+  {
+    "id": "ff2-ch05-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 182"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which exterior item may indicate tampering during scene assessment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fresh paint"
+      },
+      {
+        "id": "b",
+        "text": "Newly planted flowers"
+      },
+      {
+        "id": "c",
+        "text": "A clean driveway"
+      },
+      {
+        "id": "d",
+        "text": "Fire protection and detection systems that may have been disabled"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Observe utilities, tracks, discarded containers, forced entry, cameras, and tampered or disabled fire protection systems."
+  },
+  {
+    "id": "ff2-ch05-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 182"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may damage to a door jamb indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The door is newly installed"
+      },
+      {
+        "id": "b",
+        "text": "Someone forced entry through the doorway"
+      },
+      {
+        "id": "c",
+        "text": "Termites only"
+      },
+      {
+        "id": "d",
+        "text": "The house is vacant"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Figure 5.8 shows door jamb damage indicating forced entry."
+  },
+  {
+    "id": "ff2-ch05-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 182"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters note the presence of surveillance cameras on or near the structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To report them to the media"
+      },
+      {
+        "id": "b",
+        "text": "To disable them"
+      },
+      {
+        "id": "c",
+        "text": "They may have recorded evidence about the fire"
+      },
+      {
+        "id": "d",
+        "text": "To check if they are on sale"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The presence or location of surveillance cameras should be noted during the exterior examination."
+  },
+  {
+    "id": "ff2-ch05-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In what direction does the interior examination proceed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From the area of least damage to the area of greatest damage"
+      },
+      {
+        "id": "b",
+        "text": "From the area of greatest damage to the least"
+      },
+      {
+        "id": "c",
+        "text": "From the roof down only"
+      },
+      {
+        "id": "d",
+        "text": "Randomly"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Working from least to greatest damage helps analyze fire spread and find the origin."
+  },
+  {
+    "id": "ff2-ch05-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a possible fire indicator during the interior examination?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Melted metal and glass"
+      },
+      {
+        "id": "b",
+        "text": "The owner's furniture style"
+      },
+      {
+        "id": "c",
+        "text": "The paint brand on the walls"
+      },
+      {
+        "id": "d",
+        "text": "The number of bedrooms"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Indicators include fire patterns, melted metal and glass, and degree of damage."
+  },
+  {
+    "id": "ff2-ch05-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do floors normally suffer less damage than ceilings during a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heat normally moves upward"
+      },
+      {
+        "id": "b",
+        "text": "Floors are always concrete"
+      },
+      {
+        "id": "c",
+        "text": "Water protects them"
+      },
+      {
+        "id": "d",
+        "text": "Floors have no fuel"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Because heat moves upward, floors usually suffer less damage than ceilings."
+  },
+  {
+    "id": "ff2-ch05-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can heavily charred flooring indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only that a fuel burned at that location"
+      },
+      {
+        "id": "b",
+        "text": "Always that an accelerant was used"
+      },
+      {
+        "id": "c",
+        "text": "Always the point of origin"
+      },
+      {
+        "id": "d",
+        "text": "That the fire started in the attic"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Heavily charred flooring only indicates a fuel burned there; it may be from flashover, drop down, ventilation, or liquids."
+  },
+  {
+    "id": "ff2-ch05-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is \"drop down\"?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fuel from a greater height falling downward in a flaming state"
+      },
+      {
+        "id": "b",
+        "text": "A collapse of the roof"
+      },
+      {
+        "id": "c",
+        "text": "Water dripping from the ceiling"
+      },
+      {
+        "id": "d",
+        "text": "A drop in temperature"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Drop down is burning fuel like curtains or plastic diffusers falling from above."
+  },
+  {
+    "id": "ff2-ch05-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may the discovery of what appears to be multiple areas of origin indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always an electrical fire"
+      },
+      {
+        "id": "b",
+        "text": "An intentionally set fire"
+      },
+      {
+        "id": "c",
+        "text": "A sprinkler malfunction"
+      },
+      {
+        "id": "d",
+        "text": "A cooking fire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Multiple apparent origins may indicate intentional fire, though accidental fires can look similar."
+  },
+  {
+    "id": "ff2-ch05-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor affecting fire spread should be evaluated during scene examination?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The owner's age"
+      },
+      {
+        "id": "b",
+        "text": "The day of the week"
+      },
+      {
+        "id": "c",
+        "text": "The make of the fire engine"
+      },
+      {
+        "id": "d",
+        "text": "Ventilation openings and their size and location"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Evaluate combustibles, building features, ventilation openings, fire load, tactics, and protection systems."
+  },
+  {
+    "id": "ff2-ch05-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What did laboratory tests with accelerants show about traditional fire and burn patterns?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are perfectly reliable"
+      },
+      {
+        "id": "b",
+        "text": "They are always misleading"
+      },
+      {
+        "id": "c",
+        "text": "They never form with accelerants"
+      },
+      {
+        "id": "d",
+        "text": "They may not be as reliable as once thought"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Tests indicate traditional indicators may not be as reliable as once thought."
+  },
+  {
+    "id": "ff2-ch05-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In total structural fire losses, what happens to traditional fire indicators?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They may not exist or may be very difficult to locate"
+      },
+      {
+        "id": "b",
+        "text": "They become easier to read"
+      },
+      {
+        "id": "c",
+        "text": "They are always preserved"
+      },
+      {
+        "id": "d",
+        "text": "They multiply"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "In total destruction, traditional indicators may not exist or may be hard to find."
+  },
+  {
+    "id": "ff2-ch05-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 184"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which may an exterior fire involve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Elevator shafts"
+      },
+      {
+        "id": "b",
+        "text": "Ground cover"
+      },
+      {
+        "id": "c",
+        "text": "HVAC ducts"
+      },
+      {
+        "id": "d",
+        "text": "Attic insulation"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Exterior fires may involve stored materials, trash, vegetation, debris, and ground cover."
+  },
+  {
+    "id": "ff2-ch05-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 184"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On flat ground with consistent fuel and no wind, where would the point of origin be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the leading edge"
+      },
+      {
+        "id": "b",
+        "text": "In the center of the circular fire pattern"
+      },
+      {
+        "id": "c",
+        "text": "At the downwind edge"
+      },
+      {
+        "id": "d",
+        "text": "At the highest point"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "With no wind and even fuel, the fire burns equally in all directions with origin at the center."
+  },
+  {
+    "id": "ff2-ch05-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 184"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor affects the rate and direction of ground cover fire spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The time of the 911 call"
+      },
+      {
+        "id": "b",
+        "text": "The engine's pump capacity"
+      },
+      {
+        "id": "c",
+        "text": "Relative humidity"
+      },
+      {
+        "id": "d",
+        "text": "The number of firefighters"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Factors include wind, terrain, fuel type, fuel moisture, ambient temperature, and relative humidity."
+  },
+  {
+    "id": "ff2-ch05-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 184"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Compared with the head of a ground cover fire, what may the area of origin show?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Slower, less intense fire growth with more unburned materials"
+      },
+      {
+        "id": "b",
+        "text": "The most intense burning"
+      },
+      {
+        "id": "c",
+        "text": "No evidence at all"
+      },
+      {
+        "id": "d",
+        "text": "The fastest spread"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The origin area may show slower, less intense growth and more unburned material than the head."
+  },
+  {
+    "id": "ff2-ch05-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Investigating a vehicle, truck, motor home, or boat fire is similar to investigating what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A wildland fire only"
+      },
+      {
+        "id": "b",
+        "text": "A structure fire"
+      },
+      {
+        "id": "c",
+        "text": "A hazmat spill"
+      },
+      {
+        "id": "d",
+        "text": "A medical call"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Finding origin and cause in a vehicle is similar to a structure fire, examining exterior and interior."
+  },
+  {
+    "id": "ff2-ch05-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What precautions should be followed when investigating vehicle fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No precautions are needed"
+      },
+      {
+        "id": "b",
+        "text": "Only wildland fire precautions"
+      },
+      {
+        "id": "c",
+        "text": "Only hazmat precautions"
+      },
+      {
+        "id": "d",
+        "text": "The same precautions as for vehicle extrication operations"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Follow the same precautions as vehicle extrication described in Chapter 3."
+  },
+  {
+    "id": "ff2-ch05-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What three elements make up the ignition sequence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fuel, heat, and oxygen only"
+      },
+      {
+        "id": "b",
+        "text": "Smoke, flame, and heat"
+      },
+      {
+        "id": "c",
+        "text": "A competent ignition source, the material first ignited, and the action that brought them together"
+      },
+      {
+        "id": "d",
+        "text": "Time, place, and person"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The ignition sequence includes the competent ignition source, the material first ignited, and the action bringing them together."
+  },
+  {
+    "id": "ff2-ch05-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a benefit of determining the fire cause?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Raising insurance premiums"
+      },
+      {
+        "id": "b",
+        "text": "Indicating defective equipment or design flaws that need correcting"
+      },
+      {
+        "id": "c",
+        "text": "Choosing a new IC"
+      },
+      {
+        "id": "d",
+        "text": "Picking apparatus colors"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Benefits include preventing future fires, education trends, finding defects, and evidence for arson cases."
+  },
+  {
+    "id": "ff2-ch05-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an apparent cause of structure fires according to NFIRS data?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sprinkler activation"
+      },
+      {
+        "id": "b",
+        "text": "Smoking materials"
+      },
+      {
+        "id": "c",
+        "text": "Smoke detector chirping"
+      },
+      {
+        "id": "d",
+        "text": "Hose testing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "NFIRS causes include incendiary, open flame, other heat, smoking, lightning, heating, cooking, electrical, HVAC, other, exposure, and children."
+  },
+  {
+    "id": "ff2-ch05-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the NFIRS causes, what does \"exposure\" mean?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Firefighters exposed to smoke"
+      },
+      {
+        "id": "b",
+        "text": "A camera setting"
+      },
+      {
+        "id": "c",
+        "text": "Anything near a fire that is not burning but could start burning if the fire is not contained"
+      },
+      {
+        "id": "d",
+        "text": "Sun exposure"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Exposure is anything in the immediate range of a fire that isn't burning but could if not contained."
+  },
+  {
+    "id": "ff2-ch05-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a quality of a competent ignition source?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sufficient temperature to ignite the first material"
+      },
+      {
+        "id": "b",
+        "text": "A bright color"
+      },
+      {
+        "id": "c",
+        "text": "A loud sound"
+      },
+      {
+        "id": "d",
+        "text": "A strong odor"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A competent ignition source needs sufficient temperature, sufficient heat energy transfer, and sufficient time."
+  },
+  {
+    "id": "ff2-ch05-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which fuel state requires the least energy for ignition?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gas"
+      },
+      {
+        "id": "b",
+        "text": "Solid"
+      },
+      {
+        "id": "c",
+        "text": "Liquid"
+      },
+      {
+        "id": "d",
+        "text": "They all require the same"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Gases need the least energy since no change of physical state is required; solids are most difficult."
+  },
+  {
+    "id": "ff2-ch05-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must happen to a solid fuel like wood before it ignites?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It must be frozen"
+      },
+      {
+        "id": "b",
+        "text": "It must be soaked in water"
+      },
+      {
+        "id": "c",
+        "text": "Nothing; it ignites at room temperature"
+      },
+      {
+        "id": "d",
+        "text": "It must be heated to the point where it pyrolyzes"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Wood must be heated to pyrolysis before it will ignite."
+  },
+  {
+    "id": "ff2-ch05-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For a liquid fuel, what actually ignites?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The vapor on the surface of the liquid"
+      },
+      {
+        "id": "b",
+        "text": "The bottom of the liquid"
+      },
+      {
+        "id": "c",
+        "text": "The container"
+      },
+      {
+        "id": "d",
+        "text": "The liquid itself, with no vapor"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "It is the vapor on the surface of a liquid that ignites."
+  },
+  {
+    "id": "ff2-ch05-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a characteristic the material first ignited must have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Close enough to the ignition source to receive energy transfer"
+      },
+      {
+        "id": "b",
+        "text": "Made of metal"
+      },
+      {
+        "id": "c",
+        "text": "Painted a bright color"
+      },
+      {
+        "id": "d",
+        "text": "Located in the attic"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "It must be ignitable by the source's heat, close enough to receive energy, and able to absorb and retain the heat."
+  },
+  {
+    "id": "ff2-ch05-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are wood shavings easier to ignite than a solid block of the same wood?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Different chemical composition"
+      },
+      {
+        "id": "b",
+        "text": "Shavings contain more moisture"
+      },
+      {
+        "id": "c",
+        "text": "Blocks are always treated"
+      },
+      {
+        "id": "d",
+        "text": "Surface-to-mass ratio"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Surface-to-mass ratio is a factor; shavings and a block share composition but ignite very differently."
+  },
+  {
+    "id": "ff2-ch05-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which board position is more likely to ignite when heat is applied to its end?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Horizontal"
+      },
+      {
+        "id": "b",
+        "text": "Vertical"
+      },
+      {
+        "id": "c",
+        "text": "Upside down"
+      },
+      {
+        "id": "d",
+        "text": "It makes no difference"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fuel orientation matters; a vertical board ignites more readily than a horizontal one."
+  },
+  {
+    "id": "ff2-ch05-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the ignition sequence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The order apparatus arrive"
+      },
+      {
+        "id": "b",
+        "text": "The sequence of events that allows a competent ignition source to ignite a fuel package"
+      },
+      {
+        "id": "c",
+        "text": "The steps to start a pump"
+      },
+      {
+        "id": "d",
+        "text": "The list of NFIRS codes"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The ignition sequence is the story of the fire: the events that bring source and fuel together."
+  },
+  {
+    "id": "ff2-ch05-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the candle and curtain example, what completes the ignition sequence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Air movement through an open window causing the curtains to contact the flame"
+      },
+      {
+        "id": "b",
+        "text": "The candle burning out"
+      },
+      {
+        "id": "c",
+        "text": "Closing the window"
+      },
+      {
+        "id": "d",
+        "text": "Blowing out the candle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "If an open window lets air move the curtains into the flame, the ignition sequence is completed."
+  },
+  {
+    "id": "ff2-ch05-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "To determine the ignition sequence, what should investigators develop?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A single guess"
+      },
+      {
+        "id": "b",
+        "text": "A series of hypotheses, with questions and information to test each one"
+      },
+      {
+        "id": "c",
+        "text": "A press release"
+      },
+      {
+        "id": "d",
+        "text": "A budget request"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Develop hypotheses and ask questions to test each one."
+  },
+  {
+    "id": "ff2-ch05-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an example of an omission that could be part of an ignition sequence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Opening a window"
+      },
+      {
+        "id": "b",
+        "text": "Failing to extinguish a candle before leaving the room"
+      },
+      {
+        "id": "c",
+        "text": "Lighting a match"
+      },
+      {
+        "id": "d",
+        "text": "Slamming a door"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "An omission is a failure to act, such as not extinguishing a candle before leaving."
+  },
+  {
+    "id": "ff2-ch05-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should first responders refrain from moving items in the fire scene until documentation is complete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Items are too hot to move"
+      },
+      {
+        "id": "b",
+        "text": "It makes the scene look messy"
+      },
+      {
+        "id": "c",
+        "text": "Owners don't like it"
+      },
+      {
+        "id": "d",
+        "text": "Moving fuel packages without documentation can prevent reliable analysis of the ignition sequence"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Moving fuel packages without documentation can prevent reliable ignition sequence analysis."
+  },
+  {
+    "id": "ff2-ch05-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the four generally accepted fire cause classifications?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Electrical, cooking, smoking, and heating"
+      },
+      {
+        "id": "b",
+        "text": "Accidental, natural, incendiary, and undetermined"
+      },
+      {
+        "id": "c",
+        "text": "Class A, B, C, and D"
+      },
+      {
+        "id": "d",
+        "text": "Minor, moderate, major, and total"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fire causes are classified as accidental, natural, incendiary, or undetermined."
+  },
+  {
+    "id": "ff2-ch05-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What defines an accidental fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is always caused by lightning"
+      },
+      {
+        "id": "b",
+        "text": "It does not involve a deliberate human act to ignite or spread a fire"
+      },
+      {
+        "id": "c",
+        "text": "It is always set on purpose"
+      },
+      {
+        "id": "d",
+        "text": "Its cause can never be found"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Accidental fires do not involve a deliberate human act; they come from unsafe behavior."
+  },
+  {
+    "id": "ff2-ch05-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of unsafe behavior causing an accidental fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A lightning strike"
+      },
+      {
+        "id": "b",
+        "text": "Cooking items left unattended"
+      },
+      {
+        "id": "c",
+        "text": "An intentionally set trash fire"
+      },
+      {
+        "id": "d",
+        "text": "An earthquake"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Examples include poor housekeeping, unattended cooking, careless liquids, smoking, overloaded circuits, and improper disposal."
+  },
+  {
+    "id": "ff2-ch05-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What defines a natural fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It involves only vegetation"
+      },
+      {
+        "id": "b",
+        "text": "It is set intentionally"
+      },
+      {
+        "id": "c",
+        "text": "It is always in a forest"
+      },
+      {
+        "id": "d",
+        "text": "Humans are not involved in the ignition process"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Natural fires occur without human involvement, from events like lightning, tornadoes, earthquakes, or floods."
+  },
+  {
+    "id": "ff2-ch05-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of a natural event that can cause a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overloaded circuits"
+      },
+      {
+        "id": "b",
+        "text": "Earthquakes"
+      },
+      {
+        "id": "c",
+        "text": "Children playing with lighters"
+      },
+      {
+        "id": "d",
+        "text": "Careless smoking"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Natural events include lightning strikes, tornadoes, earthquakes, and floods."
+  },
+  {
+    "id": "ff2-ch05-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can stored bales of hay ignite naturally?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Moisture in the center causes decomposition and heat that reaches autoignition"
+      },
+      {
+        "id": "b",
+        "text": "Sunlight focused through a window"
+      },
+      {
+        "id": "c",
+        "text": "A spark from a nearby road"
+      },
+      {
+        "id": "d",
+        "text": "Static electricity from the roof"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Moisture in a hay bale causes decomposition and heat; when sufficient, the hay pyrolyzes and burns."
+  },
+  {
+    "id": "ff2-ch05-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What defines an incendiary fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is caused by lightning"
+      },
+      {
+        "id": "b",
+        "text": "It is caused by faulty wiring"
+      },
+      {
+        "id": "c",
+        "text": "Its cause cannot be determined"
+      },
+      {
+        "id": "d",
+        "text": "It is deliberately set under circumstances in which the responsible party knows it should not be ignited"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Incendiary fires are deliberately set; with enough evidence, an arson charge can be filed."
+  },
+  {
+    "id": "ff2-ch05-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a motive for setting fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lightning"
+      },
+      {
+        "id": "b",
+        "text": "Overloaded circuits"
+      },
+      {
+        "id": "c",
+        "text": "Poor housekeeping"
+      },
+      {
+        "id": "d",
+        "text": "Concealment of a crime"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Motives include revenge, vandalism, profit or financial distress, concealment of a crime, and excitement."
+  },
+  {
+    "id": "ff2-ch05-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is proving who set an incendiary fire extremely difficult?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Arsonists always confess"
+      },
+      {
+        "id": "b",
+        "text": "Investigators aren't allowed to look"
+      },
+      {
+        "id": "c",
+        "text": "Much of the physical evidence is usually destroyed in the fire"
+      },
+      {
+        "id": "d",
+        "text": "Fires leave no damage"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Most physical evidence is destroyed, making it hard to connect a suspect, so securing the origin area is vital."
+  },
+  {
+    "id": "ff2-ch05-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is the \"undetermined\" classification used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the fire was set on purpose"
+      },
+      {
+        "id": "b",
+        "text": "When the specific cause has not been determined to a reasonable degree of probability"
+      },
+      {
+        "id": "c",
+        "text": "When lightning caused it"
+      },
+      {
+        "id": "d",
+        "text": "When the fire was in a vehicle"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Undetermined is used when the cause isn't determined to a reasonable probability."
+  },
+  {
+    "id": "ff2-ch05-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should an undetermined fire not be called \"suspicious\"?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is a legal term only for vehicles"
+      },
+      {
+        "id": "b",
+        "text": "It is too long a word"
+      },
+      {
+        "id": "c",
+        "text": "Suspicious tends to be misinterpreted as meaning the fire was caused by arson"
+      },
+      {
+        "id": "d",
+        "text": "It is required for insurance"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "An undetermined fire should not be called suspicious, which is often taken to mean arson."
+  },
+  {
+    "id": "ff2-ch05-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most obvious sign of fire cause?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the smoke"
+      },
+      {
+        "id": "b",
+        "text": "The size of the building"
+      },
+      {
+        "id": "c",
+        "text": "The time of the call"
+      },
+      {
+        "id": "d",
+        "text": "The presence of a competent ignition source"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The most obvious sign is a competent ignition source in contact with fuel long enough to ignite it."
+  },
+  {
+    "id": "ff2-ch05-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can the absence of an obvious ignition source help an investigation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It proves the fire was arson"
+      },
+      {
+        "id": "b",
+        "text": "It means the fire never happened"
+      },
+      {
+        "id": "c",
+        "text": "It closes the case"
+      },
+      {
+        "id": "d",
+        "text": "It helps eliminate some potential causes and focus on others"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "For example, an electrical short won't cause a fire in an abandoned house with no electrical service."
+  },
+  {
+    "id": "ff2-ch05-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Whose responsibility is preserving evidence at the scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "All fire officers and firefighters at the scene"
+      },
+      {
+        "id": "b",
+        "text": "Only the fire investigator"
+      },
+      {
+        "id": "c",
+        "text": "Only law enforcement"
+      },
+      {
+        "id": "d",
+        "text": "Only the property owner"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Preserving evidence is the responsibility of all fire officers and firefighters at the scene."
+  },
+  {
+    "id": "ff2-ch05-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Unless qualified or certified, what should you do with things that look odd or suspicious?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Throw them out"
+      },
+      {
+        "id": "b",
+        "text": "Take them home"
+      },
+      {
+        "id": "c",
+        "text": "Decide yourself whether they are evidence"
+      },
+      {
+        "id": "d",
+        "text": "Protect them until those conducting the investigation have examined them"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "You are not in a position to decide what's evidence or admissible; protect everything that looks odd."
+  },
+  {
+    "id": "ff2-ch05-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the first step in establishing the chain of custody of evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Photographing the evidence"
+      },
+      {
+        "id": "b",
+        "text": "Collecting the evidence"
+      },
+      {
+        "id": "c",
+        "text": "Scene security"
+      },
+      {
+        "id": "d",
+        "text": "Testifying in court"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Scene security is the first step in establishing the chain of custody."
+  },
+  {
+    "id": "ff2-ch05-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen to evidence if a fire scene is left unsecured?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It becomes stronger evidence"
+      },
+      {
+        "id": "b",
+        "text": "Nothing happens"
+      },
+      {
+        "id": "c",
+        "text": "It is automatically admissible"
+      },
+      {
+        "id": "d",
+        "text": "It may be inadmissible in court"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the scene is unsecured, evidence collected afterward may be inadmissible."
+  },
+  {
+    "id": "ff2-ch05-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who is initially responsible for fire scene security?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The insurance adjuster"
+      },
+      {
+        "id": "b",
+        "text": "The fire suppression personnel who respond to extinguish the fire"
+      },
+      {
+        "id": "c",
+        "text": "The property owner"
+      },
+      {
+        "id": "d",
+        "text": "The media"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Scene security is initially the responsibility of fire suppression personnel."
+  },
+  {
+    "id": "ff2-ch05-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an early fire scene security measure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Inviting the public in"
+      },
+      {
+        "id": "b",
+        "text": "Removing all debris"
+      },
+      {
+        "id": "c",
+        "text": "Restricting access to the scene"
+      },
+      {
+        "id": "d",
+        "text": "Opening the scene for photos"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Early measures include restricting access, protecting evidence, and minimizing destructive suppression and overhaul."
+  },
+  {
+    "id": "ff2-ch05-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How large should the perimeter be for explosions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Exactly 100 feet"
+      },
+      {
+        "id": "b",
+        "text": "The width of the street"
+      },
+      {
+        "id": "c",
+        "text": "1.5 times the distance from the farthest piece of debris found"
+      },
+      {
+        "id": "d",
+        "text": "2 times the building's height"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The explosion perimeter is 1.5 times the distance to the farthest debris and may expand."
+  },
+  {
+    "id": "ff2-ch05-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For structure fires, how far should the perimeter extend?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only to the front door"
+      },
+      {
+        "id": "b",
+        "text": "Beyond the farthest piece of evidence located during the exterior examination"
+      },
+      {
+        "id": "c",
+        "text": "Exactly 50 feet"
+      },
+      {
+        "id": "d",
+        "text": "To the nearest hydrant"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The perimeter should extend beyond the farthest evidence found outside."
+  },
+  {
+    "id": "ff2-ch05-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should the initial perimeter be larger than necessary?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To keep the media happy"
+      },
+      {
+        "id": "b",
+        "text": "It can always be made smaller, but increasing it is much more difficult"
+      },
+      {
+        "id": "c",
+        "text": "To give firefighters more exercise"
+      },
+      {
+        "id": "d",
+        "text": "Because the law requires double size"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A perimeter can be shrunk easily, but expanding it is much harder."
+  },
+  {
+    "id": "ff2-ch05-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which material is commonly used to mark a fire scene perimeter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Salvage covers"
+      },
+      {
+        "id": "b",
+        "text": "Hose rollers"
+      },
+      {
+        "id": "c",
+        "text": "Hydrant bags"
+      },
+      {
+        "id": "d",
+        "text": "Barrier tape"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Perimeters are marked with rope, traffic cones, A-frame barricades, or barrier tape."
+  },
+  {
+    "id": "ff2-ch05-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For long-term fire scene operations, what may be needed to control access?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Private security guards or construction barriers and fences"
+      },
+      {
+        "id": "b",
+        "text": "Volunteers from the neighborhood"
+      },
+      {
+        "id": "c",
+        "text": "Nothing; scenes secure themselves"
+      },
+      {
+        "id": "d",
+        "text": "The media"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "For long-term operations, private security or construction barriers and fences may be necessary."
+  },
+  {
+    "id": "ff2-ch05-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the investigation is criminal, what may the investigator require for anyone entering the perimeter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A photo with the media"
+      },
+      {
+        "id": "b",
+        "text": "A fee"
+      },
+      {
+        "id": "c",
+        "text": "Nothing"
+      },
+      {
+        "id": "d",
+        "text": "A log of all personnel who enter and leave"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Criminal investigations may require logging everyone who enters and leaves the perimeter."
+  },
+  {
+    "id": "ff2-ch05-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should deceased victims at a fire scene be treated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As evidence, left in place and not disturbed"
+      },
+      {
+        "id": "b",
+        "text": "Moved immediately to the street"
+      },
+      {
+        "id": "c",
+        "text": "Covered and moved to the ambulance"
+      },
+      {
+        "id": "d",
+        "text": "Removed before photos are taken"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Deceased victims should be treated as evidence and left in place; contact law enforcement if arson is suspected."
+  },
+  {
+    "id": "ff2-ch05-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If foot traffic could damage evidence while personnel are still working, what should be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove the evidence immediately"
+      },
+      {
+        "id": "b",
+        "text": "Station a firefighter or investigator to guard the evidence until it is processed"
+      },
+      {
+        "id": "c",
+        "text": "Cover it with dirt"
+      },
+      {
+        "id": "d",
+        "text": "Let the crews work around it without a guard"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Station someone to guard the evidence until it can be processed."
+  },
+  {
+    "id": "ff2-ch05-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Besides protecting evidence, what is another objective of limiting fire scene access?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Speed"
+      },
+      {
+        "id": "b",
+        "text": "Safety"
+      },
+      {
+        "id": "c",
+        "text": "Publicity"
+      },
+      {
+        "id": "d",
+        "text": "Cost savings"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Another objective of limiting access is safety; hazardous areas should be marked."
+  },
+  {
+    "id": "ff2-ch05-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a form evidence can take?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Statements from firefighters who fought the fire"
+      },
+      {
+        "id": "b",
+        "text": "The color of the fire engine"
+      },
+      {
+        "id": "c",
+        "text": "The weather forecast"
+      },
+      {
+        "id": "d",
+        "text": "The station's lunch menu"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Evidence includes witness observations, occupant statements, firefighter statements, records, and materials."
+  },
+  {
+    "id": "ff2-ch05-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three primary classifications of evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Direct, circumstantial, and physical"
+      },
+      {
+        "id": "b",
+        "text": "Hot, warm, and cold"
+      },
+      {
+        "id": "c",
+        "text": "Accidental, natural, and incendiary"
+      },
+      {
+        "id": "d",
+        "text": "Primary, secondary, and tertiary"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The three primary classifications are direct, circumstantial, and physical."
+  },
+  {
+    "id": "ff2-ch05-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is direct evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Evidence inferred from other facts"
+      },
+      {
+        "id": "b",
+        "text": "Facts a person can attest to without further support, found through the five senses"
+      },
+      {
+        "id": "c",
+        "text": "Only physical objects"
+      },
+      {
+        "id": "d",
+        "text": "Only laboratory results"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Direct evidence is facts a person can attest to, found through the senses."
+  },
+  {
+    "id": "ff2-ch05-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of direct evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Someone smelling propane or natural gas odors within a structure"
+      },
+      {
+        "id": "b",
+        "text": "A person seen running from a building, implying guilt"
+      },
+      {
+        "id": "c",
+        "text": "A burned cigarette butt in a trash can"
+      },
+      {
+        "id": "d",
+        "text": "Charring on furniture"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Seeing someone pour gasoline, watching an appliance erupt, or smelling gas are direct evidence."
+  },
+  {
+    "id": "ff2-ch05-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is circumstantial evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Facts witnessed through the senses"
+      },
+      {
+        "id": "b",
+        "text": "Only objects that can be held"
+      },
+      {
+        "id": "c",
+        "text": "Evidence that cannot be used in court"
+      },
+      {
+        "id": "d",
+        "text": "Evidence that supports an inference formed from direct evidence"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Circumstantial evidence supports an inference formed from direct evidence."
+  },
+  {
+    "id": "ff2-ch05-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can signs of forced entry be both physical and circumstantial evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are always direct evidence"
+      },
+      {
+        "id": "b",
+        "text": "They are never evidence"
+      },
+      {
+        "id": "c",
+        "text": "Because the owner says so"
+      },
+      {
+        "id": "d",
+        "text": "The marks are physical, and the act of forced entry is inferred from them"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Marks on a door are physical; inferring forced entry from them makes them circumstantial too."
+  },
+  {
+    "id": "ff2-ch05-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do most fire investigations rely heavily on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Direct confessions"
+      },
+      {
+        "id": "b",
+        "text": "Video only"
+      },
+      {
+        "id": "c",
+        "text": "Circumstantial evidence"
+      },
+      {
+        "id": "d",
+        "text": "Fingerprints only"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Investigators rarely see the fire, so most rely heavily on circumstantial evidence."
+  },
+  {
+    "id": "ff2-ch05-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Can a case be proven using only circumstantial evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, never"
+      },
+      {
+        "id": "b",
+        "text": "Only in civil cases"
+      },
+      {
+        "id": "c",
+        "text": "Only for vehicle fires"
+      },
+      {
+        "id": "d",
+        "text": "Yes, on occasion, when direct evidence is unavailable"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Cases may occasionally be proven using only circumstantial evidence."
+  },
+  {
+    "id": "ff2-ch05-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 193"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is physical evidence also called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hearsay evidence"
+      },
+      {
+        "id": "b",
+        "text": "Verbal evidence"
+      },
+      {
+        "id": "c",
+        "text": "Tangible evidence"
+      },
+      {
+        "id": "d",
+        "text": "Inferred evidence"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Physical (tangible) evidence includes objects, or artifacts, available for inspection."
+  },
+  {
+    "id": "ff2-ch05-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 193"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of potential physical evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clean glass shards found some distance from the structure, possibly indicating an explosion"
+      },
+      {
+        "id": "b",
+        "text": "A witness's memory"
+      },
+      {
+        "id": "c",
+        "text": "A news report"
+      },
+      {
+        "id": "d",
+        "text": "A rumor from a neighbor"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Debris like clean glass shards far from the structure might indicate an explosion."
+  },
+  {
+    "id": "ff2-ch05-q-103",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 193"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which physical evidence item might be found during an arson investigation, per Figure 5.16?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A fire hose"
+      },
+      {
+        "id": "b",
+        "text": "A salvage cover"
+      },
+      {
+        "id": "c",
+        "text": "A timing device"
+      },
+      {
+        "id": "d",
+        "text": "A ladder"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Figure 5.16 shows a fuel container, tire imprint, timing device, and melted smoke alarm."
+  },
+  {
+    "id": "ff2-ch05-q-104",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of biological trace evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Paint"
+      },
+      {
+        "id": "b",
+        "text": "Fibers"
+      },
+      {
+        "id": "c",
+        "text": "Hair"
+      },
+      {
+        "id": "d",
+        "text": "Glass"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Biological trace includes DNA, blood, saliva, semen, and hair; nonbiological includes paint, fibers, hydrocarbons, glass."
+  },
+  {
+    "id": "ff2-ch05-q-105",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is recovering trace evidence important?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "So the forensic laboratory can compare and identify the evidence"
+      },
+      {
+        "id": "b",
+        "text": "To clean the scene"
+      },
+      {
+        "id": "c",
+        "text": "To speed overhaul"
+      },
+      {
+        "id": "d",
+        "text": "To impress the media"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Recovering trace evidence lets the forensic lab compare and identify it."
+  },
+  {
+    "id": "ff2-ch05-q-106",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you handle evidence, what do you become part of?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The media report"
+      },
+      {
+        "id": "b",
+        "text": "The chain of custody"
+      },
+      {
+        "id": "c",
+        "text": "The insurance claim"
+      },
+      {
+        "id": "d",
+        "text": "The IC's staff"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "If you handle evidence, you become part of the chain of custody and may need to testify."
+  },
+  {
+    "id": "ff2-ch05-q-107",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should firefighters gather or handle evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only when absolutely necessary to preserve it"
+      },
+      {
+        "id": "b",
+        "text": "Whenever they find it"
+      },
+      {
+        "id": "c",
+        "text": "Never under any circumstances"
+      },
+      {
+        "id": "d",
+        "text": "Only after taking it home"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Do not gather or handle evidence unless absolutely necessary to preserve it."
+  },
+  {
+    "id": "ff2-ch05-q-108",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can footprints and tire marks be protected until photographed or cast?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By spraying water on them"
+      },
+      {
+        "id": "b",
+        "text": "By walking around them only"
+      },
+      {
+        "id": "c",
+        "text": "By placing cardboard boxes or plastic tubs over them"
+      },
+      {
+        "id": "d",
+        "text": "By sweeping them"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Cardboard boxes or plastic tubs over impressions prevent prints from degrading."
+  },
+  {
+    "id": "ff2-ch05-q-109",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done with dampers and openings in a furnace, stove, or fireplace with partially burned papers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Open them for ventilation"
+      },
+      {
+        "id": "b",
+        "text": "Remove the papers and throw them out"
+      },
+      {
+        "id": "c",
+        "text": "Close them immediately to protect the papers"
+      },
+      {
+        "id": "d",
+        "text": "Spray water into them"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Close dampers and openings to protect burned papers, which may still yield data in the lab."
+  },
+  {
+    "id": "ff2-ch05-q-110",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can be placed over evidence to show its location and protect it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Used, dirty salvage covers"
+      },
+      {
+        "id": "b",
+        "text": "Clean, new plastic tarps or salvage covers"
+      },
+      {
+        "id": "c",
+        "text": "Debris from the scene"
+      },
+      {
+        "id": "d",
+        "text": "Firefighters' coats"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Clean, new plastic tarps or salvage covers can mark and protect evidence."
+  },
+  {
+    "id": "ff2-ch05-q-111",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should overhaul be timed to avoid destroying evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delay overhaul until the origin and cause have been determined"
+      },
+      {
+        "id": "b",
+        "text": "Start overhaul immediately"
+      },
+      {
+        "id": "c",
+        "text": "Overhaul only the area of origin first"
+      },
+      {
+        "id": "d",
+        "text": "Skip overhaul completely"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Delay overhaul until origin and cause are determined and critical evidence is protected."
+  },
+  {
+    "id": "ff2-ch05-q-112",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is spoliation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Damage or alteration that threatens the value of evidence"
+      },
+      {
+        "id": "b",
+        "text": "A type of fire pattern"
+      },
+      {
+        "id": "c",
+        "text": "A method of foam application"
+      },
+      {
+        "id": "d",
+        "text": "A form of mutual aid"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Contamination or spoliation can occur and threaten the value of the evidence, even in a secured scene."
+  },
+  {
+    "id": "ff2-ch05-q-113",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a potential source of contamination at a fire scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clean salvage covers"
+      },
+      {
+        "id": "b",
+        "text": "Cigarette butts dropped by firefighters, spectators, or investigators"
+      },
+      {
+        "id": "c",
+        "text": "New plastic tarps"
+      },
+      {
+        "id": "d",
+        "text": "Barrier tape"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Contamination sources include dropped smoking materials and ignitable liquid traces from boots, tools, and equipment."
+  },
+  {
+    "id": "ff2-ch05-q-114",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can ignitable liquid traces be introduced into a fire scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From boots, gloves, tools, power cords, or power equipment"
+      },
+      {
+        "id": "b",
+        "text": "Only from the fire itself"
+      },
+      {
+        "id": "c",
+        "text": "Only from the owner"
+      },
+      {
+        "id": "d",
+        "text": "They cannot be introduced"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Equipment that has been used or stored with fuels can bring ignitable liquid traces into the scene."
+  },
+  {
+    "id": "ff2-ch05-q-115",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who commits spoliation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Someone who had the responsibility to preserve the evidence but destroyed, damaged, or altered it"
+      },
+      {
+        "id": "b",
+        "text": "Only the arsonist"
+      },
+      {
+        "id": "c",
+        "text": "Only the insurance company"
+      },
+      {
+        "id": "d",
+        "text": "Only the media"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Spoliation is evidence destroyed or not preserved by someone responsible for preserving it."
+  },
+  {
+    "id": "ff2-ch05-q-116",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After the fire is out and the investigation complete, who is the structure turned over to?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The media"
+      },
+      {
+        "id": "b",
+        "text": "The fire chief's family"
+      },
+      {
+        "id": "c",
+        "text": "The owner/occupant or law enforcement officials"
+      },
+      {
+        "id": "d",
+        "text": "The first bystander"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Depending on policy, the structure is secured and turned over to the owner/occupant or law enforcement."
+  },
+  {
+    "id": "ff2-ch05-q-117",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can leaving the fire scene intact be helpful?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It can assist insurance and private investigators"
+      },
+      {
+        "id": "b",
+        "text": "It speeds up demolition"
+      },
+      {
+        "id": "c",
+        "text": "It lowers property taxes"
+      },
+      {
+        "id": "d",
+        "text": "It helps the media"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Leaving the scene intact assists insurance and private investigators."
+  },
+  {
+    "id": "ff2-ch05-q-118",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If local protocol requires removing debris, why dump it on plastic tarps?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It hides the debris from investigators"
+      },
+      {
+        "id": "b",
+        "text": "It makes cleanup easier, protects the driveway or yard, and is good public relations"
+      },
+      {
+        "id": "c",
+        "text": "It's required to burn it"
+      },
+      {
+        "id": "d",
+        "text": "It makes the debris lighter"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Dumping debris on tarps makes cleanup easier, protects surfaces, and is good PR."
+  },
+  {
+    "id": "ff2-ch05-q-119",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After fire department personnel relinquish control of a scene, how can they lawfully reenter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any time they want"
+      },
+      {
+        "id": "b",
+        "text": "Only with media present"
+      },
+      {
+        "id": "c",
+        "text": "With owner/occupant permission, a court-authorized warrant, or under exigent circumstances"
+      },
+      {
+        "id": "d",
+        "text": "Only after 30 days"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Reentry requires permission, a warrant, or exigent circumstances like smoke or a rekindle."
+  },
+  {
+    "id": "ff2-ch05-q-120",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are exigent circumstances?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An emergency situation, such as smoke appearing or a rekindle, that allows entry without a warrant"
+      },
+      {
+        "id": "b",
+        "text": "A request from the media"
+      },
+      {
+        "id": "c",
+        "text": "A routine inspection"
+      },
+      {
+        "id": "d",
+        "text": "A scheduled training"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Exigent circumstances, like the appearance of smoke or a rekindle, allow entry without a warrant."
+  },
+  {
+    "id": "ff2-ch05-q-121",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "To remove property relevant to a fire investigation, what do fire department personnel need?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing; they can take anything"
+      },
+      {
+        "id": "b",
+        "text": "Permission from a neighbor"
+      },
+      {
+        "id": "c",
+        "text": "A media release"
+      },
+      {
+        "id": "d",
+        "text": "Consent of the owner or a court-authorized warrant"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Removing property needs the owner's consent or a court-authorized warrant."
+  },
+  {
+    "id": "ff2-ch05-q-122",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a fire investigation turns criminal and an individual becomes the focus, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Obtain direction from a law enforcement official before proceeding"
+      },
+      {
+        "id": "b",
+        "text": "Arrest the individual yourself"
+      },
+      {
+        "id": "c",
+        "text": "Question them alone"
+      },
+      {
+        "id": "d",
+        "text": "Tell the media"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "If the investigation turns criminal, get direction from law enforcement before proceeding."
+  },
+  {
+    "id": "ff2-ch05-q-123",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must evidence taken from a fire scene have to ensure its integrity?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A fire department logo"
+      },
+      {
+        "id": "b",
+        "text": "A price tag"
+      },
+      {
+        "id": "c",
+        "text": "A media photo"
+      },
+      {
+        "id": "d",
+        "text": "Documentation and a maintained chain of custody"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Evidence must be documented with a chain of custody developed and maintained."
+  },
+  {
+    "id": "ff2-ch05-q-124",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the Fourth Amendment guarantee relevant to fire investigations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The right to bear arms"
+      },
+      {
+        "id": "b",
+        "text": "Freedom of speech"
+      },
+      {
+        "id": "c",
+        "text": "Protection from double jeopardy"
+      },
+      {
+        "id": "d",
+        "text": "Protection from unreasonable search and seizure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The Fourth Amendment requires a court-issued warrant to reenter a structure after the incident is terminated."
+  },
+  {
+    "id": "ff2-ch05-q-125",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Once an incident has been terminated, what is required for fire department personnel to reenter the structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A court-issued warrant"
+      },
+      {
+        "id": "b",
+        "text": "A phone call to dispatch"
+      },
+      {
+        "id": "c",
+        "text": "A neighbor's permission"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Under the Fourth Amendment, a court-issued warrant is required to reenter once the incident is terminated."
+  },
+  {
+    "id": "ff2-ch05-q-126",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is arson defined?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any fire with an unknown cause"
+      },
+      {
+        "id": "b",
+        "text": "Any fire involving a vehicle"
+      },
+      {
+        "id": "c",
+        "text": "Any accidental fire"
+      },
+      {
+        "id": "d",
+        "text": "The crime of willfully, maliciously, and intentionally starting an incendiary fire or causing an explosion to destroy property"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Arson is willfully, maliciously, and intentionally starting an incendiary fire or explosion to destroy property."
   }
 ]

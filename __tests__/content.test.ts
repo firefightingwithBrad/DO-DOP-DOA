@@ -125,6 +125,12 @@ describe('curriculum (IFSTA)', () => {
     expect(Object.keys(draftAids).sort()).toEqual(live);
   });
 
+  it('has Firefighter II flashcards for every chapter', () => {
+    const items = [...validatePracticeItems(ff2Drafts, curriculum, 'FF2 drafts'), ...validatePracticeItems(reviewed, curriculum, 'Reviewed practice')];
+    const units = new Set(items.filter((i) => i.sourceRef.sourceId === 'ifsta-eff2-8e' && i.kind === 'flashcard').map((i) => i.sourceRef.unit));
+    expect([...units].sort((a, b) => Number(a) - Number(b))).toEqual([1, 2, 3, 4, 5, 6, 7]);
+  });
+
   it('ships Colorado CDL practice items with page references inside each section', () => {
     const drafts = validatePracticeItems(cdlDrafts, curriculum, 'CDL drafts');
     expect(drafts.every((i) => i.reviewStatus !== 'reviewed' && i.sourceRef.sourceId === 'co-cdl-2023')).toBe(true);

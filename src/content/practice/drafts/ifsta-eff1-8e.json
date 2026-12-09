@@ -26430,5 +26430,2693 @@
     ],
     "answerId": "c",
     "explanation": "LCES is a situational awareness technique: Lookouts, Communications, Escape Routes and Safety Zones."
+  },
+  {
+    "id": "ff1-ch15-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 757"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the fire service mean by \"loss control\"?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Insurance paperwork"
+      },
+      {
+        "id": "b",
+        "text": "Activities before, during and after a fire to minimize losses to property"
+      },
+      {
+        "id": "c",
+        "text": "Reducing staffing costs"
+      },
+      {
+        "id": "d",
+        "text": "Controlling fire spread only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Loss control covers actions that minimize property losses before, during and after a fire."
+  },
+  {
+    "id": "ff1-ch15-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 757"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What causes primary damage at a structure fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire and smoke"
+      },
+      {
+        "id": "b",
+        "text": "Hose streams"
+      },
+      {
+        "id": "c",
+        "text": "Ventilation"
+      },
+      {
+        "id": "d",
+        "text": "Forcible entry"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Primary damage comes from fire and smoke; secondary damage comes from suppression and later weather or vandalism."
+  },
+  {
+    "id": "ff1-ch15-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 757"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of secondary damage?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Charring"
+      },
+      {
+        "id": "b",
+        "text": "Smoke staining"
+      },
+      {
+        "id": "c",
+        "text": "Melted plastics"
+      },
+      {
+        "id": "d",
+        "text": "Damage from forcible entry, ventilation or hose streams"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Suppression activities such as forcible entry and water cause secondary damage, as do weather and vandalism afterward."
+  },
+  {
+    "id": "ff1-ch15-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 758"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which activity is part of overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Initial fire attack"
+      },
+      {
+        "id": "b",
+        "text": "Searching for and extinguishing hidden or remaining fire"
+      },
+      {
+        "id": "c",
+        "text": "Size-up"
+      },
+      {
+        "id": "d",
+        "text": "Laying supply lines"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Overhaul searches for hidden fire, makes the building safe and preserves the scene for investigation."
+  },
+  {
+    "id": "ff1-ch15-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 758"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who should authorize when overhaul begins?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any firefighter"
+      },
+      {
+        "id": "b",
+        "text": "The IC and the lead fire investigator"
+      },
+      {
+        "id": "c",
+        "text": "The building owner"
+      },
+      {
+        "id": "d",
+        "text": "Dispatch"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The IC and lead investigator decide when overhaul starts."
+  },
+  {
+    "id": "ff1-ch15-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 758"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are carryalls, buckets and tubs used for during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cutting walls"
+      },
+      {
+        "id": "b",
+        "text": "Opening ceilings"
+      },
+      {
+        "id": "c",
+        "text": "Carrying debris or holding water for immersing smoldering material"
+      },
+      {
+        "id": "d",
+        "text": "Ventilation"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "These containers carry debris and hold water for soaking smoldering items."
+  },
+  {
+    "id": "ff1-ch15-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 758"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should SCBA be worn until overhaul is complete?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To hide your face"
+      },
+      {
+        "id": "b",
+        "text": "Smoldering materials still produce toxic gases such as CO and HCN"
+      },
+      {
+        "id": "c",
+        "text": "It's warmer"
+      },
+      {
+        "id": "d",
+        "text": "For radio use"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Incomplete combustion produces carbon monoxide, hydrogen cyanide and carcinogenic particulates during overhaul."
+  },
+  {
+    "id": "ff1-ch15-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 759"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is described as a preventable cause of injury during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wind"
+      },
+      {
+        "id": "b",
+        "text": "Darkness"
+      },
+      {
+        "id": "c",
+        "text": "Rain"
+      },
+      {
+        "id": "d",
+        "text": "Fatigue"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Exhausted firefighters are more prone to injury; overhaul crews should be rested."
+  },
+  {
+    "id": "ff1-ch15-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 759"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What hoseline is typically used during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "5 in supply"
+      },
+      {
+        "id": "b",
+        "text": "Booster reel only"
+      },
+      {
+        "id": "c",
+        "text": "1.5 or 1.75 in attack line"
+      },
+      {
+        "id": "d",
+        "text": "Master stream"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Charged 1.5 or 1.75 in lines are typically used in case of rekindle."
+  },
+  {
+    "id": "ff1-ch15-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 760"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an indicator of possible loss of structural integrity?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clean walls"
+      },
+      {
+        "id": "b",
+        "text": "Spalling concrete and weakened floors"
+      },
+      {
+        "id": "c",
+        "text": "Intact windows"
+      },
+      {
+        "id": "d",
+        "text": "Dry floors"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Spalling concrete, burned joists, sagging trusses and pooled water are warning signs."
+  },
+  {
+    "id": "ff1-ch15-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 760"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is water pooled on upper floors a concern?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It cools too fast"
+      },
+      {
+        "id": "b",
+        "text": "It conducts sound"
+      },
+      {
+        "id": "c",
+        "text": "It adds weight to fire-weakened structures"
+      },
+      {
+        "id": "d",
+        "text": "It reflects heat"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Water adds significant weight to already weakened floors."
+  },
+  {
+    "id": "ff1-ch15-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 760"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which sight indicator may reveal a hidden fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dry walls"
+      },
+      {
+        "id": "b",
+        "text": "Fresh plaster"
+      },
+      {
+        "id": "c",
+        "text": "Discoloration, peeling paint or smoke from cracks"
+      },
+      {
+        "id": "d",
+        "text": "Clean paint"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Discoloration, peeling paint and smoke from cracks indicate hidden fire."
+  },
+  {
+    "id": "ff1-ch15-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 761"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which sound may indicate a hidden fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Silence"
+      },
+      {
+        "id": "b",
+        "text": "Radio static"
+      },
+      {
+        "id": "c",
+        "text": "Popping or cracking of burning materials"
+      },
+      {
+        "id": "d",
+        "text": "Wind"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Popping, cracking and hissing steam can reveal hidden fire."
+  },
+  {
+    "id": "ff1-ch15-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 761"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can a thermal imager miss fires behind some surfaces?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It needs smoke"
+      },
+      {
+        "id": "b",
+        "text": "Battery issues"
+      },
+      {
+        "id": "c",
+        "text": "It's too dark"
+      },
+      {
+        "id": "d",
+        "text": "It only senses surface heat, and reflective or poor-emitting surfaces give misleading images"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Shiny metals, mirrors and low-emissivity glass give misleading images; TIs detect surface heat only."
+  },
+  {
+    "id": "ff1-ch15-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 761"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a TI be used relative to your own senses?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Replace them"
+      },
+      {
+        "id": "b",
+        "text": "Supplement them; when in doubt, open up the member"
+      },
+      {
+        "id": "c",
+        "text": "Only trust TI"
+      },
+      {
+        "id": "d",
+        "text": "Ignore TI"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The TI does not replace your senses; open up members when in doubt."
+  },
+  {
+    "id": "ff1-ch15-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where does structural overhaul typically begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The roof"
+      },
+      {
+        "id": "b",
+        "text": "The area of least damage"
+      },
+      {
+        "id": "c",
+        "text": "The basement always"
+      },
+      {
+        "id": "d",
+        "text": "The area of most severe fire involvement"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Overhaul usually begins where the fire burned most severely."
+  },
+  {
+    "id": "ff1-ch15-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must insulation be checked thoroughly during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's toxic"
+      },
+      {
+        "id": "b",
+        "text": "It can hold hidden fire for long periods"
+      },
+      {
+        "id": "c",
+        "text": "It's flammable gas"
+      },
+      {
+        "id": "d",
+        "text": "It's heavy"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Insulation retains hidden fire; removing it may be needed to extinguish fire within it."
+  },
+  {
+    "id": "ff1-ch15-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In balloon-frame construction, where should crews check for extension?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The attic and basement"
+      },
+      {
+        "id": "b",
+        "text": "Outside walls"
+      },
+      {
+        "id": "c",
+        "text": "Only the roof"
+      },
+      {
+        "id": "d",
+        "text": "Only the fire room"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Balloon framing lets fire travel to the attic and basement."
+  },
+  {
+    "id": "ff1-ch15-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can a wet roll of commercial paper weigh?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 lb"
+      },
+      {
+        "id": "b",
+        "text": "10 lb"
+      },
+      {
+        "id": "c",
+        "text": "A ton (900 kg) or more"
+      },
+      {
+        "id": "d",
+        "text": "50 lb"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Some wet rolls of commercial paper weigh a ton or more and can kill if they fall."
+  },
+  {
+    "id": "ff1-ch15-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the only sure way to extinguish fire in baled materials such as rags or cotton?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Let them burn"
+      },
+      {
+        "id": "b",
+        "text": "Break them apart"
+      },
+      {
+        "id": "c",
+        "text": "Water spray"
+      },
+      {
+        "id": "d",
+        "text": "Cover them"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Baled materials must be broken apart to fully extinguish them."
+  },
+  {
+    "id": "ff1-ch15-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before opening walls during overhaul, what should be done with furnishings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Soak them"
+      },
+      {
+        "id": "b",
+        "text": "Leave them"
+      },
+      {
+        "id": "c",
+        "text": "Move them away or protect them with salvage covers"
+      },
+      {
+        "id": "d",
+        "text": "Throw them out the window"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Move contents or protect them with salvage covers to reduce damage."
+  },
+  {
+    "id": "ff1-ch15-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 763"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should openings in walls and ceilings be neat and planned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's faster"
+      },
+      {
+        "id": "b",
+        "text": "For appearance only"
+      },
+      {
+        "id": "c",
+        "text": "To check for extension while limiting damage and future repair"
+      },
+      {
+        "id": "d",
+        "text": "It's required by OSHA"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Neat openings reduce repair work and show professionalism."
+  },
+  {
+    "id": "ff1-ch15-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 763"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should a firefighter stand when pulling a ceiling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Directly under the area"
+      },
+      {
+        "id": "b",
+        "text": "On a ladder"
+      },
+      {
+        "id": "c",
+        "text": "In another room"
+      },
+      {
+        "id": "d",
+        "text": "Between the area being pulled and the exit, not underneath it"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Stand clear of falling debris, between the area being pulled and the doorway."
+  },
+  {
+    "id": "ff1-ch15-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 764"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are small burning objects often best extinguished during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With foam"
+      },
+      {
+        "id": "b",
+        "text": "By stomping"
+      },
+      {
+        "id": "c",
+        "text": "With a master stream"
+      },
+      {
+        "id": "d",
+        "text": "By submerging them in water, such as a bathtub or sink"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Submerging small burning objects is often more effective than hose streams."
+  },
+  {
+    "id": "ff1-ch15-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 764"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When moving large smoldering items such as mattresses outside, what must firefighters coordinate with?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The media"
+      },
+      {
+        "id": "b",
+        "text": "The utility"
+      },
+      {
+        "id": "c",
+        "text": "Neighbors"
+      },
+      {
+        "id": "d",
+        "text": "The fire investigator's instructions"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Investigators may want items photographed or left in place before removal."
+  },
+  {
+    "id": "ff1-ch15-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 764"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which vehicle items may need removal to check for hidden fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Tires"
+      },
+      {
+        "id": "b",
+        "text": "The engine"
+      },
+      {
+        "id": "c",
+        "text": "Windows only"
+      },
+      {
+        "id": "d",
+        "text": "Floor carpets, seats, ceiling liner, interior trim and insulation"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Carpets, seats, liners, trims and insulation may hide fire in vehicles."
+  },
+  {
+    "id": "ff1-ch15-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 764"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is property conservation also called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overhaul"
+      },
+      {
+        "id": "b",
+        "text": "Size-up"
+      },
+      {
+        "id": "c",
+        "text": "Exposure protection"
+      },
+      {
+        "id": "d",
+        "text": "Salvage"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Property conservation is also called salvage."
+  },
+  {
+    "id": "ff1-ch15-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 765"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which salvage cover type is lightweight and economical but may melt on hot objects?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Canvas"
+      },
+      {
+        "id": "b",
+        "text": "Wool"
+      },
+      {
+        "id": "c",
+        "text": "Steel"
+      },
+      {
+        "id": "d",
+        "text": "Vinyl"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Vinyl covers are light and practical but may melt or tear."
+  },
+  {
+    "id": "ff1-ch15-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 766"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a carryall used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ventilation"
+      },
+      {
+        "id": "b",
+        "text": "Search"
+      },
+      {
+        "id": "c",
+        "text": "Catching debris, carrying debris and serving as a basin for smoldering objects"
+      },
+      {
+        "id": "d",
+        "text": "Cutting"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Carryalls catch and carry debris and hold water for soaking."
+  },
+  {
+    "id": "ff1-ch15-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 766"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do floor runners do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hold hose"
+      },
+      {
+        "id": "b",
+        "text": "Remove water"
+      },
+      {
+        "id": "c",
+        "text": "Mark exits"
+      },
+      {
+        "id": "d",
+        "text": "Protect flooring during overhaul"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Floor runners protect floors from damage during overhaul operations."
+  },
+  {
+    "id": "ff1-ch15-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 766"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is one of the easiest and fastest ways to remove standing water?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water vacuums"
+      },
+      {
+        "id": "b",
+        "text": "Buckets"
+      },
+      {
+        "id": "c",
+        "text": "Mops"
+      },
+      {
+        "id": "d",
+        "text": "Fans"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Water vacuums are among the fastest ways to remove water."
+  },
+  {
+    "id": "ff1-ch15-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 766"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What warning applies to using electrical salvage equipment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ground it in water"
+      },
+      {
+        "id": "b",
+        "text": "Use caution operating electrical equipment near standing water"
+      },
+      {
+        "id": "c",
+        "text": "Never use it"
+      },
+      {
+        "id": "d",
+        "text": "Use near standing water freely"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Electrical equipment near standing water poses a shock hazard."
+  },
+  {
+    "id": "ff1-ch15-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 767"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the main advantage of the one-firefighter rolled salvage cover?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It never tears"
+      },
+      {
+        "id": "b",
+        "text": "It's waterproof"
+      },
+      {
+        "id": "c",
+        "text": "It's lighter"
+      },
+      {
+        "id": "d",
+        "text": "One person can quickly unroll it across the top of an object"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A single firefighter can rapidly unroll a rolled cover over an object."
+  },
+  {
+    "id": "ff1-ch15-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 768"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the balloon throw?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A hose roll"
+      },
+      {
+        "id": "b",
+        "text": "A ladder carry"
+      },
+      {
+        "id": "c",
+        "text": "A rope throw"
+      },
+      {
+        "id": "d",
+        "text": "A two-firefighter method that traps air under a salvage cover so it floats into place"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The balloon throw pockets air so the cover parachutes over the item."
+  },
+  {
+    "id": "ff1-ch15-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 768"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When do salvage operations begin and end?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only during overhaul"
+      },
+      {
+        "id": "b",
+        "text": "Only after investigation"
+      },
+      {
+        "id": "c",
+        "text": "After the fire is out until overhaul"
+      },
+      {
+        "id": "d",
+        "text": "Upon arrival until the last unit leaves"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Salvage begins on arrival and continues until the last unit leaves."
+  },
+  {
+    "id": "ff1-ch15-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 768"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who decides whether to delay fire suppression to remove valuable contents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any firefighter"
+      },
+      {
+        "id": "b",
+        "text": "Investigator"
+      },
+      {
+        "id": "c",
+        "text": "Owner"
+      },
+      {
+        "id": "d",
+        "text": "The IC"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The IC makes any decision about delaying suppression for salvage."
+  },
+  {
+    "id": "ff1-ch15-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 769"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common method of protecting contents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Soak them"
+      },
+      {
+        "id": "b",
+        "text": "Throw them outside"
+      },
+      {
+        "id": "c",
+        "text": "Remove all contents"
+      },
+      {
+        "id": "d",
+        "text": "Leave them in the room and cover them with salvage covers"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Contents are usually grouped and covered in place."
+  },
+  {
+    "id": "ff1-ch15-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 769"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When grouping furniture in a room for salvage, where should it be placed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the center of the room"
+      },
+      {
+        "id": "b",
+        "text": "Outside"
+      },
+      {
+        "id": "c",
+        "text": "In the hallway"
+      },
+      {
+        "id": "d",
+        "text": "Against the walls"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Furniture is grouped in the center of the room where possible."
+  },
+  {
+    "id": "ff1-ch15-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 769"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why place a tall object at the end of a bed when grouping items?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To create a high point so water runs off the cover"
+      },
+      {
+        "id": "b",
+        "text": "For balance"
+      },
+      {
+        "id": "c",
+        "text": "To hide it"
+      },
+      {
+        "id": "d",
+        "text": "To block windows"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A high point lets water run off instead of pooling."
+  },
+  {
+    "id": "ff1-ch15-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 769"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can removing contents from a structure interfere with fire operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's slow"
+      },
+      {
+        "id": "b",
+        "text": "It's illegal"
+      },
+      {
+        "id": "c",
+        "text": "It's noisy"
+      },
+      {
+        "id": "d",
+        "text": "Opening doors and windows can disrupt suppression and change the flow path"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Opening doors and windows can interfere with the flow path and ventilation."
+  },
+  {
+    "id": "ff1-ch15-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 770"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is salvage difficult in commercial occupancies?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They're small"
+      },
+      {
+        "id": "b",
+        "text": "Large stocks and shelving to the ceiling make contents hard to cover"
+      },
+      {
+        "id": "c",
+        "text": "They have no doors"
+      },
+      {
+        "id": "d",
+        "text": "They lack water"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "High shelving and large stock make covering difficult."
+  },
+  {
+    "id": "ff1-ch15-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 770"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can be used to remove water from a building?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Scuppers, chutes, drains and removing toilet fixtures"
+      },
+      {
+        "id": "b",
+        "text": "Closing windows"
+      },
+      {
+        "id": "c",
+        "text": "Fans only"
+      },
+      {
+        "id": "d",
+        "text": "Foam"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Water can be removed through sanitary piping, scuppers, chutes, cleared drains and removed toilets."
+  },
+  {
+    "id": "ff1-ch15-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 770"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a catchall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A pump"
+      },
+      {
+        "id": "b",
+        "text": "A rope bag"
+      },
+      {
+        "id": "c",
+        "text": "A drain"
+      },
+      {
+        "id": "d",
+        "text": "A salvage cover laid on the floor with rolled edges to hold water"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A catchall is a salvage cover with rolled edges that temporarily holds water."
+  },
+  {
+    "id": "ff1-ch15-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 770"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How many firefighters are usually needed to construct a catchall?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Five"
+      },
+      {
+        "id": "b",
+        "text": "Ten"
+      },
+      {
+        "id": "c",
+        "text": "One"
+      },
+      {
+        "id": "d",
+        "text": "Two"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Two firefighters are usually needed."
+  },
+  {
+    "id": "ff1-ch15-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 771"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why use disposable rolled plastic sheeting for large areas?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's reusable"
+      },
+      {
+        "id": "b",
+        "text": "It's stronger"
+      },
+      {
+        "id": "c",
+        "text": "It's heavier"
+      },
+      {
+        "id": "d",
+        "text": "It can be cut to size, eliminating the need to splice covers"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Rolled plastic saves time and eliminates splicing and leaks."
+  },
+  {
+    "id": "ff1-ch15-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 771"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are doors and windows covered after suppression?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To prevent further damage from weather and trespassers"
+      },
+      {
+        "id": "b",
+        "text": "To ventilate"
+      },
+      {
+        "id": "c",
+        "text": "For appearance"
+      },
+      {
+        "id": "d",
+        "text": "To keep smoke in"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Openings are covered with plywood, OSB or plastic to protect against weather and trespassers."
+  },
+  {
+    "id": "ff1-ch15-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 772"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Openings cut in floors over basements should be covered with what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lumber or thick plywood that supports a fully equipped responder"
+      },
+      {
+        "id": "b",
+        "text": "Plastic"
+      },
+      {
+        "id": "c",
+        "text": "Tarps"
+      },
+      {
+        "id": "d",
+        "text": "Cardboard"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Floor openings need lumber or thick plywood strong enough to support a responder."
+  },
+  {
+    "id": "ff1-ch15-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 772"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are canvas salvage covers typically cleaned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rinsed with a hose and scrubbed with a broom"
+      },
+      {
+        "id": "b",
+        "text": "With gasoline"
+      },
+      {
+        "id": "c",
+        "text": "Dry cleaned"
+      },
+      {
+        "id": "d",
+        "text": "Machine washed"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Canvas covers are usually wetted and scrubbed with a broom, using detergent for heavy soil."
+  },
+  {
+    "id": "ff1-ch15-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 772"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must canvas salvage covers be dry before folding?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To save space"
+      },
+      {
+        "id": "b",
+        "text": "To keep color"
+      },
+      {
+        "id": "c",
+        "text": "To prevent mildew and rot"
+      },
+      {
+        "id": "d",
+        "text": "For weight"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Damp canvas mildews and rots."
+  },
+  {
+    "id": "ff1-ch15-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 772"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why shouldn't canvas covers be allowed to dry while dirty?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They tear"
+      },
+      {
+        "id": "b",
+        "text": "They shrink"
+      },
+      {
+        "id": "c",
+        "text": "They smell"
+      },
+      {
+        "id": "d",
+        "text": "Carbon and ash stains can set into the canvas"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Letting dirty covers dry can set carbon and ash stains."
+  },
+  {
+    "id": "ff1-ch15-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 772"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which salvage cover type can be folded wet without mildew?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cotton"
+      },
+      {
+        "id": "b",
+        "text": "Synthetic"
+      },
+      {
+        "id": "c",
+        "text": "Wool"
+      },
+      {
+        "id": "d",
+        "text": "Canvas"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Synthetic covers may be folded wet."
+  },
+  {
+    "id": "ff1-ch15-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 773"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are salvage covers inspected for holes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By smell"
+      },
+      {
+        "id": "b",
+        "text": "Firefighters pass the cover overhead and look for light showing through"
+      },
+      {
+        "id": "c",
+        "text": "By filling with water"
+      },
+      {
+        "id": "d",
+        "text": "By weighing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Light shows through even small holes when the cover is passed overhead."
+  },
+  {
+    "id": "ff1-ch15-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 773"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How are holes in vinyl covers marked?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chalk"
+      },
+      {
+        "id": "b",
+        "text": "Tape"
+      },
+      {
+        "id": "c",
+        "text": "Paint"
+      },
+      {
+        "id": "d",
+        "text": "Marking pen"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Mark canvas with chalk and vinyl with a marking pen."
+  },
+  {
+    "id": "ff1-ch15-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 773"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who is responsible for preserving evidence at a fire scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "All fire officers and firefighters"
+      },
+      {
+        "id": "b",
+        "text": "Police only"
+      },
+      {
+        "id": "c",
+        "text": "The owner"
+      },
+      {
+        "id": "d",
+        "text": "Only investigators"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Preserving evidence is the responsibility of all fire officers and firefighters."
+  },
+  {
+    "id": "ff1-ch15-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 773"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the first step in establishing the chain of custody?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Court testimony"
+      },
+      {
+        "id": "b",
+        "text": "Photographs"
+      },
+      {
+        "id": "c",
+        "text": "Lab testing"
+      },
+      {
+        "id": "d",
+        "text": "Scene security"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Scene security is the first step in the chain of custody."
+  },
+  {
+    "id": "ff1-ch15-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 773"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When might an air-purifying respirator be used instead of SCBA at a post-fire scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never"
+      },
+      {
+        "id": "b",
+        "text": "During attack"
+      },
+      {
+        "id": "c",
+        "text": "Always"
+      },
+      {
+        "id": "d",
+        "text": "When oxygen levels are in an acceptable range"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "SCBA is best; an APR with chemical cartridges may be used if oxygen levels are acceptable."
+  },
+  {
+    "id": "ff1-ch15-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 774"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the difference between area of origin and point of origin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Area is the general location; point is the precise location where the fire began"
+      },
+      {
+        "id": "b",
+        "text": "Area is the room with most damage"
+      },
+      {
+        "id": "c",
+        "text": "They're the same"
+      },
+      {
+        "id": "d",
+        "text": "Point is larger"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The area of origin contains the precise point of origin."
+  },
+  {
+    "id": "ff1-ch15-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 774"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Until ordered otherwise, what should happen to debris near the area of origin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bag it"
+      },
+      {
+        "id": "b",
+        "text": "Wet it down heavily"
+      },
+      {
+        "id": "c",
+        "text": "Leave it in place"
+      },
+      {
+        "id": "d",
+        "text": "Shovel it out"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Debris should remain in place until ordered moved."
+  },
+  {
+    "id": "ff1-ch15-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 774"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are first-in reports important?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They're optional"
+      },
+      {
+        "id": "b",
+        "text": "They are legal documents that record what responders saw and may be reviewed in court"
+      },
+      {
+        "id": "c",
+        "text": "They track overtime"
+      },
+      {
+        "id": "d",
+        "text": "They're for training"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "First-in reports are legal documents that help investigators and you in court."
+  },
+  {
+    "id": "ff1-ch15-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 775"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might the area with the most damage not be the area of origin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ventilation or high heat release fuels can cause more damage elsewhere"
+      },
+      {
+        "id": "b",
+        "text": "Damage is random"
+      },
+      {
+        "id": "c",
+        "text": "Fire always starts in the corner"
+      },
+      {
+        "id": "d",
+        "text": "Investigators move it"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Heavy damage near a vent or high-HRR fuel may not be where the fire started."
+  },
+  {
+    "id": "ff1-ch15-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 775"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should firefighters do if the area of origin cannot be determined?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clean up"
+      },
+      {
+        "id": "b",
+        "text": "Delay further overhaul beyond locating and extinguishing fires, protect the scene and request an investigator"
+      },
+      {
+        "id": "c",
+        "text": "Overhaul fully"
+      },
+      {
+        "id": "d",
+        "text": "Leave"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Delay further overhaul and request a thorough investigation."
+  },
+  {
+    "id": "ff1-ch15-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 775"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an early fire scene security measure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Restricting access to the scene"
+      },
+      {
+        "id": "b",
+        "text": "Opening the building"
+      },
+      {
+        "id": "c",
+        "text": "Removing debris"
+      },
+      {
+        "id": "d",
+        "text": "Inviting the public"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Restrict access, protect evidence and minimize destructive activities."
+  },
+  {
+    "id": "ff1-ch15-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 776"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far should the perimeter be established for an explosion?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1.5 times the distance from the farthest piece of debris"
+      },
+      {
+        "id": "b",
+        "text": "100 ft"
+      },
+      {
+        "id": "c",
+        "text": "At the debris line"
+      },
+      {
+        "id": "d",
+        "text": "At the property line"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Explosion perimeters are set at 1.5 times the distance to the farthest debris."
+  },
+  {
+    "id": "ff1-ch15-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 776"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why make the initial perimeter larger than necessary?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To look busy"
+      },
+      {
+        "id": "b",
+        "text": "For parking"
+      },
+      {
+        "id": "c",
+        "text": "For the media"
+      },
+      {
+        "id": "d",
+        "text": "It can always be made smaller; enlarging it later is harder"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A perimeter is easier to shrink than to expand."
+  },
+  {
+    "id": "ff1-ch15-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 776"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is commonly used to mark a perimeter?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chalk"
+      },
+      {
+        "id": "b",
+        "text": "Hose"
+      },
+      {
+        "id": "c",
+        "text": "Rope, traffic cones, A-frame barricades or barrier tape"
+      },
+      {
+        "id": "d",
+        "text": "Salvage covers"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Rope, cones, barricades and barrier tape make perimeters visible."
+  },
+  {
+    "id": "ff1-ch15-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 776"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What procedure do investigators commonly use at a secured scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No records"
+      },
+      {
+        "id": "b",
+        "text": "Allow free access"
+      },
+      {
+        "id": "c",
+        "text": "Keep a log of all persons entering and leaving the perimeter"
+      },
+      {
+        "id": "d",
+        "text": "Remove all evidence"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A log documents everyone who enters or leaves."
+  },
+  {
+    "id": "ff1-ch15-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 777"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After the fire is out and the investigation complete, who is the structure turned over to?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire department permanently"
+      },
+      {
+        "id": "b",
+        "text": "Neighbors"
+      },
+      {
+        "id": "c",
+        "text": "Media"
+      },
+      {
+        "id": "d",
+        "text": "The owner/occupant or law enforcement officials"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The scene is secured and turned over to the owner/occupant or law enforcement."
+  },
+  {
+    "id": "ff1-ch15-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 777"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should debris be dumped when removing it from the structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Into the street"
+      },
+      {
+        "id": "b",
+        "text": "On sidewalks"
+      },
+      {
+        "id": "c",
+        "text": "In areas not visible to the public, preferably on plastic tarps"
+      },
+      {
+        "id": "d",
+        "text": "Into neighbor's yard"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Dump debris out of public view, ideally on tarps."
+  },
+  {
+    "id": "ff1-ch15-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 777"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why note the time of day and what occupants are wearing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "For weather"
+      },
+      {
+        "id": "b",
+        "text": "Inconsistencies may indicate arson"
+      },
+      {
+        "id": "c",
+        "text": "No reason"
+      },
+      {
+        "id": "d",
+        "text": "For billing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Unusual circumstances, like street clothes at 0300, may be important to investigators."
+  },
+  {
+    "id": "ff1-ch15-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 777"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might arsonists set fires during inclement weather?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's easier to light"
+      },
+      {
+        "id": "b",
+        "text": "The fire department's response may be delayed"
+      },
+      {
+        "id": "c",
+        "text": "Smoke is hidden"
+      },
+      {
+        "id": "d",
+        "text": "Water freezes"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Bad weather can delay the fire department's response."
+  },
+  {
+    "id": "ff1-ch15-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 778"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which observation might indicate an arsonist's attempt to impede firefighters?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Obstructions blocking hydrants, FDCs or access"
+      },
+      {
+        "id": "b",
+        "text": "Lights on"
+      },
+      {
+        "id": "c",
+        "text": "Open doors"
+      },
+      {
+        "id": "d",
+        "text": "Clear streets"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Barriers blocking hydrants, connections or streets may be deliberate."
+  },
+  {
+    "id": "ff1-ch15-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 778"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are trailers in arson investigation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire trucks"
+      },
+      {
+        "id": "b",
+        "text": "Mobile homes"
+      },
+      {
+        "id": "c",
+        "text": "Hose lays"
+      },
+      {
+        "id": "d",
+        "text": "Combustible materials used to spread fire from one area to another"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Trailers are materials like rolled rags or ignitable liquids used to spread fire."
+  },
+  {
+    "id": "ff1-ch15-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 778"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What abnormal fire behavior when water is applied may indicate accelerants?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smoke turning white"
+      },
+      {
+        "id": "b",
+        "text": "Fire going out"
+      },
+      {
+        "id": "c",
+        "text": "Steam"
+      },
+      {
+        "id": "d",
+        "text": "Flashbacks, reignition or increased intensity"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Flashbacks, rekindles and spreading when water is applied may indicate accelerants."
+  },
+  {
+    "id": "ff1-ch15-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 779"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should firefighters do on finding fragments of glass, containers or devices that may be incendiary?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Collect them"
+      },
+      {
+        "id": "b",
+        "text": "Wash them"
+      },
+      {
+        "id": "c",
+        "text": "Throw them away"
+      },
+      {
+        "id": "d",
+        "text": "Note them and leave them for investigators"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Incendiary devices leave evidence that must be noted and protected."
+  },
+  {
+    "id": "ff1-ch15-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 779"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which structural alteration may indicate arson?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "New paint"
+      },
+      {
+        "id": "b",
+        "text": "New windows"
+      },
+      {
+        "id": "c",
+        "text": "Clean floors"
+      },
+      {
+        "id": "d",
+        "text": "Removal of plaster or drywall, holes in ceilings, or fire doors secured open"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Alterations that let fire spread quickly are suspicious."
+  },
+  {
+    "id": "ff1-ch15-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 780"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What might the absence of personal possessions, like photos or pets, suggest?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "That preparations were made for a fire"
+      },
+      {
+        "id": "b",
+        "text": "Moving day"
+      },
+      {
+        "id": "c",
+        "text": "Nothing"
+      },
+      {
+        "id": "d",
+        "text": "Normal living"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Missing sentimental items or pets may suggest the fire was planned."
+  },
+  {
+    "id": "ff1-ch15-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 780"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should firefighters check about fire protection systems after a suspicious fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Age only"
+      },
+      {
+        "id": "b",
+        "text": "Evidence of tampering or intentional damage"
+      },
+      {
+        "id": "c",
+        "text": "Paint color"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Note tampering with detection, suppression or intrusion systems."
+  },
+  {
+    "id": "ff1-ch15-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 780"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who should be stationed with evidence that can't be processed right away?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nobody"
+      },
+      {
+        "id": "b",
+        "text": "The owner"
+      },
+      {
+        "id": "c",
+        "text": "A neighbor"
+      },
+      {
+        "id": "d",
+        "text": "A firefighter or investigator"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Someone should stay with evidence that may be damaged by traffic or operations."
+  },
+  {
+    "id": "ff1-ch15-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should footprints and tire marks at the scene be protected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Walk over them"
+      },
+      {
+        "id": "b",
+        "text": "Ignore"
+      },
+      {
+        "id": "c",
+        "text": "Hose them off"
+      },
+      {
+        "id": "d",
+        "text": "Cover them with cardboard boxes"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Cardboard boxes placed over prints protect them for photographs or casts."
+  },
+  {
+    "id": "ff1-ch15-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done to protect partially burned papers in a furnace or fireplace?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Close dampers and openings"
+      },
+      {
+        "id": "b",
+        "text": "Burn them"
+      },
+      {
+        "id": "c",
+        "text": "Spray them"
+      },
+      {
+        "id": "d",
+        "text": "Remove them"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Closing dampers protects papers from air flow that could disturb them."
+  },
+  {
+    "id": "ff1-ch15-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if you handle, move or gather evidence?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nothing"
+      },
+      {
+        "id": "b",
+        "text": "You become part of the chain of custody and must document your actions"
+      },
+      {
+        "id": "c",
+        "text": "You're fined"
+      },
+      {
+        "id": "d",
+        "text": "It's destroyed"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Handling evidence makes you part of the chain of custody; document everything."
+  },
+  {
+    "id": "ff1-ch15-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of field reduction of contaminants?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Train recruits"
+      },
+      {
+        "id": "b",
+        "text": "Prevent contaminating the apparatus and yourself with carcinogens"
+      },
+      {
+        "id": "c",
+        "text": "Save water"
+      },
+      {
+        "id": "d",
+        "text": "Speed up overhaul"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Field reduction removes soot and particulates before leaving the scene."
+  },
+  {
+    "id": "ff1-ch15-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a recommended field reduction step before leaving the scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Skip it"
+      },
+      {
+        "id": "b",
+        "text": "Wear turnouts into the cab"
+      },
+      {
+        "id": "c",
+        "text": "Rinse PPE with a hoseline, remove turnout gear and bag contaminated equipment"
+      },
+      {
+        "id": "d",
+        "text": "Shake off soot inside"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Brush and rinse PPE, remove gear, wash exposed skin and bag contaminated equipment."
+  },
+  {
+    "id": "ff1-ch15-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After returning to the station, what should firefighters do first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shower immediately, then clean gear and apparatus"
+      },
+      {
+        "id": "b",
+        "text": "Sleep"
+      },
+      {
+        "id": "c",
+        "text": "Eat"
+      },
+      {
+        "id": "d",
+        "text": "Cook"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Shower immediately and clean gear and apparatus interiors afterward."
   }
 ]

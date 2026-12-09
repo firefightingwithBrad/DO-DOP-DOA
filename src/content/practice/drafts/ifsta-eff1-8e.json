@@ -23166,5 +23166,3269 @@
     ],
     "answerId": "a",
     "explanation": "The breakover point is where the stream loses velocity and falls into showers."
+  },
+  {
+    "id": "ff1-ch14-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 687"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is the most common method of extinguishing fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Chemical flame inhibition"
+      },
+      {
+        "id": "b",
+        "text": "Cooling with water (temperature reduction)"
+      },
+      {
+        "id": "c",
+        "text": "Oxygen exclusion"
+      },
+      {
+        "id": "d",
+        "text": "Fuel removal"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Reducing temperature by cooling with water is the most common extinguishing method."
+  },
+  {
+    "id": "ff1-ch14-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 687"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Cooling is the most effective method for which kind of fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flammable gas fires"
+      },
+      {
+        "id": "b",
+        "text": "Electrical fires"
+      },
+      {
+        "id": "c",
+        "text": "Smoldering fires"
+      },
+      {
+        "id": "d",
+        "text": "Metal fires"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Cooling with water is most effective on smoldering fires."
+  },
+  {
+    "id": "ff1-ch14-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 688"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does water have its greatest cooling effect when it vaporizes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steam is cold"
+      },
+      {
+        "id": "b",
+        "text": "Vaporizing absorbs about five times more energy than heating water to its boiling point"
+      },
+      {
+        "id": "c",
+        "text": "It smothers the fire"
+      },
+      {
+        "id": "d",
+        "text": "Steam is heavier"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Water absorbs far more energy turning to steam than it does warming to boiling."
+  },
+  {
+    "id": "ff1-ch14-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 688"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a benefit of cooling burning gases in the upper layer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Raises the neutral plane only"
+      },
+      {
+        "id": "b",
+        "text": "Adds oxygen"
+      },
+      {
+        "id": "c",
+        "text": "Increases pyrolysis"
+      },
+      {
+        "id": "d",
+        "text": "Reduces radiant heat and the potential for flashover"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Cooling the gas layer limits flaming, slows pyrolysis, reduces radiant heat and reduces flashover potential."
+  },
+  {
+    "id": "ff1-ch14-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 689"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When might fire be allowed to burn rather than be extinguished?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When runoff from extinguishment would harm the environment"
+      },
+      {
+        "id": "b",
+        "text": "Never"
+      },
+      {
+        "id": "c",
+        "text": "Only in winter"
+      },
+      {
+        "id": "d",
+        "text": "Always for vehicles"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Allowing a fire to burn can be the best option to protect the environment from contaminated runoff."
+  },
+  {
+    "id": "ff1-ch14-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 689"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of fuel removal?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Using dry chemical"
+      },
+      {
+        "id": "b",
+        "text": "Closing a valve that supplies a flammable gas"
+      },
+      {
+        "id": "c",
+        "text": "Applying a foam blanket"
+      },
+      {
+        "id": "d",
+        "text": "Cooling with fog"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fuel is removed by stopping flow, closing valves, moving solid fuels or protecting exposures."
+  },
+  {
+    "id": "ff1-ch14-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 689"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is oxygen exclusion ineffective on materials such as ammonium nitrate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are too cold"
+      },
+      {
+        "id": "b",
+        "text": "They are self-oxidizing and supply their own oxygen"
+      },
+      {
+        "id": "c",
+        "text": "They are liquids"
+      },
+      {
+        "id": "d",
+        "text": "They are wet"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Oxygen exclusion doesn't work on self-oxidizing materials."
+  },
+  {
+    "id": "ff1-ch14-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 690"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are chemical flame inhibitors not effective on smoldering fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They need water"
+      },
+      {
+        "id": "b",
+        "text": "They interrupt the chemical chain reaction but provide no cooling"
+      },
+      {
+        "id": "c",
+        "text": "They are too cold"
+      },
+      {
+        "id": "d",
+        "text": "They add fuel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Dry chemicals and halogenated agents stop flaming but don't cool smoldering fuel."
+  },
+  {
+    "id": "ff1-ch14-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 691"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which observation shows that fire control efforts are working?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rising temperatures"
+      },
+      {
+        "id": "b",
+        "text": "Increased flame"
+      },
+      {
+        "id": "c",
+        "text": "Smoke color changing from darker to lighter and reduced smoke volume"
+      },
+      {
+        "id": "d",
+        "text": "Darker, faster smoke"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Signs include reduced flame, reduced smoke, lighter smoke color and lower temperature."
+  },
+  {
+    "id": "ff1-ch14-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 691"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When advancing hose into a structure, where should firefighters be positioned to help move the line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At each 90-degree turn"
+      },
+      {
+        "id": "b",
+        "text": "At the pump"
+      },
+      {
+        "id": "c",
+        "text": "Outside only"
+      },
+      {
+        "id": "d",
+        "text": "Only at the nozzle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A firefighter at each 90-degree turn helps advance hose."
+  },
+  {
+    "id": "ff1-ch14-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 731"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should units working near the fire line work from the burned side?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It provides a safe refuge and escape"
+      },
+      {
+        "id": "b",
+        "text": "It's faster"
+      },
+      {
+        "id": "c",
+        "text": "It has more fuel"
+      },
+      {
+        "id": "d",
+        "text": "It's cooler"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Work from the burned side and always have an escape route."
+  },
+  {
+    "id": "ff1-ch14-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 732"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a nonfire hazard at ground cover fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Elevators"
+      },
+      {
+        "id": "b",
+        "text": "Standpipes"
+      },
+      {
+        "id": "c",
+        "text": "Sprinklers"
+      },
+      {
+        "id": "d",
+        "text": "Electrified fences and downed power lines"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hazards include unstable trees, animals, insects, temperature extremes, electrified fences and power lines."
+  },
+  {
+    "id": "ff1-ch14-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 732"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should you do if your hair stands on end during a lightning storm in an open field?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lie flat"
+      },
+      {
+        "id": "b",
+        "text": "Run"
+      },
+      {
+        "id": "c",
+        "text": "Stand under a tree"
+      },
+      {
+        "id": "d",
+        "text": "Drop to your knees and bend forward with hands on thighs; don't lie flat"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Crouch on your knees with hands on thighs; don't lie flat on the ground."
+  },
+  {
+    "id": "ff1-ch14-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 692"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of a transitional attack (resetting the fire)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Exterior water application to change a ventilation-limited fire to a fuel-limited one before interior entry"
+      },
+      {
+        "id": "b",
+        "text": "Searching for victims"
+      },
+      {
+        "id": "c",
+        "text": "Roof ventilation"
+      },
+      {
+        "id": "d",
+        "text": "Overhaul"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A transitional attack applies water from outside, usually through a window or door, to reset the fire before crews enter."
+  },
+  {
+    "id": "ff1-ch14-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 693"
+    },
+    "reviewStatus": "draft",
+    "prompt": "About how long should an exterior water application into a compartment typically take?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Until all smoke stops"
+      },
+      {
+        "id": "b",
+        "text": "15 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Less than 30 seconds"
+      },
+      {
+        "id": "d",
+        "text": "5 minutes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Exterior application to cool the compartment should typically take less than 30 seconds."
+  },
+  {
+    "id": "ff1-ch14-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 693"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If in doubt, when should interior crews enter during an exterior attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "During the attack from the opposite side"
+      },
+      {
+        "id": "b",
+        "text": "Immediately"
+      },
+      {
+        "id": "c",
+        "text": "Not until exterior water application ends"
+      },
+      {
+        "id": "d",
+        "text": "Before the attack begins"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "When in doubt, do not enter until exterior water application ends."
+  },
+  {
+    "id": "ff1-ch14-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 694"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should the nozzle firefighter do just before entry?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Close the nozzle tightly"
+      },
+      {
+        "id": "b",
+        "text": "Turn off the PASS"
+      },
+      {
+        "id": "c",
+        "text": "Remove the SCBA"
+      },
+      {
+        "id": "d",
+        "text": "Bleed air, open the nozzle fully to check flow, check pattern and remove kinks"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Bleed air, confirm flow and pattern, and make sure the line is kink free."
+  },
+  {
+    "id": "ff1-ch14-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 695"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which fires should be extinguished before advancing into a structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fires in the exit path, such as soffits, overhangs and entry points"
+      },
+      {
+        "id": "b",
+        "text": "Fires in the basement"
+      },
+      {
+        "id": "c",
+        "text": "Only the main fire"
+      },
+      {
+        "id": "d",
+        "text": "Fires on the roof"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fires that threaten the exit path, such as soffits, cornices and entry points, are knocked down before advancing."
+  },
+  {
+    "id": "ff1-ch14-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 695"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fast air in at the bottom of a doorway and smoke out the top indicate what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire is out"
+      },
+      {
+        "id": "b",
+        "text": "An active, ventilation-controlled fire"
+      },
+      {
+        "id": "c",
+        "text": "Normal conditions"
+      },
+      {
+        "id": "d",
+        "text": "A gas leak"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Air rushing in low and smoke pushing out high indicate an active fire that the door opening is feeding."
+  },
+  {
+    "id": "ff1-ch14-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 695"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should crews do on high, turbulent smoke with a low neutral plane at a doorway?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove the door"
+      },
+      {
+        "id": "b",
+        "text": "Cool the gas layer, don't enter, and close the door or retreat if necessary"
+      },
+      {
+        "id": "c",
+        "text": "Open more windows"
+      },
+      {
+        "id": "d",
+        "text": "Enter immediately"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "These are preflashover signs; cool the gases, control the door and retreat if needed."
+  },
+  {
+    "id": "ff1-ch14-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 696"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to UL research, what is true about attack position?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The \"attack from the unburned side\" rule does not apply; apply water as quickly as possible"
+      },
+      {
+        "id": "b",
+        "text": "Only attack from the roof"
+      },
+      {
+        "id": "c",
+        "text": "Always attack from the unburned side"
+      },
+      {
+        "id": "d",
+        "text": "Wait for ventilation first"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "UL found that water should be applied as quickly as possible; the unburned-side rule doesn't hold."
+  },
+  {
+    "id": "ff1-ch14-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 696"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should crews use the wind during fire attack when possible?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Attack into the wind"
+      },
+      {
+        "id": "b",
+        "text": "Wait for calm"
+      },
+      {
+        "id": "c",
+        "text": "Ignore it"
+      },
+      {
+        "id": "d",
+        "text": "Attack with the wind at their backs"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Attacking with the wind at your back reduces exposure to heat and smoke."
+  },
+  {
+    "id": "ff1-ch14-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 697"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is the hot gas layer dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smoke is fuel and can transition to rollover, flashover or a smoke explosion"
+      },
+      {
+        "id": "b",
+        "text": "It's just smoke"
+      },
+      {
+        "id": "c",
+        "text": "It's cool"
+      },
+      {
+        "id": "d",
+        "text": "It's oxygen"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Smoke is fuel; the gas layer can ignite and radiate heat downward."
+  },
+  {
+    "id": "ff1-ch14-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 697"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can a stream be redirected to cool the fire room from a safer distance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use a fog pattern on the doorway"
+      },
+      {
+        "id": "b",
+        "text": "Aim at the outside wall"
+      },
+      {
+        "id": "c",
+        "text": "Deflect it off a doorframe into the room"
+      },
+      {
+        "id": "d",
+        "text": "Spray the floor"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Deflecting the stream off a doorframe lets crews cool the hot gas layer and fuel from a distance."
+  },
+  {
+    "id": "ff1-ch14-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 697"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is direct fire control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ventilating"
+      },
+      {
+        "id": "b",
+        "text": "Closing doors"
+      },
+      {
+        "id": "c",
+        "text": "Spraying steam"
+      },
+      {
+        "id": "d",
+        "text": "A solid or straight stream applied directly onto the burning fuel"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Direct fire control applies water onto the burning fuels until extinguished."
+  },
+  {
+    "id": "ff1-ch14-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 698"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tactic does NIOSH advise when fire may be in an overhead space?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wait outside only"
+      },
+      {
+        "id": "b",
+        "text": "Position the crew between the nearest exit and the concealed space"
+      },
+      {
+        "id": "c",
+        "text": "Stand under the opening"
+      },
+      {
+        "id": "d",
+        "text": "Open the ceiling with no hoseline"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Keep the crew between the exit and the concealed space, with charged lines ready, and don't let fire get over you."
+  },
+  {
+    "id": "ff1-ch14-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 698"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does indirect fire control do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Uses foam"
+      },
+      {
+        "id": "b",
+        "text": "Applies water directly to fuel"
+      },
+      {
+        "id": "c",
+        "text": "Removes fuel"
+      },
+      {
+        "id": "d",
+        "text": "Flows water into the fire area to create steam, then limits air flow to the compartment"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Indirect attack fills the compartment with steam, which cools the environment; it requires a compartment that can be closed off."
+  },
+  {
+    "id": "ff1-ch14-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 698"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When might indirect fire control be the only option?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On vehicles only"
+      },
+      {
+        "id": "b",
+        "text": "Always"
+      },
+      {
+        "id": "c",
+        "text": "Never"
+      },
+      {
+        "id": "d",
+        "text": "When entry isn't possible due to limited water or staffing"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Indirect attack may be desirable when entry is not possible."
+  },
+  {
+    "id": "ff1-ch14-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 699"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During indirect attack from an interior position, where should firefighters be?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Inside the fire compartment"
+      },
+      {
+        "id": "b",
+        "text": "Outside the compartment, closing the door with a tool after flowing water"
+      },
+      {
+        "id": "c",
+        "text": "Upstairs"
+      },
+      {
+        "id": "d",
+        "text": "On the roof"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Firefighters stay out of the compartment, flow water into the hot gases, then close the door."
+  },
+  {
+    "id": "ff1-ch14-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 699"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In older structures, where are standpipe connections often located?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In corridors or near open stairwells"
+      },
+      {
+        "id": "b",
+        "text": "In protected stairways"
+      },
+      {
+        "id": "c",
+        "text": "On the roof"
+      },
+      {
+        "id": "d",
+        "text": "In the basement only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Older standpipes may be in corridors or near open stairwells; modern ones are usually in protected stairways."
+  },
+  {
+    "id": "ff1-ch14-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 700"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should elevators not be used to take crews to the fire floor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They lack lighting"
+      },
+      {
+        "id": "b",
+        "text": "They're for civilians"
+      },
+      {
+        "id": "c",
+        "text": "Fire can damage elevator controls and strand firefighters or deposit them on the fire floor"
+      },
+      {
+        "id": "d",
+        "text": "They're slow"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Elevators can malfunction and deliver crews into the fire; use them only to staging per SOPs, usually two floors below."
+  },
+  {
+    "id": "ff1-ch14-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 700"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should safe paths into a high-rise fire building be cordoned off?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To slow traffic"
+      },
+      {
+        "id": "b",
+        "text": "To keep the media out"
+      },
+      {
+        "id": "c",
+        "text": "For parking"
+      },
+      {
+        "id": "d",
+        "text": "Falling glass and debris can injure firefighters and cut hoselines"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Glass and debris falling from above can injure personnel and damage hose."
+  },
+  {
+    "id": "ff1-ch14-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 701"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which basement hazard can cause early collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Carpets"
+      },
+      {
+        "id": "b",
+        "text": "Exposed floor joists in unfinished basements and lightweight construction"
+      },
+      {
+        "id": "c",
+        "text": "Concrete walls"
+      },
+      {
+        "id": "d",
+        "text": "Windows"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Unfinished basements expose joists directly to fire, and lightweight construction can fail quickly."
+  },
+  {
+    "id": "ff1-ch14-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 701"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What did UL tests find about floors over basement fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Floors never collapse"
+      },
+      {
+        "id": "b",
+        "text": "Sprinklers always held"
+      },
+      {
+        "id": "c",
+        "text": "Decking burned through first"
+      },
+      {
+        "id": "d",
+        "text": "Supporting joists collapsed before the floor decking burned through"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Joists failed before the decking burned through, so crews above may get no warning."
+  },
+  {
+    "id": "ff1-ch14-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 701"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a thermal imager unreliable for judging floor integrity over a basement fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A TI will not always accurately assess structural integrity"
+      },
+      {
+        "id": "b",
+        "text": "It's too heavy"
+      },
+      {
+        "id": "c",
+        "text": "It needs a ladder"
+      },
+      {
+        "id": "d",
+        "text": "It shows only cold spots"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A TI cannot always tell whether the floor system is structurally sound."
+  },
+  {
+    "id": "ff1-ch14-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 702"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is attacking a basement fire via the interior stairs dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The stairway acts like a chimney for heat, smoke and fire"
+      },
+      {
+        "id": "b",
+        "text": "It's dark"
+      },
+      {
+        "id": "c",
+        "text": "Stairs are narrow"
+      },
+      {
+        "id": "d",
+        "text": "It's slower"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Interior stairs become a flow path and chimney, especially if the basement has exterior ventilation."
+  },
+  {
+    "id": "ff1-ch14-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 702"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what temperature can unprotected steel girders elongate and topple walls?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,000°F (538°C) or more"
+      },
+      {
+        "id": "b",
+        "text": "2,000°F only"
+      },
+      {
+        "id": "c",
+        "text": "212°F"
+      },
+      {
+        "id": "d",
+        "text": "500°F"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Unprotected steel can elongate at temperatures of 1,000°F (538°C) or more."
+  },
+  {
+    "id": "ff1-ch14-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 703"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does interior exposure protection generally involve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Closing doors between the fire and unaffected areas and using tactical ventilation"
+      },
+      {
+        "id": "b",
+        "text": "Applying foam to neighboring buildings"
+      },
+      {
+        "id": "c",
+        "text": "Shutting off water"
+      },
+      {
+        "id": "d",
+        "text": "Removing the roof"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Interior exposure protection closes openings and uses ventilation or PPV to keep smoke out of uninvolved areas."
+  },
+  {
+    "id": "ff1-ch14-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 703"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most likely approach to exterior exposure protection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Applying water spray or foam to the exposure"
+      },
+      {
+        "id": "b",
+        "text": "Moving the fire"
+      },
+      {
+        "id": "c",
+        "text": "Ventilating the exposure"
+      },
+      {
+        "id": "d",
+        "text": "Turning off utilities"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Applying water spray or foam keeps the exposed surface cool."
+  },
+  {
+    "id": "ff1-ch14-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 704"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are most automatic sprinklers designed to do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Vent smoke"
+      },
+      {
+        "id": "b",
+        "text": "Control fire growth and prevent flashover (control mode)"
+      },
+      {
+        "id": "c",
+        "text": "Extinguish every fire"
+      },
+      {
+        "id": "d",
+        "text": "Only sound alarms"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Most sprinkler systems use control mode sprinklers to contain growth and prevent flashover."
+  },
+  {
+    "id": "ff1-ch14-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 704"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is one of the first priorities at a fire in a protected structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Close all doors"
+      },
+      {
+        "id": "b",
+        "text": "Connect a pumper to the FDC"
+      },
+      {
+        "id": "c",
+        "text": "Ventilate the roof"
+      },
+      {
+        "id": "d",
+        "text": "Shut off sprinklers"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Connecting to the fire department connection supplements water supply and pressure to the system."
+  },
+  {
+    "id": "ff1-ch14-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 704"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should a sprinkler system's main control valve be closed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Before entering"
+      },
+      {
+        "id": "b",
+        "text": "On arrival"
+      },
+      {
+        "id": "c",
+        "text": "Only when the fire is under control and the IC orders it"
+      },
+      {
+        "id": "d",
+        "text": "Never"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Closing the valve too early can let the fire grow rapidly."
+  },
+  {
+    "id": "ff1-ch14-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 705"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a firefighter with a radio stay at a closed sprinkler control valve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To record times"
+      },
+      {
+        "id": "b",
+        "text": "To reopen it immediately if needed"
+      },
+      {
+        "id": "c",
+        "text": "To guard it from theft"
+      },
+      {
+        "id": "d",
+        "text": "To drain the system"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A firefighter stationed at the closed valve can reopen it if the fire rekindles."
+  },
+  {
+    "id": "ff1-ch14-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 705"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does an OS&Y valve show it is open?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The threaded stem is visible beyond the yoke"
+      },
+      {
+        "id": "b",
+        "text": "A disk is perpendicular"
+      },
+      {
+        "id": "c",
+        "text": "A light turns green"
+      },
+      {
+        "id": "d",
+        "text": "A window reads OPEN"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "On an outside screw and yoke valve, the visible threaded stem means the valve is open."
+  },
+  {
+    "id": "ff1-ch14-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 705"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a post indicator valve (PIV) show its status?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A flag"
+      },
+      {
+        "id": "b",
+        "text": "A disk"
+      },
+      {
+        "id": "c",
+        "text": "Threaded stem"
+      },
+      {
+        "id": "d",
+        "text": "A window showing OPEN or SHUT"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A PIV has a window showing OPEN or SHUT."
+  },
+  {
+    "id": "ff1-ch14-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 705"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On a PIVA, how is an open valve indicated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The disk is perpendicular to the surrounding plate"
+      },
+      {
+        "id": "b",
+        "text": "The stem is visible"
+      },
+      {
+        "id": "c",
+        "text": "The disk is aligned flat"
+      },
+      {
+        "id": "d",
+        "text": "A window says OPEN"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A PIVA's circular disk stands perpendicular when open and lies aligned when closed."
+  },
+  {
+    "id": "ff1-ch14-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 706"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tools stop water from a single activated sprinkler?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sprinkler tongs, stoppers or wooden wedges"
+      },
+      {
+        "id": "b",
+        "text": "Pike poles"
+      },
+      {
+        "id": "c",
+        "text": "Hose clamps"
+      },
+      {
+        "id": "d",
+        "text": "Spanner wrenches"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sprinkler tongs, stoppers and wooden wedges stop flow from an open head."
+  },
+  {
+    "id": "ff1-ch14-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 706"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who is responsible for turning utilities back on after a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The utility provider"
+      },
+      {
+        "id": "b",
+        "text": "The homeowner only"
+      },
+      {
+        "id": "c",
+        "text": "The IC"
+      },
+      {
+        "id": "d",
+        "text": "The fire department"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Utility providers decide when it's safe to reestablish service."
+  },
+  {
+    "id": "ff1-ch14-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 707"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the primary location for shutting off electrical power to a structure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The electric meter"
+      },
+      {
+        "id": "b",
+        "text": "The breaker in the kitchen"
+      },
+      {
+        "id": "c",
+        "text": "The attic"
+      },
+      {
+        "id": "d",
+        "text": "The utility pole"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The meter is the primary location for shutting off power."
+  },
+  {
+    "id": "ff1-ch14-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 707"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should power to an entire building not always be shut off immediately?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's slow"
+      },
+      {
+        "id": "b",
+        "text": "Elevators, air handling, fire pumps and lighting may be needed"
+      },
+      {
+        "id": "c",
+        "text": "It's illegal"
+      },
+      {
+        "id": "d",
+        "text": "Utilities charge fees"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Power may be needed for fire protection and building systems; shut it off only when ordered."
+  },
+  {
+    "id": "ff1-ch14-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 707"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If lockout/tagout devices aren't available after shutting off power, what should be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Assign a firefighter with a portable radio to stand at the switch"
+      },
+      {
+        "id": "b",
+        "text": "Leave a note"
+      },
+      {
+        "id": "c",
+        "text": "Tape the switch"
+      },
+      {
+        "id": "d",
+        "text": "Nothing"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A firefighter with a radio is assigned at the switch to prevent it from being turned back on."
+  },
+  {
+    "id": "ff1-ch14-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 708"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When do solar panels generate electricity?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Never after shutoff"
+      },
+      {
+        "id": "b",
+        "text": "Whenever there is any light source, natural or artificial"
+      },
+      {
+        "id": "c",
+        "text": "Only in full sun"
+      },
+      {
+        "id": "d",
+        "text": "Only when connected"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "PV panels produce current whenever light reaches them, even moonlight or scene lighting."
+  },
+  {
+    "id": "ff1-ch14-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 708"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What minimum distance does UL research recommend when applying water to solar panel fires with a straight stream from an automatic nozzle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 ft"
+      },
+      {
+        "id": "b",
+        "text": "5 ft"
+      },
+      {
+        "id": "c",
+        "text": "50 ft"
+      },
+      {
+        "id": "d",
+        "text": "15 ft (5 m)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Apply water from at least 15 ft with a straight stream (automatic nozzle) or 20 ft with a smooth bore."
+  },
+  {
+    "id": "ff1-ch14-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 709"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is thermal runaway in lithium-ion batteries?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water reaction"
+      },
+      {
+        "id": "b",
+        "text": "A charging error"
+      },
+      {
+        "id": "c",
+        "text": "A cooling cycle"
+      },
+      {
+        "id": "d",
+        "text": "An exothermic reaction in which rising temperature drives more temperature increases"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "In thermal runaway, heat causes reactions that produce more heat, leading to fires or explosions."
+  },
+  {
+    "id": "ff1-ch14-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 709"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is mercaptan added to natural gas?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To give the odorless gas a distinctive rotten-egg smell"
+      },
+      {
+        "id": "b",
+        "text": "To make it heavier"
+      },
+      {
+        "id": "c",
+        "text": "To cool it"
+      },
+      {
+        "id": "d",
+        "text": "To make it burn"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Natural gas is odorless; mercaptan is added so leaks can be smelled."
+  },
+  {
+    "id": "ff1-ch14-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 709"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Is natural gas lighter or heavier than air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The same"
+      },
+      {
+        "id": "b",
+        "text": "Heavier; it pools"
+      },
+      {
+        "id": "c",
+        "text": "It depends on temperature only"
+      },
+      {
+        "id": "d",
+        "text": "Lighter; it rises and diffuses"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Natural gas (methane) is lighter than air and tends to rise and diffuse."
+  },
+  {
+    "id": "ff1-ch14-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 710"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you close a natural gas meter shutoff valve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Push the tang in"
+      },
+      {
+        "id": "b",
+        "text": "Turn the tang 90 degrees so it is crosswise to the pipe"
+      },
+      {
+        "id": "c",
+        "text": "Close the regulator"
+      },
+      {
+        "id": "d",
+        "text": "Unscrew the meter"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Open means the tang is in line with the pipe; turn it 90 degrees to close."
+  },
+  {
+    "id": "ff1-ch14-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 710"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can natural gas leaking underground be hard to detect?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's heavy"
+      },
+      {
+        "id": "b",
+        "text": "It's toxic"
+      },
+      {
+        "id": "c",
+        "text": "It can lose its odorant in wet soil"
+      },
+      {
+        "id": "d",
+        "text": "It's colorless"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Gas leaking through wet soil can lose its odorant and may need instruments to detect."
+  },
+  {
+    "id": "ff1-ch14-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 710"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does LPG behave compared with air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lighter, rises"
+      },
+      {
+        "id": "b",
+        "text": "Same weight"
+      },
+      {
+        "id": "c",
+        "text": "Disappears"
+      },
+      {
+        "id": "d",
+        "text": "About 1.5 times heavier, sinks to low points"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "LPG is about 1.5 times as heavy as air and settles in low areas."
+  },
+  {
+    "id": "ff1-ch14-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 710"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What flow of fog stream can be used to disperse an LPG vapor cloud?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At least 100 gpm (400 L/min)"
+      },
+      {
+        "id": "b",
+        "text": "1,000 gpm"
+      },
+      {
+        "id": "c",
+        "text": "50 gpm"
+      },
+      {
+        "id": "d",
+        "text": "10 gpm"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A fog stream of at least 100 gpm can disperse unburned LPG vapor."
+  },
+  {
+    "id": "ff1-ch14-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 711"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why use caution touching water pipes in residential structures?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They leak"
+      },
+      {
+        "id": "b",
+        "text": "The electrical ground wire may be connected to the water pipe"
+      },
+      {
+        "id": "c",
+        "text": "They're fragile"
+      },
+      {
+        "id": "d",
+        "text": "They're hot"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The electrical ground may be attached to the water pipe."
+  },
+  {
+    "id": "ff1-ch14-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 711"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the minimum protection recommended for a vehicle fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A master stream"
+      },
+      {
+        "id": "b",
+        "text": "At least two firefighters in full PPE with SCBA and a charged 1.5 in (38 mm) or larger hoseline"
+      },
+      {
+        "id": "c",
+        "text": "One firefighter with an extinguisher"
+      },
+      {
+        "id": "d",
+        "text": "A booster line"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "At least two firefighters with full PPE and SCBA and a charged 1.5 in or larger line are recommended."
+  },
+  {
+    "id": "ff1-ch14-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 712"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can bumpers and hood or trunk struts be dangerous at a vehicle fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heated struts can explode and launch components"
+      },
+      {
+        "id": "b",
+        "text": "They contain fuel"
+      },
+      {
+        "id": "c",
+        "text": "They block access"
+      },
+      {
+        "id": "d",
+        "text": "They burn hot"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Pressurized struts can explode when heated and launch parts; avoid their travel paths."
+  },
+  {
+    "id": "ff1-ch14-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 712"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can a broken fuel line be controlled?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Light it"
+      },
+      {
+        "id": "b",
+        "text": "Ignore it"
+      },
+      {
+        "id": "c",
+        "text": "Crimp it with pliers or plug it"
+      },
+      {
+        "id": "d",
+        "text": "Cut it"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A broken fuel line may be crimped with pliers or plugged with rubber, plastic or wood."
+  },
+  {
+    "id": "ff1-ch14-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 713"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What hoseline is typically used for a passenger vehicle fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A master stream"
+      },
+      {
+        "id": "b",
+        "text": "A booster reel only"
+      },
+      {
+        "id": "c",
+        "text": "One or two 1.5 or 1.75 in handlines"
+      },
+      {
+        "id": "d",
+        "text": "A 5 in supply line"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "One or two 1.5 or 1.75 in handlines can extinguish most passenger vehicle fires; larger vehicles need 2.5 in."
+  },
+  {
+    "id": "ff1-ch14-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 713"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should the handline be positioned at a vehicle fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Uphill of the fire, between the vehicle and exposures"
+      },
+      {
+        "id": "b",
+        "text": "Directly in front of the bumper"
+      },
+      {
+        "id": "c",
+        "text": "Downhill of the fire"
+      },
+      {
+        "id": "d",
+        "text": "Behind the vehicle only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Position uphill to avoid running fuel and between the vehicle and exposures."
+  },
+  {
+    "id": "ff1-ch14-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 713"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what angle should firefighters approach a burning vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "About 45 degrees from the side"
+      },
+      {
+        "id": "b",
+        "text": "From underneath"
+      },
+      {
+        "id": "c",
+        "text": "Straight from the front"
+      },
+      {
+        "id": "d",
+        "text": "Straight from the rear"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Approach at a 45-degree angle to avoid strut and bumper explosions."
+  },
+  {
+    "id": "ff1-ch14-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 714"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During vehicle fire overhaul, which actions are important?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Disconnecting the battery, securing airbags and cooling fuel tanks"
+      },
+      {
+        "id": "b",
+        "text": "Opening fuel lines"
+      },
+      {
+        "id": "c",
+        "text": "Reinflating tires"
+      },
+      {
+        "id": "d",
+        "text": "Removing the engine"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Overhaul includes disconnecting the battery, securing airbags and cooling fuel tanks."
+  },
+  {
+    "id": "ff1-ch14-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 714"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which agent is used on burning combustible metal vehicle components?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Halon"
+      },
+      {
+        "id": "b",
+        "text": "Class A foam"
+      },
+      {
+        "id": "c",
+        "text": "Class D extinguishing agent"
+      },
+      {
+        "id": "d",
+        "text": "Plain water directly"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use Class D agent on combustible metals, and water to protect adjacent combustibles."
+  },
+  {
+    "id": "ff1-ch14-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 715"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before forcing entry into a burning vehicle's trunk or engine compartment, what should be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove the tires"
+      },
+      {
+        "id": "b",
+        "text": "Cool the front and rear bumper struts"
+      },
+      {
+        "id": "c",
+        "text": "Break all windows"
+      },
+      {
+        "id": "d",
+        "text": "Disconnect the fuel line"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Cool the bumper struts to prevent accidental activation from heat."
+  },
+  {
+    "id": "ff1-ch14-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 716"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters not drive a piercing nozzle through the hood of a hybrid or electric vehicle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It damages the nozzle"
+      },
+      {
+        "id": "b",
+        "text": "It's too slow"
+      },
+      {
+        "id": "c",
+        "text": "It won't work"
+      },
+      {
+        "id": "d",
+        "text": "It can result in electrocution"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Piercing the hood of hybrid or electric vehicles can cause electrocution."
+  },
+  {
+    "id": "ff1-ch14-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 716"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a fire in the undercarriage be attacked if the vehicle is on concrete or asphalt?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wait"
+      },
+      {
+        "id": "b",
+        "text": "Use foam on the tires"
+      },
+      {
+        "id": "c",
+        "text": "Direct the stream downward so it deflects up to the underside"
+      },
+      {
+        "id": "d",
+        "text": "Spray the roof"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "On a hard surface, aim down so the water bounces up into the undercarriage."
+  },
+  {
+    "id": "ff1-ch14-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 718"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might firefighters not know that a vehicle uses an alternative fuel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "There's no national requirement for fuel-type markings"
+      },
+      {
+        "id": "b",
+        "text": "They smell different"
+      },
+      {
+        "id": "c",
+        "text": "They're louder"
+      },
+      {
+        "id": "d",
+        "text": "All are marked"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "There may be no visual indicators of alternative fuels."
+  },
+  {
+    "id": "ff1-ch14-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 718"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What tactic is used when a CNG vehicle is on fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Shut off flames with dirt"
+      },
+      {
+        "id": "b",
+        "text": "Allow the fuel to burn itself out, using water or foam as needed and avoiding the high-velocity jet"
+      },
+      {
+        "id": "c",
+        "text": "Puncture the tank"
+      },
+      {
+        "id": "d",
+        "text": "Pour foam into the tank"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "With visible fire, let CNG burn off, use water or foam if needed and avoid the escaping jet."
+  },
+  {
+    "id": "ff1-ch14-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 718"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does frost on an LNG fuel tank exterior indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cold weather only"
+      },
+      {
+        "id": "b",
+        "text": "Normal operation"
+      },
+      {
+        "id": "c",
+        "text": "Full tank"
+      },
+      {
+        "id": "d",
+        "text": "Tank failure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Frost on the exterior indicates the vacuum-insulated tank has failed."
+  },
+  {
+    "id": "ff1-ch14-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 719"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should orange cables on electric vehicles never be cut?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They carry high voltage and can electrocute"
+      },
+      {
+        "id": "b",
+        "text": "They contain fuel"
+      },
+      {
+        "id": "c",
+        "text": "They hold airbags"
+      },
+      {
+        "id": "d",
+        "text": "They're structural"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Orange cables carry high voltage; blue and yellow cables also present hazards."
+  },
+  {
+    "id": "ff1-ch14-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 719"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How far should the remote of a keyless push-button vehicle be moved after shutoff?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20 ft (6 m) or more"
+      },
+      {
+        "id": "b",
+        "text": "It doesn't matter"
+      },
+      {
+        "id": "c",
+        "text": "5 ft"
+      },
+      {
+        "id": "d",
+        "text": "100 ft"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Move the remote at least 20 ft away so the vehicle can't be restarted."
+  },
+  {
+    "id": "ff1-ch14-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 720"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is \"stranded energy\" in electric vehicle batteries?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Energy that remains in damaged batteries after a fire, which can cause reignition"
+      },
+      {
+        "id": "b",
+        "text": "Fuel left in tank"
+      },
+      {
+        "id": "c",
+        "text": "Energy used for driving"
+      },
+      {
+        "id": "d",
+        "text": "Solar charge"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Damaged batteries can retain energy and reignite later, even at a tow yard."
+  },
+  {
+    "id": "ff1-ch14-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 720"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can firefighters locate a hydrogen fire that burns with an invisible flame?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use a thermal imager"
+      },
+      {
+        "id": "b",
+        "text": "Listen"
+      },
+      {
+        "id": "c",
+        "text": "Look for smoke"
+      },
+      {
+        "id": "d",
+        "text": "Smell"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Hydrogen burns with an almost invisible flame, so use a thermal imager."
+  },
+  {
+    "id": "ff1-ch14-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 721"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When fighting stacked or piled material fires, where should streams first be directed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Exposures only"
+      },
+      {
+        "id": "b",
+        "text": "The top"
+      },
+      {
+        "id": "c",
+        "text": "The center"
+      },
+      {
+        "id": "d",
+        "text": "The extreme edge of the fire to control spread"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Direct streams at the fire's extreme edge, using straight stream at a distance then fog."
+  },
+  {
+    "id": "ff1-ch14-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 721"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is Class A foam effective on stacked materials?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It's heavier"
+      },
+      {
+        "id": "b",
+        "text": "It soaks in and coats ground cover and exposures"
+      },
+      {
+        "id": "c",
+        "text": "It evaporates"
+      },
+      {
+        "id": "d",
+        "text": "It's cheap"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Class A foam soaks into materials and coats exposures to prevent spread."
+  },
+  {
+    "id": "ff1-ch14-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 722"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a small unattached structure fire typically be attacked?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "From the roof"
+      },
+      {
+        "id": "b",
+        "text": "Only with foam"
+      },
+      {
+        "id": "c",
+        "text": "From the exterior, prioritizing exposures unless there's a compelling reason to enter"
+      },
+      {
+        "id": "d",
+        "text": "Interior attack always"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Unless there's a compelling reason, attack small structures from the exterior and protect exposures."
+  },
+  {
+    "id": "ff1-ch14-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 722"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should firefighters assume about contents of small storage structures?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They're empty"
+      },
+      {
+        "id": "b",
+        "text": "They may hold chemicals, flammable liquids or explosives"
+      },
+      {
+        "id": "c",
+        "text": "Only tools"
+      },
+      {
+        "id": "d",
+        "text": "Only wood"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Assume hazardous materials may be inside sheds and storage containers."
+  },
+  {
+    "id": "ff1-ch14-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 723"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is full PPE and SCBA needed at trash container fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "For visibility"
+      },
+      {
+        "id": "b",
+        "text": "For the media"
+      },
+      {
+        "id": "c",
+        "text": "For warmth"
+      },
+      {
+        "id": "d",
+        "text": "Toxic smoke, exploding aerosol cans and batteries, and biological waste may be present"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Trash fires may produce toxic gases and explosions from aerosols and batteries."
+  },
+  {
+    "id": "ff1-ch14-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 724"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three main influences on ground cover fire behavior?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wind, water and wood"
+      },
+      {
+        "id": "b",
+        "text": "Heat, oxygen and fuel"
+      },
+      {
+        "id": "c",
+        "text": "Fuel, weather and topography"
+      },
+      {
+        "id": "d",
+        "text": "Slope, sun and soil"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fuel, weather and topography influence ground cover fires, with weather most significant."
+  },
+  {
+    "id": "ff1-ch14-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 724"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor is most significant in ground cover fire behavior?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Time of day"
+      },
+      {
+        "id": "b",
+        "text": "Fuel size"
+      },
+      {
+        "id": "c",
+        "text": "Slope"
+      },
+      {
+        "id": "d",
+        "text": "Weather"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Weather is the most significant influence on ground cover fire behavior."
+  },
+  {
+    "id": "ff1-ch14-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 725"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which ground cover fire type burns in the humus layer and can go undetected for months?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ground fire"
+      },
+      {
+        "id": "b",
+        "text": "Crown fire"
+      },
+      {
+        "id": "c",
+        "text": "Spot fire"
+      },
+      {
+        "id": "d",
+        "text": "Surface fire"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Ground fires smolder in decaying organic matter and are slow-moving and hard to extinguish."
+  },
+  {
+    "id": "ff1-ch14-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 725"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is the most common type of ground cover fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Spot fire"
+      },
+      {
+        "id": "b",
+        "text": "Surface (crawling) fire"
+      },
+      {
+        "id": "c",
+        "text": "Crown fire"
+      },
+      {
+        "id": "d",
+        "text": "Ground fire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Surface fires consuming grass and low vegetation are most common."
+  },
+  {
+    "id": "ff1-ch14-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 725"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can a surface fire become a crown fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By spreading up through ladder fuels such as small trees and vines"
+      },
+      {
+        "id": "b",
+        "text": "By burning downhill"
+      },
+      {
+        "id": "c",
+        "text": "By wind dying"
+      },
+      {
+        "id": "d",
+        "text": "By rain"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Ladder fuels let fire climb from the surface into the canopy."
+  },
+  {
+    "id": "ff1-ch14-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 726"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does fuel compactness affect burning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Compact fuels can't burn"
+      },
+      {
+        "id": "b",
+        "text": "Tightly compacted fuels burn faster"
+      },
+      {
+        "id": "c",
+        "text": "No effect"
+      },
+      {
+        "id": "d",
+        "text": "Tightly compacted fuels burn slower than loosely piled fuels"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Compacted fuels burn more slowly than loosely piled or grouped fuels."
+  },
+  {
+    "id": "ff1-ch14-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 726"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does fuel moisture affect a ground cover fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fuels with less moisture ignite more easily and burn more intensely"
+      },
+      {
+        "id": "b",
+        "text": "No effect"
+      },
+      {
+        "id": "c",
+        "text": "Moist fuels spread faster"
+      },
+      {
+        "id": "d",
+        "text": "Wet fuels burn hotter"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Drier fuels ignite more easily and burn with greater intensity."
+  },
+  {
+    "id": "ff1-ch14-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 727"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does slope affect ground cover fire spread?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fires spread faster uphill, and steeper slopes mean faster spread"
+      },
+      {
+        "id": "b",
+        "text": "Fires spread faster downhill"
+      },
+      {
+        "id": "c",
+        "text": "No effect"
+      },
+      {
+        "id": "d",
+        "text": "Fire stops on slopes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Fires spread faster uphill, especially on steep slopes."
+  },
+  {
+    "id": "ff1-ch14-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 727"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do ground cover fires typically burn faster on southern exposures in North America?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Higher humidity"
+      },
+      {
+        "id": "b",
+        "text": "More wind"
+      },
+      {
+        "id": "c",
+        "text": "Less fuel"
+      },
+      {
+        "id": "d",
+        "text": "They receive more direct sun and heat"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Southern aspects get more of the sun's direct rays, drying fuels."
+  },
+  {
+    "id": "ff1-ch14-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 727"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the head of a ground cover fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The part that spreads most rapidly, usually in the direction the wind blows"
+      },
+      {
+        "id": "b",
+        "text": "Where it started"
+      },
+      {
+        "id": "c",
+        "text": "An unburned patch"
+      },
+      {
+        "id": "d",
+        "text": "The rear"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The head spreads fastest, usually downwind; controlling it is key."
+  },
+  {
+    "id": "ff1-ch14-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 728"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the heel of a ground cover fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A side"
+      },
+      {
+        "id": "b",
+        "text": "The front"
+      },
+      {
+        "id": "c",
+        "text": "A spot fire"
+      },
+      {
+        "id": "d",
+        "text": "The rear, opposite the head, usually easier to control"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The heel burns downhill or against the wind and is easier to control."
+  },
+  {
+    "id": "ff1-ch14-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 728"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a spot fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An island"
+      },
+      {
+        "id": "b",
+        "text": "The origin"
+      },
+      {
+        "id": "c",
+        "text": "The perimeter"
+      },
+      {
+        "id": "d",
+        "text": "A fire started outside the main fire by sparks or embers"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Spot fires start from flying sparks or embers outside the main fire and can trap crews."
+  },
+  {
+    "id": "ff1-ch14-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 728"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which area is usually the relatively safe area during a ground cover fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The head"
+      },
+      {
+        "id": "b",
+        "text": "Islands"
+      },
+      {
+        "id": "c",
+        "text": "The black (already burned)"
+      },
+      {
+        "id": "d",
+        "text": "The green"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The black has already consumed fuel and is relatively safe, though hot and smoky."
+  },
+  {
+    "id": "ff1-ch14-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 729"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a direct attack on a ground cover fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Aerial drops only"
+      },
+      {
+        "id": "b",
+        "text": "Building a line far ahead of the fire"
+      },
+      {
+        "id": "c",
+        "text": "Backfiring"
+      },
+      {
+        "id": "d",
+        "text": "Action taken directly against the flames at or near the fire's edge"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Direct attack works at the flame edge; indirect attack works at a distance."
+  },
+  {
+    "id": "ff1-ch14-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 729"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When is an indirect attack generally used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When fires are too hot, fast or big for direct attack"
+      },
+      {
+        "id": "b",
+        "text": "Never"
+      },
+      {
+        "id": "c",
+        "text": "Always first"
+      },
+      {
+        "id": "d",
+        "text": "On small grass fires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Indirect attacks are used when the fire is too hot, fast or large for direct attack."
+  },
+  {
+    "id": "ff1-ch14-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 729"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an anchor point?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A rope tie"
+      },
+      {
+        "id": "b",
+        "text": "A secure starting point such as a road or body of water for a control line"
+      },
+      {
+        "id": "c",
+        "text": "A ladder"
+      },
+      {
+        "id": "d",
+        "text": "A hydrant"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Attacks start at an anchor point so the fire can't hook behind the crews."
+  },
+  {
+    "id": "ff1-ch14-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 730"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must be done when constructing a fire line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep branches overhead"
+      },
+      {
+        "id": "b",
+        "text": "Leave roots in place"
+      },
+      {
+        "id": "c",
+        "text": "Clear the line down to mineral soil"
+      },
+      {
+        "id": "d",
+        "text": "Throw cut fuel into the black"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Remove vegetation and debris down to mineral soil, throw burned material into the black and unburned into the green."
+  },
+  {
+    "id": "ff1-ch14-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 731"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does LCES stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lines, Crews, Engines, Supplies"
+      },
+      {
+        "id": "b",
+        "text": "Ladders, Chains, Equipment, Saws"
+      },
+      {
+        "id": "c",
+        "text": "Lookouts, Communications, Escape Routes, Safety Zones"
+      },
+      {
+        "id": "d",
+        "text": "Locate, Contain, Extinguish, Secure"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "LCES is a situational awareness technique: Lookouts, Communications, Escape Routes and Safety Zones."
   }
 ]

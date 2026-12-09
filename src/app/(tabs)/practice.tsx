@@ -84,7 +84,7 @@ export default function PracticeScreen() {
               return (
                 <Chip
                   key={r.id}
-                  label={`${s?.shortName === 'IFSTA' ? 'IFSTA' : 'CDL'} ${s?.unitLabel === 'Chapter' ? 'Ch.' : 'Sec.'} ${unitNumber(r)}`}
+                  label={`${s?.abbreviation ?? ''} ${s?.unitLabel === 'Chapter' ? 'Ch.' : 'Sec.'} ${unitNumber(r)}`.trim()}
                   selected={readingId === r.id}
                   onPress={() => setReadingId(r.id)}
                 />

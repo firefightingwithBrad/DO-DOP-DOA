@@ -1,24 +1,44 @@
 {
-  "$comment": "IFSTA Driver Operator reading list. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07). Colorado CDL Manual section titles, page ranges and subsection headings verified against the June 2023 printing (DR 2251) from the Colorado DMV website, 2026-12-08.",
+  "$comment": "IFSTA Driver Operator reading list. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07). Colorado CDL Manual section titles, page ranges and subsection headings verified against the June 2023 printing (DR 2251) from the Colorado DMV website, 2026-12-08. Essentials of Fire Fighting: Firefighter 1, 8th Edition chapter titles, page ranges and section headings verified against its table of contents (VitalSource, 2026-12-08); the whole book maps to Firefighter I under NFPA 1010 (book Appendix A).",
   "curriculumVersion": {
     "id": "ifsta",
     "organization": "IFSTA",
     "label": "IFSTA reading list"
   },
+  "programs": [
+    {
+      "id": "driver-operator",
+      "name": "Driver Operator"
+    },
+    {
+      "id": "firefighter",
+      "name": "Firefighter"
+    }
+  ],
   "sources": [
     {
       "id": "ifsta-paad-4e",
       "shortName": "IFSTA",
       "title": "Pumping and Aerial Apparatus Driver/Operator Handbook",
       "edition": "4th Edition",
-      "unitLabel": "Chapter"
+      "unitLabel": "Chapter",
+      "abbreviation": "IFSTA"
     },
     {
       "id": "co-cdl-2023",
       "shortName": "Colorado CDL Manual",
       "title": "Colorado Commercial Driver’s License Manual",
       "edition": "2023 Printing",
-      "unitLabel": "Section"
+      "unitLabel": "Section",
+      "abbreviation": "CDL"
+    },
+    {
+      "id": "ifsta-eff1-8e",
+      "shortName": "Essentials FF1",
+      "abbreviation": "FF1",
+      "title": "Essentials of Fire Fighting: Firefighter 1",
+      "edition": "8th Edition",
+      "unitLabel": "Chapter"
     }
   ],
   "readings": [
@@ -752,6 +772,570 @@
       ],
       "links": [],
       "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch01",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "title": "Introduction to the Fire Service and Firefighter Safety",
+      "pages": "pp. 7-38",
+      "sections": [
+        {
+          "title": "Fire Service Mission and Organization",
+          "page": 8
+        },
+        {
+          "title": "Fire Department Policies and Procedures",
+          "page": 18
+        },
+        {
+          "title": "Departmental Interaction with Other Agencies",
+          "page": 19
+        },
+        {
+          "title": "Roles and Skills of the Firefighter I",
+          "page": 20
+        },
+        {
+          "title": "Reduction of Firefighter Illnesses, Injuries, and Fatalities",
+          "page": 21
+        },
+        {
+          "title": "Firefighter Safety, Health, and Wellness",
+          "page": 22
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch02",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "title": "Operational Scene Safety and Management",
+      "pages": "pp. 41-66",
+      "sections": [
+        {
+          "title": "Situational Awareness: Safe Operations",
+          "page": 41
+        },
+        {
+          "title": "Response Safety",
+          "page": 42
+        },
+        {
+          "title": "Structural Fire Scene Safety",
+          "page": 43
+        },
+        {
+          "title": "Emergency Scene Lighting Deployment",
+          "page": 45
+        },
+        {
+          "title": "Personnel Accountability",
+          "page": 48
+        },
+        {
+          "title": "Highway/Roadway Incident Scene Safety",
+          "page": 49
+        },
+        {
+          "title": "Incident Management System Organizational Functions",
+          "page": 52
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch03",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "title": "Communications",
+      "pages": "pp. 69-86",
+      "sections": [
+        {
+          "title": "Receiving Emergency Calls",
+          "page": 69
+        },
+        {
+          "title": "Radio Communications",
+          "page": 75
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch04",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "title": "Building Construction",
+      "pages": "pp. 89-130",
+      "sections": [
+        {
+          "title": "Construction Classifications",
+          "page": 89
+        },
+        {
+          "title": "Floors, Ceilings, and Walls",
+          "page": 99
+        },
+        {
+          "title": "Basements and Stairs",
+          "page": 102
+        },
+        {
+          "title": "Roofs",
+          "page": 105
+        },
+        {
+          "title": "Doors",
+          "page": 116
+        },
+        {
+          "title": "Windows",
+          "page": 123
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch05",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "title": "Fire Dynamics",
+      "pages": "pp. 133-194",
+      "sections": [
+        {
+          "title": "Physical Science Terminology",
+          "page": 133
+        },
+        {
+          "title": "Fire Triangle and Tetrahedron",
+          "page": 136
+        },
+        {
+          "title": "Ignition",
+          "page": 136
+        },
+        {
+          "title": "Combustion",
+          "page": 137
+        },
+        {
+          "title": "Thermal Energy (Heat)",
+          "page": 143
+        },
+        {
+          "title": "Fuel",
+          "page": 150
+        },
+        {
+          "title": "Oxygen",
+          "page": 156
+        },
+        {
+          "title": "Self-Sustained Chemical Reaction",
+          "page": 158
+        },
+        {
+          "title": "Compartment Fire Development",
+          "page": 159
+        },
+        {
+          "title": "Structure Fire Development",
+          "page": 174
+        },
+        {
+          "title": "Reaction of Building Construction to Fire",
+          "page": 177
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch06",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "title": "Firefighter Personal Protective Equipment",
+      "pages": "pp. 197-270",
+      "sections": [
+        {
+          "title": "Personal Protective Equipment (PPE)",
+          "page": 197
+        },
+        {
+          "title": "Self-Contained Breathing Apparatus (SCBA)",
+          "page": 216
+        },
+        {
+          "title": "Donning Breathing Apparatus",
+          "page": 230
+        },
+        {
+          "title": "Using Respiratory Protection Equipment",
+          "page": 233
+        },
+        {
+          "title": "Field Reduction of Contaminants and Doffing SCBA and PPE",
+          "page": 237
+        },
+        {
+          "title": "Inspection and Maintenance of SCBA",
+          "page": 239
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch07",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "title": "Portable Fire Extinguishers",
+      "pages": "pp. 273-296",
+      "sections": [
+        {
+          "title": "Classifications of Portable Fire Extinguishers",
+          "page": 274
+        },
+        {
+          "title": "Types of Portable Fire Extinguishers",
+          "page": 280
+        },
+        {
+          "title": "Selecting and Using Portable Fire Extinguishers",
+          "page": 288
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch08",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "title": "Ropes and Knots",
+      "pages": "pp. 299-332",
+      "sections": [
+        {
+          "title": "Rope and Webbing",
+          "page": 299
+        },
+        {
+          "title": "Knots",
+          "page": 309
+        },
+        {
+          "title": "Hoisting Tools and Equipment",
+          "page": 313
+        },
+        {
+          "title": "Other Emergency Scene Uses",
+          "page": 316
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch09",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "title": "Ground Ladders",
+      "pages": "pp. 335-386",
+      "sections": [
+        {
+          "title": "Parts of a Ladder",
+          "page": 335
+        },
+        {
+          "title": "Ladder Types",
+          "page": 338
+        },
+        {
+          "title": "Ladder Inspection, Cleaning, and Maintenance",
+          "page": 340
+        },
+        {
+          "title": "Ladder Safety",
+          "page": 345
+        },
+        {
+          "title": "Carrying Ladders",
+          "page": 348
+        },
+        {
+          "title": "Placing Ground Ladders",
+          "page": 352
+        },
+        {
+          "title": "Securing Ground Ladders",
+          "page": 355
+        },
+        {
+          "title": "Ladder Raises",
+          "page": 356
+        },
+        {
+          "title": "Working from a Ladder",
+          "page": 359
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch10",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "title": "Forcible Entry",
+      "pages": "pp. 389-450",
+      "sections": [
+        {
+          "title": "Basic Principles of Forcible Entry",
+          "page": 389
+        },
+        {
+          "title": "Forcible Entry Tools",
+          "page": 391
+        },
+        {
+          "title": "Forcing Entry Through Doors",
+          "page": 406
+        },
+        {
+          "title": "Forcing Entry through Windows",
+          "page": 425
+        },
+        {
+          "title": "Breaching Walls",
+          "page": 428
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch11",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "title": "Structural Search and Rescue",
+      "pages": "pp. 453-506",
+      "sections": [
+        {
+          "title": "Firefighter Survival During Interior Operations",
+          "page": 453
+        },
+        {
+          "title": "Structural Searches",
+          "page": 459
+        },
+        {
+          "title": "Victim Removal",
+          "page": 472
+        },
+        {
+          "title": "Emergency Calls for Assistance — MAYDAY Protocols",
+          "page": 475
+        },
+        {
+          "title": "Evacuation",
+          "page": 477
+        },
+        {
+          "title": "Rapid Intervention",
+          "page": 480
+        },
+        {
+          "title": "Air Monitoring",
+          "page": 483
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch12",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "title": "Tactical Ventilation",
+      "pages": "pp. 509-560",
+      "sections": [
+        {
+          "title": "Reasons for Tactical Ventilation",
+          "page": 509
+        },
+        {
+          "title": "Safety Considerations When Ventilating",
+          "page": 517
+        },
+        {
+          "title": "Ventilation Tools and Equipment",
+          "page": 522
+        },
+        {
+          "title": "Horizontal Ventilation",
+          "page": 524
+        },
+        {
+          "title": "Vertical Ventilation",
+          "page": 532
+        },
+        {
+          "title": "Ventilation of Specific Compartments and Structures",
+          "page": 540
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch13",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "title": "Fire Hose, Hose Operations, and Hose Streams",
+      "pages": "pp. 563-684",
+      "sections": [
+        {
+          "title": "Fire Hose Characteristics",
+          "page": 563
+        },
+        {
+          "title": "Inspection, Care, and Maintenance of Fire Hose",
+          "page": 571
+        },
+        {
+          "title": "Hose Rolls",
+          "page": 579
+        },
+        {
+          "title": "Hose Loads",
+          "page": 580
+        },
+        {
+          "title": "Supplying Water",
+          "page": 589
+        },
+        {
+          "title": "Applying Hose Streams",
+          "page": 626
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch14",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "title": "Fire Suppression",
+      "pages": "pp. 687-754",
+      "sections": [
+        {
+          "title": "The Science Behind Fire Suppression",
+          "page": 687
+        },
+        {
+          "title": "Structural Fire Control",
+          "page": 691
+        },
+        {
+          "title": "Supporting Fire Protection Systems",
+          "page": 704
+        },
+        {
+          "title": "Building Utilities",
+          "page": 706
+        },
+        {
+          "title": "Vehicle Fires",
+          "page": 711
+        },
+        {
+          "title": "Exterior Class A Fires",
+          "page": 721
+        },
+        {
+          "title": "Ground Cover Fires",
+          "page": 723
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch15",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "title": "Overhaul, Property Conservation, and Scene Preservation",
+      "pages": "pp. 757-798",
+      "sections": [
+        {
+          "title": "Overhaul",
+          "page": 758
+        },
+        {
+          "title": "Property Conservation",
+          "page": 764
+        },
+        {
+          "title": "Scene Preservation and Protection",
+          "page": 773
+        },
+        {
+          "title": "Field Reduction of Contaminants",
+          "page": 781
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff1-8e-ch16",
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "title": "First Aid Provider",
+      "pages": "pp. 801-828",
+      "sections": [
+        {
+          "title": "Emergency Medical System (EMS) Levels",
+          "page": 801
+        },
+        {
+          "title": "Fire Service-Based Emergency Medical Care",
+          "page": 803
+        },
+        {
+          "title": "Patient Confidentiality",
+          "page": 804
+        },
+        {
+          "title": "Infection Control",
+          "page": 805
+        },
+        {
+          "title": "Scene and Patient Assessment",
+          "page": 812
+        },
+        {
+          "title": "Cardiac Arrest, Automatic External Defibrillators (AED), Cardiopulmonary Resuscitation (CPR), and Cardiocerebral Resuscitation (CCR)",
+          "page": 813
+        },
+        {
+          "title": "Bleeding Control",
+          "page": 819
+        },
+        {
+          "title": "Shock Management",
+          "page": 823
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
     }
   ],
   "tracks": [
@@ -765,7 +1349,8 @@
         "ifsta-paad-4e-ch03",
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec11m"
-      ]
+      ],
+      "program": "driver-operator"
     },
     {
       "id": "driver-operator-pumper",
@@ -788,7 +1373,8 @@
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec05",
         "co-cdl-2023-sec11m"
-      ]
+      ],
+      "program": "driver-operator"
     },
     {
       "id": "driver-operator-aerial",
@@ -803,6 +1389,31 @@
         "co-cdl-2023-sec02",
         "co-cdl-2023-sec05",
         "co-cdl-2023-sec11m"
+      ],
+      "program": "driver-operator"
+    },
+    {
+      "id": "firefighter-1",
+      "program": "firefighter",
+      "name": "Firefighter I",
+      "shortName": "Firefighter I",
+      "readingIds": [
+        "ifsta-eff1-8e-ch01",
+        "ifsta-eff1-8e-ch02",
+        "ifsta-eff1-8e-ch03",
+        "ifsta-eff1-8e-ch04",
+        "ifsta-eff1-8e-ch05",
+        "ifsta-eff1-8e-ch06",
+        "ifsta-eff1-8e-ch07",
+        "ifsta-eff1-8e-ch08",
+        "ifsta-eff1-8e-ch09",
+        "ifsta-eff1-8e-ch10",
+        "ifsta-eff1-8e-ch11",
+        "ifsta-eff1-8e-ch12",
+        "ifsta-eff1-8e-ch13",
+        "ifsta-eff1-8e-ch14",
+        "ifsta-eff1-8e-ch15",
+        "ifsta-eff1-8e-ch16"
       ]
     }
   ]

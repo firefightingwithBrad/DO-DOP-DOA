@@ -27,6 +27,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const draftsDir = path.join(root, 'src/content/practice/drafts');
 const reviewedPath = path.join(root, 'src/content/practice/reviewed.json');
 const reportPath = path.join(root, 'docs/review/draft-questions.md');
+const aidsPath = path.join(root, 'src/content/practice/memory-aids.json');
+const draftAidsDir = path.join(draftsDir, 'memory-aids');
 
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const writeJson = (p, v) => fs.writeFileSync(p, JSON.stringify(v, null, 2) + '\n');
@@ -45,6 +47,12 @@ function parseArgs(argv) {
   return opts;
 }
 
+const draftAidFiles = () =>
+  fs.existsSync(draftAidsDir)
+    ? fs.readdirSync(draftAidsDir).filter((f) => f.endsWith('.json')).map((f) => path.join(draftAidsDir, f))
+    : [];
+const draftAids = () => Object.assign({}, ...draftAidFiles().map(readJson));
+
 const UNIT_LABELS = { 'co-cdl-2023': 'CDL Manual Section' };
 const unitLabel = (it) => UNIT_LABELS[it.sourceRef.sourceId] ?? 'Chapter';
 // Show "11M" for CDL Section 11M (reading id ends in "-sec11m").
@@ -62,6 +70,7 @@ function list({ chapter, source }) {
     '',
   ];
   const counts = new Map();
+  const aids = draftAids();
   for (const file of draftFiles()) {
     const items = readJson(file).filter(
       (it) => it.reviewStatus !== 'reviewed' && it.reviewStatus !== 'retired' && inScope(it, { chapter, source }),
@@ -82,6 +91,7 @@ function list({ chapter, source }) {
         for (const c of it.choices) lines.push(`    - ${c.id === it.answerId ? '**' + c.text + '** (answer)' : c.text}`);
         if (it.explanation) lines.push(`  - Why: ${it.explanation}`);
       }
+      if (aids[it.id]) lines.push(`  - Remember it: ${aids[it.id]}`);
     }
     lines.push('');
   }
@@ -91,6 +101,8 @@ function list({ chapter, source }) {
   console.log(`${total} draft items. Wrote ${path.relative(root, reportPath)}`);
   for (const [unit, n] of counts) console.log(`  ${unit}: ${n}`);
 }
+
+const draftIds = () => new Set(draftFiles().flatMap((f) => readJson(f).filter((it) => it.reviewStatus !== 'retired').map((it) => it.id)));
 
 function update({ ids, chapter, source, by }, mode) {
   if (mode === 'approve' && !by) throw new Error('approve needs --by "Reviewer name"');
@@ -115,6 +127,19 @@ function update({ ids, chapter, source, by }, mode) {
     writeJson(file, keep);
   }
   writeJson(reviewedPath, reviewed);
+  // Each draft's memory aid moves with it: into memory-aids.json on approve, dropped on retire.
+  const approvedIds = new Set(reviewed.map((it) => it.id));
+  const stillDraft = draftIds();
+  const aids = readJson(aidsPath);
+  for (const file of draftAidFiles()) {
+    const pending = readJson(file);
+    for (const id of Object.keys(pending)) {
+      if (approvedIds.has(id)) aids[id] = pending[id];
+      if (approvedIds.has(id) || !stillDraft.has(id)) delete pending[id];
+    }
+    writeJson(file, pending);
+  }
+  writeJson(aidsPath, aids);
   if (wanted.size) console.warn(`Not found in drafts: ${[...wanted].join(', ')}`);
   console.log(`${mode === 'approve' ? 'Approved' : 'Retired'} ${changed} item(s).`);
 }

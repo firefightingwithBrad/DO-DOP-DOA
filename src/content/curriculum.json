@@ -7,31 +7,15 @@
   },
   "programs": [
     {
-      "id": "driver-operator",
-      "name": "Driver Operator"
-    },
-    {
       "id": "firefighter",
       "name": "Firefighter"
+    },
+    {
+      "id": "driver-operator",
+      "name": "Driver Operator"
     }
   ],
   "sources": [
-    {
-      "id": "ifsta-paad-4e",
-      "shortName": "IFSTA",
-      "title": "Pumping and Aerial Apparatus Driver/Operator Handbook",
-      "edition": "4th Edition",
-      "unitLabel": "Chapter",
-      "abbreviation": "IFSTA"
-    },
-    {
-      "id": "co-cdl-2023",
-      "shortName": "Colorado CDL Manual",
-      "title": "Colorado Commercial Driver’s License Manual",
-      "edition": "2023 Printing",
-      "unitLabel": "Section",
-      "abbreviation": "CDL"
-    },
     {
       "id": "ifsta-eff1-8e",
       "shortName": "Essentials FF1",
@@ -47,740 +31,25 @@
       "title": "Essentials of Fire Fighting: Firefighter 2",
       "edition": "8th Edition",
       "unitLabel": "Chapter"
+    },
+    {
+      "id": "ifsta-paad-4e",
+      "shortName": "IFSTA",
+      "title": "Pumping and Aerial Apparatus Driver/Operator Handbook",
+      "edition": "4th Edition",
+      "unitLabel": "Chapter",
+      "abbreviation": "IFSTA"
+    },
+    {
+      "id": "co-cdl-2023",
+      "shortName": "Colorado CDL Manual",
+      "title": "Colorado Commercial Driver’s License Manual",
+      "edition": "2023 Printing",
+      "unitLabel": "Section",
+      "abbreviation": "CDL"
     }
   ],
   "readings": [
-    {
-      "id": "ifsta-paad-4e-ch01",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 1,
-      "title": "General Apparatus Visual/Operational Checks",
-      "pages": "pp. 7-50",
-      "sections": [
-        {
-          "title": "Emergency Vehicles and the Driver/Operator",
-          "page": 9
-        },
-        {
-          "title": "Vehicle Cleanliness",
-          "page": 14
-        },
-        {
-          "title": "Apparatus Visual and Operational Checks",
-          "page": 20
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch02",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 2,
-      "title": "Apparatus Safety and Driving Emergency Vehicles",
-      "pages": "pp. 51-120",
-      "sections": [
-        {
-          "title": "Roles and Skills of Driver/Operators",
-          "page": 53
-        },
-        {
-          "title": "Qualifications for Driver/Operators",
-          "page": 55
-        },
-        {
-          "title": "Driving Regulations",
-          "page": 56
-        },
-        {
-          "title": "Apparatus Rider Safety",
-          "page": 57
-        },
-        {
-          "title": "Highway/Roadway Incident Scene Safety",
-          "page": 64
-        },
-        {
-          "title": "Starting, Idling, and Shutting Down Apparatus",
-          "page": 66
-        },
-        {
-          "title": "Backing and Guiding Apparatus",
-          "page": 70
-        },
-        {
-          "title": "Driving Apparatus",
-          "page": 74
-        },
-        {
-          "title": "Common Collision Causes",
-          "page": 82
-        },
-        {
-          "title": "Braking and Stopping Apparatus",
-          "page": 91
-        },
-        {
-          "title": "Warning and Traffic Control Devices",
-          "page": 99
-        },
-        {
-          "title": "Driving Exercises and Evaluation Methods",
-          "page": 102
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch03",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 3,
-      "title": "Positioning Pumping Apparatus",
-      "pages": "pp. 121-158",
-      "sections": [
-        {
-          "title": "Standard Operating Procedures",
-          "page": 123
-        },
-        {
-          "title": "Positioning for Specific Incidents",
-          "page": 140
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch04",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 4,
-      "title": "Principles of Water",
-      "pages": "pp. 159-184",
-      "sections": [
-        {
-          "title": "Characteristics of Water",
-          "page": 161
-        },
-        {
-          "title": "Water Pressure and Velocity",
-          "page": 163
-        },
-        {
-          "title": "Principles of Friction Loss",
-          "page": 170
-        },
-        {
-          "title": "Public Water Supply Systems",
-          "page": 176
-        },
-        {
-          "title": "Private Water Supply Systems",
-          "page": 181
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch05",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 5,
-      "title": "Hose Nozzles and Flow Rates",
-      "pages": "pp. 185-200",
-      "sections": [
-        {
-          "title": "Fire Hose Nozzles",
-          "page": 187
-        },
-        {
-          "title": "Nozzle Pressure and Reaction",
-          "page": 196
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch06",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 6,
-      "title": "Theoretical Pressure Calculations",
-      "pages": "pp. 201-258",
-      "sections": [
-        {
-          "title": "Determining Total Pressure Loss",
-          "page": 204
-        },
-        {
-          "title": "Simple Hose Layout Applications",
-          "page": 210
-        },
-        {
-          "title": "Complex Hose Layout Applications",
-          "page": 213
-        },
-        {
-          "title": "Pump Discharge Pressure",
-          "page": 215
-        },
-        {
-          "title": "Formula Examples",
-          "page": 219
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch07",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 7,
-      "title": "Fireground Hydraulic Calculations",
-      "pages": "pp. 259-270",
-      "sections": [
-        {
-          "title": "Flowmeters",
-          "page": 262
-        },
-        {
-          "title": "Hydraulic Calculators and Pressure Governor Presets",
-          "page": 265
-        },
-        {
-          "title": "SOP Requirements for Operating Pumps",
-          "page": 266
-        },
-        {
-          "title": "Pump Charts",
-          "page": 266
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch08",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 8,
-      "title": "Fire Pump Characteristics",
-      "pages": "pp. 271-316",
-      "sections": [
-        {
-          "title": "Centrifugal Pumps",
-          "page": 274
-        },
-        {
-          "title": "Pump Mounting and Drive Arrangements",
-          "page": 282
-        },
-        {
-          "title": "Pump Operator’s Panel",
-          "page": 287
-        },
-        {
-          "title": "Pressure Control Devices",
-          "page": 296
-        },
-        {
-          "title": "Priming Methods and Devices",
-          "page": 299
-        },
-        {
-          "title": "Temperature Control Devices",
-          "page": 303
-        },
-        {
-          "title": "Fire Pump System Visual and Operational Checks",
-          "page": 305
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch09",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 9,
-      "title": "Pump Operations from Pressurized Sources",
-      "pages": "pp. 317-356",
-      "sections": [
-        {
-          "title": "Making the Pump Operational",
-          "page": 319
-        },
-        {
-          "title": "Operating from the Onboard Water Tank",
-          "page": 320
-        },
-        {
-          "title": "Operating from a Pressurized Hydrant",
-          "page": 324
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch10",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 10,
-      "title": "Pump Operations from Static Water Supply",
-      "pages": "pp. 357-384",
-      "sections": [
-        {
-          "title": "Principles of Lift",
-          "page": 359
-        },
-        {
-          "title": "Natural Static Water Supply Sources",
-          "page": 364
-        },
-        {
-          "title": "Artificial Static Water Supply Sources",
-          "page": 368
-        },
-        {
-          "title": "Operating from a Static Water Supply Source",
-          "page": 372
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch11",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 11,
-      "title": "Fireground Pump Operations",
-      "pages": "pp. 385-424",
-      "sections": [
-        {
-          "title": "Operational Strategies",
-          "page": 387
-        },
-        {
-          "title": "Sprinkler and Standpipe Support",
-          "page": 392
-        },
-        {
-          "title": "Relay Pumping Operations",
-          "page": 399
-        },
-        {
-          "title": "General Guidelines for Relay Operations",
-          "page": 407
-        },
-        {
-          "title": "Alternative Pumping Operations",
-          "page": 410
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch12",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 12,
-      "title": "Water Shuttle Operations",
-      "pages": "pp. 425-460",
-      "sections": [
-        {
-          "title": "Water Shuttle Apparatus",
-          "page": 427
-        },
-        {
-          "title": "Dump Site Operations",
-          "page": 437
-        },
-        {
-          "title": "Fill Site Operations",
-          "page": 442
-        },
-        {
-          "title": "Evaluating Water Shuttle Performance",
-          "page": 445
-        },
-        {
-          "title": "Daily/Weekly Visual and Operational Checks",
-          "page": 448
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch13",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 13,
-      "title": "Foam Types and Systems",
-      "pages": "pp. 461-490",
-      "sections": [
-        {
-          "title": "Foam Hazards",
-          "page": 464
-        },
-        {
-          "title": "Foam Concentrates",
-          "page": 467
-        },
-        {
-          "title": "Foam Storage",
-          "page": 473
-        },
-        {
-          "title": "Foam Proportioning Systems",
-          "page": 474
-        },
-        {
-          "title": "Portable Foam Application Devices",
-          "page": 479
-        },
-        {
-          "title": "Establishing an Effective Foam Fire Stream",
-          "page": 481
-        },
-        {
-          "title": "Foam System Flushing and Cleaning",
-          "page": 483
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch14",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 14,
-      "title": "Pumping Apparatus Testing",
-      "pages": "pp. 491-514",
-      "sections": [
-        {
-          "title": "Preservice Testing",
-          "page": 493
-        },
-        {
-          "title": "Performance Testing of Fire Pumps",
-          "page": 496
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch15",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 15,
-      "title": "Introduction to Aerial Fire Apparatus",
-      "pages": "pp. 515-560",
-      "sections": [
-        {
-          "title": "Aerial Device Categories",
-          "page": 517
-        },
-        {
-          "title": "Aerial Apparatus Mechanical Systems",
-          "page": 529
-        },
-        {
-          "title": "Water Delivery Systems",
-          "page": 544
-        },
-        {
-          "title": "Breathing Air and Communication Systems",
-          "page": 548
-        },
-        {
-          "title": "Apparatus-Mounted Special Systems",
-          "page": 550
-        },
-        {
-          "title": "Portable Equipment Carried on Aerial Apparatus",
-          "page": 553
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch16",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 16,
-      "title": "Positioning Aerial Apparatus",
-      "pages": "pp. 561-594",
-      "sections": [
-        {
-          "title": "Recommended Positioning Practices",
-          "page": 563
-        },
-        {
-          "title": "Positioning for Specific Incidents",
-          "page": 577
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch17",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 17,
-      "title": "Stabilizing the Aerial Apparatus",
-      "pages": "pp. 595-624",
-      "sections": [
-        {
-          "title": "Stabilizing Principles",
-          "page": 597
-        },
-        {
-          "title": "The Stabilization Process",
-          "page": 600
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch18",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 18,
-      "title": "Operating Aerial Apparatus",
-      "pages": "pp. 625-684",
-      "sections": [
-        {
-          "title": "Operating Aerial Controls",
-          "page": 627
-        },
-        {
-          "title": "Operating Telescoping Aerial Equipment",
-          "page": 632
-        },
-        {
-          "title": "Operating Articulating Aerial Equipment",
-          "page": 634
-        },
-        {
-          "title": "Operating Aerial Waterways",
-          "page": 636
-        },
-        {
-          "title": "Operating Under Adverse Conditions",
-          "page": 640
-        },
-        {
-          "title": "Below-Grade Operations",
-          "page": 648
-        },
-        {
-          "title": "General Safety Tenets for Aerial Devices",
-          "page": 649
-        },
-        {
-          "title": "Tillering",
-          "page": 657
-        },
-        {
-          "title": "Aerial Apparatus Visual/Operational Checks",
-          "page": 662
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "ifsta-paad-4e-ch19",
-      "sourceId": "ifsta-paad-4e",
-      "unit": 19,
-      "title": "Aerial Apparatus Strategies and Tactics",
-      "pages": "pp. 685-720",
-      "sections": [
-        {
-          "title": "Operational Strategies for Aerial Response",
-          "page": 687
-        },
-        {
-          "title": "Aerial Tactics",
-          "page": 690
-        },
-        {
-          "title": "Communications",
-          "page": 713
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "co-cdl-2023-sec02",
-      "sourceId": "co-cdl-2023",
-      "unit": 2,
-      "title": "Driving Safely",
-      "pages": "pp. 16-55",
-      "sections": [
-        {
-          "title": "Vehicle Inspection",
-          "page": 16
-        },
-        {
-          "title": "Basic Control of Your Vehicle",
-          "page": 23
-        },
-        {
-          "title": "Shifting Gears",
-          "page": 23
-        },
-        {
-          "title": "Seeing",
-          "page": 25
-        },
-        {
-          "title": "Communicating",
-          "page": 26
-        },
-        {
-          "title": "Controlling Speed",
-          "page": 27
-        },
-        {
-          "title": "Managing Space",
-          "page": 30
-        },
-        {
-          "title": "Seeing Hazards",
-          "page": 32
-        },
-        {
-          "title": "Distracted Driving",
-          "page": 34
-        },
-        {
-          "title": "Aggressive Drivers/Road Rage",
-          "page": 36
-        },
-        {
-          "title": "Driving at Night",
-          "page": 37
-        },
-        {
-          "title": "Driving in Fog",
-          "page": 40
-        },
-        {
-          "title": "Driving in Winter",
-          "page": 40
-        },
-        {
-          "title": "Driving in Very Hot Weather",
-          "page": 41
-        },
-        {
-          "title": "Railroad-highway Crossings",
-          "page": 42
-        },
-        {
-          "title": "Mountain Driving",
-          "page": 44
-        },
-        {
-          "title": "Driving Emergencies",
-          "page": 45
-        },
-        {
-          "title": "Anti-lock Braking Systems (ABS)",
-          "page": 47
-        },
-        {
-          "title": "Skid Control and Recovery",
-          "page": 48
-        },
-        {
-          "title": "Accident Procedures",
-          "page": 49
-        },
-        {
-          "title": "Fires",
-          "page": 49
-        },
-        {
-          "title": "Alcohol, Other Drugs, and Driving",
-          "page": 51
-        },
-        {
-          "title": "Hazardous Materials Rules for All Commercial Drivers",
-          "page": 53
-        },
-        {
-          "title": "School Buses",
-          "page": 54
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "co-cdl-2023-sec05",
-      "sourceId": "co-cdl-2023",
-      "unit": 5,
-      "title": "Air Brakes",
-      "pages": "pp. 62-70",
-      "sections": [
-        {
-          "title": "The Parts of an Air Brake System",
-          "page": 62
-        },
-        {
-          "title": "Dual Air Brake",
-          "page": 66
-        },
-        {
-          "title": "Inspecting Air Brake Systems",
-          "page": 66
-        },
-        {
-          "title": "Using Air Brakes",
-          "page": 68
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
-    {
-      "id": "co-cdl-2023-sec11m",
-      "sourceId": "co-cdl-2023",
-      "unit": 11,
-      "unitSuffix": "M",
-      "title": "Vehicle Inspection Test",
-      "pages": "pp. 134-146",
-      "sections": [
-        {
-          "title": "Internal Inspection (All Vehicles)",
-          "page": 134
-        },
-        {
-          "title": "Passenger and School Bus Only",
-          "page": 136
-        },
-        {
-          "title": "School Bus Only",
-          "page": 137
-        },
-        {
-          "title": "Lights Operations Check (All Vehicles)",
-          "page": 138
-        },
-        {
-          "title": "External Inspection (All Vehicles)",
-          "page": 138
-        },
-        {
-          "title": "Combination Vehicles",
-          "page": 141
-        }
-      ],
-      "links": [],
-      "studyMaterials": []
-    },
     {
       "id": "ifsta-eff1-8e-ch01",
       "sourceId": "ifsta-eff1-8e",
@@ -1525,9 +794,779 @@
       ],
       "links": [],
       "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch01",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 1,
+      "title": "General Apparatus Visual/Operational Checks",
+      "pages": "pp. 7-50",
+      "sections": [
+        {
+          "title": "Emergency Vehicles and the Driver/Operator",
+          "page": 9
+        },
+        {
+          "title": "Vehicle Cleanliness",
+          "page": 14
+        },
+        {
+          "title": "Apparatus Visual and Operational Checks",
+          "page": 20
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch02",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 2,
+      "title": "Apparatus Safety and Driving Emergency Vehicles",
+      "pages": "pp. 51-120",
+      "sections": [
+        {
+          "title": "Roles and Skills of Driver/Operators",
+          "page": 53
+        },
+        {
+          "title": "Qualifications for Driver/Operators",
+          "page": 55
+        },
+        {
+          "title": "Driving Regulations",
+          "page": 56
+        },
+        {
+          "title": "Apparatus Rider Safety",
+          "page": 57
+        },
+        {
+          "title": "Highway/Roadway Incident Scene Safety",
+          "page": 64
+        },
+        {
+          "title": "Starting, Idling, and Shutting Down Apparatus",
+          "page": 66
+        },
+        {
+          "title": "Backing and Guiding Apparatus",
+          "page": 70
+        },
+        {
+          "title": "Driving Apparatus",
+          "page": 74
+        },
+        {
+          "title": "Common Collision Causes",
+          "page": 82
+        },
+        {
+          "title": "Braking and Stopping Apparatus",
+          "page": 91
+        },
+        {
+          "title": "Warning and Traffic Control Devices",
+          "page": 99
+        },
+        {
+          "title": "Driving Exercises and Evaluation Methods",
+          "page": 102
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch03",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 3,
+      "title": "Positioning Pumping Apparatus",
+      "pages": "pp. 121-158",
+      "sections": [
+        {
+          "title": "Standard Operating Procedures",
+          "page": 123
+        },
+        {
+          "title": "Positioning for Specific Incidents",
+          "page": 140
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch04",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 4,
+      "title": "Principles of Water",
+      "pages": "pp. 159-184",
+      "sections": [
+        {
+          "title": "Characteristics of Water",
+          "page": 161
+        },
+        {
+          "title": "Water Pressure and Velocity",
+          "page": 163
+        },
+        {
+          "title": "Principles of Friction Loss",
+          "page": 170
+        },
+        {
+          "title": "Public Water Supply Systems",
+          "page": 176
+        },
+        {
+          "title": "Private Water Supply Systems",
+          "page": 181
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch05",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 5,
+      "title": "Hose Nozzles and Flow Rates",
+      "pages": "pp. 185-200",
+      "sections": [
+        {
+          "title": "Fire Hose Nozzles",
+          "page": 187
+        },
+        {
+          "title": "Nozzle Pressure and Reaction",
+          "page": 196
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch06",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 6,
+      "title": "Theoretical Pressure Calculations",
+      "pages": "pp. 201-258",
+      "sections": [
+        {
+          "title": "Determining Total Pressure Loss",
+          "page": 204
+        },
+        {
+          "title": "Simple Hose Layout Applications",
+          "page": 210
+        },
+        {
+          "title": "Complex Hose Layout Applications",
+          "page": 213
+        },
+        {
+          "title": "Pump Discharge Pressure",
+          "page": 215
+        },
+        {
+          "title": "Formula Examples",
+          "page": 219
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch07",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 7,
+      "title": "Fireground Hydraulic Calculations",
+      "pages": "pp. 259-270",
+      "sections": [
+        {
+          "title": "Flowmeters",
+          "page": 262
+        },
+        {
+          "title": "Hydraulic Calculators and Pressure Governor Presets",
+          "page": 265
+        },
+        {
+          "title": "SOP Requirements for Operating Pumps",
+          "page": 266
+        },
+        {
+          "title": "Pump Charts",
+          "page": 266
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch08",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 8,
+      "title": "Fire Pump Characteristics",
+      "pages": "pp. 271-316",
+      "sections": [
+        {
+          "title": "Centrifugal Pumps",
+          "page": 274
+        },
+        {
+          "title": "Pump Mounting and Drive Arrangements",
+          "page": 282
+        },
+        {
+          "title": "Pump Operator’s Panel",
+          "page": 287
+        },
+        {
+          "title": "Pressure Control Devices",
+          "page": 296
+        },
+        {
+          "title": "Priming Methods and Devices",
+          "page": 299
+        },
+        {
+          "title": "Temperature Control Devices",
+          "page": 303
+        },
+        {
+          "title": "Fire Pump System Visual and Operational Checks",
+          "page": 305
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch09",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 9,
+      "title": "Pump Operations from Pressurized Sources",
+      "pages": "pp. 317-356",
+      "sections": [
+        {
+          "title": "Making the Pump Operational",
+          "page": 319
+        },
+        {
+          "title": "Operating from the Onboard Water Tank",
+          "page": 320
+        },
+        {
+          "title": "Operating from a Pressurized Hydrant",
+          "page": 324
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch10",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 10,
+      "title": "Pump Operations from Static Water Supply",
+      "pages": "pp. 357-384",
+      "sections": [
+        {
+          "title": "Principles of Lift",
+          "page": 359
+        },
+        {
+          "title": "Natural Static Water Supply Sources",
+          "page": 364
+        },
+        {
+          "title": "Artificial Static Water Supply Sources",
+          "page": 368
+        },
+        {
+          "title": "Operating from a Static Water Supply Source",
+          "page": 372
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch11",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 11,
+      "title": "Fireground Pump Operations",
+      "pages": "pp. 385-424",
+      "sections": [
+        {
+          "title": "Operational Strategies",
+          "page": 387
+        },
+        {
+          "title": "Sprinkler and Standpipe Support",
+          "page": 392
+        },
+        {
+          "title": "Relay Pumping Operations",
+          "page": 399
+        },
+        {
+          "title": "General Guidelines for Relay Operations",
+          "page": 407
+        },
+        {
+          "title": "Alternative Pumping Operations",
+          "page": 410
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch12",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 12,
+      "title": "Water Shuttle Operations",
+      "pages": "pp. 425-460",
+      "sections": [
+        {
+          "title": "Water Shuttle Apparatus",
+          "page": 427
+        },
+        {
+          "title": "Dump Site Operations",
+          "page": 437
+        },
+        {
+          "title": "Fill Site Operations",
+          "page": 442
+        },
+        {
+          "title": "Evaluating Water Shuttle Performance",
+          "page": 445
+        },
+        {
+          "title": "Daily/Weekly Visual and Operational Checks",
+          "page": 448
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch13",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 13,
+      "title": "Foam Types and Systems",
+      "pages": "pp. 461-490",
+      "sections": [
+        {
+          "title": "Foam Hazards",
+          "page": 464
+        },
+        {
+          "title": "Foam Concentrates",
+          "page": 467
+        },
+        {
+          "title": "Foam Storage",
+          "page": 473
+        },
+        {
+          "title": "Foam Proportioning Systems",
+          "page": 474
+        },
+        {
+          "title": "Portable Foam Application Devices",
+          "page": 479
+        },
+        {
+          "title": "Establishing an Effective Foam Fire Stream",
+          "page": 481
+        },
+        {
+          "title": "Foam System Flushing and Cleaning",
+          "page": 483
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch14",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 14,
+      "title": "Pumping Apparatus Testing",
+      "pages": "pp. 491-514",
+      "sections": [
+        {
+          "title": "Preservice Testing",
+          "page": 493
+        },
+        {
+          "title": "Performance Testing of Fire Pumps",
+          "page": 496
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch15",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 15,
+      "title": "Introduction to Aerial Fire Apparatus",
+      "pages": "pp. 515-560",
+      "sections": [
+        {
+          "title": "Aerial Device Categories",
+          "page": 517
+        },
+        {
+          "title": "Aerial Apparatus Mechanical Systems",
+          "page": 529
+        },
+        {
+          "title": "Water Delivery Systems",
+          "page": 544
+        },
+        {
+          "title": "Breathing Air and Communication Systems",
+          "page": 548
+        },
+        {
+          "title": "Apparatus-Mounted Special Systems",
+          "page": 550
+        },
+        {
+          "title": "Portable Equipment Carried on Aerial Apparatus",
+          "page": 553
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch16",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 16,
+      "title": "Positioning Aerial Apparatus",
+      "pages": "pp. 561-594",
+      "sections": [
+        {
+          "title": "Recommended Positioning Practices",
+          "page": 563
+        },
+        {
+          "title": "Positioning for Specific Incidents",
+          "page": 577
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch17",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 17,
+      "title": "Stabilizing the Aerial Apparatus",
+      "pages": "pp. 595-624",
+      "sections": [
+        {
+          "title": "Stabilizing Principles",
+          "page": 597
+        },
+        {
+          "title": "The Stabilization Process",
+          "page": 600
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch18",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 18,
+      "title": "Operating Aerial Apparatus",
+      "pages": "pp. 625-684",
+      "sections": [
+        {
+          "title": "Operating Aerial Controls",
+          "page": 627
+        },
+        {
+          "title": "Operating Telescoping Aerial Equipment",
+          "page": 632
+        },
+        {
+          "title": "Operating Articulating Aerial Equipment",
+          "page": 634
+        },
+        {
+          "title": "Operating Aerial Waterways",
+          "page": 636
+        },
+        {
+          "title": "Operating Under Adverse Conditions",
+          "page": 640
+        },
+        {
+          "title": "Below-Grade Operations",
+          "page": 648
+        },
+        {
+          "title": "General Safety Tenets for Aerial Devices",
+          "page": 649
+        },
+        {
+          "title": "Tillering",
+          "page": 657
+        },
+        {
+          "title": "Aerial Apparatus Visual/Operational Checks",
+          "page": 662
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-paad-4e-ch19",
+      "sourceId": "ifsta-paad-4e",
+      "unit": 19,
+      "title": "Aerial Apparatus Strategies and Tactics",
+      "pages": "pp. 685-720",
+      "sections": [
+        {
+          "title": "Operational Strategies for Aerial Response",
+          "page": 687
+        },
+        {
+          "title": "Aerial Tactics",
+          "page": 690
+        },
+        {
+          "title": "Communications",
+          "page": 713
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "co-cdl-2023-sec02",
+      "sourceId": "co-cdl-2023",
+      "unit": 2,
+      "title": "Driving Safely",
+      "pages": "pp. 16-55",
+      "sections": [
+        {
+          "title": "Vehicle Inspection",
+          "page": 16
+        },
+        {
+          "title": "Basic Control of Your Vehicle",
+          "page": 23
+        },
+        {
+          "title": "Shifting Gears",
+          "page": 23
+        },
+        {
+          "title": "Seeing",
+          "page": 25
+        },
+        {
+          "title": "Communicating",
+          "page": 26
+        },
+        {
+          "title": "Controlling Speed",
+          "page": 27
+        },
+        {
+          "title": "Managing Space",
+          "page": 30
+        },
+        {
+          "title": "Seeing Hazards",
+          "page": 32
+        },
+        {
+          "title": "Distracted Driving",
+          "page": 34
+        },
+        {
+          "title": "Aggressive Drivers/Road Rage",
+          "page": 36
+        },
+        {
+          "title": "Driving at Night",
+          "page": 37
+        },
+        {
+          "title": "Driving in Fog",
+          "page": 40
+        },
+        {
+          "title": "Driving in Winter",
+          "page": 40
+        },
+        {
+          "title": "Driving in Very Hot Weather",
+          "page": 41
+        },
+        {
+          "title": "Railroad-highway Crossings",
+          "page": 42
+        },
+        {
+          "title": "Mountain Driving",
+          "page": 44
+        },
+        {
+          "title": "Driving Emergencies",
+          "page": 45
+        },
+        {
+          "title": "Anti-lock Braking Systems (ABS)",
+          "page": 47
+        },
+        {
+          "title": "Skid Control and Recovery",
+          "page": 48
+        },
+        {
+          "title": "Accident Procedures",
+          "page": 49
+        },
+        {
+          "title": "Fires",
+          "page": 49
+        },
+        {
+          "title": "Alcohol, Other Drugs, and Driving",
+          "page": 51
+        },
+        {
+          "title": "Hazardous Materials Rules for All Commercial Drivers",
+          "page": 53
+        },
+        {
+          "title": "School Buses",
+          "page": 54
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "co-cdl-2023-sec05",
+      "sourceId": "co-cdl-2023",
+      "unit": 5,
+      "title": "Air Brakes",
+      "pages": "pp. 62-70",
+      "sections": [
+        {
+          "title": "The Parts of an Air Brake System",
+          "page": 62
+        },
+        {
+          "title": "Dual Air Brake",
+          "page": 66
+        },
+        {
+          "title": "Inspecting Air Brake Systems",
+          "page": 66
+        },
+        {
+          "title": "Using Air Brakes",
+          "page": 68
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "co-cdl-2023-sec11m",
+      "sourceId": "co-cdl-2023",
+      "unit": 11,
+      "unitSuffix": "M",
+      "title": "Vehicle Inspection Test",
+      "pages": "pp. 134-146",
+      "sections": [
+        {
+          "title": "Internal Inspection (All Vehicles)",
+          "page": 134
+        },
+        {
+          "title": "Passenger and School Bus Only",
+          "page": 136
+        },
+        {
+          "title": "School Bus Only",
+          "page": 137
+        },
+        {
+          "title": "Lights Operations Check (All Vehicles)",
+          "page": 138
+        },
+        {
+          "title": "External Inspection (All Vehicles)",
+          "page": 138
+        },
+        {
+          "title": "Combination Vehicles",
+          "page": 141
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
     }
   ],
   "tracks": [
+    {
+      "id": "firefighter-1",
+      "program": "firefighter",
+      "name": "Firefighter I",
+      "shortName": "Firefighter I",
+      "readingIds": [
+        "ifsta-eff1-8e-ch01",
+        "ifsta-eff1-8e-ch02",
+        "ifsta-eff1-8e-ch03",
+        "ifsta-eff1-8e-ch04",
+        "ifsta-eff1-8e-ch05",
+        "ifsta-eff1-8e-ch06",
+        "ifsta-eff1-8e-ch07",
+        "ifsta-eff1-8e-ch08",
+        "ifsta-eff1-8e-ch09",
+        "ifsta-eff1-8e-ch10",
+        "ifsta-eff1-8e-ch11",
+        "ifsta-eff1-8e-ch12",
+        "ifsta-eff1-8e-ch13",
+        "ifsta-eff1-8e-ch14",
+        "ifsta-eff1-8e-ch15",
+        "ifsta-eff1-8e-ch16"
+      ]
+    },
+    {
+      "id": "firefighter-2",
+      "program": "firefighter",
+      "name": "Firefighter II",
+      "shortName": "Firefighter II",
+      "readingIds": [
+        "ifsta-eff2-8e-ch01",
+        "ifsta-eff2-8e-ch02",
+        "ifsta-eff2-8e-ch03",
+        "ifsta-eff2-8e-ch04",
+        "ifsta-eff2-8e-ch05",
+        "ifsta-eff2-8e-ch06",
+        "ifsta-eff2-8e-ch07"
+      ]
+    },
     {
       "id": "driver-operator",
       "name": "Driver Operator",
@@ -1580,45 +1619,6 @@
         "co-cdl-2023-sec11m"
       ],
       "program": "driver-operator"
-    },
-    {
-      "id": "firefighter-1",
-      "program": "firefighter",
-      "name": "Firefighter I",
-      "shortName": "Firefighter I",
-      "readingIds": [
-        "ifsta-eff1-8e-ch01",
-        "ifsta-eff1-8e-ch02",
-        "ifsta-eff1-8e-ch03",
-        "ifsta-eff1-8e-ch04",
-        "ifsta-eff1-8e-ch05",
-        "ifsta-eff1-8e-ch06",
-        "ifsta-eff1-8e-ch07",
-        "ifsta-eff1-8e-ch08",
-        "ifsta-eff1-8e-ch09",
-        "ifsta-eff1-8e-ch10",
-        "ifsta-eff1-8e-ch11",
-        "ifsta-eff1-8e-ch12",
-        "ifsta-eff1-8e-ch13",
-        "ifsta-eff1-8e-ch14",
-        "ifsta-eff1-8e-ch15",
-        "ifsta-eff1-8e-ch16"
-      ]
-    },
-    {
-      "id": "firefighter-2",
-      "program": "firefighter",
-      "name": "Firefighter II",
-      "shortName": "Firefighter II",
-      "readingIds": [
-        "ifsta-eff2-8e-ch01",
-        "ifsta-eff2-8e-ch02",
-        "ifsta-eff2-8e-ch03",
-        "ifsta-eff2-8e-ch04",
-        "ifsta-eff2-8e-ch05",
-        "ifsta-eff2-8e-ch06",
-        "ifsta-eff2-8e-ch07"
-      ]
     }
   ]
 }

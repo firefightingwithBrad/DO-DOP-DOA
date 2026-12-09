@@ -17246,5 +17246,1637 @@
     ],
     "answerId": "a",
     "explanation": "Action levels can trigger removal of personnel, additional monitoring, PPE changes or total evacuation."
+  },
+  {
+    "id": "ff1-ch12-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 509"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is tactical ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Breaking glass to let in light"
+      },
+      {
+        "id": "b",
+        "text": "The planned, systematic and coordinated removal of heated air, smoke and gases, replacing them with cooler, fresher air"
+      },
+      {
+        "id": "c",
+        "text": "Turning off the HVAC system"
+      },
+      {
+        "id": "d",
+        "text": "Opening every window as soon as possible"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Tactical ventilation is planned, systematic and coordinated removal of heat and smoke, replaced with cooler air."
+  },
+  {
+    "id": "ff1-ch12-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 509"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Tactical ventilation must be coordinated with what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Utility shutoff only"
+      },
+      {
+        "id": "b",
+        "text": "Fire suppression operations"
+      },
+      {
+        "id": "c",
+        "text": "Traffic control"
+      },
+      {
+        "id": "d",
+        "text": "Public information"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Ventilation must be coordinated with fire suppression to avoid unwanted consequences."
+  },
+  {
+    "id": "ff1-ch12-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 510"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a ventilation-limited fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A fire that has used most of the available oxygen and is waiting for more air to grow"
+      },
+      {
+        "id": "b",
+        "text": "A fire outside"
+      },
+      {
+        "id": "c",
+        "text": "A fire with too much fuel"
+      },
+      {
+        "id": "d",
+        "text": "A fire in a sprinklered building"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "When a compartment fire consumes most of the oxygen, the fire becomes ventilation-limited and waits for air to re-enter."
+  },
+  {
+    "id": "ff1-ch12-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 510"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are modern buildings more likely to produce ventilation-limited fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stricter energy codes mean fewer leaks, so less air flows in and out"
+      },
+      {
+        "id": "b",
+        "text": "They use more metal"
+      },
+      {
+        "id": "c",
+        "text": "They have no windows"
+      },
+      {
+        "id": "d",
+        "text": "They are larger"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Energy-efficient construction has fewer leaks, which limits air flow and traps heat and smoke."
+  },
+  {
+    "id": "ff1-ch12-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 510"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 12.1, what effect on humans occurs at 10 to 12 percent oxygen?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Normal conditions"
+      },
+      {
+        "id": "b",
+        "text": "Coma in 40 seconds"
+      },
+      {
+        "id": "c",
+        "text": "Dizziness, headache and rapid fatigue"
+      },
+      {
+        "id": "d",
+        "text": "No effect"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "At 10 to 12 percent oxygen, people experience dizziness, headache and rapid fatigue."
+  },
+  {
+    "id": "ff1-ch12-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 510"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what oxygen percentage can a coma occur in 40 seconds, followed by death?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "6 percent"
+      },
+      {
+        "id": "b",
+        "text": "19.5 percent"
+      },
+      {
+        "id": "c",
+        "text": "15 percent"
+      },
+      {
+        "id": "d",
+        "text": "12 percent"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "At 6 percent oxygen, coma occurs in 40 seconds followed by death."
+  },
+  {
+    "id": "ff1-ch12-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 510"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At what oxygen level does fire intensify according to Table 12.1?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Below 8 percent"
+      },
+      {
+        "id": "b",
+        "text": "5 to 14 percent"
+      },
+      {
+        "id": "c",
+        "text": "10 percent"
+      },
+      {
+        "id": "d",
+        "text": "21 percent or more"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "At 21 percent oxygen or more, fire intensifies; 5 to 14 percent supports only smoldering."
+  },
+  {
+    "id": "ff1-ch12-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 511"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is one simple form of flow path control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Opening all doors"
+      },
+      {
+        "id": "b",
+        "text": "Breaking a window"
+      },
+      {
+        "id": "c",
+        "text": "Turning on fans"
+      },
+      {
+        "id": "d",
+        "text": "Keeping an exterior door closed until a charged hoseline is in place"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Keeping the door closed until a charged line is in place controls the flow path."
+  },
+  {
+    "id": "ff1-ch12-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 511"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the job of a firefighter positioned at the entry door during interior attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Search the basement"
+      },
+      {
+        "id": "b",
+        "text": "Sound the roof"
+      },
+      {
+        "id": "c",
+        "text": "Operate the pump"
+      },
+      {
+        "id": "d",
+        "text": "Control the door to limit air flow until water is applied"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Door control firefighters keep doors as closed as possible until hoselines have cooled gases and fuels, and help pull hose."
+  },
+  {
+    "id": "ff1-ch12-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 511"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are freelancing and unnecessary ventilation openings dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can disrupt the ventilation strategy and cause loss of fire control"
+      },
+      {
+        "id": "b",
+        "text": "They are noisy"
+      },
+      {
+        "id": "c",
+        "text": "They require paperwork"
+      },
+      {
+        "id": "d",
+        "text": "They waste tools"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Freelancing and unnecessary openings can disrupt the ventilation strategy and cause loss of control of the fire."
+  },
+  {
+    "id": "ff1-ch12-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 512"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At about what temperature do polycarbonate facepieces begin to soften?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,100°F (593°C)"
+      },
+      {
+        "id": "b",
+        "text": "500°F (260°C)"
+      },
+      {
+        "id": "c",
+        "text": "135°F (57°C)"
+      },
+      {
+        "id": "d",
+        "text": "300°F (149°C)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Figure 12.4 shows polycarbonate facepieces softening at about 300°F (149°C)."
+  },
+  {
+    "id": "ff1-ch12-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 512"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which temperature is shown as lethal for unprotected humans?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "135°F (57°C)"
+      },
+      {
+        "id": "b",
+        "text": "500°F (260°C)"
+      },
+      {
+        "id": "c",
+        "text": "1,100°F (593°C)"
+      },
+      {
+        "id": "d",
+        "text": "250°F (121°C)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Temperatures around 250°F (121°C) are lethal to unprotected humans."
+  },
+  {
+    "id": "ff1-ch12-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 512"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen when ventilation is done without coordinated fire attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire goes out"
+      },
+      {
+        "id": "b",
+        "text": "Nothing"
+      },
+      {
+        "id": "c",
+        "text": "Rapid fire development such as flashover"
+      },
+      {
+        "id": "d",
+        "text": "Smoke turns white"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Uncoordinated ventilation lets fresh air reach a ventilation-limited fire, which can produce flashover."
+  },
+  {
+    "id": "ff1-ch12-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 513"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How soon should fire attack follow ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After overhaul"
+      },
+      {
+        "id": "b",
+        "text": "Only after smoke clears"
+      },
+      {
+        "id": "c",
+        "text": "Within an hour"
+      },
+      {
+        "id": "d",
+        "text": "Almost immediately"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "To prevent flashover, ventilation needs to be coordinated with fire attack almost immediately."
+  },
+  {
+    "id": "ff1-ch12-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 514"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do hot fire gases rise and exit through a ventilation opening?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fans push them"
+      },
+      {
+        "id": "b",
+        "text": "They are heavier than air"
+      },
+      {
+        "id": "c",
+        "text": "Water pushes them"
+      },
+      {
+        "id": "d",
+        "text": "They are less dense than cooler air and buoyant"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Heated gases are less dense, buoyant and move toward lower pressure, escaping the structure."
+  },
+  {
+    "id": "ff1-ch12-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 514"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary mode of heat transfer from one compartment to another in a structure fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Convection"
+      },
+      {
+        "id": "b",
+        "text": "Conduction"
+      },
+      {
+        "id": "c",
+        "text": "Direct contact"
+      },
+      {
+        "id": "d",
+        "text": "Radiation"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Convection is the primary mode of heat transfer between compartments, carrying heat and gases."
+  },
+  {
+    "id": "ff1-ch12-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 515"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens when ventilation is added to a ventilation-limited fire without water application?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heat release increases and the fire intensifies"
+      },
+      {
+        "id": "b",
+        "text": "The fire weakens"
+      },
+      {
+        "id": "c",
+        "text": "Smoke turns to steam"
+      },
+      {
+        "id": "d",
+        "text": "Nothing changes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Adding ventilation to a ventilation-limited fire increases heat and smoke; it does not by itself improve conditions."
+  },
+  {
+    "id": "ff1-ch12-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 515"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a result of well-timed tactical ventilation with suppression?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Lower oxygen concentration"
+      },
+      {
+        "id": "b",
+        "text": "Faster fire spread"
+      },
+      {
+        "id": "c",
+        "text": "Reduced temperature and improved visibility"
+      },
+      {
+        "id": "d",
+        "text": "More toxic gases"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Coordinated ventilation increases oxygen, reduces toxic gases and temperature, and improves visibility."
+  },
+  {
+    "id": "ff1-ch12-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 516"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before tactical ventilation for interior attack, what should be in place?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overhaul crews"
+      },
+      {
+        "id": "b",
+        "text": "Lighting"
+      },
+      {
+        "id": "c",
+        "text": "Salvage covers"
+      },
+      {
+        "id": "d",
+        "text": "Charged hoselines and crews ready to enter"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Ventilation should be delayed until lines are charged and crews are ready, preventing fire spread."
+  },
+  {
+    "id": "ff1-ch12-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 516"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does ventilation help during overhaul?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It clears smoke and hot gases, making the environment safer for searches and overhaul"
+      },
+      {
+        "id": "b",
+        "text": "It rekindles the fire"
+      },
+      {
+        "id": "c",
+        "text": "It removes water"
+      },
+      {
+        "id": "d",
+        "text": "It cools hose"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "After suppression, ventilation clears smoke and gases from the structure."
+  },
+  {
+    "id": "ff1-ch12-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 517"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Unless pre-fire planning or size-up shows otherwise, what two assumptions should firefighters make about a structure fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The building is empty and sprinklered"
+      },
+      {
+        "id": "b",
+        "text": "The structure is fire-resistive and the fire is out"
+      },
+      {
+        "id": "c",
+        "text": "The fire is fuel-limited and the roof is sound"
+      },
+      {
+        "id": "d",
+        "text": "The structure is lightweight construction and the fire is ventilation-limited"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Firefighters should assume lightweight construction and a ventilation-limited fire."
+  },
+  {
+    "id": "ff1-ch12-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 517"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which statement about building openings is true for ventilation planning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Doors never ventilate"
+      },
+      {
+        "id": "b",
+        "text": "All openings, such as doors and windows, allow ventilation"
+      },
+      {
+        "id": "c",
+        "text": "Only windows ventilate"
+      },
+      {
+        "id": "d",
+        "text": "Only roof holes count"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Successful ventilation recognizes that all openings, including doors and windows, allow ventilation."
+  },
+  {
+    "id": "ff1-ch12-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 518"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How many escape routes should roof ventilation crews have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Four"
+      },
+      {
+        "id": "b",
+        "text": "Two: a primary and a secondary"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "One"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Roof crews should have a primary and a secondary means of escape."
+  },
+  {
+    "id": "ff1-ch12-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 518"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What wind speed is described as able to affect fire behavior and create wind-driven fire conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only above 50 mph"
+      },
+      {
+        "id": "b",
+        "text": "Only hurricanes"
+      },
+      {
+        "id": "c",
+        "text": "Wind has no effect"
+      },
+      {
+        "id": "d",
+        "text": "As slow as 10 mph (15 kph)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Winds as slow as 10 mph (15 kph) can affect structure fires and produce wind-driven conditions."
+  },
+  {
+    "id": "ff1-ch12-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 518"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is unplanned ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fans set up in advance"
+      },
+      {
+        "id": "b",
+        "text": "Roof ventilation"
+      },
+      {
+        "id": "c",
+        "text": "Openings created by window or door failure or structural failure during a fire"
+      },
+      {
+        "id": "d",
+        "text": "Ventilation ordered by the IC"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Unplanned ventilation happens through failed windows, doors or structural members, or by fire occupants."
+  },
+  {
+    "id": "ff1-ch12-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 519"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can ventilating at a point below the highest part of a building be dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water will freeze"
+      },
+      {
+        "id": "b",
+        "text": "Rising gases can ignite portions of the building above the exhaust point"
+      },
+      {
+        "id": "c",
+        "text": "Smoke won't move"
+      },
+      {
+        "id": "d",
+        "text": "It blocks hose"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Heat and smoke may ignite parts of the building above the exhaust point if ventilation is below the highest point."
+  },
+  {
+    "id": "ff1-ch12-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 519"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can HVAC systems affect fire operations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They can spread smoke and products of combustion to other parts of the building"
+      },
+      {
+        "id": "b",
+        "text": "They have no effect"
+      },
+      {
+        "id": "c",
+        "text": "They only cool rooms"
+      },
+      {
+        "id": "d",
+        "text": "They always put fires out"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "HVAC systems can introduce outside air and spread heat and smoke through the building."
+  },
+  {
+    "id": "ff1-ch12-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 520"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which construction feature is a sign that a roof may fail early?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Steel beams with fireproofing"
+      },
+      {
+        "id": "b",
+        "text": "Concrete deck"
+      },
+      {
+        "id": "c",
+        "text": "Heavy timber"
+      },
+      {
+        "id": "d",
+        "text": "Lightweight roof trusses"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Lightweight trusses, open floor plans with wide expanses and prior damage can contribute to roof failure."
+  },
+  {
+    "id": "ff1-ch12-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 520"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is sounding a roof not reliable in lightweight construction?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The tool is too light"
+      },
+      {
+        "id": "b",
+        "text": "The decking can feel solid while the supporting members below are compromised"
+      },
+      {
+        "id": "c",
+        "text": "It is too loud"
+      },
+      {
+        "id": "d",
+        "text": "Sounding damages the roof"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In lightweight construction, sounding may not reflect the true integrity of the supports."
+  },
+  {
+    "id": "ff1-ch12-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 521"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an indication of possible roof collapse?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Clear skies"
+      },
+      {
+        "id": "b",
+        "text": "Clean gutters"
+      },
+      {
+        "id": "c",
+        "text": "Ice on the roof"
+      },
+      {
+        "id": "d",
+        "text": "Melting asphalt and sagging HVAC units"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Indicators include melting asphalt, smoke or fire from the roof, sagging HVAC units and a spongy roof."
+  },
+  {
+    "id": "ff1-ch12-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 521"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should happen if the roof begins to lose integrity during roof ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep cutting"
+      },
+      {
+        "id": "b",
+        "text": "Jump on it to test"
+      },
+      {
+        "id": "c",
+        "text": "Evacuate the roof immediately and notify Command"
+      },
+      {
+        "id": "d",
+        "text": "Call for more saws"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Personnel should evacuate the roof immediately and notify Command."
+  },
+  {
+    "id": "ff1-ch12-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 522"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tools are common for creating ventilation openings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Salvage covers"
+      },
+      {
+        "id": "b",
+        "text": "Radios"
+      },
+      {
+        "id": "c",
+        "text": "Nozzles and wyes"
+      },
+      {
+        "id": "d",
+        "text": "Axes, power saws and pike poles"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Axes, power saws and pike poles are common tools for creating openings."
+  },
+  {
+    "id": "ff1-ch12-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 523"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a wind control device (WCD)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A weather station"
+      },
+      {
+        "id": "b",
+        "text": "A heavy curtain used to cover exterior openings to limit or block wind"
+      },
+      {
+        "id": "c",
+        "text": "A nozzle"
+      },
+      {
+        "id": "d",
+        "text": "A fan"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A wind control device is a heavy curtain placed over openings to limit ventilation or prevent wind from affecting conditions."
+  },
+  {
+    "id": "ff1-ch12-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 524"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which three types make up horizontal ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Positive, negative and neutral"
+      },
+      {
+        "id": "b",
+        "text": "Manual, electric and gas"
+      },
+      {
+        "id": "c",
+        "text": "Vertical, roof and trench"
+      },
+      {
+        "id": "d",
+        "text": "Natural, mechanical and hydraulic"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Horizontal ventilation includes natural, mechanical and hydraulic methods."
+  },
+  {
+    "id": "ff1-ch12-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 524"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For wind-assisted natural ventilation, which openings are made first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Upwind side"
+      },
+      {
+        "id": "b",
+        "text": "Roof first"
+      },
+      {
+        "id": "c",
+        "text": "Downwind (low-pressure) side, then upwind"
+      },
+      {
+        "id": "d",
+        "text": "Basement first"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Open the downwind side first to create an exhaust, then the upwind side for intake."
+  },
+  {
+    "id": "ff1-ch12-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 524"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What advantage does natural ventilation have?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is faster than fans"
+      },
+      {
+        "id": "b",
+        "text": "It always works"
+      },
+      {
+        "id": "c",
+        "text": "It needs extra fans"
+      },
+      {
+        "id": "d",
+        "text": "It requires no additional personnel or equipment"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Natural ventilation uses existing air currents and needs no extra personnel or equipment."
+  },
+  {
+    "id": "ff1-ch12-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 525"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does negative-pressure ventilation do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Adds CO"
+      },
+      {
+        "id": "b",
+        "text": "Seals the building"
+      },
+      {
+        "id": "c",
+        "text": "Raises interior pressure"
+      },
+      {
+        "id": "d",
+        "text": "Lowers the pressure inside so fresh air moves in and smoke is pulled out"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Negative pressure artificially lowers interior pressure so smoke is drawn out and fresh air enters."
+  },
+  {
+    "id": "ff1-ch12-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 525"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a fog stream never be directed into a horizontal exhaust opening while interior crews are inside?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It breaks glass"
+      },
+      {
+        "id": "b",
+        "text": "It freezes"
+      },
+      {
+        "id": "c",
+        "text": "It creates higher pressure that can push heat, smoke and fire back onto the crews"
+      },
+      {
+        "id": "d",
+        "text": "It wastes water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A fog stream into the exhaust raises pressure there and can drive products of combustion back toward the interior crews."
+  },
+  {
+    "id": "ff1-ch12-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 525"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a limitation of mechanical horizontal ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It cannot remove smoke"
+      },
+      {
+        "id": "b",
+        "text": "It is always quiet"
+      },
+      {
+        "id": "c",
+        "text": "It depends on a power source and requires special equipment and more personnel"
+      },
+      {
+        "id": "d",
+        "text": "It needs no fuel"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Mechanical ventilation depends on power, special equipment and more resources and personnel."
+  },
+  {
+    "id": "ff1-ch12-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 526"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters keep SCBA on during ventilation with gas-powered fans after suppression?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It speeds the fan"
+      },
+      {
+        "id": "b",
+        "text": "The fan is loud"
+      },
+      {
+        "id": "c",
+        "text": "Gas-powered fans may add carbon monoxide"
+      },
+      {
+        "id": "d",
+        "text": "It is warmer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Exhaust from gas-powered fans adds CO, so SCBA stays on until monitoring confirms the atmosphere is safe."
+  },
+  {
+    "id": "ff1-ch12-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 526"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an advantage of mechanical ventilation for clearing contaminated atmospheres?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It adds oxygen to the fire"
+      },
+      {
+        "id": "b",
+        "text": "It reduces smoke damage and speeds removal of contaminants"
+      },
+      {
+        "id": "c",
+        "text": "It is free"
+      },
+      {
+        "id": "d",
+        "text": "It requires no planning"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Mechanical ventilation supplements natural ventilation, controls air flow, speeds contaminant removal, reduces smoke damage and promotes good public relations."
+  },
+  {
+    "id": "ff1-ch12-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 527"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is the oldest type of mechanical ventilation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Negative-pressure ventilation"
+      },
+      {
+        "id": "b",
+        "text": "Hydraulic ventilation"
+      },
+      {
+        "id": "c",
+        "text": "PPA"
+      },
+      {
+        "id": "d",
+        "text": "Positive-pressure ventilation"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Negative-pressure ventilation using smoke ejectors is the oldest mechanical type."
+  },
+  {
+    "id": "ff1-ch12-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 527"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should the opening around a smoke ejector be sealed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To hide the fan"
+      },
+      {
+        "id": "b",
+        "text": "To keep rain out"
+      },
+      {
+        "id": "c",
+        "text": "To reduce noise"
+      },
+      {
+        "id": "d",
+        "text": "To prevent outside air from being drawn back in and churning"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Sealing the area around the fan prevents air from being drawn back into the structure (churning)."
+  },
+  {
+    "id": "ff1-ch12-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 527"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which smoke ejector safety rule is correct?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leave curtains near the blades"
+      },
+      {
+        "id": "b",
+        "text": "Turn it off when moving it"
+      },
+      {
+        "id": "c",
+        "text": "Carry it by the blades"
+      },
+      {
+        "id": "d",
+        "text": "Stand in the outlet area"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Turn off ejectors when moving them, carry by the handles, keep obstructions away and avoid the outlet area."
+  },
+  {
+    "id": "ff1-ch12-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 527"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is positive-pressure attack (PPA)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Using fans before suppression to create slight overpressure and push smoke out of a known exhaust"
+      },
+      {
+        "id": "b",
+        "text": "Spraying fog into the exhaust"
+      },
+      {
+        "id": "c",
+        "text": "Fans after the fire is out"
+      },
+      {
+        "id": "d",
+        "text": "Breaking all windows"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "PPA uses high-volume fans during the initial stages of suppression, with a known fire location and adequate exhaust."
+  },
+  {
+    "id": "ff1-ch12-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 528"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What exhaust-to-intake ratio is needed for effective PPA?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ratio doesn't matter"
+      },
+      {
+        "id": "b",
+        "text": "Exactly 1 to 1"
+      },
+      {
+        "id": "c",
+        "text": "Greater than 1 to 1 (exhaust larger than intake)"
+      },
+      {
+        "id": "d",
+        "text": "Less than 1 to 1"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "PPA is only effective when the fire location is known and the exhaust is larger than the intake."
+  },
+  {
+    "id": "ff1-ch12-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 529"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can opening additional doors during PPA make it ineffective?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It shuts off the fan"
+      },
+      {
+        "id": "b",
+        "text": "It cools the fan"
+      },
+      {
+        "id": "c",
+        "text": "It adds pressure"
+      },
+      {
+        "id": "d",
+        "text": "It reduces the pressure inside the structure and changes the flow path"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Additional exhausts and opened doors lower interior pressure and can make PPA ineffective."
+  },
+  {
+    "id": "ff1-ch12-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 530"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a disadvantage of positive-pressure ventilation after suppression?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It only works on calm days"
+      },
+      {
+        "id": "b",
+        "text": "It removes CO"
+      },
+      {
+        "id": "c",
+        "text": "It hides fire extension, and hidden fires may be accelerated"
+      },
+      {
+        "id": "d",
+        "text": "It needs no fans"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "PPV may accelerate hidden fires, so crews must check for extension before or during PPV."
+  },
+  {
+    "id": "ff1-ch12-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 530"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an advantage of PPV compared with NPV?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It needs no exhaust opening"
+      },
+      {
+        "id": "b",
+        "text": "It adds smoke"
+      },
+      {
+        "id": "c",
+        "text": "It is always electric"
+      },
+      {
+        "id": "d",
+        "text": "Firefighters can set up blowers without entering the smoke-filled environment"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "PPV blowers are set up outside, without entering the smoke."
+  },
+  {
+    "id": "ff1-ch12-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 531"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should positive pressure be applied when ventilating a multistory building?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the top floor"
+      },
+      {
+        "id": "b",
+        "text": "In the middle floor"
+      },
+      {
+        "id": "c",
+        "text": "On the roof"
+      },
+      {
+        "id": "d",
+        "text": "At the lowest point, usually ground level"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "PPV is applied at the lowest point; smoke is removed one floor at a time, starting with the most heavily charged."
+  },
+  {
+    "id": "ff1-ch12-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 531"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When might hydraulic ventilation be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To pressurize stairwells"
+      },
+      {
+        "id": "b",
+        "text": "Only on roofs"
+      },
+      {
+        "id": "c",
+        "text": "Before entering any building"
+      },
+      {
+        "id": "d",
+        "text": "When other forced ventilation is unavailable, or to clear a room after the fire is controlled"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hydraulic ventilation uses a spray stream to draw smoke out an opening when other methods are unavailable."
   }
 ]

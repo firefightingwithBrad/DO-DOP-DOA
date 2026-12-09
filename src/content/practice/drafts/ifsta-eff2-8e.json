@@ -30750,5 +30750,1413 @@
     ],
     "answerId": "d",
     "explanation": "Arson is willfully, maliciously, and intentionally starting an incendiary fire or explosion to destroy property."
+  },
+  {
+    "id": "ff2-ch06-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can firefighters extend with regular maintenance and testing of equipment and hoses?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The warranty period automatically"
+      },
+      {
+        "id": "b",
+        "text": "The apparatus's top speed"
+      },
+      {
+        "id": "c",
+        "text": "The operational life expectancy"
+      },
+      {
+        "id": "d",
+        "text": "The station's budget"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Regular maintenance and testing extend operational life, maintain capability, and reduce replacement costs."
+  },
+  {
+    "id": "ff2-ch06-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be referred to before performing any equipment maintenance or cleaning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The manufacturer's user manual"
+      },
+      {
+        "id": "b",
+        "text": "A social media video"
+      },
+      {
+        "id": "c",
+        "text": "The incident report"
+      },
+      {
+        "id": "d",
+        "text": "The station logbook only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Refer to the manufacturer's manual before maintenance or cleaning; check the SDS for any solvents."
+  },
+  {
+    "id": "ff2-ch06-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If solvents are used in cleaning, what should personnel consult?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The NFIRS report"
+      },
+      {
+        "id": "b",
+        "text": "The safety data sheet (SDS)"
+      },
+      {
+        "id": "c",
+        "text": "The apparatus registration"
+      },
+      {
+        "id": "d",
+        "text": "The hose test record"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "If solvents are used, consult the SDS for safe handling instructions."
+  },
+  {
+    "id": "ff2-ch06-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may be needed to remove oily buildup from a chainsaw chain after use?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Plain water only"
+      },
+      {
+        "id": "b",
+        "text": "A strong solvent such as mineral spirits"
+      },
+      {
+        "id": "c",
+        "text": "Dish soap only"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; leave it oily"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Chainsaw chain lubricant may require a strong solvent like mineral spirits."
+  },
+  {
+    "id": "ff2-ch06-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should hydraulic power plants and electrical generators be inspected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only once a year"
+      },
+      {
+        "id": "b",
+        "text": "Only when they fail"
+      },
+      {
+        "id": "c",
+        "text": "Periodically and after each use"
+      },
+      {
+        "id": "d",
+        "text": "Never by firefighters"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Inspect power plants and generators periodically and after each use."
+  },
+  {
+    "id": "ff2-ch06-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be inspected on spark plugs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Damage, corrosion, carbon accumulation, or cracks in the porcelain"
+      },
+      {
+        "id": "b",
+        "text": "Their color only"
+      },
+      {
+        "id": "c",
+        "text": "Their brand name"
+      },
+      {
+        "id": "d",
+        "text": "Their price"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Carefully inspect spark plugs for damage, corrosion, carbon accumulation, or cracks in the porcelain."
+  },
+  {
+    "id": "ff2-ch06-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done before installing a spark plug?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ensure proper spark plug gap"
+      },
+      {
+        "id": "b",
+        "text": "Paint it"
+      },
+      {
+        "id": "c",
+        "text": "Soak it in water"
+      },
+      {
+        "id": "d",
+        "text": "Heat it with a torch"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Ensure proper spark plug gap prior to installing."
+  },
+  {
+    "id": "ff2-ch06-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be inspected in a generator's fuel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Its color for aesthetics"
+      },
+      {
+        "id": "b",
+        "text": "Contamination, degradation, or separation of fuel/oil mixtures"
+      },
+      {
+        "id": "c",
+        "text": "Its smell only"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; fuel never changes"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Inspect fuel for contamination, degradation (if old), or separation; refill with fresh fuel as needed."
+  },
+  {
+    "id": "ff2-ch06-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who should perform repair work on a generator?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Any firefighter on shift"
+      },
+      {
+        "id": "b",
+        "text": "Only qualified service personnel or a licensed electrician"
+      },
+      {
+        "id": "c",
+        "text": "The apparatus driver only"
+      },
+      {
+        "id": "d",
+        "text": "The property owner"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "If a problem is found, consult the manual; only qualified service personnel or a licensed electrician should repair."
+  },
+  {
+    "id": "ff2-ch06-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should you avoid starting a generator while it is under a load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It makes the lights brighter"
+      },
+      {
+        "id": "b",
+        "text": "It saves fuel"
+      },
+      {
+        "id": "c",
+        "text": "It can damage the system"
+      },
+      {
+        "id": "d",
+        "text": "It is required by NFPA"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Starting a generator with equipment plugged in and on can damage the system."
+  },
+  {
+    "id": "ff2-ch06-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if a generator is run for a long period without a load?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It will charge faster"
+      },
+      {
+        "id": "b",
+        "text": "Nothing happens"
+      },
+      {
+        "id": "c",
+        "text": "It will shut off safely"
+      },
+      {
+        "id": "d",
+        "text": "It will overheat and damage the generator"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Running a generator a long time with no load will overheat and damage it."
+  },
+  {
+    "id": "ff2-ch06-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should all gas- or diesel-powered equipment be started and operated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In a well-ventilated area"
+      },
+      {
+        "id": "b",
+        "text": "Inside the apparatus bay with doors closed"
+      },
+      {
+        "id": "c",
+        "text": "In a closet"
+      },
+      {
+        "id": "d",
+        "text": "Under the apparatus"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Always start and operate gas- or diesel-powered equipment in a well-ventilated area."
+  },
+  {
+    "id": "ff2-ch06-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who typically inspects and maintains apparatus-mounted lights and generators?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The newest firefighter"
+      },
+      {
+        "id": "b",
+        "text": "The fire chief"
+      },
+      {
+        "id": "c",
+        "text": "The driver/operator"
+      },
+      {
+        "id": "d",
+        "text": "The city mayor"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The driver/operator typically maintains apparatus electrical systems; detailed work goes to qualified technicians."
+  },
+  {
+    "id": "ff2-ch06-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done after performing generator maintenance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Document the maintenance on the appropriate forms or records"
+      },
+      {
+        "id": "b",
+        "text": "Tell no one"
+      },
+      {
+        "id": "c",
+        "text": "Post it on social media"
+      },
+      {
+        "id": "d",
+        "text": "Throw away the old parts without records"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Clean the work area, return tools, and document the maintenance."
+  },
+  {
+    "id": "ff2-ch06-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should power tools be inspected to ensure they start and run?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Once a year"
+      },
+      {
+        "id": "b",
+        "text": "At the beginning of each work shift"
+      },
+      {
+        "id": "c",
+        "text": "Only after a fire"
+      },
+      {
+        "id": "d",
+        "text": "Only when they fail"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Inspect power tools at the beginning of each shift and make sure they start and run."
+  },
+  {
+    "id": "ff2-ch06-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done with worn saw, chisel, and cutter blades?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Replace or sharpen them, and replace damaged ones"
+      },
+      {
+        "id": "b",
+        "text": "Keep using them until they break"
+      },
+      {
+        "id": "c",
+        "text": "Paint them"
+      },
+      {
+        "id": "d",
+        "text": "Store them in water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Inspect blades regularly; replace or sharpen worn blades and replace damaged ones."
+  },
+  {
+    "id": "ff2-ch06-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be inspected on hydraulic and pneumatic hose couplings?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Their color"
+      },
+      {
+        "id": "b",
+        "text": "That the quick disconnect fittings are clean and functional"
+      },
+      {
+        "id": "c",
+        "text": "Their length only"
+      },
+      {
+        "id": "d",
+        "text": "Their brand name"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Inspect quick disconnect fittings to ensure they are clean and functional."
+  },
+  {
+    "id": "ff2-ch06-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if a 2-stroke engine runs without the required oil additive in its fuel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It runs faster and cooler"
+      },
+      {
+        "id": "b",
+        "text": "Nothing happens"
+      },
+      {
+        "id": "c",
+        "text": "Excessive wear, and it could stop functioning at a critical moment"
+      },
+      {
+        "id": "d",
+        "text": "It uses less fuel"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Without the specific oil additive in proper proportion, engines wear excessively and may fail when needed."
+  },
+  {
+    "id": "ff2-ch06-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the standard oil-to-gas ratio for gasoline-powered rescue equipment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "There is no standard ratio; verify the specifications for each piece of equipment"
+      },
+      {
+        "id": "b",
+        "text": "Always 50:1"
+      },
+      {
+        "id": "c",
+        "text": "Always 25:1"
+      },
+      {
+        "id": "d",
+        "text": "Always 100:1"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "There is no standard oil-to-gas ratio; always verify each item's specifications before fueling."
+  },
+  {
+    "id": "ff2-ch06-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should batteries for battery-powered equipment be clearly marked and stored?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To prevent theft"
+      },
+      {
+        "id": "b",
+        "text": "To make them look nicer"
+      },
+      {
+        "id": "c",
+        "text": "So they don't become mismatched with the tools"
+      },
+      {
+        "id": "d",
+        "text": "To keep them cold"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Devices use different batteries, so mark and store them to avoid mismatching."
+  },
+  {
+    "id": "ff2-ch06-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should the charging of lithium-ion batteries be monitored closely?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They charge too slowly"
+      },
+      {
+        "id": "b",
+        "text": "Some damaged batteries have caught fire while charging"
+      },
+      {
+        "id": "c",
+        "text": "They leak water"
+      },
+      {
+        "id": "d",
+        "text": "They lose color"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Some damaged lithium-ion batteries have caught fire while charging."
+  },
+  {
+    "id": "ff2-ch06-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are deep-cycle batteries designed to do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Provide a single short burst only"
+      },
+      {
+        "id": "b",
+        "text": "Provide a steady stream of current for long periods and be fully discharged and charged repeatedly"
+      },
+      {
+        "id": "c",
+        "text": "Never be discharged"
+      },
+      {
+        "id": "d",
+        "text": "Only work in cold weather"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Deep-cycle batteries provide steady current for long periods and can be fully discharged and recharged repeatedly."
+  },
+  {
+    "id": "ff2-ch06-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When testing portable lighting, how should each light be connected to the generator?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "All at once"
+      },
+      {
+        "id": "b",
+        "text": "Only after dark"
+      },
+      {
+        "id": "c",
+        "text": "One at a time to prevent overloading"
+      },
+      {
+        "id": "d",
+        "text": "Through a single extension cord daisy-chained"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Connect each light one at a time to prevent overloading and avoid looking into the lights."
+  },
+  {
+    "id": "ff2-ch06-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before replacing a lightbulb in portable lighting, what should be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep the power on to test it"
+      },
+      {
+        "id": "b",
+        "text": "Spray it with water"
+      },
+      {
+        "id": "c",
+        "text": "Tap it with a tool"
+      },
+      {
+        "id": "d",
+        "text": "Shut off the power and allow the bulb to cool"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Shut off power and let the bulb cool; if replaced right away, use extreme caution to avoid burns."
+  },
+  {
+    "id": "ff2-ch06-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard gives guidelines for service testing fire hose?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1010"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 11"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1006"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1962"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NFPA 1962 covers the care, use, inspection, service testing, and replacement of fire hose, couplings, nozzles, and appliances."
+  },
+  {
+    "id": "ff2-ch06-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When are fire hose service tests performed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only when the hose is new"
+      },
+      {
+        "id": "b",
+        "text": "Annually, after repairs, and after a vehicle has run over the hose"
+      },
+      {
+        "id": "c",
+        "text": "Every ten years"
+      },
+      {
+        "id": "d",
+        "text": "Only after a major fire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Service tests are performed annually, after repairs, and after a vehicle runs over the hose."
+  },
+  {
+    "id": "ff2-ch06-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a hose has a defect that is not repairable before service testing, what should be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Test it anyway"
+      },
+      {
+        "id": "b",
+        "text": "Tape it and keep it in service"
+      },
+      {
+        "id": "c",
+        "text": "Remove the hose from service"
+      },
+      {
+        "id": "d",
+        "text": "Paint over the damage"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tag hose with defects for repair; if not repairable, remove it from service."
+  },
+  {
+    "id": "ff2-ch06-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should fire hose be service tested?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On a grassy slope"
+      },
+      {
+        "id": "b",
+        "text": "Inside the apparatus bay"
+      },
+      {
+        "id": "c",
+        "text": "On a busy street"
+      },
+      {
+        "id": "d",
+        "text": "In a paved area with room to lay hose in straight lines free of kinks"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Test in a paved, smooth area protected from traffic, well lit at night, with a slight grade for drainage."
+  },
+  {
+    "id": "ff2-ch06-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How recently must the pressure gauges used for service testing hose have been calibrated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Within the past 10 years"
+      },
+      {
+        "id": "b",
+        "text": "Within the past 12 months"
+      },
+      {
+        "id": "c",
+        "text": "Within the past 5 years"
+      },
+      {
+        "id": "d",
+        "text": "Never; they don't need calibration"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Testing equipment needs pressure gauges calibrated within the past 12 months."
+  },
+  {
+    "id": "ff2-ch06-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the purpose of the ¼-inch (6 mm) hole in a hose test gate valve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It drains the hose after testing"
+      },
+      {
+        "id": "b",
+        "text": "It lets air into the hose"
+      },
+      {
+        "id": "c",
+        "text": "It pressurizes the hose but prevents water from surging through if the hose fails"
+      },
+      {
+        "id": "d",
+        "text": "It measures the flow rate"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The small hole pressurizes the hose but stops a surge that would make a failed hose whip."
+  },
+  {
+    "id": "ff2-ch06-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is pressurized hose potentially dangerous during testing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It gets very cold"
+      },
+      {
+        "id": "b",
+        "text": "It can whip back and forth if a rupture occurs or a coupling pulls loose"
+      },
+      {
+        "id": "c",
+        "text": "It can catch fire"
+      },
+      {
+        "id": "d",
+        "text": "It shrinks"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Pressurized hose can whip if it ruptures or a coupling pulls loose."
+  },
+  {
+    "id": "ff2-ch06-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What minimum PPE should personnel near pressurized hose during testing wear?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Full SCBA on air"
+      },
+      {
+        "id": "b",
+        "text": "No protection is needed"
+      },
+      {
+        "id": "c",
+        "text": "Only a reflective vest"
+      },
+      {
+        "id": "d",
+        "text": "A helmet, gloves, and eye protection"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "All personnel near pressurized hose should wear at least a helmet, gloves, and eye protection."
+  },
+  {
+    "id": "ff2-ch06-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When using a pumper for hose testing, where should the hose be connected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To the discharges right at the pump panel"
+      },
+      {
+        "id": "b",
+        "text": "To discharges on the side of the apparatus opposite the pump panel"
+      },
+      {
+        "id": "c",
+        "text": "To the intake"
+      },
+      {
+        "id": "d",
+        "text": "To the tank fill"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Connect test hose to discharges on the side opposite the pump panel."
+  },
+  {
+    "id": "ff2-ch06-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should valves be closed slowly during hose testing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To save water"
+      },
+      {
+        "id": "b",
+        "text": "To prevent water hammer in the hose and pump"
+      },
+      {
+        "id": "c",
+        "text": "To keep the hose dry"
+      },
+      {
+        "id": "d",
+        "text": "To reduce noise"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Close valves slowly to prevent water hammer."
+  },
+  {
+    "id": "ff2-ch06-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the maximum length of a single hose test length?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 feet (30 m)"
+      },
+      {
+        "id": "b",
+        "text": "300 feet (90 m)"
+      },
+      {
+        "id": "c",
+        "text": "1,000 feet (300 m)"
+      },
+      {
+        "id": "d",
+        "text": "50 feet (15 m)"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Test lengths should not exceed 300 feet because air is hard to purge from longer lengths."
+  },
+  {
+    "id": "ff2-ch06-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why stand away from the discharge connection when charging LDH for testing?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The hose gets hot"
+      },
+      {
+        "id": "b",
+        "text": "The hose shrinks"
+      },
+      {
+        "id": "c",
+        "text": "The hose changes color"
+      },
+      {
+        "id": "d",
+        "text": "The hose tends to twist when filled and pressurized, which could loosen the connection"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "LDH twists when filled and pressurized, which could loosen the connection."
+  },
+  {
+    "id": "ff2-ch06-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why keep the hose testing area as dry as possible?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To keep firefighters' boots clean"
+      },
+      {
+        "id": "b",
+        "text": "Escaping air helps detect minor leaks, and dry ground shows where water is leaking"
+      },
+      {
+        "id": "c",
+        "text": "To prevent rust on apparatus"
+      },
+      {
+        "id": "d",
+        "text": "To speed up drying"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A dry area helps spot leaks around couplings and on the ground."
+  },
+  {
+    "id": "ff2-ch06-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an indicator that a section of hose should be removed from service?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Faded jacket color"
+      },
+      {
+        "id": "b",
+        "text": "Dirt on the hose"
+      },
+      {
+        "id": "c",
+        "text": "A small scuff on the coupling"
+      },
+      {
+        "id": "d",
+        "text": "Couplings loosening from the hose"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Indicators include leaks, rupturing, loosening or separating couplings, and blisters on the jacket."
+  },
+  {
+    "id": "ff2-ch06-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is recoupling?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Connecting two hoses together"
+      },
+      {
+        "id": "b",
+        "text": "Replacing a nozzle"
+      },
+      {
+        "id": "c",
+        "text": "Testing a coupling"
+      },
+      {
+        "id": "d",
+        "text": "Cutting hose to remove a damaged location near a coupling and attaching a new coupling"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If damage is near a coupling, the hose may be cut and a new coupling attached, called recoupling."
+  },
+  {
+    "id": "ff2-ch06-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which item should fire hose records include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The firefighters' home addresses"
+      },
+      {
+        "id": "b",
+        "text": "The weather on test day only"
+      },
+      {
+        "id": "c",
+        "text": "Dates and results of periodic testing"
+      },
+      {
+        "id": "d",
+        "text": "The hose's paint color"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Records include purchase date, manufacturer, test dates and results, remarks, repairs, unusual features, and causes of failure."
+  },
+  {
+    "id": "ff2-ch06-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fire hose records are kept as part of what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The incident report"
+      },
+      {
+        "id": "b",
+        "text": "The personnel file"
+      },
+      {
+        "id": "c",
+        "text": "The fire investigation file"
+      },
+      {
+        "id": "d",
+        "text": "The fire department's complete equipment inventory"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hose records are part of the complete equipment inventory and show location, engine, compartment, and rack storage."
+  },
+  {
+    "id": "ff2-ch06-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After hose is service tested, how should results be documented?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "According to the AHJ's SOPs"
+      },
+      {
+        "id": "b",
+        "text": "On social media"
+      },
+      {
+        "id": "c",
+        "text": "Only verbally"
+      },
+      {
+        "id": "d",
+        "text": "They don't need documenting"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Document test results per the AHJ's SOPs, including damage, repairs, or removal from service."
+  },
+  {
+    "id": "ff2-ch06-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the skill sheet for tool maintenance, where should tools that need maintenance be placed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Back on the apparatus"
+      },
+      {
+        "id": "b",
+        "text": "In the trash"
+      },
+      {
+        "id": "c",
+        "text": "In the fuel can"
+      },
+      {
+        "id": "d",
+        "text": "On a salvage cover or clean surface, tagged out of service"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Place tools needing maintenance on a salvage cover or clean surface and tag them out of service."
+  },
+  {
+    "id": "ff2-ch06-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 210"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What caution applies when refueling power tools after a test run?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always refuel while running"
+      },
+      {
+        "id": "b",
+        "text": "Refuel with the engine hot without concern"
+      },
+      {
+        "id": "c",
+        "text": "Never refuel at all"
+      },
+      {
+        "id": "d",
+        "text": "Use caution if refueling hot equipment"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Top off fluids once the engine has cooled, when possible, and use caution refueling hot equipment."
   }
 ]

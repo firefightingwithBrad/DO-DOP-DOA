@@ -113053,5 +113053,3335 @@
     "explanation": "Step 5: draw a floor plan that includes the interior survey information.",
     "reviewedBy": "Rachel",
     "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 7"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NIOSH 5",
+    "back": "The five most frequent operational factors in firefighter line-of-duty deaths: improper risk assessment, lack of incident command, lack of accountability, inadequate communications, and lack of SOPs.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Six leadership traits of a Firefighter II",
+    "back": "Supervisory ability, initiative, judgment, sense of priority, empowerment, and proactiveness.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three leadership values that earn subordinates' trust",
+    "back": "A strong work ethic, ethical behavior, and integrity.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Unity of command",
+    "back": "Each firefighter answers to only one supervisor during an incident.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Span of control",
+    "back": "The number of subordinates or functions one person can effectively supervise; usually 3 to 7.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Division of labor",
+    "back": "Breaking large jobs into smaller tasks assigned to individuals, by geography, time or season, or skills specialization.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Why NIMS-ICS is called modular",
+    "back": "Only the parts needed at a scene are put in place, and more are added as the incident grows.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Planning \"P\"",
+    "back": "The process that produces the incident action plan (IAP); it starts with understanding the situation (size-up).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Strategic goals vs. tactical objectives",
+    "back": "Strategic goals are the overall outcomes wanted; tactical objectives are the specific activities that reach them.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Offensive vs. defensive strategy",
+    "back": "Offensive: interior operations to extinguish, search, and rescue. Defensive: limit the fire to areas already involved and protect exposures; no one enters the IDLH area.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Task force vs. strike team",
+    "back": "A task force mixes resource types for one mission and disbands when done. A strike team is the same kind and type of resources and stays together all incident.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Mutual aid vs. automatic aid vs. outside aid",
+    "back": "Mutual aid comes only when requested; automatic aid is dispatched without a request; outside aid is paid for by contract or fee.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NIMS typing: Type 1 vs. Type 5",
+    "back": "Type 1 is the most capable resource and the most complex incident. A Type 5 incident needs one or two single resources with up to six people.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Formal vs. informal communications",
+    "back": "Formal communications follow the chain of command; informal ones pass among crew members doing their work.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 17"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three NIMS-ICS briefing levels",
+    "back": "Staff level (support resources at the ICP), section level (direction for a whole Section), and field level (crews at the start of a shift).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 18"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Freelancing",
+    "back": "Working outside the incident action plan.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "reviewed",
+    "front": "SMART objectives",
+    "back": "Specific, Measurable, Action-oriented, Realistic, and Timely.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "reviewed",
+    "front": "ICS 201 and ICS 204",
+    "back": "ICS 201 is the incident briefing and initial action worksheet; ICS 204 lists unit tactical assignments by branch and division.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Incident priorities, in order",
+    "back": "Life safety, incident stabilization, property conservation.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "reviewed",
+    "front": "CCANED",
+    "back": "An acronym for initiating operations: Command, Communications, Address, Nature, Extent, Directives.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "reviewed",
+    "front": "S-RECEO-VS",
+    "back": "Size-up, Rescue, Exposures, Confinement, Extinguishment, Overhaul, Ventilation, Salvage.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 24"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Four fire behavior indicator categories",
+    "back": "Smoke, air and smoke flow, heat, and flame.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Flow path",
+    "back": "The path between the air intake and the exhaust openings of a fire.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "reviewed",
+    "front": "IFSTA risk management principles",
+    "back": "Accept significant risk only to save endangered lives; limited risk to save property; no risk when there is nothing to save.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Two-in, two-out",
+    "back": "OSHA rule: before an interior attack in an IDLH atmosphere, two firefighters must stand by outside for the two inside.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-26",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Rapid intervention crew (RIC)",
+    "back": "A crew standing by only to rescue firefighters; assigned when crews work inside or in IDLH areas, with no duties that interfere.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-27",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Transfer of command",
+    "back": "Done face-to-face if possible, only to someone on scene, with a briefing on conditions and progress; the old IC gets a new job.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-28",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Most important hoseline selection variable",
+    "back": "Flow rate in gpm, which must beat the fire's heat release rate.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-29",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Backup hoseline",
+    "back": "Placed in service at the same time as the primary line; it protects the attack crew and the means of egress.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-30",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Wye, siamese, gate valve, water thief",
+    "back": "A wye splits one line into two or more; a siamese combines two into one; a gate valve lets a second hose connect at a live hydrant; a water thief takes a smaller line off a larger one in service.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-31",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Opening a door to a ventilation-limited fire",
+    "back": "Open it only as far as needed. Cool the hot gas layer, then wait 5 to 10 seconds and watch for changes before entering.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-32",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "reviewed",
+    "front": "PAR and LCAN",
+    "back": "A personnel accountability report confirms the crew is together and accounted for. LCAN: Location, Conditions, Actions, Needs.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-33",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "reviewed",
+    "front": "First rule of electrical hazards",
+    "back": "Assume every wire, piece of equipment, and device is energized.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-34",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Ground gradient",
+    "back": "The energized area around a downed live wire; leave it by shuffling or hopping with feet together.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch01-card-35",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NERIS and NFPA 901",
+    "back": "NERIS is the USFA's national incident data system; NFPA 901 gives the classifications for incident reporting.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 59"
+    },
+    "reviewStatus": "reviewed",
+    "front": "How lumber size affects fire behavior",
+    "back": "The smaller the piece, the easier it ignites and the faster it loses strength. Heavy timbers are hard to ignite and hold up well.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Spalling",
+    "back": "Concrete or stone losing chunks of its surface when heated.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Veneered wall",
+    "back": "A decorative brick or stone covering over a wood, metal, or other wall. It isn't load-bearing.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Cast iron vs. wrought iron",
+    "back": "Cast iron is brittle, bolted or screwed, and can crack or shatter when cooled quickly with water. Wrought iron is riveted or welded and now mostly decorative.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 62"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Heated steel members",
+    "back": "Steel stretches when heated and can push walls out. It starts losing strength around 570°F (300°C).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 63"
+    },
+    "reviewStatus": "reviewed",
+    "front": "A36 steel",
+    "back": "The most common structural steel in the U.S. At 1,100°F (600°C) it keeps only about 40 percent of its load capacity.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Reinforced concrete",
+    "back": "Concrete (strong in compression) with steel rebar (strong in tension). Cracks and spalling mean it may have lost strength.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 65"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Why gypsum resists fire",
+    "back": "Its high water content absorbs heat as the moisture evaporates. Once it fails, the members behind it heat up fast.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 66"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Lath and plaster",
+    "back": "Wood strips nailed to studs and covered with plaster, found mostly in pre-1950 buildings. Hard to breach, and it can hide fire in the wall cavity.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 67"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Asbestos in homes",
+    "back": "Common as insulation and fire retardant before about 1970. Homes built before 1980 may have it in floor tiles, siding, and insulation, including vermiculite.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 68"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Open-cell and closed-cell",
+    "back": "The two types of foam insulation in use today.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Engineered wood fire risk",
+    "back": "Products like OSB, finger-jointed timber, and I-joists can deteriorate quickly in fire and lead to sudden collapse.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Glulam and CLT",
+    "back": "Glulam is glued-laminated wood; CLT is cross-laminated timber. Massive pieces collapse less quickly but still add to the fuel load.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Structural collapse",
+    "back": "Failure of a building or any part of it from fire, snow, wind, water, or other forces. Fire-caused collapses often happen during operations.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Curtain collapse",
+    "back": "A brick veneer wall falling straight down into a pile.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 71"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Collapse concerns by construction type",
+    "back": "Type I: flying glass. Type II: unprotected steel twists above 1,000°F. Type III: masonry walls fall whole or crumble. Type IV: among the least likely to collapse. Type V: lightweight trusses fail in minutes.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Balloon frame vs. platform frame",
+    "back": "Balloon framing (late 1800s to mid-1950s) has studs running basement to attic, letting fire race up the walls. Platform framing (after WWII) has fire stops at every floor.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire on trusses",
+    "back": "Report it to the IC immediately and get crews out from under and above the trusses.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 74"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire stage and collapse risk",
+    "back": "Collapse is unlikely in the incipient stage and very likely in the decay stage and after suppression.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Collapse indicators",
+    "back": "Little or no water runoff, a spongy roof, sagging or bulging walls, cracks, and tie rods that show an older building was already reinforced.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 76"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Collapse zone",
+    "back": "Traditionally 1½ times the building's height. A 30-foot building needs at least 45 feet.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Safest spot for defensive operations near a collapse zone",
+    "back": "The corners of the building.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 77"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fuel load",
+    "back": "The maximum heat an area can produce if all its combustibles burn.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Weight of suppression water",
+    "back": "About 8 pounds per gallon. A 250 gpm stream adds about a ton per minute.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch02-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "reviewed",
+    "front": "HVAC systems in a fire",
+    "back": "Ducts can carry heat and smoke to uninvolved areas. Smoke dampers close when detectors activate; only trained people under IC orders should run the system.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 83"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NFPA 1006 rescuer levels",
+    "back": "NFPA 1006 sets technical rescuer qualifications at three levels: Awareness, Operations, and Technician.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 84"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Golden rule of rescue scenes",
+    "back": "Never attempt a rescue task you aren't trained, qualified, and equipped for.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 85"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Control zones and the decon station",
+    "back": "Hot, warm, and cold zones. The outer edge of the cold zone is the crowd-control line, and decontamination is set up in the warm zone.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 86"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Firefighter II role at technical rescues",
+    "back": "Mostly support: locating, getting to, stabilizing, and removing victims under trained technical rescuers.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 87"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Confined space (OSHA)",
+    "back": "A space big enough to enter, with limited ways in or out, that isn't designed for people to stay in.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 87"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Supplied air respirator (SAR)",
+    "back": "Used in confined spaces where an SCBA won't fit. The hose can run up to about 300 feet.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 88"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Trench (NFPA 1006)",
+    "back": "An excavation that is narrow for its length and generally 15 feet wide or less.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 88"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Trench rescue ladder rules",
+    "back": "Ladders no more than 25 feet of travel apart, extending at least 3 feet above the trench. Don't enter the trench.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 89"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Structural collapse patterns",
+    "back": "Pancake (fewest survivable voids), V-shape (voids along outer walls), lean-to (one wall fails), A-frame (floors fall on both sides of a center wall), cantilever (most prone to secondary collapse).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "reviewed",
+    "front": "PFD rule at water rescues",
+    "back": "Wear a Coast Guard or Transport Canada approved PFD within 10 feet of the water. Structural PPE can drown you.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Ice rescue assumptions",
+    "back": "Assume the ice is weak and the victim is hypothermic and can't help much. Have ALS on scene.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 92"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Low-head dam",
+    "back": "Called a \"drowning machine\" because its recirculating hydraulic is nearly impossible to escape.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 93"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Lock-out/tagout",
+    "back": "Securing power switches so machinery can't be restarted during a rescue.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 94"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Safest option for a stalled elevator with no medical emergency",
+    "back": "Reassure the occupants and wait for the elevator mechanic.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 95"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Elevator rescue sequence",
+    "back": "Make contact without opening doors, kill power at the main disconnect, then open the hoistway door with a key and line up the car. Escape hatches are a last resort.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 97"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three power sources for powered rescue tools",
+    "back": "Electric, hydraulic, and pneumatic.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 98"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Hydraulic injury",
+    "back": "Pressurized fluid from a pinhole leak can cut through PPE and skin.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 99"
+    },
+    "reviewStatus": "reviewed",
+    "front": "\"Lift an inch, crib an inch\"",
+    "back": "As a jack raises a load, add cribbing to match. Never work under a load held only by a jack.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 99"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Least stable jack",
+    "back": "The ratchet-lever (high-lift) jack.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 101"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Plastic vs. wood cribbing",
+    "back": "Plastic is lighter, lasts longer, and resists fuel, but wood cracks before it fails, giving a warning.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 101"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Four basic powered rescue tools",
+    "back": "Spreaders, cutters, combination spreader/cutters, and extension rams.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 104"
+    },
+    "reviewStatus": "reviewed",
+    "front": "High-pressure vs. low/medium-pressure lifting bags",
+    "back": "High-pressure bags lift up to about 20 inches and get less stable as they inflate. Low/medium-pressure cushions lift up to 6 feet and are most stable when full.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 105"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Lifting bag safety",
+    "back": "Never inflate without a load. Inflate the bottom bag first, keep them below 220°F, and nothing goes between the bag and the load.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 106"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Winch danger zone and drum wraps",
+    "back": "Stay out of the area on either side of the cable where it can whip if it breaks, and keep at least five wraps on the drum.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 108"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Eight sides of a vehicle",
+    "back": "Front, rear, driver's side, passenger side, roof, undercarriage, interior, and exterior. The roof stays the roof even when the car is on its side.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-26",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 109"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Vehicle posts",
+    "back": "Lettered front to back: A-post at the windshield, then B, C, and so on.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-27",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 110"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three vehicle frame types",
+    "back": "Full (rigid) frame, unibody, and space frame.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-28",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 111"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Laminated vs. tempered glass",
+    "back": "Laminated glass (windshields) is plastic between glass and stays in one piece. Tempered glass (side and rear windows) shatters into small pieces.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-29",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 112"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Primary hazard at vehicle accidents",
+    "back": "Traffic. Park apparatus to block oncoming traffic and wear a retroreflective vest unless you're fighting fire.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-30",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 114"
+    },
+    "reviewStatus": "reviewed",
+    "front": "5-10-12-18-20 air bag rule",
+    "back": "Stay 5 inches from side-impact bags and knee bolsters, 10 inches from driver frontal bags, 12-18 inches from curtains that deploy from the headliner, and 20 inches from passenger frontal bags.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-31",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 114"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Air bag reserve energy",
+    "back": "An air bag can still fire for up to 60 minutes after the battery is disconnected.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-32",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 117"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Hybrid and EV high-voltage cables",
+    "back": "Can carry up to 650 volts DC. Usually orange, blue, or yellow. Never cut or touch them.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-33",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 118"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Vehicle stabilization goal",
+    "back": "Keep the vehicle from moving in any direction. Never put any part of your body under it while placing devices.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-34",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 120"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Cutting 12-volt battery power",
+    "back": "Lower windows and unlock doors first, then cut the negative cable first, taking out about 2 inches.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-35",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "reviewed",
+    "front": "EV key distance",
+    "back": "Move the key at least 25 feet from an electric or hybrid vehicle, and assume it's powered up even if it's silent.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-36",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 123"
+    },
+    "reviewStatus": "reviewed",
+    "front": "ROPS deployment triggers",
+    "back": "A rollover protection system can deploy at 3G acceleration, 80 milliseconds of weightlessness, or a 62-degree tilt.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch03-card-37",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "pages": "p. 124"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Breaking tempered glass",
+    "back": "Cover the victim first, then strike or spring-punch a lower corner, supporting your punching hand with the other.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Four ways foam extinguishes fire",
+    "back": "Separating, cooling, smothering, and penetrating.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Best option for flammable gas fires",
+    "back": "Water, even though water alone is less effective on burning liquids.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Foam tetrahedron",
+    "back": "Foam concentrate, water, and air plus mechanical agitation. Take away one and you get no foam or poor foam.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Foam proportioner",
+    "back": "The device that mixes foam concentrate with water to make foam solution.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Foam expansion",
+    "back": "The increase in volume when a foam solution is aerated. It depends on the aeration method and bubble size.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Wetting agent",
+    "back": "A water additive that lowers surface tension so water soaks into fuels better.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Hydrocarbon vs. polar solvent fuels",
+    "back": "Hydrocarbons like gasoline float on water. Polar solvents like alcohol mix with water and need alcohol-resistant foam; hydrocarbon-only foam won't work.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Foam application rule",
+    "back": "Have all the concentrate you need on hand before starting, then apply without interruption until the fire is out.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NFPA 11",
+    "back": "The standard for low-, medium-, and high-expansion foam.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "reviewed",
+    "front": "PFAS in AFFF",
+    "back": "Per- and polyfluoroalkyl substances. They raise cancer risk, don't break down in the environment, and AFFF is being phased out.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Foam concentrate percentages",
+    "back": "Most concentrates are mixed with 94 to 99.9 percent water. Class A is usually 1 percent or less; Class B is often 3 or 6 percent. Check the container label.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three foam proportioning methods",
+    "back": "Eduction (induction), injection, and premixing.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Venturi effect in an eductor",
+    "back": "Water rushing through a narrow opening creates low pressure that draws foam concentrate into the stream.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Most common foam proportioner",
+    "back": "The in-line foam eductor, with a pickup tube in the concentrate. Keep it within 6 feet of the concentrate's height.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Compressed air foam system (CAFS)",
+    "back": "An apparatus-mounted system that injects concentrate into the water and then adds compressed air.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fog nozzle vs. foam aeration nozzle",
+    "back": "Fog nozzles reach farther but make lower-quality, short-lasting foam. Aeration nozzles make the best foam but have less reach.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Common reasons foam fails",
+    "back": "Mismatched eductor and nozzle flow ratings, too long a hose lay after the eductor, the nozzle too high above the eductor, mixed concentrates, and dirty equipment.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Flammable vs. combustible liquid",
+    "back": "Flammable liquids have flash points below 100°F (38°C). Combustible liquids, like kerosene, must be heated above their flash point to ignite.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "reviewed",
+    "front": "First action at a Class B spill or leak",
+    "back": "Determine the wind direction, then stage upwind and uphill.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Roll-on, bank-down, and rain-down",
+    "back": "Roll-on: hit the ground in front of the spill and let foam roll onto it. Bank-down: bounce foam off a wall or tank. Rain-down: arc it into the air to fall gently, the main manual method for aboveground tanks.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "reviewed",
+    "front": "BLEVE",
+    "back": "Boiling liquid expanding vapor explosion. Usually caused by flame hitting the tank shell above the liquid level.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 159"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Pressure relief device setting",
+    "back": "Typically activates at about 75 percent of the tank's test pressure. Under severe fire it may not relieve enough.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NFPA 704 flammability",
+    "back": "The red section. 4 means the most flammable (gases, volatile liquids); 0 means it won't burn.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Propane (LPG)",
+    "back": "The most common LPG. Heavier than air, odorized with ethyl mercaptan, and tanks can explode and throw shrapnel when heated.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Pressurized vessel (OSHA)",
+    "back": "A vessel operating above 15 psig.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-26",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Shutting off a utility gas meter",
+    "back": "The valve is on the supply side of the meter. Turn the tang 90 degrees across the pipe, then call the utility.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-27",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Cooling a fire-exposed pressure tank",
+    "back": "Apply water to the upper portion (vapor space) and keep flooding well after the fire is out. Leave immediately if the relief valve sound rises or the tank discolors.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-28",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Natural gas vs. propane",
+    "back": "Natural gas is lighter than air and rises. Propane is heavier and pools low. Soil can scrub the odorant out of underground leaks.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch04-card-29",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Burning gas from a broken pipe",
+    "back": "Don't put out the flame. Protect exposures and let the utility shut off the gas.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Who determines a fire's origin and cause",
+    "back": "In most jurisdictions, the fire department has the legal responsibility. Every firefighter must observe conditions and protect the scene.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "reviewed",
+    "front": "First-arriving observations for investigators",
+    "back": "Doors and windows (locked, open, forced), smoke and flame color and spread, people at the scene, and signs like multiple points of origin.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 178"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Answer to \"What caused the fire?\"",
+    "back": "\"The fire is under investigation.\" Make statements only to the investigator.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 180"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Area vs. point of origin",
+    "back": "The area of origin is the room or space where the fire began. It contains the point of origin, where ignition actually happened. The worst damage isn't always there.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 181"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Where the origin search starts",
+    "back": "Outside, or from the unburned part of the structure, working from least damage to most damage.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Drop down",
+    "back": "Burning material falling from above and starting fires below. It can look like multiple origins.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 183"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Multiple areas of origin",
+    "back": "May indicate an intentionally set fire, but rule out drop down and other spread first.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 184"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Ground cover fire origin",
+    "back": "Look where fire spread was slower and less intense, compared with the head of the fire.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 185"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Ignition sequence elements",
+    "back": "A competent ignition source, the material first ignited, and the event that brought them together.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Competent ignition source",
+    "back": "One with enough temperature and energy, close enough and long enough, to ignite the first material.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 187"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Surface-to-mass ratio",
+    "back": "The more surface per mass, the easier a fuel ignites. Wood shavings light more easily than a block.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Four fire cause classifications",
+    "back": "Accidental, natural, incendiary, and undetermined.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 188"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Accidental vs. natural fire",
+    "back": "Accidental fires involve no deliberate act to start or spread fire. Natural fires involve no human in ignition, such as lightning or earthquakes.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Incendiary fire",
+    "back": "A fire deliberately set where the person knows it shouldn't be. Motives include hiding another crime.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 189"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Why not call a fire \"suspicious\"",
+    "back": "It's read as meaning arson. Use \"undetermined\" when the cause can't be found to a reasonable certainty.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "reviewed",
+    "front": "First step in chain of custody",
+    "back": "Scene security. An unsecured scene can make evidence inadmissible.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 190"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire scene perimeter size",
+    "back": "For structures, beyond the farthest evidence. For explosions, 1.5 times the distance to the farthest debris. Start big; shrinking is easier than growing.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 191"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three classes of evidence",
+    "back": "Direct, circumstantial, and physical.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 192"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Direct vs. circumstantial evidence",
+    "back": "Direct evidence is what someone senses firsthand, like smelling gas. Circumstantial evidence supports an inference. Most fire cases rely on circumstantial evidence.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 193"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Physical evidence",
+    "back": "Also called tangible evidence: objects like timing devices, glass, or containers.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Spoliation",
+    "back": "Damage or alteration that lowers the value of evidence, especially by someone responsible for preserving it.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 194"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Overhaul and evidence",
+    "back": "Delay overhaul until the origin and cause are determined, and handle evidence only when needed to preserve it.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 195"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Exigent circumstances",
+    "back": "An emergency, like a rekindle, that allows entry without consent or a warrant.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fourth Amendment",
+    "back": "Protects against unreasonable search and seizure. Once the incident ends, reentry needs consent or a warrant.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch05-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "pages": "p. 196"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Arson",
+    "back": "The crime of willfully and maliciously setting an incendiary fire or causing an explosion.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Where to start before maintaining or cleaning equipment",
+    "back": "The manufacturer's user manual, plus the safety data sheet (SDS) for any solvent you use.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Generator operating rules",
+    "back": "Don't start it under load, don't run it long with no load (it overheats), and run it only in a well-ventilated area. Only qualified people repair it.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 204"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Spark plug check",
+    "back": "Look for damage, corrosion, carbon buildup, or cracked porcelain, and set the proper gap before installing.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Power tool checks each shift",
+    "back": "Start and run them at the start of every shift. Sharpen or replace worn blades and check that hose quick-connects are clean.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "reviewed",
+    "front": "2-stroke engine fuel",
+    "back": "Needs oil mixed into the gas. There's no standard ratio, so check the manufacturer's specs. Without oil the engine wears out or seizes.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Lithium-ion battery charging",
+    "back": "Monitor it closely. Damaged batteries have caught fire while charging. Mark and store batteries so they aren't mismatched.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Testing portable lights",
+    "back": "Connect one light at a time to avoid overloading the generator. Shut off power and let a bulb cool before replacing it.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NFPA 1962",
+    "back": "The standard for service testing fire hose.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "reviewed",
+    "front": "When fire hose is service tested",
+    "back": "Annually, after repairs, and after a vehicle runs over it.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Hose test gate valve",
+    "back": "Its ¼-inch hole lets water pressurize the hose but limits flow, so a burst hose can't whip violently.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Hose testing safety",
+    "back": "Wear a helmet, gloves, and eye protection. Test lengths up to 300 feet, close valves slowly to avoid water hammer, and stand clear of LDH as it twists.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 208"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Recoupling",
+    "back": "Cutting off a damaged section near a coupling and attaching a new coupling.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch06-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "pages": "p. 209"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire hose records",
+    "back": "Part of the department's equipment inventory, including test dates and results, documented per AHJ SOPs.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 219"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Community risk reduction (CRR)",
+    "back": "Programs that protect the public by combining prevention, education, and response. Firefighter IIs help with preincident planning, home surveys, and safety presentations.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 221"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Handling a public complaint",
+    "back": "Listen, stay calm and polite, and find the real issue. Resolve it if you can, refer it to the proper authority if you can't, and document it per SOPs.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 222"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Home safety surveys",
+    "back": "Voluntary, educational visits to private homes, not code enforcement. Leave a copy of the survey with the occupant and keep results confidential.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 223"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Leading causes of residential fires (USFA)",
+    "back": "Cooking causes about half, and heating is second.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 223"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire hazard vs. safety hazard",
+    "back": "A fire hazard makes a fire more likely or worse. A safety hazard causes injury, death, or damage not related to fire, like falls or drowning.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 224"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Unsafe behavior vs. unsafe condition",
+    "back": "Behavior is something people do, like careless fuel storage or hoarding. A condition is something present, like dead smoke alarms, an unsecured pool, or an icy step. Most accidents come from behavior.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 225"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Survey documentation",
+    "back": "Document every survey per SOPs. It builds a site history and may be needed as evidence.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 226"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Residential sprinklers",
+    "back": "Only the sprinkler over the fire opens, so they control or put out small fires with less water damage and give occupants more time to escape.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 227"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Home survey team guidelines",
+    "back": "Teams of two or more. Arrive on time, show ID, explain the procedure, ask to see every room including the garage, and have the occupant open closed doors.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 228"
+    },
+    "reviewStatus": "reviewed",
+    "front": "No one home for a survey",
+    "back": "Leave materials and a notice, but never in the mailbox (USPS rules), and document the visit.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 228"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Referring hazard repairs",
+    "back": "Refer the occupant to the right type of professional per SOPs, without recommending specific companies.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 229"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Presentation delivery terms",
+    "back": "Inflection: varying pitch. Projection: being heard across the room. Vocal variety: changing loudness, tone, and pace. Enunciation: pronouncing every syllable clearly.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 230"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Lesson plan",
+    "back": "A step-by-step outline for presenting a lesson, like a road map. It keeps different presenters consistent but stays flexible.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 230"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three parts of a learning objective",
+    "back": "Performance (what the learner does), condition (under what circumstances and with what resources), and standard (how well).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 230"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Goal of educational presentations",
+    "back": "To change behavior, so objectives must be active and measurable.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 231"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Clean PPE at presentations",
+    "back": "Wear only clean gear. Contaminated PPE brings combustion carcinogens into the classroom.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 233"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Four P's of fire and life safety messages",
+    "back": "Prevent (fire and burns), Prepare (for an emergency), Protect (yourself), and Persuade (others).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 233"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Kitchen and candle clearances",
+    "back": "Keep kids and pets 3 feet from the stove, candles 12 inches from anything that burns, and heaters 3 feet from combustibles.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 233"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Water heater setting",
+    "back": "120°F (48°C) to prevent scald burns.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 233"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Burn first aid message",
+    "back": "Cool a burn with cool water, not ice.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 234"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Three qualities of effective safety messages",
+    "back": "Accurate, positive (say what to do), and targeted to the audience.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 234"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Young children (NAEYC)",
+    "back": "Birth through age 8. A high-risk group for fire deaths and burns.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 235"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Presenting to young children",
+    "back": "Keep it to 15 minutes or less, one classroom at a time, at their eye level, with the teacher present. Don't scare them.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 236"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Full PPE around young children",
+    "back": "Put it on step by step while they watch so they aren't frightened, and warn them before loud noises like smoke alarm tests.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 237"
+    },
+    "reviewStatus": "reviewed",
+    "front": "How young children learn safety",
+    "back": "By doing and repeating: have them show the behavior, practice it many times, and use all five senses.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-26",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 238"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Station tour safety",
+    "back": "Supervise visitors at all times, especially on apparatus, near slide poles and shops. Explain the alarm plan first, turn off TVs, and use clean kid-size gear only.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-27",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 239"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Preincident planning survey",
+    "back": "A visit to gather building information before an emergency: construction, layout, contents, hazards, protection systems, fuel load, access, and occupants who may need help.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-28",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 239"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Preincident survey vs. code inspection",
+    "back": "A survey builds familiarity for firefighters. An inspection checks code compliance. Keep them separate.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-29",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 240"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Preincident survey procedure",
+    "back": "Schedule it with the owner (no surprise visits), review old surveys, start outside, then work inside from the roof or basement. Photos need permission.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-30",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 241"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Setback",
+    "back": "The distance from the street to the building, which affects apparatus placement.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-31",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 243"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire alarm control panel (FACP)",
+    "back": "The brain of the alarm system. It takes signals from initiating devices and activates notification appliances. Loss of primary power shows a trouble signal.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-32",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 244"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Four notification appliance types",
+    "back": "Audible (horns, bells), visual (strobes), textual (text or symbols), and tactile (vibration).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-33",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 244"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fire command center",
+    "back": "A room where fire protection systems are monitored and controlled in one place: the FACP, fire pump status, elevator controls, plans, and spare sprinklers.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-34",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 245"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Supervisory vs. trouble signal",
+    "back": "A supervisory signal means the system detected a problem, like a closed valve. A trouble signal means the alarm system itself has a fault, like a power failure.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-35",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 246"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Local alarm system types",
+    "back": "Noncoded (all devices sound together), zoned/annunciated (shows the zone), and addressable (shows the exact device).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-36",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 246"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Supervising station alarm systems",
+    "back": "Proprietary (the owner monitors), central station (a contracted company), and remote receiving (straight to the fire department's dispatch center).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-37",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 247"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Fixed-temperature vs. rate-of-rise heat detector",
+    "back": "Fixed-temperature detectors trip at a set temperature. Rate-of-rise detectors trip when heat climbs about 12-15°F per minute.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-38",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 247"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Photoelectric vs. ionization smoke detector",
+    "back": "Photoelectric uses light and responds faster to smoldering fires. Ionization senses invisible particles that change the current in a charged chamber.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-39",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 247"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Smoke alarm vs. smoke detector",
+    "back": "A smoke alarm detects and sounds on its own (homes). A smoke detector only signals a control panel (larger buildings).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-40",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 248"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Smoke alarm batteries",
+    "back": "Test traditional batteries monthly and replace them yearly. Lithium batteries can last 10 years. Hardwired alarms are more reliable.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-41",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 249"
+    },
+    "reviewStatus": "reviewed",
+    "front": "UV vs. IR flame detectors",
+    "back": "UV detectors ignore sunlight but are fooled by welding. IR detectors can react to sunlight, so most need the flicker of a flame to alarm.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-42",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 250"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Sprinkler piping order",
+    "back": "Riser, then feed main, then cross mains, then branch lines with sprinklers. Pipes get smaller moving out from the riser.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-43",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 250"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Why sprinkler systems fail",
+    "back": "Usually a closed main valve, plus water supply loss, painted or damaged heads, frozen pipes, debris, tampering, or obstructions.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-44",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 251"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Sprinkler release mechanisms",
+    "back": "Fusible link (solder melts), chemical pellet (pellet melts), and frangible bulb (liquid expands and shatters the glass).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-45",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 251"
+    },
+    "reviewStatus": "reviewed",
+    "front": "ESFR sprinkler",
+    "back": "Early-suppression fast-response: reacts 5 to 10 times faster than standard sprinklers and is usually larger.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-46",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 252"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Sprinkler orientations",
+    "back": "Upright (dry systems, sprays down from above the pipe), pendent (hangs down), sidewall, flush, concealed (under a cover), and recessed.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-47",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 253"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Indicating valves",
+    "back": "OS&Y (stem showing = open), PIV (window reads OPEN or SHUT), WPIV (PIV through a wall), and PIVA (disk perpendicular = open).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-48",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 253"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Sprinkler spare cabinet",
+    "back": "Holds at least six spare sprinklers and a wrench, near the riser or in the fire command center.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-49",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 253"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Inspector's test valve vs. main drain",
+    "back": "The inspector's test simulates one sprinkler flowing. The main drain empties the system for maintenance and checks the water supply.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-50",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 254"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Sprinkler FDC",
+    "back": "Usually two 2½-inch female inlets or one LDH inlet, with a check valve so system water can't flow back out.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-51",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 255"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Wet-pipe vs. dry-pipe system",
+    "back": "Wet-pipe holds water at all times and is used above 40°F. Dry-pipe holds pressurized air or nitrogen for areas that can freeze, and water flows after the air escapes.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-52",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 256"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Deluge vs. preaction system",
+    "back": "Deluge has open heads that all flow when detectors trip the valve (aircraft hangars). Preaction fills the pipes when detectors trip, but only heated heads flow, to limit water damage.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-53",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 258"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Standpipe classes",
+    "back": "Class I: 2½-inch for firefighters. Class II: 1½-inch house lines for occupants. Class III: both, usable at the same time.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-54",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 259"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Standpipe system types",
+    "back": "Automatic wet, automatic dry, semiautomatic dry, manual dry (water only through the FDC), and manual wet (full but needs FDC supply).",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-55",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 259"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Smoke management system",
+    "back": "Removes or controls smoke to keep exits breathable, help firefighters, and protect life and property. Used in high-rises, malls, atriums, and big warehouses.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-56",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 260"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Smoke control methods",
+    "back": "Passive barriers, pressurization (like pressurized stairwells), zoned control, dilution, exhaust, and opposed air flow.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-57",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 261"
+    },
+    "reviewStatus": "reviewed",
+    "front": "Nonpermitted structural modifications",
+    "back": "Unapproved changes, like removing load-bearing walls, heavy rooftop HVAC, removed fire stops, or rain roofs over flat roofs, that raise fire spread and collapse risk.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
+  },
+  {
+    "id": "ff2-ch07-card-58",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff2-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "pages": "p. 263"
+    },
+    "reviewStatus": "reviewed",
+    "front": "NFPA 170",
+    "back": "The standard for uniform fire safety symbols used on site plans and floor plans.",
+    "reviewedBy": "Rachel",
+    "reviewedOn": "2026-12-09"
   }
 ]

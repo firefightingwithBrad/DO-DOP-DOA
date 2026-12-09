@@ -1278,5 +1278,6373 @@
     ],
     "answerId": "a",
     "explanation": "Size-up identifies locations for control zones, the ICP, staging, entry and exit routes, and decon corridors if needed."
+  },
+  {
+    "id": "ff2-ch01-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an offensive strategy?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A plan for suppression crews to extinguish the fire, search, and rescue with the intent of interior operations"
+      },
+      {
+        "id": "b",
+        "text": "A plan to limit the fire to areas already involved and protect exposures"
+      },
+      {
+        "id": "c",
+        "text": "A plan to let the building burn with no water applied"
+      },
+      {
+        "id": "d",
+        "text": "A plan used only for wildland fires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An offensive strategy intends interior operations to extinguish, search, and rescue; a defensive one limits spread and protects exposures."
+  },
+  {
+    "id": "ff2-ch01-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A plan to limit the fire to areas already involved and protect exposures is what kind of strategy?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Offensive"
+      },
+      {
+        "id": "b",
+        "text": "Transitional only"
+      },
+      {
+        "id": "c",
+        "text": "Investigative"
+      },
+      {
+        "id": "d",
+        "text": "Defensive"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A defensive strategy limits the fire to areas already involved and protects exposures."
+  },
+  {
+    "id": "ff2-ch01-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Is an incident's strategy defined by where the crews are positioned on the fireground?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No; an offensive strategy can include exterior tactics, and a defensive one can include interior operations"
+      },
+      {
+        "id": "b",
+        "text": "Yes; interior crews always mean offensive"
+      },
+      {
+        "id": "c",
+        "text": "Yes; exterior crews always mean defensive"
+      },
+      {
+        "id": "d",
+        "text": "Only at night"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Strategy is not defined by position; offensive plans can start with exterior tactics, and defensive plans may use interior crews to protect exposures."
+  },
+  {
+    "id": "ff2-ch01-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In NIMS-ICS, a specified number of personnel assembled for an assignment such as search or ventilation, under a leader, is called what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A crew"
+      },
+      {
+        "id": "b",
+        "text": "A strike team"
+      },
+      {
+        "id": "c",
+        "text": "A task force"
+      },
+      {
+        "id": "d",
+        "text": "A single resource"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A crew is personnel assembled for an assignment, kept within span of control and supervised by a crew leader."
+  },
+  {
+    "id": "ff2-ch01-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 13"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In NIMS-ICS, an engine or ambulance with the personnel needed to make it operational is called what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A single resource"
+      },
+      {
+        "id": "b",
+        "text": "A crew"
+      },
+      {
+        "id": "c",
+        "text": "A strike team"
+      },
+      {
+        "id": "d",
+        "text": "A division"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Single resources are pieces of apparatus plus the personnel needed to operate them."
+  },
+  {
+    "id": "ff2-ch01-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Any combination of resources assembled for a specific mission, with common communications and a designated leader, is what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A strike team"
+      },
+      {
+        "id": "b",
+        "text": "A crew"
+      },
+      {
+        "id": "c",
+        "text": "A task force"
+      },
+      {
+        "id": "d",
+        "text": "A single resource"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A task force mixes resources for one mission and is disbanded once its objective is met."
+  },
+  {
+    "id": "ff2-ch01-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A set number of resources of the same kind and type, with a leader in a separate vehicle, is what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A task force"
+      },
+      {
+        "id": "b",
+        "text": "A strike team"
+      },
+      {
+        "id": "c",
+        "text": "A crew"
+      },
+      {
+        "id": "d",
+        "text": "A branch"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Strike teams are same-kind, same-type resources that stay together through the incident."
+  },
+  {
+    "id": "ff2-ch01-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do strike teams differ from task forces over the course of an incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Task forces stay together; strike teams disband after one task"
+      },
+      {
+        "id": "b",
+        "text": "They both disband after one hour"
+      },
+      {
+        "id": "c",
+        "text": "Neither has a leader"
+      },
+      {
+        "id": "d",
+        "text": "Strike teams stay together throughout the incident; task forces disband once their objective is met"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Unlike task forces, strike teams remain together and function as a team throughout the incident."
+  },
+  {
+    "id": "ff2-ch01-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which aid agreement sends resources only when they are requested?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Automatic aid"
+      },
+      {
+        "id": "b",
+        "text": "Outside aid"
+      },
+      {
+        "id": "c",
+        "text": "Mutual aid"
+      },
+      {
+        "id": "d",
+        "text": "Unified aid"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Mutual aid is provided upon request; automatic aid is dispatched without a request."
+  },
+  {
+    "id": "ff2-ch01-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which aid agreement dispatches resources without a request?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mutual aid"
+      },
+      {
+        "id": "b",
+        "text": "Outside aid"
+      },
+      {
+        "id": "c",
+        "text": "Contract aid"
+      },
+      {
+        "id": "d",
+        "text": "Automatic aid"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Automatic aid sends resources automatically, without a specific request."
+  },
+  {
+    "id": "ff2-ch01-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What sets outside aid apart from mutual aid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is only used for wildland fires"
+      },
+      {
+        "id": "b",
+        "text": "One organization pays the other, such as per response or an annual fee"
+      },
+      {
+        "id": "c",
+        "text": "It never needs a written agreement"
+      },
+      {
+        "id": "d",
+        "text": "It is only between federal agencies"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Outside aid is like mutual aid except one organization pays the other instead of providing reciprocal aid."
+  },
+  {
+    "id": "ff2-ch01-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Aid agreements between jurisdictions should be in what format?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Verbal format only"
+      },
+      {
+        "id": "b",
+        "text": "Written format"
+      },
+      {
+        "id": "c",
+        "text": "A handshake agreement"
+      },
+      {
+        "id": "d",
+        "text": "A social media post"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Mutual, automatic, and outside aid agreements should be in written format."
+  },
+  {
+    "id": "ff2-ch01-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should organizations in an aid agreement conduct joint training exercises?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To identify and account for differences in equipment and procedures before a major incident"
+      },
+      {
+        "id": "b",
+        "text": "To decide which department gets paid"
+      },
+      {
+        "id": "c",
+        "text": "To replace the written agreement"
+      },
+      {
+        "id": "d",
+        "text": "To avoid needing SOPs"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Joint training identifies differences in equipment and procedures before a major incident."
+  },
+  {
+    "id": "ff2-ch01-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which ICS section usually has the heaviest workload and requires the most resources?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Planning"
+      },
+      {
+        "id": "b",
+        "text": "Logistics"
+      },
+      {
+        "id": "c",
+        "text": "Operations"
+      },
+      {
+        "id": "d",
+        "text": "Finance/Administration"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "At small incidents almost all resources are assigned to Operations, with very few on Command Staff."
+  },
+  {
+    "id": "ff2-ch01-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can the IC implement to avoid being overwhelmed by arriving resources?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A staging area"
+      },
+      {
+        "id": "b",
+        "text": "A rehab sector"
+      },
+      {
+        "id": "c",
+        "text": "A second command post"
+      },
+      {
+        "id": "d",
+        "text": "A media briefing area"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Implementing a staging area can prevent the IC from being overwhelmed by resources."
+  },
+  {
+    "id": "ff2-ch01-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Having too many resources at an incident increases the risk of what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ineffective and inefficient operations"
+      },
+      {
+        "id": "b",
+        "text": "Faster fire control with no downside"
+      },
+      {
+        "id": "c",
+        "text": "Lower insurance costs"
+      },
+      {
+        "id": "d",
+        "text": "Fewer communications problems"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Too few resources raises the risk of losses; too many raises the risk of ineffective, inefficient operations."
+  },
+  {
+    "id": "ff2-ch01-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under NIMS resource typing, which type is the most capable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type 4"
+      },
+      {
+        "id": "b",
+        "text": "Type 5"
+      },
+      {
+        "id": "c",
+        "text": "Type 3"
+      },
+      {
+        "id": "d",
+        "text": "Type 1"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Resources are typed by capability; Type 1 is most capable and Type 4 least."
+  },
+  {
+    "id": "ff2-ch01-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under NIMS incident complexity typing, which incident type is the most complex?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type 1"
+      },
+      {
+        "id": "b",
+        "text": "Type 5"
+      },
+      {
+        "id": "c",
+        "text": "Type 3"
+      },
+      {
+        "id": "d",
+        "text": "Type 4"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Type 1 incidents are the most complex and typically need federal or national resources; Type 5 the least."
+  },
+  {
+    "id": "ff2-ch01-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A Type 5 incident can typically be handled with what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "National resources over multiple operational periods"
+      },
+      {
+        "id": "b",
+        "text": "One or two single resources with up to six personnel"
+      },
+      {
+        "id": "c",
+        "text": "A full Incident Management Team"
+      },
+      {
+        "id": "d",
+        "text": "Federal assistance only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Type 5 incidents can be handled with one or two single resources and up to six personnel."
+  },
+  {
+    "id": "ff2-ch01-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NIMS incident type extends beyond local control and is expected to go into multiple operational periods?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type 4"
+      },
+      {
+        "id": "b",
+        "text": "Type 5"
+      },
+      {
+        "id": "c",
+        "text": "Type 3"
+      },
+      {
+        "id": "d",
+        "text": "Type 2"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Type 2 incidents extend beyond local control and run into multiple operational periods."
+  },
+  {
+    "id": "ff2-ch01-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 15"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is a scene complexity factor that influences the resources needed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the apparatus"
+      },
+      {
+        "id": "b",
+        "text": "Potential crime scene or civil unrest"
+      },
+      {
+        "id": "c",
+        "text": "The day's training schedule"
+      },
+      {
+        "id": "d",
+        "text": "The station's mileage log"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Complexity factors include safety, hazmat, weather, escalation, crime scene or unrest, jurisdictional boundaries, and media."
+  },
+  {
+    "id": "ff2-ch01-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Formal communications must follow what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The shortest radio path"
+      },
+      {
+        "id": "b",
+        "text": "The chain of command"
+      },
+      {
+        "id": "c",
+        "text": "The media plan"
+      },
+      {
+        "id": "d",
+        "text": "The order units arrived"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Formal communications, such as assignments and progress reports, follow the chain of command."
+  },
+  {
+    "id": "ff2-ch01-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Communications among crew members as they carry out their duties are what type?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Formal communications"
+      },
+      {
+        "id": "b",
+        "text": "Informal communications"
+      },
+      {
+        "id": "c",
+        "text": "Briefings"
+      },
+      {
+        "id": "d",
+        "text": "Dispatch communications"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Informal communications are exchanges of information at the scene for task completion."
+  },
+  {
+    "id": "ff2-ch01-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Briefings should be designed to do what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pass along vital information without long conversations or complex decision-making"
+      },
+      {
+        "id": "b",
+        "text": "Debate the strategy at length"
+      },
+      {
+        "id": "c",
+        "text": "Replace the IAP"
+      },
+      {
+        "id": "d",
+        "text": "Assign blame for mistakes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Briefings pass vital information quickly; they are not for long discussion or complex decisions."
+  },
+  {
+    "id": "ff2-ch01-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a responder's communication responsibility at a scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Staying silent until the incident ends"
+      },
+      {
+        "id": "b",
+        "text": "Asking for clarification whenever communications are unclear"
+      },
+      {
+        "id": "c",
+        "text": "Only talking to the media"
+      },
+      {
+        "id": "d",
+        "text": "Ignoring messages that are unclear"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Responders communicate hazards, brief others, give updates, acknowledge messages, and ask for clarification."
+  },
+  {
+    "id": "ff2-ch01-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A MAYDAY can fall into which communications category?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only briefings"
+      },
+      {
+        "id": "b",
+        "text": "Only formal"
+      },
+      {
+        "id": "c",
+        "text": "Formal or informal, depending on local protocols"
+      },
+      {
+        "id": "d",
+        "text": "Only informal"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Emergency communications such as a MAYDAY can be formal or informal depending on local protocols."
+  },
+  {
+    "id": "ff2-ch01-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 17"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which level of NIMS-ICS briefing is delivered to individual crews, strike teams, or task forces at the beginning of an operational shift?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Staff level"
+      },
+      {
+        "id": "b",
+        "text": "Section level"
+      },
+      {
+        "id": "c",
+        "text": "Field level"
+      },
+      {
+        "id": "d",
+        "text": "Command level"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Field-level briefings go to operational resources at or near the incident site and cover tasks, reporting relationships, and expectations."
+  },
+  {
+    "id": "ff2-ch01-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 17"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Staff-level briefings are delivered to whom?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every crew on the fireground"
+      },
+      {
+        "id": "b",
+        "text": "The media"
+      },
+      {
+        "id": "c",
+        "text": "Nonoperational and support resources at the ICP"
+      },
+      {
+        "id": "d",
+        "text": "Only the incident safety officer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Staff-level briefings go to nonoperational and support resources at the ICP."
+  },
+  {
+    "id": "ff2-ch01-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 17"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A briefing that shares incident-wide direction from the IC and how it affects an entire Section is what level?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Field level"
+      },
+      {
+        "id": "b",
+        "text": "Section level"
+      },
+      {
+        "id": "c",
+        "text": "Staff level"
+      },
+      {
+        "id": "d",
+        "text": "Company level"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Section-level briefings go to an entire Section and may set staffing, work tasks, schedules, and timelines."
+  },
+  {
+    "id": "ff2-ch01-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 18"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Most emergency incidents are managed with what kind of IAP?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A verbal IAP that changes with conditions"
+      },
+      {
+        "id": "b",
+        "text": "A written IAP prepared before dispatch"
+      },
+      {
+        "id": "c",
+        "text": "No IAP at all"
+      },
+      {
+        "id": "d",
+        "text": "An IAP written by the state"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Most incidents use a dynamic verbal IAP; a written IAP is developed for the next operational period as the incident grows."
+  },
+  {
+    "id": "ff2-ch01-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 18"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What tool may an IC use to track units and make field notes at an incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A preincident survey"
+      },
+      {
+        "id": "b",
+        "text": "A hose test record"
+      },
+      {
+        "id": "c",
+        "text": "A tactical worksheet"
+      },
+      {
+        "id": "d",
+        "text": "A fire investigation report"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The IC may use a tactical worksheet to track units and make field notes."
+  },
+  {
+    "id": "ff2-ch01-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 18"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Personnel operating outside the established IAP are doing what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Delegating"
+      },
+      {
+        "id": "b",
+        "text": "Staging"
+      },
+      {
+        "id": "c",
+        "text": "Freelancing"
+      },
+      {
+        "id": "d",
+        "text": "Forecasting"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Freelancing is operating outside the IAP and endangers the freelancer and everyone on scene."
+  },
+  {
+    "id": "ff2-ch01-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 18"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should the need for a written IAP be forecast?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After the incident is over"
+      },
+      {
+        "id": "b",
+        "text": "Only after a MAYDAY"
+      },
+      {
+        "id": "c",
+        "text": "Early in the operation"
+      },
+      {
+        "id": "d",
+        "text": "Never; it is always verbal"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Forecasting a written IAP early lets the IC expand ICS to include a formal planning process."
+  },
+  {
+    "id": "ff2-ch01-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under the SMART model, incident objectives should be what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Simple, Mandatory, Accurate, Rapid, and Tactical"
+      },
+      {
+        "id": "b",
+        "text": "Safe, Managed, Assigned, Reviewed, and Tracked"
+      },
+      {
+        "id": "c",
+        "text": "Specific, Measurable, Action-Oriented, Realistic, and Timely"
+      },
+      {
+        "id": "d",
+        "text": "Strategic, Mobile, Adaptable, Ready, and Trained"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Incident objectives in the IAP should be SMART."
+  },
+  {
+    "id": "ff2-ch01-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which ICS form serves as the incident briefing and initial action worksheet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ICS 201"
+      },
+      {
+        "id": "b",
+        "text": "ICS 204"
+      },
+      {
+        "id": "c",
+        "text": "ICS 208"
+      },
+      {
+        "id": "d",
+        "text": "ICS 203"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The incident briefing is the ICS 201 form; 202 is objectives, 203 organization, 204 assignments, 208 safety."
+  },
+  {
+    "id": "ff2-ch01-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which ICS form lists specific unit tactical assignments by branch and division?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ICS 201"
+      },
+      {
+        "id": "b",
+        "text": "ICS 202"
+      },
+      {
+        "id": "c",
+        "text": "ICS 208"
+      },
+      {
+        "id": "d",
+        "text": "ICS 204"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Assignments are recorded on the ICS 204 form."
+  },
+  {
+    "id": "ff2-ch01-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The IAP safety message is often part of a safety plan developed by whom?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The incident safety officer"
+      },
+      {
+        "id": "b",
+        "text": "The public information officer"
+      },
+      {
+        "id": "c",
+        "text": "The liaison officer"
+      },
+      {
+        "id": "d",
+        "text": "The finance chief"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The safety message may be part of the incident safety plan the ISO develops (ICS 208 or 208HM)."
+  },
+  {
+    "id": "ff2-ch01-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the written IAP maintained?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the Incident Command Post"
+      },
+      {
+        "id": "b",
+        "text": "In the first-due engine"
+      },
+      {
+        "id": "c",
+        "text": "At the hospital"
+      },
+      {
+        "id": "d",
+        "text": "With the fire investigator"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The written IAP is kept at the ICP, updated as needed, and later used in the postincident analysis."
+  },
+  {
+    "id": "ff2-ch01-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Upon arrival, who acts as the Incident Commander?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The first-arriving firefighter"
+      },
+      {
+        "id": "b",
+        "text": "The fire chief, even if not on scene"
+      },
+      {
+        "id": "c",
+        "text": "The dispatcher"
+      },
+      {
+        "id": "d",
+        "text": "The last-arriving officer"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The first-arriving firefighter acts as IC: establishes command, does a 360, picks a mode, assigns tasks, and requests resources."
+  },
+  {
+    "id": "ff2-ch01-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is one of the first-arriving IC's initial actions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Determine offensive or defensive mode"
+      },
+      {
+        "id": "b",
+        "text": "Write the postincident report"
+      },
+      {
+        "id": "c",
+        "text": "Begin the origin-and-cause investigation"
+      },
+      {
+        "id": "d",
+        "text": "Release all mutual aid"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The first-arriving IC establishes command, does or delegates a 360, determines mode, assigns tasks, and calls for resources."
+  },
+  {
+    "id": "ff2-ch01-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 20"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When establishing command, what may the incident be named after?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The IC's last name"
+      },
+      {
+        "id": "b",
+        "text": "The first engine's unit number"
+      },
+      {
+        "id": "c",
+        "text": "The day of the week"
+      },
+      {
+        "id": "d",
+        "text": "The address or the name of the occupancy"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The firefighter establishing command states the incident's name, which may be the address or occupancy name."
+  },
+  {
+    "id": "ff2-ch01-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 20"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the text say about having more personnel on scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always slows operations"
+      },
+      {
+        "id": "b",
+        "text": "The more personnel you have, the more options you have"
+      },
+      {
+        "id": "c",
+        "text": "It removes the need for SOPs"
+      },
+      {
+        "id": "d",
+        "text": "It means the IC can skip size-up"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Initial assignments depend on staffing; more personnel on scene gives more options."
+  },
+  {
+    "id": "ff2-ch01-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 20"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On which incidents must firefighters use NIMS-ICS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only incidents with more than three alarms"
+      },
+      {
+        "id": "b",
+        "text": "Only hazmat incidents"
+      },
+      {
+        "id": "c",
+        "text": "Only federal disasters"
+      },
+      {
+        "id": "d",
+        "text": "All incidents"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NIMS-ICS sets up an organizational structure for all emergency incidents, and firefighters must use it on all of them."
+  },
+  {
+    "id": "ff2-ch01-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a common characteristic of NIMS-ICS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Each agency uses its own unique terms"
+      },
+      {
+        "id": "b",
+        "text": "No accountability system"
+      },
+      {
+        "id": "c",
+        "text": "Common terminology for the functional structure"
+      },
+      {
+        "id": "d",
+        "text": "An unlimited span of control"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "NIMS-ICS features common terminology, modular organization, common communications, unified command, manageable span of control, and accountability."
+  },
+  {
+    "id": "ff2-ch01-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Individual units at an incident give their own updates to the IC on each team's progress. What are these called?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Postincident reports"
+      },
+      {
+        "id": "b",
+        "text": "Preincident surveys"
+      },
+      {
+        "id": "c",
+        "text": "Tactical progress reports"
+      },
+      {
+        "id": "d",
+        "text": "Situation status forms"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Tactical progress reports update the IC on each team's progress and must be accurate and concise."
+  },
+  {
+    "id": "ff2-ch01-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The telecommunications center may be assigned to give periodic time transmissions at what example interval?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every 2 minutes"
+      },
+      {
+        "id": "b",
+        "text": "Every 2 hours"
+      },
+      {
+        "id": "c",
+        "text": "Once per shift"
+      },
+      {
+        "id": "d",
+        "text": "Every 15 minutes"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Telecommunicators may give time transmissions at set intervals, such as every 15 minutes."
+  },
+  {
+    "id": "ff2-ch01-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In what order are incident priorities always considered?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Life safety, incident stabilization, property conservation"
+      },
+      {
+        "id": "b",
+        "text": "Property conservation, life safety, incident stabilization"
+      },
+      {
+        "id": "c",
+        "text": "Incident stabilization, property conservation, life safety"
+      },
+      {
+        "id": "d",
+        "text": "Life safety, property conservation, incident stabilization"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Incident priorities are always life safety first, then incident stabilization, then property conservation."
+  },
+  {
+    "id": "ff2-ch01-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the CCANED acronym, what does the \"A\" stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Assign ATTACK"
+      },
+      {
+        "id": "b",
+        "text": "Request AID"
+      },
+      {
+        "id": "c",
+        "text": "Check AIR supply"
+      },
+      {
+        "id": "d",
+        "text": "Verify ADDRESS"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "CCANED is Command, Communications, Address, Nature, Extent, Directives."
+  },
+  {
+    "id": "ff2-ch01-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is CCANED used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Initiating operations"
+      },
+      {
+        "id": "b",
+        "text": "Testing fire hose"
+      },
+      {
+        "id": "c",
+        "text": "Determining fire cause"
+      },
+      {
+        "id": "d",
+        "text": "Planning public education"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "CCANED is used for initiating operations; RECEO-VS guides strategies and tactics."
+  },
+  {
+    "id": "ff2-ch01-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In S-RECEO-VS, what does the second \"E\" stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Evacuation"
+      },
+      {
+        "id": "b",
+        "text": "Exposures"
+      },
+      {
+        "id": "c",
+        "text": "Extinguishment"
+      },
+      {
+        "id": "d",
+        "text": "Entry"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "S-RECEO-VS is Size-up, Rescue, Exposures, Confinement, Extinguishment, Overhaul, Ventilation, Salvage."
+  },
+  {
+    "id": "ff2-ch01-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In S-RECEO-VS, \"Confinement\" means what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rescuing trapped occupants"
+      },
+      {
+        "id": "b",
+        "text": "Removing smoke from the structure"
+      },
+      {
+        "id": "c",
+        "text": "Preventing fire spread to other uninvolved fuel loads"
+      },
+      {
+        "id": "d",
+        "text": "Protecting property from water damage"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Confinement prevents the spread of the fire to other uninvolved fuel loads."
+  },
+  {
+    "id": "ff2-ch01-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Size-up is the ongoing process of evaluating an emergency to determine which of these?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only who called 911"
+      },
+      {
+        "id": "b",
+        "text": "Only the cost of the damage"
+      },
+      {
+        "id": "c",
+        "text": "Only the fire's cause"
+      },
+      {
+        "id": "d",
+        "text": "What has happened, what is happening and likely to happen, what actions are needed, and what resources are needed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Size-up asks what happened, what is happening and likely to happen, what actions are needed, and what resources are needed."
+  },
+  {
+    "id": "ff2-ch01-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 22"
+    },
+    "reviewStatus": "draft",
+    "prompt": "While en route, why should firefighters observe weather conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To anticipate possible effects on fire behavior"
+      },
+      {
+        "id": "b",
+        "text": "To decide which uniform to wear"
+      },
+      {
+        "id": "c",
+        "text": "To estimate insurance losses"
+      },
+      {
+        "id": "d",
+        "text": "To pick the media staging area"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "En route size-up includes weather, which can affect fire behavior, and the amount, color, and movement of smoke."
+  },
+  {
+    "id": "ff2-ch01-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During en route size-up, how should firefighters treat structures?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As vacant unless someone is seen in a window"
+      },
+      {
+        "id": "b",
+        "text": "As occupied until determined otherwise"
+      },
+      {
+        "id": "c",
+        "text": "As vacant at night"
+      },
+      {
+        "id": "d",
+        "text": "As occupied only if cars are in the driveway"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Consider structures occupied until determined otherwise."
+  },
+  {
+    "id": "ff2-ch01-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to the text, when are victims more likely to be present?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the middle of the afternoon on weekdays"
+      },
+      {
+        "id": "b",
+        "text": "Only on holidays"
+      },
+      {
+        "id": "c",
+        "text": "In the middle of the night"
+      },
+      {
+        "id": "d",
+        "text": "Only during business hours in homes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Time of day matters; victims are more likely in the middle of the night than in the daytime."
+  },
+  {
+    "id": "ff2-ch01-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Bystanders at a scene may be a problem because they may do what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Try to extinguish the fire, help victims, or rescue, putting themselves in danger"
+      },
+      {
+        "id": "b",
+        "text": "Always leave before units arrive"
+      },
+      {
+        "id": "c",
+        "text": "Refuse to give any information"
+      },
+      {
+        "id": "d",
+        "text": "Block radio channels"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Spectators may be hard to tell from victims and may try to act, endangering themselves."
+  },
+  {
+    "id": "ff2-ch01-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The first-arriving officer's rapid initial assessment based on priorities, strategies, and tactics is what kind of evaluation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A written report filed before entry"
+      },
+      {
+        "id": "b",
+        "text": "A formal investigation"
+      },
+      {
+        "id": "c",
+        "text": "A quick mental evaluation"
+      },
+      {
+        "id": "d",
+        "text": "A computer model"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The rapid initial assessment is a quick mental evaluation guided by key questions."
+  },
+  {
+    "id": "ff2-ch01-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 23"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which information might a 360-degree survey reveal?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The lowest floor of fire involvement and the location of building utilities"
+      },
+      {
+        "id": "b",
+        "text": "The owner's insurance company"
+      },
+      {
+        "id": "c",
+        "text": "The building's original sale price"
+      },
+      {
+        "id": "d",
+        "text": "The occupants' work schedules"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A 360 can show victim survivability, fire location, lowest floor of involvement, smoke, forcible entry needs, utilities, and special hazards."
+  },
+  {
+    "id": "ff2-ch01-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 24"
+    },
+    "reviewStatus": "draft",
+    "prompt": "As part of size-up, why should crews identify alternate exits and safe havens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To have a means of escape or refuge if conditions worsen"
+      },
+      {
+        "id": "b",
+        "text": "To find the best place for media"
+      },
+      {
+        "id": "c",
+        "text": "To locate the owner's office"
+      },
+      {
+        "id": "d",
+        "text": "To choose a rehab area"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Size-up includes identifying escape routes and safe havens if conditions deteriorate."
+  },
+  {
+    "id": "ff2-ch01-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 24"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the four major categories of fire behavior indicators?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smoke, water, noise, and color"
+      },
+      {
+        "id": "b",
+        "text": "Smoke, air and smoke flow, heat, and flame"
+      },
+      {
+        "id": "c",
+        "text": "Heat, wind, time, and fuel"
+      },
+      {
+        "id": "d",
+        "text": "Flame, sound, odor, and light"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The four categories are smoke, air and smoke flow, heat, and flame."
+  },
+  {
+    "id": "ff2-ch01-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 24"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which smoke observations, taken together, help firefighters picture interior fire conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only smoke color"
+      },
+      {
+        "id": "b",
+        "text": "Volume, location, and color, density, and velocity of smoke"
+      },
+      {
+        "id": "c",
+        "text": "Only smoke odor"
+      },
+      {
+        "id": "d",
+        "text": "Only the time smoke was first seen"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Volume, location, color, density, and velocity together paint a picture of the interior fire."
+  },
+  {
+    "id": "ff2-ch01-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a single open doorway to a structure fire, where is the air intake?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The upper portion of the doorway, above the neutral plane"
+      },
+      {
+        "id": "b",
+        "text": "The roof vent only"
+      },
+      {
+        "id": "c",
+        "text": "There is no intake in a doorway"
+      },
+      {
+        "id": "d",
+        "text": "The lower portion of the doorway, below the neutral plane"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Air enters low below the neutral plane; smoke exhausts high above it."
+  },
+  {
+    "id": "ff2-ch01-q-103",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The flow path is the connection between what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The hydrant and the engine"
+      },
+      {
+        "id": "b",
+        "text": "The intake and the exhaust"
+      },
+      {
+        "id": "c",
+        "text": "The roof and the basement"
+      },
+      {
+        "id": "d",
+        "text": "The ICP and staging"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Air flow follows a flow path from an intake vent, typically through the fire area, to an exhaust vent."
+  },
+  {
+    "id": "ff2-ch01-q-104",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a visual indicator of heat?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "White window frames"
+      },
+      {
+        "id": "b",
+        "text": "Blistering paint or crazed glass"
+      },
+      {
+        "id": "c",
+        "text": "Green grass near the building"
+      },
+      {
+        "id": "d",
+        "text": "Clear skies"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Visual heat indicators include blistering paint, bubbling roofing tar, and crazed glass."
+  },
+  {
+    "id": "ff2-ch01-q-105",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What caution does the text give about flames?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flames always show the fire's exact location"
+      },
+      {
+        "id": "b",
+        "text": "If no flames are visible, there is no fire"
+      },
+      {
+        "id": "c",
+        "text": "Flames are the only reliable indicator"
+      },
+      {
+        "id": "d",
+        "text": "Do not rely only on the presence or location of flames to assess an incident"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Flames are one indicator, but the text cautions against relying on them alone."
+  },
+  {
+    "id": "ff2-ch01-q-106",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After a 360-degree size-up, what must the first-arriving firefighter transmit?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A postincident report"
+      },
+      {
+        "id": "b",
+        "text": "A condition or arrival report"
+      },
+      {
+        "id": "c",
+        "text": "A fire cause report"
+      },
+      {
+        "id": "d",
+        "text": "A hose test record"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The arrival report provides routing instructions, assignments, and the first impression of hazards."
+  },
+  {
+    "id": "ff2-ch01-q-107",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If the answer to \"Can the resources at the scene and en route handle this situation?\" is \"no\" or \"maybe,\" what should the IC do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wait until the fire grows before asking"
+      },
+      {
+        "id": "b",
+        "text": "Cancel incoming units"
+      },
+      {
+        "id": "c",
+        "text": "Switch to a defensive strategy automatically"
+      },
+      {
+        "id": "d",
+        "text": "Request additional resources immediately"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the answer is no or maybe, additional resources must be requested immediately."
+  },
+  {
+    "id": "ff2-ch01-q-108",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under the IFSTA Principles of Risk Management, when is significant risk to members acceptable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Whenever property is valuable"
+      },
+      {
+        "id": "b",
+        "text": "Only when there is a potential to save endangered lives"
+      },
+      {
+        "id": "c",
+        "text": "Whenever the building is abandoned"
+      },
+      {
+        "id": "d",
+        "text": "Never under any circumstances"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Activities with significant risk are limited to situations where lives can potentially be saved."
+  },
+  {
+    "id": "ff2-ch01-q-109",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under the IFSTA risk principles, how much risk is acceptable when there is no possibility to save lives or property?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Moderate risk"
+      },
+      {
+        "id": "b",
+        "text": "No risk"
+      },
+      {
+        "id": "c",
+        "text": "Significant risk"
+      },
+      {
+        "id": "d",
+        "text": "Any risk the crew volunteers for"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "No risk to members is acceptable when there is nothing to save."
+  },
+  {
+    "id": "ff2-ch01-q-110",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 26"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Should firefighters commit to interior offensive operations in abandoned buildings known or reasonably believed to be unoccupied?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "Yes, if the building is historic"
+      },
+      {
+        "id": "c",
+        "text": "No"
+      },
+      {
+        "id": "d",
+        "text": "Only after dark"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Firefighters should not be committed to interior offensive operations in abandoned or derelict buildings believed unoccupied."
+  },
+  {
+    "id": "ff2-ch01-q-111",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 27"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Multiple unconscious victims at a scene may indicate what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A toxic or contaminated atmosphere"
+      },
+      {
+        "id": "b",
+        "text": "A minor medical call"
+      },
+      {
+        "id": "c",
+        "text": "A false alarm"
+      },
+      {
+        "id": "d",
+        "text": "A simple trip-and-fall"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Visual clues like multiple unconscious victims can point to a toxic or contaminated atmosphere."
+  },
+  {
+    "id": "ff2-ch01-q-112",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 27"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why does the IC conduct a risk/benefit analysis when choosing a strategy?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To set the cost of the response"
+      },
+      {
+        "id": "b",
+        "text": "To pick the media spokesperson"
+      },
+      {
+        "id": "c",
+        "text": "To decide who writes the report"
+      },
+      {
+        "id": "d",
+        "text": "Because life safety includes the safety of firefighters"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The IC weighs whether risking firefighters will likely save lives or property; this often decides offensive or defensive."
+  },
+  {
+    "id": "ff2-ch01-q-113",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 27"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When victims may be near the seat of the fire or in the most involved room, what might the IC order before attempting rescue?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A complete withdrawal from the area"
+      },
+      {
+        "id": "b",
+        "text": "A transitional attack to cool the interior"
+      },
+      {
+        "id": "c",
+        "text": "An immediate salvage operation"
+      },
+      {
+        "id": "d",
+        "text": "A fire cause investigation"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The IC could order a transitional attack to cool the interior first, or attack defensively and attempt rescue once fire is controlled."
+  },
+  {
+    "id": "ff2-ch01-q-114",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 27"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which condition supports choosing a defensive strategy based on resources?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The crew on scene can attack the fire and do a rescue"
+      },
+      {
+        "id": "b",
+        "text": "Fire is confined to contents"
+      },
+      {
+        "id": "c",
+        "text": "Attack can come from the upwind side"
+      },
+      {
+        "id": "d",
+        "text": "The volume of fire exceeds the available resources' ability to confine or extinguish it"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Too much fire, too few or untrained personnel, poor water flow, or missing equipment all point to defensive."
+  },
+  {
+    "id": "ff2-ch01-q-115",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which structural integrity finding supports a defensive strategy?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the contents are on fire"
+      },
+      {
+        "id": "b",
+        "text": "The 360 shows no sign of collapse"
+      },
+      {
+        "id": "c",
+        "text": "The roof is intact and solid"
+      },
+      {
+        "id": "d",
+        "text": "Structural members are burning and feeding the fire"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the building is in danger of collapse or structural members are burning, the choice is defensive."
+  },
+  {
+    "id": "ff2-ch01-q-116",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which wind condition supports an offensive strategy?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "You would have to attack into the wind"
+      },
+      {
+        "id": "b",
+        "text": "Wind is creating high-temperature flow paths"
+      },
+      {
+        "id": "c",
+        "text": "Wind is shifting toward the attack team"
+      },
+      {
+        "id": "d",
+        "text": "The attack can come from the upwind side"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Offensive is favored when the attack can come from upwind and wind will not affect ventilation tactics."
+  },
+  {
+    "id": "ff2-ch01-q-117",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to the NFPA, how do \"modes\" and \"strategies\" compare?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Modes are always offensive; strategies are always defensive"
+      },
+      {
+        "id": "b",
+        "text": "Modes apply only to hazmat"
+      },
+      {
+        "id": "c",
+        "text": "They have the same definition; the standards prefer the term strategy"
+      },
+      {
+        "id": "d",
+        "text": "Strategies are set by dispatch"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Modes and strategies mean the same thing; the standards and this manual use \"strategy.\""
+  },
+  {
+    "id": "ff2-ch01-q-118",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 28"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is an additional mode a jurisdiction might define in its SOPs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Overhaul mode"
+      },
+      {
+        "id": "b",
+        "text": "Salvage mode"
+      },
+      {
+        "id": "c",
+        "text": "Fast attack mode"
+      },
+      {
+        "id": "d",
+        "text": "Rehab mode"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Other modes may include investigative, fast attack, and command modes."
+  },
+  {
+    "id": "ff2-ch01-q-119",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In extreme situations where a victim is known to be trapped, what becomes the primary activity?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Salvage"
+      },
+      {
+        "id": "b",
+        "text": "Rescue, with fire attack performed only to protect rescuers and the victim"
+      },
+      {
+        "id": "c",
+        "text": "Overhaul"
+      },
+      {
+        "id": "d",
+        "text": "Exposure protection only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "When a victim is known to be trapped, rescue becomes primary and fire attack protects rescuers and the victim."
+  },
+  {
+    "id": "ff2-ch01-q-120",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the simplest terms, a defensive strategy means what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Crews make an interior attack with two lines"
+      },
+      {
+        "id": "b",
+        "text": "No one is entering the IDLH environment at the scene"
+      },
+      {
+        "id": "c",
+        "text": "Only the RIC enters the building"
+      },
+      {
+        "id": "d",
+        "text": "Ventilation is done from inside"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Defensive operations usually keep firefighters outside with no intent of entry for attack or search."
+  },
+  {
+    "id": "ff2-ch01-q-121",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At a structure fire, a defensive strategy may mean what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Saving every room of the fire building"
+      },
+      {
+        "id": "b",
+        "text": "Sacrificing a burning building to save adjacent buildings"
+      },
+      {
+        "id": "c",
+        "text": "Sending crews to the roof for vertical ventilation"
+      },
+      {
+        "id": "d",
+        "text": "Searching every floor before attacking"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A defensive strategy may sacrifice the burning building to save exposures."
+  },
+  {
+    "id": "ff2-ch01-q-122",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When may you assign an interior fire attack crew?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only when you have enough personnel for two-in/two-out"
+      },
+      {
+        "id": "b",
+        "text": "Whenever the first engine arrives"
+      },
+      {
+        "id": "c",
+        "text": "Only after the fire is out"
+      },
+      {
+        "id": "d",
+        "text": "Only when the RIC is busy with other duties"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An interior attack crew may be assigned only when there is enough personnel for two-in/two-out."
+  },
+  {
+    "id": "ff2-ch01-q-123",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should a rapid intervention crew (RIC) be assigned?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only after a MAYDAY is called"
+      },
+      {
+        "id": "b",
+        "text": "When crews are assigned to interior suppression or search, or work in IDLH environments"
+      },
+      {
+        "id": "c",
+        "text": "Only at defensive fires"
+      },
+      {
+        "id": "d",
+        "text": "Only at vehicle fires"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "RICs are assigned when crews work in IDLH environments and should not take other duties that would interfere."
+  },
+  {
+    "id": "ff2-ch01-q-124",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 29"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is true of RIC duties at the scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They should also handle overhaul"
+      },
+      {
+        "id": "b",
+        "text": "They should not be assigned other duties that interfere with responding to a rescue emergency"
+      },
+      {
+        "id": "c",
+        "text": "They should run the pump panel"
+      },
+      {
+        "id": "d",
+        "text": "They should lead the primary search"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "RICs should not be assigned other duties that would interfere with their ability to respond to a rescue emergency."
+  },
+  {
+    "id": "ff2-ch01-q-125",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which operational assignment monitors and tracks which firefighters are working at the scene?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Personnel accountability"
+      },
+      {
+        "id": "b",
+        "text": "Rehabilitation"
+      },
+      {
+        "id": "c",
+        "text": "Overhaul"
+      },
+      {
+        "id": "d",
+        "text": "Utility control"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Accountability personnel monitor and track which firefighters are acting at the scene."
+  },
+  {
+    "id": "ff2-ch01-q-126",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an alarm assignment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The dispatcher's shift schedule"
+      },
+      {
+        "id": "b",
+        "text": "The number and types of units that respond to each additional alarm"
+      },
+      {
+        "id": "c",
+        "text": "The fire alarm system's zone map"
+      },
+      {
+        "id": "d",
+        "text": "The order of hydrants on a street"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Know the local procedure for multiple or special alarms and what units each additional alarm brings."
+  },
+  {
+    "id": "ff2-ch01-q-127",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which OSHA regulation must departments follow when an interior fire suppression or search operation is needed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One-in, one-out"
+      },
+      {
+        "id": "b",
+        "text": "Two-in, two-out"
+      },
+      {
+        "id": "c",
+        "text": "Three-in, one-out"
+      },
+      {
+        "id": "d",
+        "text": "Four-in, four-out"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fire departments must follow the OSHA two-in, two-out regulation for interior operations."
+  },
+  {
+    "id": "ff2-ch01-q-128",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How is a transfer of command preferably communicated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By text message"
+      },
+      {
+        "id": "b",
+        "text": "By a note left on the apparatus"
+      },
+      {
+        "id": "c",
+        "text": "Face-to-face"
+      },
+      {
+        "id": "d",
+        "text": "Through the media"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Transfer may be face-to-face or by radio, but face-to-face is preferred."
+  },
+  {
+    "id": "ff2-ch01-q-129",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the text caution about transferring command?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always transfer command by radio"
+      },
+      {
+        "id": "b",
+        "text": "Never transfer command to anyone who is not on the scene"
+      },
+      {
+        "id": "c",
+        "text": "Transfer command every 10 minutes"
+      },
+      {
+        "id": "d",
+        "text": "Transfer command to dispatch"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Command should never be transferred to anyone who is not on the scene."
+  },
+  {
+    "id": "ff2-ch01-q-130",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which item should the officer being relieved brief the relieving officer on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Progress toward completion of tactical objectives"
+      },
+      {
+        "id": "b",
+        "text": "The relieving officer's home address"
+      },
+      {
+        "id": "c",
+        "text": "The station's budget"
+      },
+      {
+        "id": "d",
+        "text": "Next week's training topics"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The briefing covers incident name and status, safety, IAP goals, progress, resource deployment, and resource needs."
+  },
+  {
+    "id": "ff2-ch01-q-131",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 30"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After command is transferred, what does the new IC do with the initial IC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Sends them home immediately"
+      },
+      {
+        "id": "b",
+        "text": "Puts them in charge of the media"
+      },
+      {
+        "id": "c",
+        "text": "Has them write the postincident report on scene"
+      },
+      {
+        "id": "d",
+        "text": "Assigns them new duties"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "After a transfer, the new IC assigns new duties to the initial IC."
+  },
+  {
+    "id": "ff2-ch01-q-132",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Per NIMS-ICS, what is Step 1 in transferring command?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Notify agency headquarters"
+      },
+      {
+        "id": "b",
+        "text": "Give the previous IC a new assignment"
+      },
+      {
+        "id": "c",
+        "text": "The incoming IC personally assesses the incident situation with the existing IC, if possible"
+      },
+      {
+        "id": "d",
+        "text": "Pick a time for the transfer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Step 1 is an assessment with the existing IC; Step 2 is the briefing; Step 3 is timing; Step 4 notification; Step 5 reassignment."
+  },
+  {
+    "id": "ff2-ch01-q-133",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Per NIMS-ICS, after a transfer of command, who must be notified?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the media"
+      },
+      {
+        "id": "b",
+        "text": "Agency headquarters through dispatch, General and Command Staff if designated, and all incident personnel"
+      },
+      {
+        "id": "c",
+        "text": "Only the property owner"
+      },
+      {
+        "id": "d",
+        "text": "No one; it is automatic"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Step 4 notifies agency headquarters (through dispatch), designated General and Command Staff, and all incident personnel."
+  },
+  {
+    "id": "ff2-ch01-q-134",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an advantage of giving the previous IC another assignment on the incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It shortens the incident"
+      },
+      {
+        "id": "b",
+        "text": "The initial IC keeps first-hand knowledge at the site and gains experience"
+      },
+      {
+        "id": "c",
+        "text": "It removes the need for a briefing"
+      },
+      {
+        "id": "d",
+        "text": "It frees a radio channel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The initial IC retains first-hand knowledge and can observe the incident's progress and gain experience."
+  },
+  {
+    "id": "ff2-ch01-q-135",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A crew leader's role is to maintain what while the crew completes its assignment?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Team integrity and effectiveness"
+      },
+      {
+        "id": "b",
+        "text": "The apparatus fuel level"
+      },
+      {
+        "id": "c",
+        "text": "The incident's media plan"
+      },
+      {
+        "id": "d",
+        "text": "The hose testing schedule"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A crew leader maintains team integrity and effectiveness while the crew works."
+  },
+  {
+    "id": "ff2-ch01-q-136",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 31"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to NFPA 1010, the firefighter in command should be able to select tactics based on what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the building"
+      },
+      {
+        "id": "b",
+        "text": "The grade of the fire, such as attic, upper levels, below grade, or ground floor"
+      },
+      {
+        "id": "c",
+        "text": "The time since the last inspection"
+      },
+      {
+        "id": "d",
+        "text": "The age of the occupants only"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "NFPA 1010 says tactics should match the grade of the fire, along with ventilation, fire dynamics, and size-up."
+  },
+  {
+    "id": "ff2-ch01-q-137",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the agent most often used on structure fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Dry chemical"
+      },
+      {
+        "id": "b",
+        "text": "Foam"
+      },
+      {
+        "id": "c",
+        "text": "Water"
+      },
+      {
+        "id": "d",
+        "text": "Carbon dioxide"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Other agents exist, but water is still most often used on structure fires."
+  },
+  {
+    "id": "ff2-ch01-q-138",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fire control will succeed only if the water applied is enough to overcome what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The building's square footage"
+      },
+      {
+        "id": "b",
+        "text": "The heat release rate of the burning fuel"
+      },
+      {
+        "id": "c",
+        "text": "The wind speed"
+      },
+      {
+        "id": "d",
+        "text": "The pump's horsepower"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Fire control succeeds only if the amount of water applied overcomes the fuel's heat release rate."
+  },
+  {
+    "id": "ff2-ch01-q-139",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most important variable when choosing an appropriate hoseline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flow rate in gpm"
+      },
+      {
+        "id": "b",
+        "text": "Hose color"
+      },
+      {
+        "id": "c",
+        "text": "Hose jacket material"
+      },
+      {
+        "id": "d",
+        "text": "Coupling type"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Flow rate (gpm, L/min) is the most important variable in hoseline selection."
+  },
+  {
+    "id": "ff2-ch01-q-140",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What risk comes with choosing a small diameter hoseline (SDH) for an attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always takes longer to deploy"
+      },
+      {
+        "id": "b",
+        "text": "It may not provide enough water for the fire, exposing firefighters to rapid fire development"
+      },
+      {
+        "id": "c",
+        "text": "It cannot be used inside buildings"
+      },
+      {
+        "id": "d",
+        "text": "It requires three people on the nozzle"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "An SDH can get water on sooner but may not flow enough for the fire size."
+  },
+  {
+    "id": "ff2-ch01-q-141",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is one of the three critical functions of a backup hoseline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Filling the apparatus tank"
+      },
+      {
+        "id": "b",
+        "text": "Protecting the means of egress for the fire suppression team"
+      },
+      {
+        "id": "c",
+        "text": "Washing down the apparatus"
+      },
+      {
+        "id": "d",
+        "text": "Supplying the sprinkler system"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A backup line protects the attack team, protects their egress, and adds suppression capability."
+  },
+  {
+    "id": "ff2-ch01-q-142",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 32"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When must a backup hoseline be placed in service?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "At the same time as the primary hoseline"
+      },
+      {
+        "id": "b",
+        "text": "Only after the fire is out"
+      },
+      {
+        "id": "c",
+        "text": "Only if the primary line bursts"
+      },
+      {
+        "id": "d",
+        "text": "Only for defensive operations"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Besides the primary line, a backup line must be placed in service at the same time."
+  },
+  {
+    "id": "ff2-ch01-q-143",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 1.2, what is the typical flow range of a 1¾-inch (45 mm) line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "350-2,000 gpm"
+      },
+      {
+        "id": "b",
+        "text": "40-175 gpm (160 to 700 L/min)"
+      },
+      {
+        "id": "c",
+        "text": "125-350 gpm"
+      },
+      {
+        "id": "d",
+        "text": "10-30 gpm"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Table 1.2 lists 1¾-inch hose at 40-175 gpm."
+  },
+  {
+    "id": "ff2-ch01-q-144",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 1.2, about how much area can a 1½- or 1¾-inch line effectively cover?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One to three rooms"
+      },
+      {
+        "id": "b",
+        "text": "A whole large structure"
+      },
+      {
+        "id": "c",
+        "text": "One floor or more, fully involved"
+      },
+      {
+        "id": "d",
+        "text": "Only one small closet"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Table 1.2 estimates 1½- and 1¾-inch lines are effective on one to three rooms."
+  },
+  {
+    "id": "ff2-ch01-q-145",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 1.2, how many persons are typically on the nozzle of a 2½-inch (65 mm) line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "2 to 4"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "1 or 2"
+      },
+      {
+        "id": "d",
+        "text": "5 or more"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Table 1.2 lists 2 to 4 persons on a 2½-inch line."
+  },
+  {
+    "id": "ff2-ch01-q-146",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 1.2, when is a master stream used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "For quick attack on a one-room fire"
+      },
+      {
+        "id": "b",
+        "text": "When interior attack can no longer be maintained, or handlines can't reach the fire"
+      },
+      {
+        "id": "c",
+        "text": "For rapid relocation of streams"
+      },
+      {
+        "id": "d",
+        "text": "When personnel are plentiful but water is short"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Master streams are for large fires beyond handline reach, ample water, and when interior attack can no longer be kept up."
+  },
+  {
+    "id": "ff2-ch01-q-147",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hose appliance turns one hoseline into two or more?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A siamese"
+      },
+      {
+        "id": "b",
+        "text": "A gate valve"
+      },
+      {
+        "id": "c",
+        "text": "A wye"
+      },
+      {
+        "id": "d",
+        "text": "A reducer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A wye is useful when one hoseline has been laid but two are needed."
+  },
+  {
+    "id": "ff2-ch01-q-148",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hose appliance combines two 2½-inch hydrant connections into one LDH line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A siamese"
+      },
+      {
+        "id": "b",
+        "text": "A wye"
+      },
+      {
+        "id": "c",
+        "text": "A water thief"
+      },
+      {
+        "id": "d",
+        "text": "A gate valve"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A siamese combines two lines into one, useful when the hydrant lacks a large diameter connection."
+  },
+  {
+    "id": "ff2-ch01-q-149",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hose appliance lets a second hose connect to the hydrant without shutting the hydrant first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A wye"
+      },
+      {
+        "id": "b",
+        "text": "A siamese"
+      },
+      {
+        "id": "c",
+        "text": "A gate valve"
+      },
+      {
+        "id": "d",
+        "text": "A reducer"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A gate valve allows a second hose to connect to the same hydrant without shutting it down."
+  },
+  {
+    "id": "ff2-ch01-q-150",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which hose appliance adapts a larger hoseline that is still in service to a smaller hoseline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A siamese"
+      },
+      {
+        "id": "b",
+        "text": "A water thief"
+      },
+      {
+        "id": "c",
+        "text": "A gate valve"
+      },
+      {
+        "id": "d",
+        "text": "A double female adapter"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A water thief adapts a larger hoseline to a smaller one when a smaller line is needed."
+  },
+  {
+    "id": "ff2-ch01-q-151",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "An LDH appliance used to distribute water to multiple hoselines directly from a hydrant is sometimes called what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A portable hydrant"
+      },
+      {
+        "id": "b",
+        "text": "A water thief"
+      },
+      {
+        "id": "c",
+        "text": "A master stream"
+      },
+      {
+        "id": "d",
+        "text": "A dry barrel"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An LDH appliance, sometimes called a portable hydrant, distributes water when a pumper is not available."
+  },
+  {
+    "id": "ff2-ch01-q-152",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which use is a reason to select a fitting such as a reducer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Increasing water pressure"
+      },
+      {
+        "id": "b",
+        "text": "Cooling the hot gas layer"
+      },
+      {
+        "id": "c",
+        "text": "Measuring flow rate"
+      },
+      {
+        "id": "d",
+        "text": "Connecting hoses that may have been laid backward"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fittings connect backward-laid hoses, extend lines of different sizes, and join different threads or discharges."
+  },
+  {
+    "id": "ff2-ch01-q-153",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor dictates nozzle and water stream selection?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the smoke only"
+      },
+      {
+        "id": "b",
+        "text": "The time of day"
+      },
+      {
+        "id": "c",
+        "text": "Available water supply"
+      },
+      {
+        "id": "d",
+        "text": "The age of the building's owner"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Nozzle choice depends on fire conditions, water supply, firefighters available, nozzle capabilities, and water quality and pressure."
+  },
+  {
+    "id": "ff2-ch01-q-154",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What caution comes with using a wide fog pattern?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It always extinguishes the fire faster"
+      },
+      {
+        "id": "b",
+        "text": "It cannot protect from radiant heat"
+      },
+      {
+        "id": "c",
+        "text": "It can change pressure and the flow path, so use it with caution and coordination"
+      },
+      {
+        "id": "d",
+        "text": "It is not allowed indoors"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Wide fog can protect from radiant heat but can change pressure and the flow path."
+  },
+  {
+    "id": "ff2-ch01-q-155",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fog nozzles are useful for which ventilation technique?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Vertical ventilation by cutting"
+      },
+      {
+        "id": "b",
+        "text": "Positive pressure ventilation with a fan only"
+      },
+      {
+        "id": "c",
+        "text": "Natural horizontal ventilation only"
+      },
+      {
+        "id": "d",
+        "text": "Hydraulic ventilation"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fog nozzles are useful for performing hydraulic ventilation."
+  },
+  {
+    "id": "ff2-ch01-q-156",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 34"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With a smooth bore nozzle, what determines the flow rate and stream reach?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The length of the hose only"
+      },
+      {
+        "id": "b",
+        "text": "The nozzle bail position"
+      },
+      {
+        "id": "c",
+        "text": "The size of the tip"
+      },
+      {
+        "id": "d",
+        "text": "The color of the nozzle"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "With smooth bore nozzles, tip size determines the flow rate and stream reach."
+  },
+  {
+    "id": "ff2-ch01-q-157",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 35"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For fire control from the structure's exterior, which streams are the top choices?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A solid stream from a smooth bore or a straight stream from an adjustable nozzle"
+      },
+      {
+        "id": "b",
+        "text": "A wide fog pattern"
+      },
+      {
+        "id": "c",
+        "text": "A narrow fog pattern"
+      },
+      {
+        "id": "d",
+        "text": "A water curtain nozzle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Solid and straight streams deliver the most water over the farthest distance."
+  },
+  {
+    "id": "ff2-ch01-q-158",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 35"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When directing a stream into a window to create a broken stream, what caution applies?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Always aim at the floor"
+      },
+      {
+        "id": "b",
+        "text": "Do not block the window opening with the stream"
+      },
+      {
+        "id": "c",
+        "text": "Use the widest fog pattern"
+      },
+      {
+        "id": "d",
+        "text": "Spray from directly beneath the window"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The top of the window frame can break the stream, but the stream must not block the window opening."
+  },
+  {
+    "id": "ff2-ch01-q-159",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 35"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if a solid stream nozzle tip is too large for the available pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The stream will deliver too little water"
+      },
+      {
+        "id": "b",
+        "text": "The stream will not reach the target"
+      },
+      {
+        "id": "c",
+        "text": "The hose will burst"
+      },
+      {
+        "id": "d",
+        "text": "The nozzle will switch to fog"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Too large a tip won't reach the target; too small a tip won't deliver enough water."
+  },
+  {
+    "id": "ff2-ch01-q-160",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 35"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a factor the IC or supervisor considers when deciding where to make entry?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The occupants' cars"
+      },
+      {
+        "id": "b",
+        "text": "Wind direction and velocity"
+      },
+      {
+        "id": "c",
+        "text": "The color of the front door"
+      },
+      {
+        "id": "d",
+        "text": "The age of the apparatus"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Entry factors include wind, building conditions, fire location, occupant location, and exposures."
+  },
+  {
+    "id": "ff2-ch01-q-161",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 36"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is listed as a unique impediment to entry?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Unlocked screen doors"
+      },
+      {
+        "id": "b",
+        "text": "Wooden picket fences"
+      },
+      {
+        "id": "c",
+        "text": "Structurally load-bearing windows"
+      },
+      {
+        "id": "d",
+        "text": "Glass storm doors"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Unique impediments include security fences, electronic locks, load-bearing windows, Type I buildings with little ventilation, grilles, and electrified fences."
+  },
+  {
+    "id": "ff2-ch01-q-162",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 36"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where impediments to entry exist, what becomes key to accessing the location?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Preincident surveys"
+      },
+      {
+        "id": "b",
+        "text": "Postincident reports"
+      },
+      {
+        "id": "c",
+        "text": "Bystander interviews"
+      },
+      {
+        "id": "d",
+        "text": "Media briefings"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Preincident surveys should list special tools, facility security contacts, and safe breach locations."
+  },
+  {
+    "id": "ff2-ch01-q-163",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 36"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When entry is very difficult, which technique is often preferable?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Breaching a load-bearing wall"
+      },
+      {
+        "id": "b",
+        "text": "Breaking every window"
+      },
+      {
+        "id": "c",
+        "text": "Cutting a hole in the roof"
+      },
+      {
+        "id": "d",
+        "text": "Through-the-lock techniques"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The lock itself may be the easiest way in; have a K-tool, A-tool, J-tool, and shove knife."
+  },
+  {
+    "id": "ff2-ch01-q-164",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 36"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which tool is on the list for forcing entry through a lock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "K-tool"
+      },
+      {
+        "id": "b",
+        "text": "Pike pole"
+      },
+      {
+        "id": "c",
+        "text": "Salvage cover"
+      },
+      {
+        "id": "d",
+        "text": "Hydrant wrench"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Through-the-lock tools include the K-tool, A-tool, J-tool, and shove knife."
+  },
+  {
+    "id": "ff2-ch01-q-165",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 36"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a pre-entry consideration critical to firefighter safety?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Checking the building's tax records"
+      },
+      {
+        "id": "b",
+        "text": "Verifying that radios receive and transmit on the correct channel"
+      },
+      {
+        "id": "c",
+        "text": "Calling the owner's insurance agent"
+      },
+      {
+        "id": "d",
+        "text": "Parking the engine in front of the hydrant"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Pre-entry checks include escape routes, SCBA, PASS, fire behavior, assignment, forcible entry, hazards, and radio channels."
+  },
+  {
+    "id": "ff2-ch01-q-166",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before entering, why should the nozzle firefighter open the nozzle fully?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To soak the front yard"
+      },
+      {
+        "id": "b",
+        "text": "To test the hydrant"
+      },
+      {
+        "id": "c",
+        "text": "To signal the IC"
+      },
+      {
+        "id": "d",
+        "text": "To bleed air from the hoseline, ensure adequate flow, and check the pattern setting"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Opening fully bleeds air, ensures flow, and checks the pattern before entry."
+  },
+  {
+    "id": "ff2-ch01-q-167",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After forcing entry, what should be done with the door?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep it closed until suppression or search teams are ready for entry"
+      },
+      {
+        "id": "b",
+        "text": "Remove it from its hinges"
+      },
+      {
+        "id": "c",
+        "text": "Prop it wide open"
+      },
+      {
+        "id": "d",
+        "text": "Leave it open for natural ventilation"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "After forcing entry, keep the door closed until crews are ready to enter."
+  },
+  {
+    "id": "ff2-ch01-q-168",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is a wide fog or rotating solid stream not recommended through openings from the exterior?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It uses too little water"
+      },
+      {
+        "id": "b",
+        "text": "It cannot reach the fire"
+      },
+      {
+        "id": "c",
+        "text": "It damages the nozzle"
+      },
+      {
+        "id": "d",
+        "text": "It can disrupt the flow path at windows, doors, and entry points"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The text cautions against disrupting the flow path at openings when flowing from the exterior."
+  },
+  {
+    "id": "ff2-ch01-q-169",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a door be checked for heat before it is opened?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Touch it with a bare hand"
+      },
+      {
+        "id": "b",
+        "text": "Kick it open and look"
+      },
+      {
+        "id": "c",
+        "text": "Listen for crackling only"
+      },
+      {
+        "id": "d",
+        "text": "Use a TI or apply a small amount of water spray to the door"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If the door is very hot, the water will evaporate and turn to steam."
+  },
+  {
+    "id": "ff2-ch01-q-170",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When making entry, how far should the door be opened?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "All the way"
+      },
+      {
+        "id": "b",
+        "text": "Removed from its frame"
+      },
+      {
+        "id": "c",
+        "text": "Half open and propped"
+      },
+      {
+        "id": "d",
+        "text": "Only the minimum distance needed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The door should only be opened the minimum distance needed."
+  },
+  {
+    "id": "ff2-ch01-q-171",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In a ventilation-limited fire, what can happen when the door is opened?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A significant increase in heat release rate"
+      },
+      {
+        "id": "b",
+        "text": "The fire always goes out"
+      },
+      {
+        "id": "c",
+        "text": "The smoke turns white and stops"
+      },
+      {
+        "id": "d",
+        "text": "Nothing changes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Opening the door lets fresh air in at the bottom and smoke out at the top, feeding the fire."
+  },
+  {
+    "id": "ff2-ch01-q-172",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 37"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can cooling the hot gases overhead and inside do after opening the door to a ventilation-limited fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Increase the fire's oxygen supply"
+      },
+      {
+        "id": "b",
+        "text": "Reduce the risk of ignition that could lead to flashover"
+      },
+      {
+        "id": "c",
+        "text": "Make the smoke layer drop"
+      },
+      {
+        "id": "d",
+        "text": "Trigger a backdraft"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Cooling hot gases reduces the risk of ignition potentially leading to flashover."
+  },
+  {
+    "id": "ff2-ch01-q-173",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With the primary hoseline in place, how long should you wait after opening the door slightly and applying water to the hot gas layer?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 minute"
+      },
+      {
+        "id": "b",
+        "text": "No wait at all"
+      },
+      {
+        "id": "c",
+        "text": "5 to 10 seconds, to observe changes before entering"
+      },
+      {
+        "id": "d",
+        "text": "Until the smoke stops completely"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Open the door slightly, apply water to the hot gas layer, and wait 5-10 seconds to watch for changes."
+  },
+  {
+    "id": "ff2-ch01-q-174",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should a firefighter be assigned to door control?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To make sure the door is open only when ordered"
+      },
+      {
+        "id": "b",
+        "text": "To guard against bystanders taking photos"
+      },
+      {
+        "id": "c",
+        "text": "To keep the hydrant open"
+      },
+      {
+        "id": "d",
+        "text": "To hold the hoseline for the nozzle operator"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Firefighters must keep control of the door so it is open only when ordered."
+  },
+  {
+    "id": "ff2-ch01-q-175",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor has changed the fire service's understanding of structure fire behavior?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fewer plastics in modern homes"
+      },
+      {
+        "id": "b",
+        "text": "Greater heat release rates of modern building materials and furnishings"
+      },
+      {
+        "id": "c",
+        "text": "Slower fire growth in modern rooms"
+      },
+      {
+        "id": "d",
+        "text": "Less wind effect on fire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Modern furnishings' higher heat release rates, ventilation-limited fires, and wind effects have changed the picture."
+  },
+  {
+    "id": "ff2-ch01-q-176",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Because wind can cause unpredictable fire changes, how should you attack?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With the wind to your back"
+      },
+      {
+        "id": "b",
+        "text": "Into the wind"
+      },
+      {
+        "id": "c",
+        "text": "Across the wind only"
+      },
+      {
+        "id": "d",
+        "text": "Only when there is no wind"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Attack with the wind at your back; the IC should size up and do a 360 before deploying hoselines."
+  },
+  {
+    "id": "ff2-ch01-q-177",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does emergency radio traffic begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "With the unit's mileage"
+      },
+      {
+        "id": "b",
+        "text": "With a long description of the building"
+      },
+      {
+        "id": "c",
+        "text": "With a clear statement such as \"Dispatch, Engine One, Emergency Traffic!\""
+      },
+      {
+        "id": "d",
+        "text": "With a request for the weather"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Emergency traffic starts with a clear statement to get everyone off the air, then states the hazard and required action."
+  },
+  {
+    "id": "ff2-ch01-q-178",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is an evacuation signal used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ordering all firefighters to withdraw immediately because conditions are beyond reasonable safety"
+      },
+      {
+        "id": "b",
+        "text": "Calling crews to rehab on a schedule"
+      },
+      {
+        "id": "c",
+        "text": "Starting overhaul"
+      },
+      {
+        "id": "d",
+        "text": "Signaling a change of shift"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "An evacuation signal means interior operations stop and everyone withdraws from the hazard area."
+  },
+  {
+    "id": "ff2-ch01-q-179",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the two most common ways to communicate an evacuation order?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A text message and an email"
+      },
+      {
+        "id": "b",
+        "text": "Hand signals and flares"
+      },
+      {
+        "id": "c",
+        "text": "A radio broadcast on the tactical channel and audible warning devices on apparatus"
+      },
+      {
+        "id": "d",
+        "text": "A note on the front door and a phone call"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The two most common methods are a tactical channel radio message and apparatus audible warnings in a set pattern."
+  },
+  {
+    "id": "ff2-ch01-q-180",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a limitation of using sirens and air horns for evacuation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "People working inside a large building may not hear them"
+      },
+      {
+        "id": "b",
+        "text": "They are too quiet outdoors"
+      },
+      {
+        "id": "c",
+        "text": "They cannot be heard by the IC"
+      },
+      {
+        "id": "d",
+        "text": "They are illegal at fire scenes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Audible warnings work outside small structures but may not be heard in large buildings and can be confused with arriving units."
+  },
+  {
+    "id": "ff2-ch01-q-181",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 38"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When a MAYDAY is broadcast, what happens to the assigned RIC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It goes to rehab"
+      },
+      {
+        "id": "b",
+        "text": "It begins overhaul"
+      },
+      {
+        "id": "c",
+        "text": "It is dispatched to assist the distressed firefighters"
+      },
+      {
+        "id": "d",
+        "text": "It is released from the scene"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "When MAYDAY is called, nonessential operations stop and the RIC is dispatched."
+  },
+  {
+    "id": "ff2-ch01-q-182",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a personnel accountability report (PAR) describe?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire's cause"
+      },
+      {
+        "id": "b",
+        "text": "Crew integrity and that all crew members are accounted for"
+      },
+      {
+        "id": "c",
+        "text": "The amount of water used"
+      },
+      {
+        "id": "d",
+        "text": "The incident's cost"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A PAR tells the IC that all crew members are accounted for and is requested when strategies and tactics change."
+  },
+  {
+    "id": "ff2-ch01-q-183",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When will PARs be requested besides at set intervals?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only at the end of the incident"
+      },
+      {
+        "id": "b",
+        "text": "Whenever the IC changes strategies and tactics"
+      },
+      {
+        "id": "c",
+        "text": "Only when the media arrives"
+      },
+      {
+        "id": "d",
+        "text": "Only during overhaul"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "PARs are requested at intervals set by the IC or SOPs and whenever strategies and tactics change."
+  },
+  {
+    "id": "ff2-ch01-q-184",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a hazard report tell the IC?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "That the crew needs lunch"
+      },
+      {
+        "id": "b",
+        "text": "That the fire is out"
+      },
+      {
+        "id": "c",
+        "text": "That a new IC has arrived"
+      },
+      {
+        "id": "d",
+        "text": "That conditions are deteriorating"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hazard reports inform the IC of deteriorating conditions and are sent as needed to protect firefighters."
+  },
+  {
+    "id": "ff2-ch01-q-185",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the LCAN status report, what does \"N\" stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Nozzle"
+      },
+      {
+        "id": "b",
+        "text": "Neutral plane"
+      },
+      {
+        "id": "c",
+        "text": "Next assignment"
+      },
+      {
+        "id": "d",
+        "text": "Needs"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "LCAN is Location, Conditions, Actions, Needs."
+  },
+  {
+    "id": "ff2-ch01-q-186",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 39"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which strategic transition is more common and less dangerous?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Offensive to defensive"
+      },
+      {
+        "id": "b",
+        "text": "Investigative to command"
+      },
+      {
+        "id": "c",
+        "text": "Command to fast attack"
+      },
+      {
+        "id": "d",
+        "text": "Defensive to offensive"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Defensive to offensive is more common and less dangerous; offensive to defensive happens when conditions deteriorate rapidly."
+  },
+  {
+    "id": "ff2-ch01-q-187",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 40"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might the first-arriving unit begin with a defensive strategy and later go offensive?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Defensive is always required for the first 30 minutes"
+      },
+      {
+        "id": "b",
+        "text": "There are not enough firefighters yet to meet the OSHA two-in, two-out regulation"
+      },
+      {
+        "id": "c",
+        "text": "The IC must wait for the fire investigator"
+      },
+      {
+        "id": "d",
+        "text": "Offensive is only allowed at night"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Without enough people for two-in/two-out, crews can protect exposures until more personnel, apparatus, and water arrive."
+  },
+  {
+    "id": "ff2-ch01-q-188",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 40"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During an offensive-to-defensive transition, what does the IC request along with announcing the change?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A PAR"
+      },
+      {
+        "id": "b",
+        "text": "A media briefing"
+      },
+      {
+        "id": "c",
+        "text": "A fire cause report"
+      },
+      {
+        "id": "d",
+        "text": "A new water supply officer"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The IC communicates the change to all personnel and requests a PAR."
+  },
+  {
+    "id": "ff2-ch01-q-189",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 40"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In an emergency evacuation, what should personnel do with the hoseline?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Drain and roll it before leaving"
+      },
+      {
+        "id": "b",
+        "text": "Leave it in place and bring all hand tools"
+      },
+      {
+        "id": "c",
+        "text": "Drag it out with them"
+      },
+      {
+        "id": "d",
+        "text": "Disconnect it from the engine first"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "In an emergency evacuation, evacuate quickly, leave the hoseline in place, and bring hand tools."
+  },
+  {
+    "id": "ff2-ch01-q-190",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 40"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During an offensive-to-defensive transition, how can the hoseline help you?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use it as a rope to climb"
+      },
+      {
+        "id": "b",
+        "text": "Drop it to move faster"
+      },
+      {
+        "id": "c",
+        "text": "Follow it to guide you to the exit"
+      },
+      {
+        "id": "d",
+        "text": "Coil it to mark your spot"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Use the hoseline to guide you out and set the nozzle pattern to protect yourself during withdrawal."
+  },
+  {
+    "id": "ff2-ch01-q-191",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 41"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Fire attack during interior operations must be coordinated with which activities?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only salvage"
+      },
+      {
+        "id": "b",
+        "text": "Only the media plan"
+      },
+      {
+        "id": "c",
+        "text": "Only the preincident survey"
+      },
+      {
+        "id": "d",
+        "text": "Forcible entry, search and rescue, ventilation, and control of utilities"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Interior fire attack must be coordinated with forcible entry, search and rescue, ventilation, and utility control."
+  },
+  {
+    "id": "ff2-ch01-q-192",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 41"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if ventilation is done before charged hoselines are in place?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Air flow paths can cause unwanted fire spread"
+      },
+      {
+        "id": "b",
+        "text": "The fire will always go out"
+      },
+      {
+        "id": "c",
+        "text": "Smoke will stop moving"
+      },
+      {
+        "id": "d",
+        "text": "The building will cool down"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Uncoordinated ventilation can create air flow paths that spread the fire; coordinated ventilation helps the attack."
+  },
+  {
+    "id": "ff2-ch01-q-193",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a limitation of a thermal imager (TI)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It cannot detect any heat at all"
+      },
+      {
+        "id": "b",
+        "text": "It only works in daylight"
+      },
+      {
+        "id": "c",
+        "text": "It cannot locate victims in open rooms"
+      },
+      {
+        "id": "d",
+        "text": "It cannot \"see\" through water, glass, or other reflective surfaces"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "TIs can't detect a person under or behind furniture or across a wall, see through water or glass, or detect fire below a carpeted floor."
+  },
+  {
+    "id": "ff2-ch01-q-194",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard covers training fire service personnel in the operation, care, use, and maintenance of thermal imagers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1408"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1801"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1962"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1500"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA 1408 covers training on TIs; NFPA 1801 is the standard on thermal imagers themselves."
+  },
+  {
+    "id": "ff2-ch01-q-195",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "After every use, what should be done with a TI?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leave it on the dashboard to charge in the sun"
+      },
+      {
+        "id": "b",
+        "text": "Rinse it under a hose"
+      },
+      {
+        "id": "c",
+        "text": "Disassemble it completely"
+      },
+      {
+        "id": "d",
+        "text": "Inspect it following the manufacturer's instructions"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Inspect TIs after every use, replace batteries as needed, clean, store properly, and report damage."
+  },
+  {
+    "id": "ff2-ch01-q-196",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a TI be viewed in relation to search techniques?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As a replacement for search ropes and patterns"
+      },
+      {
+        "id": "b",
+        "text": "As the only tool needed for search"
+      },
+      {
+        "id": "c",
+        "text": "As an effective search aid, not a substitute for proper search techniques"
+      },
+      {
+        "id": "d",
+        "text": "As unreliable and not worth carrying"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "TIs are an effective search aid but not a substitute for proper search techniques or your senses."
+  },
+  {
+    "id": "ff2-ch01-q-197",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you discover an unexpected victim during interior fire control, what should you do first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Keep fighting the fire and tell no one"
+      },
+      {
+        "id": "b",
+        "text": "Communicate with the IC or the assigned rescue crew about the victim's location"
+      },
+      {
+        "id": "c",
+        "text": "Leave the victim and exit immediately"
+      },
+      {
+        "id": "d",
+        "text": "Call the media"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Communicate the victim's location, then continue suppression or request a change of assignment to rescue."
+  },
+  {
+    "id": "ff2-ch01-q-198",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should you do if interior conditions are worse than can be observed from outside?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ignore it and continue the plan"
+      },
+      {
+        "id": "b",
+        "text": "Order ventilation crews to cut more holes immediately"
+      },
+      {
+        "id": "c",
+        "text": "Contact the IC and coordinate water application with ventilation crews"
+      },
+      {
+        "id": "d",
+        "text": "Shut down the hoseline"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Contact the IC and coordinate water application with the ventilation crews."
+  },
+  {
+    "id": "ff2-ch01-q-199",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should ventilation crews always know where interior crews are?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "So they can take over the nozzle"
+      },
+      {
+        "id": "b",
+        "text": "So they can share air"
+      },
+      {
+        "id": "c",
+        "text": "So they can report to the media"
+      },
+      {
+        "id": "d",
+        "text": "Their actions could change the flow path and injure or kill interior crews"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Without this, ventilation could create new flow paths where interior crews are working."
+  },
+  {
+    "id": "ff2-ch01-q-200",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Class C fires involve what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Combustible metals"
+      },
+      {
+        "id": "b",
+        "text": "Cooking oils"
+      },
+      {
+        "id": "c",
+        "text": "Ordinary combustibles only"
+      },
+      {
+        "id": "d",
+        "text": "Energized electrical equipment"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Class C fires involve energized electrical equipment."
+  },
+  {
+    "id": "ff2-ch01-q-201",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the two priorities when faced with a Class C fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Apply water immediately and ventilate"
+      },
+      {
+        "id": "b",
+        "text": "Create a perimeter at a safe distance, and contact the authority trained to turn off the electricity"
+      },
+      {
+        "id": "c",
+        "text": "Cut the wires and attack"
+      },
+      {
+        "id": "d",
+        "text": "Call for foam and a ladder truck"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "First set a safe perimeter, then get the proper authority to shut off the power."
+  },
+  {
+    "id": "ff2-ch01-q-202",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Until the electricity is shut off at a Class C fire, what strategy should be used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An aggressive interior attack"
+      },
+      {
+        "id": "b",
+        "text": "A transitional attack with fog"
+      },
+      {
+        "id": "c",
+        "text": "An offensive attack with foam"
+      },
+      {
+        "id": "d",
+        "text": "A strictly defensive strategy"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Until priorities are met, fighting the fire is strictly defensive: protect exposures and keep a safe perimeter."
+  },
+  {
+    "id": "ff2-ch01-q-203",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Once the power has been turned off at an electrical fire, what may happen?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire always grows larger"
+      },
+      {
+        "id": "b",
+        "text": "The fire may self-extinguish or become a Class A or B fire"
+      },
+      {
+        "id": "c",
+        "text": "It becomes a Class D fire"
+      },
+      {
+        "id": "d",
+        "text": "It becomes a Class K fire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Once power is off, the fire may self-extinguish or become a Class A or B fire."
+  },
+  {
+    "id": "ff2-ch01-q-204",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 43"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Before initiating fire suppression on an electrical device, what must be done?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stop the flow of electricity to the device"
+      },
+      {
+        "id": "b",
+        "text": "Apply foam"
+      },
+      {
+        "id": "c",
+        "text": "Ventilate the room"
+      },
+      {
+        "id": "d",
+        "text": "Remove the device's cover"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Before suppression, stop the flow of electricity to the device involved."
+  },
+  {
+    "id": "ff2-ch01-q-205",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who usually provides training to fire departments on actions to take until utility crews arrive?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The state fire marshal"
+      },
+      {
+        "id": "b",
+        "text": "The local police"
+      },
+      {
+        "id": "c",
+        "text": "The apparatus manufacturer"
+      },
+      {
+        "id": "d",
+        "text": "The electrical utility company"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The electrical utility company will provide training on recommended actions until utility crews arrive."
+  },
+  {
+    "id": "ff2-ch01-q-206",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Can conventional residential current deliver a fatal shock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "No, only high-voltage lines can"
+      },
+      {
+        "id": "b",
+        "text": "Only if the person is standing in water"
+      },
+      {
+        "id": "c",
+        "text": "Yes"
+      },
+      {
+        "id": "d",
+        "text": "Only with direct current"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Electrocution is usually tied to high voltage, but residential current can also be fatal."
+  },
+  {
+    "id": "ff2-ch01-q-207",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a consequence of electrical shock listed in the text?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Hypothermia"
+      },
+      {
+        "id": "b",
+        "text": "Carbon monoxide poisoning"
+      },
+      {
+        "id": "c",
+        "text": "Ventricular fibrillation"
+      },
+      {
+        "id": "d",
+        "text": "Frostbite"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Consequences include cardiac and respiratory arrest, paralysis, joint damage, ventricular fibrillation, muscle contractions, burns, and arc eye burns."
+  },
+  {
+    "id": "ff2-ch01-q-208",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor most affects the seriousness of electric shock?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the wire"
+      },
+      {
+        "id": "b",
+        "text": "The time of day"
+      },
+      {
+        "id": "c",
+        "text": "The path of electricity through the body"
+      },
+      {
+        "id": "d",
+        "text": "The wire's brand"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Severity factors are path, skin resistance, length of exposure, current, voltage, and frequency (AC or DC)."
+  },
+  {
+    "id": "ff2-ch01-q-209",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In shock severity, how does wet skin compare with dry skin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Wet skin has high resistance; dry skin has low"
+      },
+      {
+        "id": "b",
+        "text": "They are the same"
+      },
+      {
+        "id": "c",
+        "text": "Wet skin has low resistance; dry skin has high resistance"
+      },
+      {
+        "id": "d",
+        "text": "Skin has no effect"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Degree of skin resistance: wet is low, dry is high."
+  },
+  {
+    "id": "ff2-ch01-q-210",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the first rule in dealing with electrical hazards?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Assume wires are dead if they are not sparking"
+      },
+      {
+        "id": "b",
+        "text": "Cut wires with insulated tools"
+      },
+      {
+        "id": "c",
+        "text": "Touch wires briefly to test them"
+      },
+      {
+        "id": "d",
+        "text": "Assume all electrical wires, equipment, and devices are energized"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Assume everything is energized until a technician confirms otherwise."
+  },
+  {
+    "id": "ff2-ch01-q-211",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who should cut power lines at an incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Utility company workers"
+      },
+      {
+        "id": "b",
+        "text": "The first-arriving firefighter"
+      },
+      {
+        "id": "c",
+        "text": "The IC"
+      },
+      {
+        "id": "d",
+        "text": "Any firefighter with insulated gloves"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Wait for utility company workers to cut any power lines."
+  },
+  {
+    "id": "ff2-ch01-q-212",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you are in a vehicle in contact with power lines and must leave, what should you do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Step down one foot at a time while holding the door"
+      },
+      {
+        "id": "b",
+        "text": "Jump clear, landing with both feet together"
+      },
+      {
+        "id": "c",
+        "text": "Crawl out slowly"
+      },
+      {
+        "id": "d",
+        "text": "Slide down holding the side of the vehicle"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Stay inside if possible; if you must leave, jump clear landing with both feet together."
+  },
+  {
+    "id": "ff2-ch01-q-213",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where wires are down, what should you do if you feel a tingling in your feet?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ignore it"
+      },
+      {
+        "id": "b",
+        "text": "Heed it and back away"
+      },
+      {
+        "id": "c",
+        "text": "Kneel down to check the ground"
+      },
+      {
+        "id": "d",
+        "text": "Run quickly toward the wire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Heed any tingling felt in the feet and back away."
+  },
+  {
+    "id": "ff2-ch01-q-214",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a ground gradient?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The energized area around where a live wire contacts the ground, with voltage dropping as it spreads out"
+      },
+      {
+        "id": "b",
+        "text": "The slope of the ground at a vehicle accident"
+      },
+      {
+        "id": "c",
+        "text": "A grounding rod at the pump panel"
+      },
+      {
+        "id": "d",
+        "text": "A safe zone around downed wires"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Current flows outward from the point of contact, and voltage drops progressively; this is the ground gradient."
+  },
+  {
+    "id": "ff2-ch01-q-215",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If you find yourself in a ground gradient field, how should you leave?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Walk out with normal steps"
+      },
+      {
+        "id": "b",
+        "text": "Crawl on hands and knees"
+      },
+      {
+        "id": "c",
+        "text": "Run with long strides"
+      },
+      {
+        "id": "d",
+        "text": "Keep your feet close together and hop or shuffle out"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Walking or crawling may place you astride the ripples; keep feet together and hop or shuffle."
+  },
+  {
+    "id": "ff2-ch01-q-216",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Depending on voltage, how far might you need to travel to get away from a downed power line?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Upward of 150 feet (50 m)"
+      },
+      {
+        "id": "b",
+        "text": "About 5 feet"
+      },
+      {
+        "id": "c",
+        "text": "About 15 feet"
+      },
+      {
+        "id": "d",
+        "text": "At least one mile"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Depending on voltage, the distance can be upward of 150 feet (50 m)."
+  },
+  {
+    "id": "ff2-ch01-q-217",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does the text say about the electrical shock protection of fire fighting boots?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It protects against all voltages"
+      },
+      {
+        "id": "b",
+        "text": "It does not exist"
+      },
+      {
+        "id": "c",
+        "text": "It increases with age"
+      },
+      {
+        "id": "d",
+        "text": "It is minimal and diminishes with wear or damage"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NFPA 1970 requires minimal protection that diminishes with wear and may not meet the hazard."
+  },
+  {
+    "id": "ff2-ch01-q-218",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen when a battery unit in a lithium-ion energy storage system (ESS) goes into thermal runaway?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The battery cools down"
+      },
+      {
+        "id": "b",
+        "text": "It shuts itself off safely"
+      },
+      {
+        "id": "c",
+        "text": "The building's sprinklers always extinguish it"
+      },
+      {
+        "id": "d",
+        "text": "A fire and explosion hazard may develop"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A failing ESS battery in thermal runaway can create fire and explosion hazards."
+  },
+  {
+    "id": "ff2-ch01-q-219",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 45"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a current recommendation for ESS incidents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Make an immediate interior attack"
+      },
+      {
+        "id": "b",
+        "text": "Approach with caution, protect exposures, and delay entry until a plan handles thermal and stored electrical energy"
+      },
+      {
+        "id": "c",
+        "text": "Open the battery units to cool them"
+      },
+      {
+        "id": "d",
+        "text": "Use only Class D powder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Approach ESS units cautiously, protect exposures, and delay entry until the scene is safe."
+  },
+  {
+    "id": "ff2-ch01-q-220",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When dealing with a small electrical fire in computer equipment, what should be done first?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Isolate the power source"
+      },
+      {
+        "id": "b",
+        "text": "Apply water from a fog nozzle"
+      },
+      {
+        "id": "c",
+        "text": "Open windows to ventilate"
+      },
+      {
+        "id": "d",
+        "text": "Remove the equipment from the building"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Isolate the power first, then use extinguishers rated for Class C fires."
+  },
+  {
+    "id": "ff2-ch01-q-221",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why are clean agents such as Halotron or CO2 recommended for small electrical fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Because they are the cheapest"
+      },
+      {
+        "id": "b",
+        "text": "Because water works better"
+      },
+      {
+        "id": "c",
+        "text": "To prevent further damage to the equipment"
+      },
+      {
+        "id": "d",
+        "text": "Because they create a large cleanup"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Clean agents prevent further damage; multipurpose dry chemical works but can be reactive and needs cleanup."
+  },
+  {
+    "id": "ff2-ch01-q-222",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If water must be used on energized equipment, how should it be applied?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As a solid stream from close range"
+      },
+      {
+        "id": "b",
+        "text": "By pouring a bucket directly on it"
+      },
+      {
+        "id": "c",
+        "text": "Through a piercing nozzle"
+      },
+      {
+        "id": "d",
+        "text": "From a distance as a fog or broken stream"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "If water must be used, apply it from a distance as a fog or broken stream."
+  },
+  {
+    "id": "ff2-ch01-q-223",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a ground cover fire starts from a downed power line, what should firefighters wait for before trying to extinguish it?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "For the fire to burn away from the point of contact"
+      },
+      {
+        "id": "b",
+        "text": "For the wind to change"
+      },
+      {
+        "id": "c",
+        "text": "For darkness"
+      },
+      {
+        "id": "d",
+        "text": "For the line to stop sparking only"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Firefighters should wait for the fire to burn away from the point of contact."
+  },
+  {
+    "id": "ff2-ch01-q-224",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should a pole-top transformer fire generally be handled?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Spray it with a solid stream from the ground"
+      },
+      {
+        "id": "b",
+        "text": "Climb the pole with a CO2 extinguisher"
+      },
+      {
+        "id": "c",
+        "text": "Cut the pole down"
+      },
+      {
+        "id": "d",
+        "text": "Allow it to burn until utility personnel can extinguish it with a dry chemical extinguisher from an aerial device"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Let pole-top transformer fires burn until utility personnel extinguish them; ground-level transformers can take dry chemical or CO2."
+  },
+  {
+    "id": "ff2-ch01-q-225",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of an underground space?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A transformer vault"
+      },
+      {
+        "id": "b",
+        "text": "A rooftop deck"
+      },
+      {
+        "id": "c",
+        "text": "A second-floor apartment"
+      },
+      {
+        "id": "d",
+        "text": "A parking lot"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Underground spaces include transformer vaults, tunnels, sewers, trenches, mechanical spaces, caves, storage tanks, and subways."
+  },
+  {
+    "id": "ff2-ch01-q-226",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most important factor in safely operating at emergencies in underground spaces?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Arriving first"
+      },
+      {
+        "id": "b",
+        "text": "Recognizing the inherent hazards of confined spaces"
+      },
+      {
+        "id": "c",
+        "text": "Using the largest hoseline"
+      },
+      {
+        "id": "d",
+        "text": "Having the most personnel"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Recognition of confined space hazards is most important; only trained technical rescue units should enter."
+  },
+  {
+    "id": "ff2-ch01-q-227",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "As a Firefighter II at a confined space fire, what is your role?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Enter and rescue any victims immediately"
+      },
+      {
+        "id": "b",
+        "text": "Keep the fire contained until more qualified personnel arrive"
+      },
+      {
+        "id": "c",
+        "text": "Lead the technical rescue team inside"
+      },
+      {
+        "id": "d",
+        "text": "Cut ventilation holes into the space"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "You likely lack confined space training; keep the fire contained until qualified personnel arrive."
+  },
+  {
+    "id": "ff2-ch01-q-228",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an atmospheric hazard expected in underground spaces?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Oxygen deficiency"
+      },
+      {
+        "id": "b",
+        "text": "Excess sunlight"
+      },
+      {
+        "id": "c",
+        "text": "Low humidity"
+      },
+      {
+        "id": "d",
+        "text": "Strong winds"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Expected hazards include oxygen deficiency, flammable gases, toxic gases, extreme temperatures, explosive dusts, and limited egress."
+  },
+  {
+    "id": "ff2-ch01-q-229",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who at the scene may provide valuable information about a fire in an underground or industrial space?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Plant or building supervisors"
+      },
+      {
+        "id": "b",
+        "text": "Passing motorists"
+      },
+      {
+        "id": "c",
+        "text": "The media"
+      },
+      {
+        "id": "d",
+        "text": "Firefighters from another shift"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Plant or building supervisors can share the fire's likely location and hazards."
+  },
+  {
+    "id": "ff2-ch01-q-230",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should prearranged hazard mitigation plans for confined spaces include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the address of the space"
+      },
+      {
+        "id": "b",
+        "text": "Only the owner's phone number"
+      },
+      {
+        "id": "c",
+        "text": "Provisions for victim and rescuer protection, utility control, communications, and extinguishment methods"
+      },
+      {
+        "id": "d",
+        "text": "Only a list of local news outlets"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Plans should cover victim and rescuer protection, utilities and physical hazards, communications, extinguishment, ventilation, and lighting."
+  },
+  {
+    "id": "ff2-ch01-q-231",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must incident reports be written in terminology the general public can understand?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Because only the public reads them"
+      },
+      {
+        "id": "b",
+        "text": "Because they are posted on social media"
+      },
+      {
+        "id": "c",
+        "text": "Because reports are available to the public"
+      },
+      {
+        "id": "d",
+        "text": "Because the NFPA requires slang"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Reports are public and legal documents, so they must be complete, accurate, and understandable."
+  },
+  {
+    "id": "ff2-ch01-q-232",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can an inaccurate incident report have serious consequences?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They are only used for training"
+      },
+      {
+        "id": "b",
+        "text": "They are destroyed after a year"
+      },
+      {
+        "id": "c",
+        "text": "They are never reviewed"
+      },
+      {
+        "id": "d",
+        "text": "Incident reports are legal documents"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Because incident reports are legal documents, inaccurate or incomplete reports can have legal consequences."
+  },
+  {
+    "id": "ff2-ch01-q-233",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a use of information gathered in incident reports?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Choosing apparatus paint colors"
+      },
+      {
+        "id": "b",
+        "text": "Scheduling vacations"
+      },
+      {
+        "id": "c",
+        "text": "Picking the station mascot"
+      },
+      {
+        "id": "d",
+        "text": "Determining trends in firefighter injuries"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Uses include department needs, budgeting, response and injury trends, national databases, fire cause, education, and insurance ratings."
+  },
+  {
+    "id": "ff2-ch01-q-234",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which agency's system is NERIS?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The United States Fire Administration (USFA)"
+      },
+      {
+        "id": "b",
+        "text": "NFPA"
+      },
+      {
+        "id": "c",
+        "text": "OSHA"
+      },
+      {
+        "id": "d",
+        "text": "NIOSH"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Many jurisdictions use NFPA 901 or the USFA's National Emergency Response Information System (NERIS)."
+  },
+  {
+    "id": "ff2-ch01-q-235",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 47"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard gives classifications for incident reporting?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1408"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1970"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 901"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 1801"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "NFPA 901 is the Standard Classifications for Fire and Emergency Services Incident Reporting."
+  },
+  {
+    "id": "ff2-ch01-q-236",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the primary U.S. platform for fire and all-hazards incident data documentation?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 1408"
+      },
+      {
+        "id": "b",
+        "text": "The ICS 201"
+      },
+      {
+        "id": "c",
+        "text": "NERIS"
+      },
+      {
+        "id": "d",
+        "text": "NIOSH 5"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "NERIS, guided by the USFA, is the primary U.S. platform for fire and all-hazards incident data."
+  },
+  {
+    "id": "ff2-ch01-q-237",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In Canada, at what level is fire data from postincident reports collected?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Federal only"
+      },
+      {
+        "id": "b",
+        "text": "Municipal only"
+      },
+      {
+        "id": "c",
+        "text": "By the NFPA"
+      },
+      {
+        "id": "d",
+        "text": "Provincial and territorial"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "In Canada, fire data is collected at the provincial and territorial levels."
+  },
+  {
+    "id": "ff2-ch01-q-238",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which item is commonly required in an incident report?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "How the emergency was reported, such as 9-1-1, walk-in, or radio"
+      },
+      {
+        "id": "b",
+        "text": "The firefighters' home addresses"
+      },
+      {
+        "id": "c",
+        "text": "The weather forecast for next week"
+      },
+      {
+        "id": "d",
+        "text": "The station's grocery list"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Reports may include department and incident numbers, occupants, structure, how reported, call type, and actions taken."
+  },
+  {
+    "id": "ff2-ch01-q-239",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 49"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who usually writes the narrative in the remarks section of an incident report?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The dispatcher"
+      },
+      {
+        "id": "b",
+        "text": "The officer in charge"
+      },
+      {
+        "id": "c",
+        "text": "The property owner"
+      },
+      {
+        "id": "d",
+        "text": "The insurance adjuster"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Remarks are usually a narrative written by the officer in charge."
   }
 ]

@@ -125,10 +125,13 @@ describe('curriculum (IFSTA)', () => {
     expect(Object.keys(draftAids).sort()).toEqual(live);
   });
 
-  it('has Firefighter II flashcards for every chapter', () => {
-    const items = [...validatePracticeItems(ff2Drafts, curriculum, 'FF2 drafts'), ...validatePracticeItems(reviewed, curriculum, 'Reviewed practice')];
-    const units = new Set(items.filter((i) => i.sourceRef.sourceId === 'ifsta-eff2-8e' && i.kind === 'flashcard').map((i) => i.sourceRef.unit));
-    expect([...units].sort((a, b) => Number(a) - Number(b))).toEqual([1, 2, 3, 4, 5, 6, 7]);
+  it.each([
+    ['Firefighter I', 'ifsta-eff1-8e', ff1Drafts, 16],
+    ['Firefighter II', 'ifsta-eff2-8e', ff2Drafts, 7],
+  ] as const)('has %s flashcards for every chapter', (name, sourceId, rawDrafts, chapters) => {
+    const items = [...validatePracticeItems(rawDrafts, curriculum, `${name} drafts`), ...validatePracticeItems(reviewed, curriculum, 'Reviewed practice')];
+    const units = new Set(items.filter((i) => i.sourceRef.sourceId === sourceId && i.kind === 'flashcard').map((i) => i.sourceRef.unit));
+    expect([...units].sort((a, b) => Number(a) - Number(b))).toEqual(Array.from({ length: chapters }, (_, i) => i + 1));
   });
 
   it('ships Colorado CDL practice items with page references inside each section', () => {

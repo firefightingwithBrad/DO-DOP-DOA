@@ -1,1 +1,3967 @@
-[]
+[
+  {
+    "id": "ff1-ch01-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "front": "Scalar organization",
+    "back": "The most common fire department structure: an unbroken chain of steps from the top of the organization to the bottom."
+  },
+  {
+    "id": "ff1-ch01-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "front": "Chain of command",
+    "back": "The formal line of authority, responsibility, and communication in a department."
+  },
+  {
+    "id": "ff1-ch01-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "front": "Unity of command",
+    "back": "Each firefighter reports directly to only one supervisor."
+  },
+  {
+    "id": "ff1-ch01-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "front": "Optimum span of control",
+    "back": "Five subordinates per supervisor."
+  },
+  {
+    "id": "ff1-ch01-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "front": "Career, volunteer, and composite departments",
+    "back": "Career departments are staffed by paid full-time members, volunteer departments by volunteers. In Canada, a department with both is a composite department."
+  },
+  {
+    "id": "ff1-ch01-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "front": "Basic unit of fire fighting operations",
+    "back": "The company."
+  },
+  {
+    "id": "ff1-ch01-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "front": "Truck company duties",
+    "back": "Forcible entry, ventilation, salvage, overhaul, and access to upper levels."
+  },
+  {
+    "id": "ff1-ch01-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "front": "NFPA standards for firefighters",
+    "back": "NFPA 1010: Firefighter I and II qualifications. NFPA 1582: medical requirements. NFPA 470: hazmat responder requirements. NFPA 1030: inspectors, plans examiners, and public information officers."
+  },
+  {
+    "id": "ff1-ch01-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 14"
+    },
+    "reviewStatus": "draft",
+    "front": "Firefighter I vs. Firefighter II",
+    "back": "A Firefighter I works under direct supervision. A Firefighter II can work under general supervision and may lead others."
+  },
+  {
+    "id": "ff1-ch01-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 16"
+    },
+    "reviewStatus": "draft",
+    "front": "Incident safety officer",
+    "back": "Monitors operational safety at incidents and can alter, suspend, or stop unsafe activity."
+  },
+  {
+    "id": "ff1-ch01-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 19"
+    },
+    "reviewStatus": "draft",
+    "front": "SOPs vs. SOGs",
+    "back": "SOPs are firm rules. SOGs allow some leeway. Unwritten norms can lead to danger and legal trouble."
+  },
+  {
+    "id": "ff1-ch01-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 20"
+    },
+    "reviewStatus": "draft",
+    "front": "Incident priorities",
+    "back": "Life safety, incident stabilization, and property conservation."
+  },
+  {
+    "id": "ff1-ch01-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "front": "Highest risk factor for firefighters",
+    "back": "Sudden cardiac arrest."
+  },
+  {
+    "id": "ff1-ch01-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 21"
+    },
+    "reviewStatus": "draft",
+    "front": "Everyone Goes Home",
+    "back": "The 16 Firefighter Life Safety Initiatives."
+  },
+  {
+    "id": "ff1-ch01-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 25"
+    },
+    "reviewStatus": "draft",
+    "front": "NFPA 1550 apparatus and IDLH rules",
+    "back": "Don't wear helmets while seated and belted in a moving cab. Wear full PPE with SCBA in any IDLH or hazardous atmosphere."
+  },
+  {
+    "id": "ff1-ch01-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 1,
+      "pages": "p. 33"
+    },
+    "reviewStatus": "draft",
+    "front": "Heat and skin absorption",
+    "back": "Skin absorbs contaminants about 400 percent more for every 5-degree rise in temperature. Remove dirty gear before rehab and clean up quickly."
+  },
+  {
+    "id": "ff1-ch02-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 42"
+    },
+    "reviewStatus": "draft",
+    "front": "Mounting and dismounting apparatus",
+    "back": "Keep three points of contact and back out of the cab using the handholds and steps. At roadways, get off on the side away from traffic."
+  },
+  {
+    "id": "ff1-ch02-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "front": "Control zones",
+    "back": "Hot zone: only crews working on the problem. Warm zone: support for the hot zone, like lighting and decon. Cold zone: command post and rehab; its outer edge is the crowd line."
+  },
+  {
+    "id": "ff1-ch02-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 44"
+    },
+    "reviewStatus": "draft",
+    "front": "Why not tie scene tape to vehicles",
+    "back": "Vehicles often need to be moved as the incident goes on."
+  },
+  {
+    "id": "ff1-ch02-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "front": "Inverter",
+    "back": "Converts the apparatus's 12- or 24-volt DC power into 110- or 220-volt AC. Power is limited and the engine must keep running."
+  },
+  {
+    "id": "ff1-ch02-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "front": "Most common emergency power source",
+    "back": "Generators. Never run portable ones in enclosed spaces, and don't plug in more load than they can handle."
+  },
+  {
+    "id": "ff1-ch02-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 46"
+    },
+    "reviewStatus": "draft",
+    "front": "Junction box",
+    "back": "A device that feeds several outlets from one power inlet."
+  },
+  {
+    "id": "ff1-ch02-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 48"
+    },
+    "reviewStatus": "draft",
+    "front": "Passport accountability system",
+    "back": "Firefighters' passports go to their supervisor or an accountability officer when they enter the hazard area, so the IC knows who's inside."
+  },
+  {
+    "id": "ff1-ch02-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 49"
+    },
+    "reviewStatus": "draft",
+    "front": "SCBA tag exit time",
+    "back": "Based on the air pressure in the lowest-reading SCBA on the team."
+  },
+  {
+    "id": "ff1-ch02-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "front": "Ground gradient",
+    "back": "The energized area around a downed power line where voltage drops as it spreads out from the contact point."
+  },
+  {
+    "id": "ff1-ch02-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 51"
+    },
+    "reviewStatus": "draft",
+    "front": "TIMS",
+    "back": "Traffic Incident Management System guidelines, which set minimum requirements for traffic control zones. Block at least one lane next to the scene."
+  },
+  {
+    "id": "ff1-ch02-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 53"
+    },
+    "reviewStatus": "draft",
+    "front": "Entry-level NIMS-ICS courses",
+    "back": "IS-700 and ICS-100."
+  },
+  {
+    "id": "ff1-ch02-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "front": "Command Staff",
+    "back": "The public information officer, safety officer, and liaison officer, who report directly to the IC."
+  },
+  {
+    "id": "ff1-ch02-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "front": "Division vs. group",
+    "back": "A division is geographic (an area). A group is functional (a job)."
+  },
+  {
+    "id": "ff1-ch02-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 54"
+    },
+    "reviewStatus": "draft",
+    "front": "Levels of command",
+    "back": "Strategic (overall direction), tactical (objectives), and task (specific jobs for companies or individuals)."
+  },
+  {
+    "id": "ff1-ch02-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 57"
+    },
+    "reviewStatus": "draft",
+    "front": "Incident command post location",
+    "back": "Uphill, upwind, and upstream when possible."
+  },
+  {
+    "id": "ff1-ch02-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch02",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 2,
+      "pages": "p. 60"
+    },
+    "reviewStatus": "draft",
+    "front": "Unified Command",
+    "back": "Used when several agencies or jurisdictions share authority and responsibility for an incident."
+  },
+  {
+    "id": "ff1-ch03-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 69"
+    },
+    "reviewStatus": "draft",
+    "front": "Public safety answering point (PSAP)",
+    "back": "A central place that takes all emergency calls and routes each to fire, EMS, or law enforcement dispatchers."
+  },
+  {
+    "id": "ff1-ch03-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "front": "Enhanced 9-1-1 and NG911",
+    "back": "Enhanced 9-1-1 gives the dispatcher the caller's location. Next Generation 911 moves 9-1-1 onto internet-protocol networks."
+  },
+  {
+    "id": "ff1-ch03-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 70"
+    },
+    "reviewStatus": "draft",
+    "front": "FirstNet",
+    "back": "A nationwide wireless broadband network dedicated to emergency responders."
+  },
+  {
+    "id": "ff1-ch03-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "front": "Automatic vehicle location (AVL)",
+    "back": "Tracks units so dispatchers can send the closest available one."
+  },
+  {
+    "id": "ff1-ch03-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 72"
+    },
+    "reviewStatus": "draft",
+    "front": "NFPA 1225",
+    "back": "Minimum requirements for receiving, processing, and dispatching emergency calls."
+  },
+  {
+    "id": "ff1-ch03-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "front": "FCC and radio rules",
+    "back": "The FCC regulates all U.S. radio communication. Sending personal or unauthorized messages on a department channel is a federal offense."
+  },
+  {
+    "id": "ff1-ch03-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "front": "Clear text",
+    "back": "NIMS requires plain English on the radio, not codes."
+  },
+  {
+    "id": "ff1-ch03-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 75"
+    },
+    "reviewStatus": "draft",
+    "front": "Base, mobile, and portable radios",
+    "back": "Base stations are fixed and the most powerful. Mobile radios are in vehicles. Portables are handheld and must be intrinsically safe in combustible atmospheres."
+  },
+  {
+    "id": "ff1-ch03-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 78"
+    },
+    "reviewStatus": "draft",
+    "front": "Simplex vs. repeater systems",
+    "back": "Simplex sends signals straight from radio to radio. On a repeater system, wait a second after keying for the signal to connect."
+  },
+  {
+    "id": "ff1-ch03-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 79"
+    },
+    "reviewStatus": "draft",
+    "front": "Improving reception in a dead zone",
+    "back": "Move near an outside wall, window, doorway, or the roof. Static and broken messages mean you're near the edge of range."
+  },
+  {
+    "id": "ff1-ch03-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "front": "ABCs of radio communication",
+    "back": "Accurate, Brief, and Concise. Never remove your SCBA facepiece to talk in an IDLH atmosphere."
+  },
+  {
+    "id": "ff1-ch03-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "front": "Phonetic alphabet example",
+    "back": "HOSE is spelled Hotel Oscar Sierra Echo."
+  },
+  {
+    "id": "ff1-ch03-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch03",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 3,
+      "pages": "p. 81"
+    },
+    "reviewStatus": "draft",
+    "front": "Emergency traffic broadcast",
+    "back": "Starts with a clear statement such as \"Dispatch, Engine One, Emergency Traffic!\""
+  },
+  {
+    "id": "ff1-ch04-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 90"
+    },
+    "reviewStatus": "draft",
+    "front": "Model building codes in the U.S.",
+    "back": "Most jurisdictions use NFPA 5000 or the ICC International Building Code."
+  },
+  {
+    "id": "ff1-ch04-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "draft",
+    "front": "Five construction types",
+    "back": "Type I fire-resistive, Type II noncombustible, Type III ordinary, Type IV heavy timber, and Type V wood frame."
+  },
+  {
+    "id": "ff1-ch04-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 91"
+    },
+    "reviewStatus": "draft",
+    "front": "Type I (fire-resistive)",
+    "back": "The most collapse-resistant type, but contents can still burn hot, heat stays in compartments, and roofs are hard to vent."
+  },
+  {
+    "id": "ff1-ch04-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 92"
+    },
+    "reviewStatus": "draft",
+    "front": "Type III (ordinary) construction",
+    "back": "Noncombustible or limited-combustible exterior walls with wood interior framing. Fire stops slow spread through voids."
+  },
+  {
+    "id": "ff1-ch04-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 93"
+    },
+    "reviewStatus": "draft",
+    "front": "Type IV (heavy timber)",
+    "back": "Large solid or laminated wood members. The char layer slows heat into beams, and solid members leave few hidden voids."
+  },
+  {
+    "id": "ff1-ch04-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 94"
+    },
+    "reviewStatus": "draft",
+    "front": "Type V with brick veneer",
+    "back": "The wood frame carries the load; the brick is only a covering."
+  },
+  {
+    "id": "ff1-ch04-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 95"
+    },
+    "reviewStatus": "draft",
+    "front": "Actual size of a 2 x 4",
+    "back": "About 1½ x 3½ inches."
+  },
+  {
+    "id": "ff1-ch04-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 97"
+    },
+    "reviewStatus": "draft",
+    "front": "Balloon frame vs. platform frame",
+    "back": "Balloon framing has studs that run from the foundation to the roof, so basement fires can show up in the attic. Platform framing builds each floor separately, creating fire stops."
+  },
+  {
+    "id": "ff1-ch04-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 97"
+    },
+    "reviewStatus": "draft",
+    "front": "Engineered wood I-beams",
+    "back": "Fail and burn faster than solid lumber in a fire."
+  },
+  {
+    "id": "ff1-ch04-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 98"
+    },
+    "reviewStatus": "draft",
+    "front": "Manufactured homes",
+    "back": "Built to the HUD code. Homes built before 1976 have less fire resistance."
+  },
+  {
+    "id": "ff1-ch04-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 100"
+    },
+    "reviewStatus": "draft",
+    "front": "Party wall vs. fire wall",
+    "back": "A party wall is a load-bearing wall shared by two buildings. A fire wall separates buildings or occupancies to slow fire spread."
+  },
+  {
+    "id": "ff1-ch04-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 109"
+    },
+    "reviewStatus": "draft",
+    "front": "Gusset plates",
+    "back": "Metal plates that join wood truss members but bite only about 3/8 inch into the wood, so they pull out quickly in fire."
+  },
+  {
+    "id": "ff1-ch04-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 113"
+    },
+    "reviewStatus": "draft",
+    "front": "Photovoltaic panels",
+    "back": "They keep producing electricity whenever light hits them, even with building power off. Only heavy, tightly woven covers cut output to near zero."
+  },
+  {
+    "id": "ff1-ch04-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 115"
+    },
+    "reviewStatus": "draft",
+    "front": "Rain roof",
+    "back": "A roof built over an existing roof. Never enter the void to cut the old roof; you can get trapped."
+  },
+  {
+    "id": "ff1-ch04-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 119"
+    },
+    "reviewStatus": "draft",
+    "front": "Best wood door as a fire barrier",
+    "back": "A solid-core door."
+  },
+  {
+    "id": "ff1-ch04-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 121"
+    },
+    "reviewStatus": "draft",
+    "front": "Fire doors",
+    "back": "Many close by gravity when a fusible link melts. Wedging them open makes them useless. A tin-clad door is metal sheets over a wood core."
+  },
+  {
+    "id": "ff1-ch04-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 124"
+    },
+    "reviewStatus": "draft",
+    "front": "Window types",
+    "back": "Double-hung: two sashes that both move up and down. Jalousie: many narrow overlapping glass slats that swing out. The sill is the bottom of the frame."
+  },
+  {
+    "id": "ff1-ch04-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 4,
+      "pages": "p. 125"
+    },
+    "reviewStatus": "draft",
+    "front": "Security bars and grilles",
+    "back": "Remove them early in interior operations; they can trap occupants and firefighters."
+  },
+  {
+    "id": "ff1-ch05-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 136"
+    },
+    "reviewStatus": "draft",
+    "front": "Fire tetrahedron",
+    "back": "Fuel, heat, oxygen (oxidizer), and an uninhibited chemical chain reaction. Remove any one and the fire goes out."
+  },
+  {
+    "id": "ff1-ch05-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 136"
+    },
+    "reviewStatus": "draft",
+    "front": "Pyrolysis",
+    "back": "The chemical breakdown of a solid fuel by heat, releasing flammable vapors."
+  },
+  {
+    "id": "ff1-ch05-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 136"
+    },
+    "reviewStatus": "draft",
+    "front": "Endothermic vs. exothermic",
+    "back": "Endothermic reactions absorb heat, like water turning to steam. Exothermic reactions give off heat, like combustion."
+  },
+  {
+    "id": "ff1-ch05-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 137"
+    },
+    "reviewStatus": "draft",
+    "front": "Piloted ignition vs. autoignition",
+    "back": "Piloted ignition (the most common) needs an outside spark or flame. Autoignition happens from heat alone and always takes a higher temperature."
+  },
+  {
+    "id": "ff1-ch05-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 139"
+    },
+    "reviewStatus": "draft",
+    "front": "Three components of smoke",
+    "back": "Gases, vapors, and solid particulates. Smoke is fuel and can ignite."
+  },
+  {
+    "id": "ff1-ch05-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 141"
+    },
+    "reviewStatus": "draft",
+    "front": "Carbon monoxide and hydrogen cyanide",
+    "back": "CO binds to hemoglobin about 200 times better than oxygen. HCN is about 35 times more toxic than CO and comes from burning polyurethane foam."
+  },
+  {
+    "id": "ff1-ch05-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 143"
+    },
+    "reviewStatus": "draft",
+    "front": "Heat release rate (HRR)",
+    "back": "The energy a fuel gives off per unit of time, measured in watts. Ten candles burning have ten times the HRR of one."
+  },
+  {
+    "id": "ff1-ch05-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "front": "Spontaneous ignition",
+    "back": "Self-heating, like a pile of linseed oil rags, that builds until the material ignites."
+  },
+  {
+    "id": "ff1-ch05-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "front": "Conduction, convection, radiation",
+    "back": "Conduction moves heat through direct contact. Convection moves it with hot gases and smoke. Radiation travels as energy waves and needs no medium."
+  },
+  {
+    "id": "ff1-ch05-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "front": "Vapor density and specific gravity",
+    "back": "Vapor density above 1 means a gas sinks (like propane). Specific gravity below 1 means a liquid floats on water (like gasoline)."
+  },
+  {
+    "id": "ff1-ch05-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "front": "Flash point",
+    "back": "The lowest temperature at which a liquid gives off enough vapor to ignite, but not keep burning."
+  },
+  {
+    "id": "ff1-ch05-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "front": "Fuel orientation",
+    "back": "Vertical fuel spreads fire faster than horizontal fuel."
+  },
+  {
+    "id": "ff1-ch05-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "front": "Oxygen levels",
+    "back": "Below 19.5 percent is oxygen deficient (SCBA required). Above 23.5 percent is oxygen-enriched."
+  },
+  {
+    "id": "ff1-ch05-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "front": "Flammable range",
+    "back": "The range between the lower and upper flammable limits. Carbon monoxide's is wide: 12 to 75 percent."
+  },
+  {
+    "id": "ff1-ch05-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "front": "Four stages of fire development",
+    "back": "Incipient, growth, fully developed, and decay. All compartment fires start fuel-limited."
+  },
+  {
+    "id": "ff1-ch05-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "front": "Neutral plane",
+    "back": "The boundary between the hot gas layer above and cooler air below."
+  },
+  {
+    "id": "ff1-ch05-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "front": "Flashover",
+    "back": "Rapid transition to full room involvement at gas temperatures around 1,100°F. Rollover (flames in the hot gas layer) is a warning sign."
+  },
+  {
+    "id": "ff1-ch05-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 169"
+    },
+    "reviewStatus": "draft",
+    "front": "Backdraft vs. smoke explosion",
+    "back": "A backdraft happens when air rushes into an oxygen-starved, superheated space. A smoke explosion is a premixed fuel-air mix igniting, possibly away from the fire."
+  },
+  {
+    "id": "ff1-ch05-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "front": "Flow path",
+    "back": "The route hot gases and air take between an intake and an exhaust. Never be in the exhaust side."
+  },
+  {
+    "id": "ff1-ch05-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 177"
+    },
+    "reviewStatus": "draft",
+    "front": "Wind-driven fire",
+    "back": "Can happen with winds as low as 10 mph."
+  },
+  {
+    "id": "ff1-ch05-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch05",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 5,
+      "pages": "p. 186"
+    },
+    "reviewStatus": "draft",
+    "front": "Steel truss failure",
+    "back": "Unprotected steel trusses can fail after 5 to 10 minutes of fire; their critical temperature is about 1,000°F."
+  },
+  {
+    "id": "ff1-ch06-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 198"
+    },
+    "reviewStatus": "draft",
+    "front": "NFPA 1970 and NFPA 1851",
+    "back": "NFPA 1970 covers the design of structural PPE, SCBA, and PASS. NFPA 1851 covers selection, care, and maintenance of structural PPE."
+  },
+  {
+    "id": "ff1-ch06-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 199"
+    },
+    "reviewStatus": "draft",
+    "front": "What to wear under PPE",
+    "back": "Natural fibers. Nylon and polyester can melt onto skin."
+  },
+  {
+    "id": "ff1-ch06-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 203"
+    },
+    "reviewStatus": "draft",
+    "front": "Primary eye protection in fire fighting",
+    "back": "The SCBA facepiece (NFPA 1550)."
+  },
+  {
+    "id": "ff1-ch06-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 205"
+    },
+    "reviewStatus": "draft",
+    "front": "Three layers of a protective coat",
+    "back": "Outer shell, moisture barrier, and thermal barrier."
+  },
+  {
+    "id": "ff1-ch06-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 206"
+    },
+    "reviewStatus": "draft",
+    "front": "Drag rescue device (DRD)",
+    "back": "A harness with a hand loop at the neck so rescuers can drag a downed firefighter."
+  },
+  {
+    "id": "ff1-ch06-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 207"
+    },
+    "reviewStatus": "draft",
+    "front": "PASS device alarm",
+    "back": "Sounds automatically after 30 seconds without motion, at least 92 dBA, for at least an hour. A pre-alarm warns first so you can cancel it."
+  },
+  {
+    "id": "ff1-ch06-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 212"
+    },
+    "reviewStatus": "draft",
+    "front": "Coat and trouser overlap",
+    "back": "At least 2 inches when bending at 90 degrees."
+  },
+  {
+    "id": "ff1-ch06-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 212"
+    },
+    "reviewStatus": "draft",
+    "front": "Why PPE must be dry before entering a fire",
+    "back": "Moisture in the layers transfers heat fast and can cause steam burns."
+  },
+  {
+    "id": "ff1-ch06-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 213"
+    },
+    "reviewStatus": "draft",
+    "front": "Skin burn temperatures",
+    "back": "Pain begins at about 111°F; second-degree burns start at about 131°F."
+  },
+  {
+    "id": "ff1-ch06-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 215"
+    },
+    "reviewStatus": "draft",
+    "front": "NFPA 1851 cleaning levels",
+    "back": "Preliminary exposure reduction, advanced cleaning, and specialized cleaning."
+  },
+  {
+    "id": "ff1-ch06-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 216"
+    },
+    "reviewStatus": "draft",
+    "front": "Where never to store PPE",
+    "back": "Where vehicle exhaust can reach it, or in living and sleeping quarters."
+  },
+  {
+    "id": "ff1-ch06-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 219"
+    },
+    "reviewStatus": "draft",
+    "front": "Why APRs can't be used in oxygen-deficient air",
+    "back": "They only filter the surrounding air and don't supply oxygen."
+  },
+  {
+    "id": "ff1-ch06-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 222"
+    },
+    "reviewStatus": "draft",
+    "front": "Open-circuit vs. closed-circuit SCBA",
+    "back": "Open-circuit vents exhaled air outside. Closed-circuit recycles it."
+  },
+  {
+    "id": "ff1-ch06-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 223"
+    },
+    "reviewStatus": "draft",
+    "front": "SCBA rated duration",
+    "back": "It doesn't tell you how long your air will actually last; work rate and fitness change that."
+  },
+  {
+    "id": "ff1-ch06-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 224"
+    },
+    "reviewStatus": "draft",
+    "front": "SCBA bypass valve",
+    "back": "Sends air straight to the facepiece if the regulator fails."
+  },
+  {
+    "id": "ff1-ch06-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 225"
+    },
+    "reviewStatus": "draft",
+    "front": "Facepiece fit testing and facial hair",
+    "back": "Fit testing is required every year. NFPA 1550 bans facial hair that keeps the facepiece from sealing."
+  },
+  {
+    "id": "ff1-ch06-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 226"
+    },
+    "reviewStatus": "draft",
+    "front": "Gauge disagreement and EOSTI",
+    "back": "Use the lower gauge reading. The end-of-service time indicator activates at about 33 percent of capacity."
+  },
+  {
+    "id": "ff1-ch06-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 227"
+    },
+    "reviewStatus": "draft",
+    "front": "RIC universal air connection",
+    "back": "Located within 4 inches of the cylinder outlet."
+  },
+  {
+    "id": "ff1-ch06-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 230"
+    },
+    "reviewStatus": "draft",
+    "front": "SCBA cylinder fill before donning",
+    "back": "At least 90 percent full. Exchange cylinders below 90 percent during daily checks."
+  },
+  {
+    "id": "ff1-ch06-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 234"
+    },
+    "reviewStatus": "draft",
+    "front": "When to exit an IDLH atmosphere",
+    "back": "Before the low-air alarm activates, so you don't use your reserve. Plan your point of no return before you go in."
+  },
+  {
+    "id": "ff1-ch06-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 237"
+    },
+    "reviewStatus": "draft",
+    "front": "Clean cab concept",
+    "back": "Contaminated PPE and SCBA don't ride back in the crew cab."
+  },
+  {
+    "id": "ff1-ch06-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 239"
+    },
+    "reviewStatus": "draft",
+    "front": "SCBA inspection frequency",
+    "back": "Daily or weekly (never more than a week), plus monthly, annually, and after each use. Check the hydrostatic test date."
+  },
+  {
+    "id": "ff1-ch06-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch06",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 6,
+      "pages": "p. 243"
+    },
+    "reviewStatus": "draft",
+    "front": "FBARS",
+    "back": "Firefighter Breathing Air Replenishment Systems, commonly required in buildings taller than 75 feet."
+  },
+  {
+    "id": "ff1-ch07-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 274"
+    },
+    "reviewStatus": "draft",
+    "front": "Extinguisher rating numbers",
+    "back": "A higher number means more extinguishing power. A 4-A extinguisher handles about four times the fire of a 1-A. Each 1-A equals about 1¼ gallons of water."
+  },
+  {
+    "id": "ff1-ch07-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 275"
+    },
+    "reviewStatus": "draft",
+    "front": "Fire class symbols",
+    "back": "Class A: green triangle. Class B: red square. Class C: blue circle. Class D: yellow star. Class K: black hexagon."
+  },
+  {
+    "id": "ff1-ch07-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 276"
+    },
+    "reviewStatus": "draft",
+    "front": "Five fire classes",
+    "back": "A: ordinary combustibles like wood and paper. B: flammable liquids and gases. C: energized electrical equipment. D: combustible metals. K: cooking oils and fats."
+  },
+  {
+    "id": "ff1-ch07-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 275"
+    },
+    "reviewStatus": "draft",
+    "front": "Class C rating",
+    "back": "Means the agent doesn't conduct electricity. Once power is off, the fire becomes Class A or B."
+  },
+  {
+    "id": "ff1-ch07-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 279"
+    },
+    "reviewStatus": "draft",
+    "front": "Class D fires",
+    "back": "Combustible metals like magnesium burn bright white. Water can make them react violently. Use dry powder in a 1 to 2 inch layer."
+  },
+  {
+    "id": "ff1-ch07-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 280"
+    },
+    "reviewStatus": "draft",
+    "front": "Saponification",
+    "back": "How Class K wet chemical agents work: turning hot cooking oil into a soapy foam that smothers the fire."
+  },
+  {
+    "id": "ff1-ch07-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 280"
+    },
+    "reviewStatus": "draft",
+    "front": "Chemical flame inhibition",
+    "back": "Extinguishing by interrupting the chemical chain reaction, as dry chemical and clean agents do."
+  },
+  {
+    "id": "ff1-ch07-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 282"
+    },
+    "reviewStatus": "draft",
+    "front": "Stored-pressure vs. cartridge extinguishers",
+    "back": "Stored-pressure units are pressurized all the time, like APW extinguishers. Cartridge units puncture a separate gas cartridge when used; keep your head away from the top."
+  },
+  {
+    "id": "ff1-ch07-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 283"
+    },
+    "reviewStatus": "draft",
+    "front": "Water-mist extinguishers",
+    "back": "Use deionized water that doesn't conduct electricity, so they're safe on energized equipment."
+  },
+  {
+    "id": "ff1-ch07-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 285"
+    },
+    "reviewStatus": "draft",
+    "front": "CO2 extinguishers",
+    "back": "Short reach and wind blows the agent away. Don't touch the horn during discharge; static can shock you."
+  },
+  {
+    "id": "ff1-ch07-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 286"
+    },
+    "reviewStatus": "draft",
+    "front": "Multipurpose A-B-C dry chemical",
+    "back": "Uses monoammonium phosphate and is usually stored at about 200 psi."
+  },
+  {
+    "id": "ff1-ch07-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 289"
+    },
+    "reviewStatus": "draft",
+    "front": "PASS method",
+    "back": "Pull the pin, Aim at the base of the fire, Squeeze the handle, Sweep side to side. Approach from upwind."
+  },
+  {
+    "id": "ff1-ch07-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch07",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 7,
+      "pages": "p. 289"
+    },
+    "reviewStatus": "draft",
+    "front": "Extinguishers for computer equipment",
+    "back": "CO2 or clean agents, because dry chemical leaves damaging residue."
+  },
+  {
+    "id": "ff1-ch08-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 299"
+    },
+    "reviewStatus": "draft",
+    "front": "Life safety rope vs. utility rope",
+    "back": "Life safety rope supports people in rescues. Utility rope is for hoisting and other jobs, has no NFPA standard, and is never used for rescue."
+  },
+  {
+    "id": "ff1-ch08-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 299"
+    },
+    "reviewStatus": "draft",
+    "front": "Life safety rope construction (NFPA 2500)",
+    "back": "Block creel construction, with continuous fibers running the full length."
+  },
+  {
+    "id": "ff1-ch08-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 300"
+    },
+    "reviewStatus": "draft",
+    "front": "When to retire life safety rope",
+    "back": "After any impact load, or if it shows abrasion, damage, or contamination. Unused rope is still inspected at least yearly."
+  },
+  {
+    "id": "ff1-ch08-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 301"
+    },
+    "reviewStatus": "draft",
+    "front": "Kernmantle rope",
+    "back": "A core (kern) inside a braided sheath (mantle). The core provides about 75 percent of the strength. A soft spot can mean core damage."
+  },
+  {
+    "id": "ff1-ch08-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 302"
+    },
+    "reviewStatus": "draft",
+    "front": "Dynamic vs. static rope",
+    "back": "Dynamic rope stretches to absorb shock. Static (low-stretch) rope barely stretches and is used for rescue."
+  },
+  {
+    "id": "ff1-ch08-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 301"
+    },
+    "reviewStatus": "draft",
+    "front": "Natural vs. synthetic rope",
+    "back": "Natural fiber rope rots from moisture and mildew and isn't used for life safety. Synthetic rope is stronger but melts with heat."
+  },
+  {
+    "id": "ff1-ch08-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 305"
+    },
+    "reviewStatus": "draft",
+    "front": "What reduces rope strength",
+    "back": "Sharp angles, bends, and knots can cut strength by up to 50 percent. Rust and chemicals also weaken it."
+  },
+  {
+    "id": "ff1-ch08-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 306"
+    },
+    "reviewStatus": "draft",
+    "front": "Rope care",
+    "back": "Clean without bleach or harsh cleansers, dry out of direct sunlight, and store clean, dry, cool, and ventilated. Keep a rope log."
+  },
+  {
+    "id": "ff1-ch08-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 308"
+    },
+    "reviewStatus": "draft",
+    "front": "Fire service webbing",
+    "back": "Usually 1-inch tubular spiral-weave webbing, joined with a water knot."
+  },
+  {
+    "id": "ff1-ch08-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 309"
+    },
+    "reviewStatus": "draft",
+    "front": "Parts of a rope for knot tying",
+    "back": "The working end ties the knot, the running end is used for hoisting or pulling, and the standing part is in between."
+  },
+  {
+    "id": "ff1-ch08-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 309"
+    },
+    "reviewStatus": "draft",
+    "front": "Dressing a knot",
+    "back": "Snugging it tight and removing all slack."
+  },
+  {
+    "id": "ff1-ch08-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 310"
+    },
+    "reviewStatus": "draft",
+    "front": "Three rope bends in knots",
+    "back": "Bight, loop, and round turn. An overhand safety knot keeps the running end from slipping back."
+  },
+  {
+    "id": "ff1-ch08-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 311"
+    },
+    "reviewStatus": "draft",
+    "front": "Figure-eight family",
+    "back": "The figure-eight is the base knot. A figure-eight bend joins ropes of equal size. A clove hitch isn't used for life safety because it can loosen."
+  },
+  {
+    "id": "ff1-ch08-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 313"
+    },
+    "reviewStatus": "draft",
+    "front": "Hoisting rules",
+    "back": "OSHA forbids hoisting pressurized cylinders like SCBA. Use a tag line to keep tools from spinning, and pull hand over hand."
+  },
+  {
+    "id": "ff1-ch08-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch08",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 8,
+      "pages": "p. 314"
+    },
+    "reviewStatus": "draft",
+    "front": "Mechanical advantage",
+    "back": "A pulley system that spreads the force so lifting takes less effort."
+  },
+  {
+    "id": "ff1-ch09-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 335"
+    },
+    "reviewStatus": "draft",
+    "front": "Bed section vs. fly section",
+    "back": "The bed section is the lowest, widest part, always touching the ground. The fly sections are the upper parts that extend."
+  },
+  {
+    "id": "ff1-ch09-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 336"
+    },
+    "reviewStatus": "draft",
+    "front": "Pawls and stops",
+    "back": "Pawls (dogs) lock the fly in place once extended. Stops keep the fly from extending too far."
+  },
+  {
+    "id": "ff1-ch09-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 338"
+    },
+    "reviewStatus": "draft",
+    "front": "Five types of fire service ground ladders",
+    "back": "Single (wall), roof, folding, extension, and combination ladders. Roof ladders have folding hooks for the ridge; folding ladders reach attics."
+  },
+  {
+    "id": "ff1-ch09-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 340"
+    },
+    "reviewStatus": "draft",
+    "front": "NFPA 1932",
+    "back": "Covers use, maintenance, and service testing of in-service ground ladders. Inspect after each use and monthly."
+  },
+  {
+    "id": "ff1-ch09-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 342"
+    },
+    "reviewStatus": "draft",
+    "front": "Ladder heat sensor label",
+    "back": "Preset to change color at 300°F. If it has changed, take the ladder out of service for testing."
+  },
+  {
+    "id": "ff1-ch09-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 344"
+    },
+    "reviewStatus": "draft",
+    "front": "When ladders are service tested",
+    "back": "Before being put in service, every year, and after high heat or rough use."
+  },
+  {
+    "id": "ff1-ch09-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 345"
+    },
+    "reviewStatus": "draft",
+    "front": "Painting ladders",
+    "back": "Allowed only within 18 inches of the tip and butt for ID. Never paint wooden ladders; paint hides damage."
+  },
+  {
+    "id": "ff1-ch09-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 345"
+    },
+    "reviewStatus": "draft",
+    "front": "Ladders near power lines",
+    "back": "Keep at least 10 feet away. Treat every ladder as conductive, especially when wet."
+  },
+  {
+    "id": "ff1-ch09-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 348"
+    },
+    "reviewStatus": "draft",
+    "front": "Fly position for metal and fiberglass extension ladders",
+    "back": "Usually fly out, away from the building. Check the manufacturer's directions."
+  },
+  {
+    "id": "ff1-ch09-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 349"
+    },
+    "reviewStatus": "draft",
+    "front": "Choosing ladder length",
+    "back": "A residential story is about 10 feet. Extend 3 to 5 rungs above a roof edge. Reach is less than the ladder's designated length because of the angle."
+  },
+  {
+    "id": "ff1-ch09-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 352"
+    },
+    "reviewStatus": "draft",
+    "front": "Roof egress rule",
+    "back": "With several firefighters on a roof, have at least two ways off."
+  },
+  {
+    "id": "ff1-ch09-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 354"
+    },
+    "reviewStatus": "draft",
+    "front": "Ladder climbing angle",
+    "back": "About 75 degrees for most uses."
+  },
+  {
+    "id": "ff1-ch09-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 355"
+    },
+    "reviewStatus": "draft",
+    "front": "Heeling vs. tying in",
+    "back": "Heeling means a firefighter holds the butt while looking forward, not up. Tying in secures the ladder and frees that person."
+  },
+  {
+    "id": "ff1-ch09-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 358"
+    },
+    "reviewStatus": "draft",
+    "front": "Three-firefighter raise",
+    "back": "Ladders 35 feet or longer usually take at least three firefighters. One firefighter shouldn't move a vertical ladder longer than 20 feet."
+  },
+  {
+    "id": "ff1-ch09-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch09",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 9,
+      "pages": "p. 360"
+    },
+    "reviewStatus": "draft",
+    "front": "Climbing technique",
+    "back": "Eyes forward with glances at the tip, arms straight, smooth steps. Leg locks are only for ground ladders, never aerials."
+  },
+  {
+    "id": "ff1-ch10-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 390"
+    },
+    "reviewStatus": "draft",
+    "front": "Try before you pry",
+    "back": "Check whether a door or window is already unlocked before forcing it."
+  },
+  {
+    "id": "ff1-ch10-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 389"
+    },
+    "reviewStatus": "draft",
+    "front": "Forcible entry and ventilation",
+    "back": "Forcing an opening adds air, so coordinate it with fire attack. Delays between forcing entry and attacking let the fire grow."
+  },
+  {
+    "id": "ff1-ch10-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 391"
+    },
+    "reviewStatus": "draft",
+    "front": "Four forcible entry tool categories",
+    "back": "Cutting, prying, pushing/pulling, and striking."
+  },
+  {
+    "id": "ff1-ch10-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 401"
+    },
+    "reviewStatus": "draft",
+    "front": "The irons",
+    "back": "A flat-head axe and a Halligan tool carried together."
+  },
+  {
+    "id": "ff1-ch10-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 392"
+    },
+    "reviewStatus": "draft",
+    "front": "Pick-head vs. flat-head axe",
+    "back": "The pick-head axe is the most versatile for chopping. The flat-head axe can also strike other tools."
+  },
+  {
+    "id": "ff1-ch10-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 393"
+    },
+    "reviewStatus": "draft",
+    "front": "Bolt cutter limit",
+    "back": "Don't use them on case-hardened metal."
+  },
+  {
+    "id": "ff1-ch10-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 397"
+    },
+    "reviewStatus": "draft",
+    "front": "How prying tools multiply force",
+    "back": "By lever and fulcrum; a longer handle gives more force. Never add a cheater bar."
+  },
+  {
+    "id": "ff1-ch10-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 400"
+    },
+    "reviewStatus": "draft",
+    "front": "Pike poles and hooks",
+    "back": "Used only for pushing and pulling. Outside, carry them head down close to the ground."
+  },
+  {
+    "id": "ff1-ch10-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 404"
+    },
+    "reviewStatus": "draft",
+    "front": "Tool care",
+    "back": "Don't soak wooden handles, don't paint metal surfaces (it hides defects), file axe blades by hand, and watch for linseed oil rags that self-heat."
+  },
+  {
+    "id": "ff1-ch10-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 409"
+    },
+    "reviewStatus": "draft",
+    "front": "Four basic lock types",
+    "back": "Mortise (in a cavity in the door edge), cylindrical (most common in homes), rim, and high-security."
+  },
+  {
+    "id": "ff1-ch10-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 413"
+    },
+    "reviewStatus": "draft",
+    "front": "Electromagnetic lock",
+    "back": "Released by shutting off its power."
+  },
+  {
+    "id": "ff1-ch10-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "front": "Door swing rule",
+    "back": "If you can see the hinges, the door swings toward you. Inward-swinging doors can be forced with a Halligan."
+  },
+  {
+    "id": "ff1-ch10-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 415"
+    },
+    "reviewStatus": "draft",
+    "front": "Breaking glass is a ventilation decision",
+    "back": "Once glass is broken it can't be undone, so the opening changes the flow path."
+  },
+  {
+    "id": "ff1-ch10-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 419"
+    },
+    "reviewStatus": "draft",
+    "front": "Through-the-lock entry",
+    "back": "Pull the lock cylinder with a K-tool (V-blades) or A-tool (for collared locks), then use a key tool to open the lock. Preferred for commercial and security locks."
+  },
+  {
+    "id": "ff1-ch10-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 421"
+    },
+    "reviewStatus": "draft",
+    "front": "J-tool and shove knife",
+    "back": "The J-tool works panic hardware on double doors. A shove knife slips between door and frame to push the latch back."
+  },
+  {
+    "id": "ff1-ch10-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 422"
+    },
+    "reviewStatus": "draft",
+    "front": "Padlock tools",
+    "back": "A duck-billed lock breaker wedges the shackle apart. A rotary saw is often fastest for high-security padlocks."
+  },
+  {
+    "id": "ff1-ch10-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 423"
+    },
+    "reviewStatus": "draft",
+    "front": "Forced overhead doors",
+    "back": "Block them in the up position so they can't fall on anyone."
+  },
+  {
+    "id": "ff1-ch10-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 425"
+    },
+    "reviewStatus": "draft",
+    "front": "Breaking a window with a tool",
+    "back": "Stand upwind and higher than the window so glass doesn't slide down the tool onto your hands."
+  },
+  {
+    "id": "ff1-ch10-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 428"
+    },
+    "reviewStatus": "draft",
+    "front": "Breaching",
+    "back": "Making a hole in a wall or floor. Check for load-bearing members and hidden utilities first."
+  },
+  {
+    "id": "ff1-ch10-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch10",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 10,
+      "pages": "p. 429"
+    },
+    "reviewStatus": "draft",
+    "front": "Breaching masonry and concrete",
+    "back": "Rotary saws with masonry blades are fastest for brick or block. A diamond chain saw is fastest for poured concrete."
+  },
+  {
+    "id": "ff1-ch11-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 457"
+    },
+    "reviewStatus": "draft",
+    "front": "Three principles of air management",
+    "back": "Know how much air you have, know your point of no return, and leave before your low-air alarm."
+  },
+  {
+    "id": "ff1-ch11-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 456"
+    },
+    "reviewStatus": "draft",
+    "front": "Air emergency MAYDAY",
+    "back": "Call a MAYDAY if your low-pressure alarm activates and you can't get out before running out of air."
+  },
+  {
+    "id": "ff1-ch11-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 461"
+    },
+    "reviewStatus": "draft",
+    "front": "Thermal imager",
+    "back": "Detects surface temperature differences. It can't see behind furniture or through walls, glass, or water, and it's an aid, not a replacement for searching."
+  },
+  {
+    "id": "ff1-ch11-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 463"
+    },
+    "reviewStatus": "draft",
+    "front": "Room search orientation",
+    "back": "Remember which way you turned on entering and turn the opposite way to exit. If you find fire, close the door and report it."
+  },
+  {
+    "id": "ff1-ch11-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 463"
+    },
+    "reviewStatus": "draft",
+    "front": "Isolation during search",
+    "back": "Entering a room creates a ventilation opening, so close doors to isolate the fire. Don't block doors open."
+  },
+  {
+    "id": "ff1-ch11-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 464"
+    },
+    "reviewStatus": "draft",
+    "front": "FEMA US&R search marking",
+    "back": "A 2 x 2 foot mark: one diagonal slash when you enter, and a second slash forming an X when you leave, with details in each quadrant."
+  },
+  {
+    "id": "ff1-ch11-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 465"
+    },
+    "reviewStatus": "draft",
+    "front": "Where to start a search",
+    "back": "As close to the fire as possible, working back toward the exit."
+  },
+  {
+    "id": "ff1-ch11-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 466"
+    },
+    "reviewStatus": "draft",
+    "front": "Moving on stairs under smoke",
+    "back": "Go up headfirst and come down feetfirst."
+  },
+  {
+    "id": "ff1-ch11-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 466"
+    },
+    "reviewStatus": "draft",
+    "front": "Likely places to find victims",
+    "back": "Bathrooms, closets, under beds, behind furniture, and near doors and windows."
+  },
+  {
+    "id": "ff1-ch11-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 468"
+    },
+    "reviewStatus": "draft",
+    "front": "Oriented search",
+    "back": "The team leader stays anchored at a door, window, or hoseline while members search off them by voice."
+  },
+  {
+    "id": "ff1-ch11-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 468"
+    },
+    "reviewStatus": "draft",
+    "front": "Wide-area search line",
+    "back": "Usually 200 feet of 3/8-inch rope anchored outside the entry. Knots and rings show distance and direction."
+  },
+  {
+    "id": "ff1-ch11-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 470"
+    },
+    "reviewStatus": "draft",
+    "front": "VEIS",
+    "back": "Vent, Enter, Isolate, Search. After entering, find and close the room's door first. Don't use it where flashover or backdraft signs exist."
+  },
+  {
+    "id": "ff1-ch11-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 472"
+    },
+    "reviewStatus": "draft",
+    "front": "Primary vs. secondary search",
+    "back": "The primary search is fast and done during the fire. The secondary search is slow and thorough after the fire is under control, with SCBA still on."
+  },
+  {
+    "id": "ff1-ch11-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 476"
+    },
+    "reviewStatus": "draft",
+    "front": "LUNAR and LIPS",
+    "back": "MAYDAY reports: LUNAR is Location, Unit, Name, Assignment and air, Resources needed. LIPS is Location, Identification, Problem, Survival."
+  },
+  {
+    "id": "ff1-ch11-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 475"
+    },
+    "reviewStatus": "draft",
+    "front": "MAYDAY before PASS",
+    "back": "Transmit the MAYDAY before turning on your PASS, because the alarm can drown out your radio."
+  },
+  {
+    "id": "ff1-ch11-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 477"
+    },
+    "reviewStatus": "draft",
+    "front": "Three MAYDAY options",
+    "back": "Remain in place, seek a safe haven, or escape. Closing doors between you and the fire improves survival."
+  },
+  {
+    "id": "ff1-ch11-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 480"
+    },
+    "reviewStatus": "draft",
+    "front": "Rapid intervention crew (RIC)",
+    "back": "A crew standing by to rescue trapped or injured firefighters. First thing on finding one: check their air."
+  },
+  {
+    "id": "ff1-ch11-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 486"
+    },
+    "reviewStatus": "draft",
+    "front": "Combustible gas indicator",
+    "back": "Measures percent of the lower explosive limit (LEL) and usually alarms at 10 percent LEL. Unreliable in low- or high-oxygen air."
+  },
+  {
+    "id": "ff1-ch11-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 488"
+    },
+    "reviewStatus": "draft",
+    "front": "Four-gas monitor",
+    "back": "Detects LEL, oxygen, carbon monoxide, and hydrogen sulfide. Bump test before use and zero it in fresh air."
+  },
+  {
+    "id": "ff1-ch11-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch11",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 11,
+      "pages": "p. 490"
+    },
+    "reviewStatus": "draft",
+    "front": "Why monitor high, middle, and low",
+    "back": "Some gases are heavier than air and some are lighter."
+  },
+  {
+    "id": "ff1-ch12-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 509"
+    },
+    "reviewStatus": "draft",
+    "front": "Tactical ventilation",
+    "back": "The planned, coordinated removal of heat, smoke, and gases, always coordinated with fire attack."
+  },
+  {
+    "id": "ff1-ch12-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 510"
+    },
+    "reviewStatus": "draft",
+    "front": "Ventilation-limited fire",
+    "back": "A fire that has used most of its oxygen and is waiting for more. Modern energy-efficient buildings make these more common."
+  },
+  {
+    "id": "ff1-ch12-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 511"
+    },
+    "reviewStatus": "draft",
+    "front": "Flow path control",
+    "back": "Keep doors closed until a charged line is ready, and assign someone to control the entry door. Freelanced openings disrupt the plan."
+  },
+  {
+    "id": "ff1-ch12-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 512"
+    },
+    "reviewStatus": "draft",
+    "front": "Temperature limits",
+    "back": "About 250°F is lethal to unprotected people. Polycarbonate facepieces start to soften around 300°F."
+  },
+  {
+    "id": "ff1-ch12-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 513"
+    },
+    "reviewStatus": "draft",
+    "front": "Timing ventilation and attack",
+    "back": "Fire attack should follow ventilation almost immediately; air without water makes the fire grow fast."
+  },
+  {
+    "id": "ff1-ch12-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 517"
+    },
+    "reviewStatus": "draft",
+    "front": "Assumptions about structures",
+    "back": "Assume they're occupied and that the fire is ventilation-limited unless size-up shows otherwise."
+  },
+  {
+    "id": "ff1-ch12-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 518"
+    },
+    "reviewStatus": "draft",
+    "front": "Unplanned ventilation",
+    "back": "Openings from windows, doors, or structure failing during the fire."
+  },
+  {
+    "id": "ff1-ch12-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 520"
+    },
+    "reviewStatus": "draft",
+    "front": "Roof sounding limits",
+    "back": "In lightweight construction, decking can feel solid while the supports underneath are failing."
+  },
+  {
+    "id": "ff1-ch12-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 524"
+    },
+    "reviewStatus": "draft",
+    "front": "Three types of horizontal ventilation",
+    "back": "Natural, mechanical, and hydraulic."
+  },
+  {
+    "id": "ff1-ch12-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 524"
+    },
+    "reviewStatus": "draft",
+    "front": "Wind-assisted natural ventilation",
+    "back": "Open the downwind side first, then the upwind side."
+  },
+  {
+    "id": "ff1-ch12-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 525"
+    },
+    "reviewStatus": "draft",
+    "front": "Negative-pressure ventilation (NPV)",
+    "back": "The oldest mechanical method: smoke ejectors pull smoke out. Seal around the ejector, and turn it off to move it."
+  },
+  {
+    "id": "ff1-ch12-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 527"
+    },
+    "reviewStatus": "draft",
+    "front": "Positive-pressure attack (PPA)",
+    "back": "Fans push air in before suppression to force smoke out. The exhaust must be larger than the intake."
+  },
+  {
+    "id": "ff1-ch12-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 530"
+    },
+    "reviewStatus": "draft",
+    "front": "PPV after suppression",
+    "back": "Blowers can be set up outside the smoke, but they can hide or push hidden fire extension. Apply pressure at the lowest point in multistory buildings."
+  },
+  {
+    "id": "ff1-ch12-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 531"
+    },
+    "reviewStatus": "draft",
+    "front": "Hydraulic ventilation",
+    "back": "Using a fog stream through a window to pull smoke out. The nozzle crew stays in the hot area."
+  },
+  {
+    "id": "ff1-ch12-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 533"
+    },
+    "reviewStatus": "draft",
+    "front": "Roof operation safety",
+    "back": "Work with the wind at your back, start saws on the ground, ladder 3+ rungs above the edge, walk on bearing walls, and keep two ways off."
+  },
+  {
+    "id": "ff1-ch12-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 536"
+    },
+    "reviewStatus": "draft",
+    "front": "Kerf and triangle cuts",
+    "back": "A kerf cut is a quick one-blade-wide inspection cut. A triangle inspection cut uses three overlapping cuts. Flames through a kerf? Leave."
+  },
+  {
+    "id": "ff1-ch12-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 537"
+    },
+    "reviewStatus": "draft",
+    "front": "Louver cut",
+    "back": "Used when a truss runs through the middle of the opening; panels pivot open on the truss."
+  },
+  {
+    "id": "ff1-ch12-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 538"
+    },
+    "reviewStatus": "draft",
+    "front": "Trench cut",
+    "back": "A strip at least 4 feet wide across the building to stop fire spread, but it can put crews ahead of the fire."
+  },
+  {
+    "id": "ff1-ch12-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 540"
+    },
+    "reviewStatus": "draft",
+    "front": "Basement fire ventilation",
+    "back": "Basement fires are likely ventilation-limited, and heat rushes up the stairwell. Windowless basements may need a piercing nozzle first."
+  },
+  {
+    "id": "ff1-ch12-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch12",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 12,
+      "pages": "p. 543"
+    },
+    "reviewStatus": "draft",
+    "front": "Stack effect",
+    "back": "In high-rises, an upward draft through shafts spreads smoke. Smoke stops rising when it cools to the surrounding temperature and can stratify."
+  },
+  {
+    "id": "ff1-ch13-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 564"
+    },
+    "reviewStatus": "draft",
+    "front": "Fire hose sizing and lengths",
+    "back": "Hose size is its inside diameter. Sections are usually 50 or 100 feet long."
+  },
+  {
+    "id": "ff1-ch13-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 566"
+    },
+    "reviewStatus": "draft",
+    "front": "Soft-sleeve vs. hard-suction hose",
+    "back": "Soft-sleeve intake hose collapses under vacuum, so it can't draft. Hard-suction hose is for drafting; \"vacuum use only\" hose must not be pressurized."
+  },
+  {
+    "id": "ff1-ch13-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 567"
+    },
+    "reviewStatus": "draft",
+    "front": "Higbee cut and indicator",
+    "back": "The Higbee cut is a flattened start of the thread that prevents cross-threading. The Higbee indicator is a notch on the outside showing where it is."
+  },
+  {
+    "id": "ff1-ch13-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 570"
+    },
+    "reviewStatus": "draft",
+    "front": "Storz coupling",
+    "back": "A nonthreaded coupling joined by matching and turning about a third of a turn. Fast, can't cross-thread, but can come apart if not fully locked."
+  },
+  {
+    "id": "ff1-ch13-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 571"
+    },
+    "reviewStatus": "draft",
+    "front": "Hose service testing",
+    "back": "Before first use and at least once a year, under NFPA 1962."
+  },
+  {
+    "id": "ff1-ch13-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 575"
+    },
+    "reviewStatus": "draft",
+    "front": "Preventing water hammer",
+    "back": "Open and close nozzles, valves, and hydrants slowly."
+  },
+  {
+    "id": "ff1-ch13-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 577"
+    },
+    "reviewStatus": "draft",
+    "front": "Hose care",
+    "back": "Keep hose out of sunlight and 2 to 4 feet from gutters. Clean acid with baking soda and water, and reload unused hose with new folds to prevent mildew."
+  },
+  {
+    "id": "ff1-ch13-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 579"
+    },
+    "reviewStatus": "draft",
+    "front": "Hose rolls",
+    "back": "A straight roll starts at the male coupling, keeping it inside. A donut roll protects both couplings and keeps them reachable."
+  },
+  {
+    "id": "ff1-ch13-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 580"
+    },
+    "reviewStatus": "draft",
+    "front": "Pumper supply hose (NFPA 1900)",
+    "back": "At least 800 feet of 2½-inch or larger supply hose."
+  },
+  {
+    "id": "ff1-ch13-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 581"
+    },
+    "reviewStatus": "draft",
+    "front": "Three supply hose loads",
+    "back": "Flat (easiest, best for LDH), accordion (on edge, easy to shoulder), and combination. A horseshoe load lays out in a wavy pattern."
+  },
+  {
+    "id": "ff1-ch13-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 583"
+    },
+    "reviewStatus": "draft",
+    "front": "Dutchman",
+    "back": "A short fold or reverse bend in a hose load that changes where a coupling lands."
+  },
+  {
+    "id": "ff1-ch13-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 587"
+    },
+    "reviewStatus": "draft",
+    "front": "Clearing the bed",
+    "back": "Pulling a preconnected line all the way out of the bed before it's charged."
+  },
+  {
+    "id": "ff1-ch13-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 589"
+    },
+    "reviewStatus": "draft",
+    "front": "Friction loss",
+    "back": "Smaller and longer hose means more friction loss. Bigger hose, parallel lines, and fewer kinks reduce it."
+  },
+  {
+    "id": "ff1-ch13-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 591"
+    },
+    "reviewStatus": "draft",
+    "front": "Most dependable water source",
+    "back": "Fire hydrants."
+  },
+  {
+    "id": "ff1-ch13-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 592"
+    },
+    "reviewStatus": "draft",
+    "front": "Dry-barrel vs. wet-barrel hydrant",
+    "back": "Dry-barrel hydrants have the valve below the frost line for cold climates and must be opened fully. Wet-barrel hydrants always hold water and have a valve on each outlet."
+  },
+  {
+    "id": "ff1-ch13-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 593"
+    },
+    "reviewStatus": "draft",
+    "front": "Dry hydrant",
+    "back": "A pipe used to draft from a static water source."
+  },
+  {
+    "id": "ff1-ch13-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 594"
+    },
+    "reviewStatus": "draft",
+    "front": "Four-way hydrant valve",
+    "back": "Lets a second pumper boost pressure without interrupting flow."
+  },
+  {
+    "id": "ff1-ch13-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 595"
+    },
+    "reviewStatus": "draft",
+    "front": "Hose clamp placement",
+    "back": "At least 20 feet behind the apparatus, standing to one side because the handle can snap open."
+  },
+  {
+    "id": "ff1-ch13-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 602"
+    },
+    "reviewStatus": "draft",
+    "front": "Hose appliances",
+    "back": "A wye splits one line into two; a siamese joins two into one; a clapper valve allows one-way flow; a ball valve is open when the handle is in line with the hose."
+  },
+  {
+    "id": "ff1-ch13-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 603"
+    },
+    "reviewStatus": "draft",
+    "front": "Adapter vs. reducer",
+    "back": "An adapter connects couplings of the same diameter with different threads. A reducer connects different diameters."
+  },
+  {
+    "id": "ff1-ch13-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 603"
+    },
+    "reviewStatus": "draft",
+    "front": "Forward lay vs. reverse lay",
+    "back": "A forward lay runs hose from the water source to the fire, keeping the pumper at the scene. A reverse lay runs from the fire to the water source and delays attack."
+  },
+  {
+    "id": "ff1-ch13-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 610"
+    },
+    "reviewStatus": "draft",
+    "front": "Standpipe connection",
+    "back": "Connect one floor below the fire floor. Most codes require standpipes in buildings three stories and taller."
+  },
+  {
+    "id": "ff1-ch13-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 615"
+    },
+    "reviewStatus": "draft",
+    "front": "Water expansion to steam",
+    "back": "About 1,700 times at 212°F. Fog absorbs heat faster because small droplets have more surface area."
+  },
+  {
+    "id": "ff1-ch13-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 616"
+    },
+    "reviewStatus": "draft",
+    "front": "Nozzle pressures",
+    "back": "Smooth bore handlines: about 50 psi. Most fog nozzles: 100 psi. Master streams: 80-100 psi."
+  },
+  {
+    "id": "ff1-ch13-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 618"
+    },
+    "reviewStatus": "draft",
+    "front": "Constant pressure vs. constant gallonage fog nozzles",
+    "back": "A constant pressure (automatic) nozzle holds pressure steady as flow changes. A constant gallonage nozzle holds one flow rate across all patterns."
+  },
+  {
+    "id": "ff1-ch13-card-26",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 619"
+    },
+    "reviewStatus": "draft",
+    "front": "Piercing and cellar nozzles",
+    "back": "A piercing nozzle drives through walls to reach hidden fire. A cellar nozzle spins water in a circle through a hole into a basement."
+  },
+  {
+    "id": "ff1-ch13-card-27",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 622"
+    },
+    "reviewStatus": "draft",
+    "front": "Handline vs. master stream",
+    "back": "Master streams flow 350 gpm or more; handlines flow less. Master stream water adds weight that raises collapse risk."
+  },
+  {
+    "id": "ff1-ch13-card-28",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 623"
+    },
+    "reviewStatus": "draft",
+    "front": "Four elements of a hose stream",
+    "back": "Agent, pump, hose, and nozzle."
+  },
+  {
+    "id": "ff1-ch13-card-29",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 624"
+    },
+    "reviewStatus": "draft",
+    "front": "Breakover point",
+    "back": "Where a solid stream loses forward speed and starts falling as spray."
+  },
+  {
+    "id": "ff1-ch13-card-30",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 626"
+    },
+    "reviewStatus": "draft",
+    "front": "What limits stream reach",
+    "back": "Gravity, velocity loss, air friction, and wind."
+  },
+  {
+    "id": "ff1-ch13-card-31",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch13",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 13,
+      "pages": "p. 627"
+    },
+    "reviewStatus": "draft",
+    "front": "Attack line staffing",
+    "back": "At least two firefighters on any interior attack line, with the backup about 3 feet behind the nozzle operator."
+  },
+  {
+    "id": "ff1-ch14-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 687"
+    },
+    "reviewStatus": "draft",
+    "front": "Most common extinguishing method",
+    "back": "Cooling with water. Water cools most when it turns to steam, and cooling works best on smoldering fires."
+  },
+  {
+    "id": "ff1-ch14-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 689"
+    },
+    "reviewStatus": "draft",
+    "front": "Four ways to extinguish fire",
+    "back": "Cooling, fuel removal (like shutting a gas valve), oxygen exclusion, and chemical flame inhibition."
+  },
+  {
+    "id": "ff1-ch14-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 691"
+    },
+    "reviewStatus": "draft",
+    "front": "Sign fire control is working",
+    "back": "Smoke color turns from darker to lighter."
+  },
+  {
+    "id": "ff1-ch14-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 692"
+    },
+    "reviewStatus": "draft",
+    "front": "Transitional attack",
+    "back": "A short exterior stream into the fire compartment, usually under 30 seconds, to \"reset\" the fire before going inside."
+  },
+  {
+    "id": "ff1-ch14-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 697"
+    },
+    "reviewStatus": "draft",
+    "front": "Direct vs. indirect fire control",
+    "back": "Direct: a solid or straight stream right on the burning fuel. Indirect: flowing water into the area to make steam, then limiting air, from outside the compartment."
+  },
+  {
+    "id": "ff1-ch14-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 695"
+    },
+    "reviewStatus": "draft",
+    "front": "Fires in the exit path",
+    "back": "Put out fires in your path, like on porches or stairs, before advancing into the structure."
+  },
+  {
+    "id": "ff1-ch14-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 700"
+    },
+    "reviewStatus": "draft",
+    "front": "High-rise fire rules",
+    "back": "Don't use elevators to reach the fire floor, connect to standpipes below it, and cordon off paths from falling glass."
+  },
+  {
+    "id": "ff1-ch14-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 701"
+    },
+    "reviewStatus": "draft",
+    "front": "Basement fire dangers",
+    "back": "Joists can fail before the floor feels weak, a TI may not show it, and the stairway acts like a chimney."
+  },
+  {
+    "id": "ff1-ch14-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 703"
+    },
+    "reviewStatus": "draft",
+    "front": "Exposure protection",
+    "back": "Inside: close doors between the fire and unburned areas. Outside: spray water or foam on exposed surfaces."
+  },
+  {
+    "id": "ff1-ch14-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 704"
+    },
+    "reviewStatus": "draft",
+    "front": "Sprinklers at a fire",
+    "back": "Most sprinklers control fire rather than extinguish it. Connect a pumper to the FDC early, and close the main valve only when the fire is under control and the IC orders it."
+  },
+  {
+    "id": "ff1-ch14-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 705"
+    },
+    "reviewStatus": "draft",
+    "front": "Sprinkler valve guard",
+    "back": "Station a firefighter with a radio at a closed sprinkler control valve so it can be reopened right away."
+  },
+  {
+    "id": "ff1-ch14-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 706"
+    },
+    "reviewStatus": "draft",
+    "front": "Stopping one sprinkler",
+    "back": "Sprinkler tongs, stoppers, or wooden wedges."
+  },
+  {
+    "id": "ff1-ch14-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 707"
+    },
+    "reviewStatus": "draft",
+    "front": "Shutting off building electricity",
+    "back": "The meter is the main shutoff point, but don't kill power right away if elevators, fire pumps, or smoke systems still need it. Use lockout/tagout or post a guard."
+  },
+  {
+    "id": "ff1-ch14-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 709"
+    },
+    "reviewStatus": "draft",
+    "front": "Thermal runaway",
+    "back": "An uncontrolled heat-building reaction in lithium-ion batteries that can reignite after it seems out."
+  },
+  {
+    "id": "ff1-ch14-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 710"
+    },
+    "reviewStatus": "draft",
+    "front": "Natural gas vs. LPG",
+    "back": "Natural gas is lighter than air and rises. LPG is about 1.5 times heavier and sinks. A fog stream of at least 100 gpm can disperse LPG vapor."
+  },
+  {
+    "id": "ff1-ch14-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 713"
+    },
+    "reviewStatus": "draft",
+    "front": "Vehicle fire attack",
+    "back": "Approach at about 45 degrees from the side, uphill and upwind, with one or two 1½ or 1¾-inch lines and at least two firefighters in full PPE with SCBA."
+  },
+  {
+    "id": "ff1-ch14-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 712"
+    },
+    "reviewStatus": "draft",
+    "front": "Vehicle strut hazard",
+    "back": "Heated bumper, hood, and trunk struts can explode and launch parts."
+  },
+  {
+    "id": "ff1-ch14-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 718"
+    },
+    "reviewStatus": "draft",
+    "front": "Alternative fuel vehicle fires",
+    "back": "Let CNG burn off while cooling the tank. Frost on an LNG tank means it's failing. Hydrogen burns with an invisible flame; use a thermal imager."
+  },
+  {
+    "id": "ff1-ch14-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 720"
+    },
+    "reviewStatus": "draft",
+    "front": "Stranded energy",
+    "back": "Energy left in a damaged EV battery after a crash or fire. Never cut orange cables."
+  },
+  {
+    "id": "ff1-ch14-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 724"
+    },
+    "reviewStatus": "draft",
+    "front": "Ground cover fire behavior factors",
+    "back": "Fuel, weather, and topography. Weather matters most."
+  },
+  {
+    "id": "ff1-ch14-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 725"
+    },
+    "reviewStatus": "draft",
+    "front": "Types of ground cover fires",
+    "back": "Ground fires burn in the humus layer, surface fires (most common) crawl along the ground, and crown fires run through treetops via ladder fuels."
+  },
+  {
+    "id": "ff1-ch14-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 727"
+    },
+    "reviewStatus": "draft",
+    "front": "Slope and exposure",
+    "back": "Fire spreads faster uphill. South-facing slopes in North America burn faster because they get more sun."
+  },
+  {
+    "id": "ff1-ch14-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 727"
+    },
+    "reviewStatus": "draft",
+    "front": "Parts of a ground cover fire",
+    "back": "The head spreads fastest, usually with the wind. The heel is the slow rear. Spot fires start outside the main fire from embers. The black is the burned, safer area."
+  },
+  {
+    "id": "ff1-ch14-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 729"
+    },
+    "reviewStatus": "draft",
+    "front": "Direct vs. indirect wildland attack",
+    "back": "Direct attack works at the fire's edge. Indirect attack builds control lines away from fires too hot or fast. Start lines from an anchor point and dig to mineral soil."
+  },
+  {
+    "id": "ff1-ch14-card-25",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch14",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 14,
+      "pages": "p. 731"
+    },
+    "reviewStatus": "draft",
+    "front": "LCES",
+    "back": "Lookouts, Communications, Escape routes, Safety zones."
+  },
+  {
+    "id": "ff1-ch15-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 757"
+    },
+    "reviewStatus": "draft",
+    "front": "Loss control",
+    "back": "Everything done before, during, and after a fire to limit damage, including salvage and overhaul."
+  },
+  {
+    "id": "ff1-ch15-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 757"
+    },
+    "reviewStatus": "draft",
+    "front": "Primary vs. secondary damage",
+    "back": "Primary damage comes from fire and smoke. Secondary damage comes from operations like forcible entry, ventilation, and hose streams."
+  },
+  {
+    "id": "ff1-ch15-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 758"
+    },
+    "reviewStatus": "draft",
+    "front": "Overhaul",
+    "back": "Searching for and putting out hidden or remaining fire, authorized by the IC and lead investigator. Keep SCBA on; smoldering material still gives off CO and HCN."
+  },
+  {
+    "id": "ff1-ch15-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 760"
+    },
+    "reviewStatus": "draft",
+    "front": "Hidden fire indicators",
+    "back": "Discolored or peeling paint, smoke from cracks, popping or crackling sounds, and heat. A TI only sees surface heat, so open up when in doubt."
+  },
+  {
+    "id": "ff1-ch15-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "front": "Where overhaul begins",
+    "back": "At the area of most severe fire involvement. In balloon-frame buildings, check the attic and basement for extension."
+  },
+  {
+    "id": "ff1-ch15-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 763"
+    },
+    "reviewStatus": "draft",
+    "front": "Pulling a ceiling safely",
+    "back": "Stand between the area being pulled and the exit, not directly under it."
+  },
+  {
+    "id": "ff1-ch15-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 762"
+    },
+    "reviewStatus": "draft",
+    "front": "Baled materials",
+    "back": "The only sure way to put out fire in bales of rags or cotton is to break them apart."
+  },
+  {
+    "id": "ff1-ch15-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 764"
+    },
+    "reviewStatus": "draft",
+    "front": "Property conservation",
+    "back": "Also called salvage. It starts on arrival and lasts until the last unit leaves."
+  },
+  {
+    "id": "ff1-ch15-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 769"
+    },
+    "reviewStatus": "draft",
+    "front": "Protecting contents",
+    "back": "Group furniture in the center of the room, put a tall item at the end to make a peak, and cover it with salvage covers."
+  },
+  {
+    "id": "ff1-ch15-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 770"
+    },
+    "reviewStatus": "draft",
+    "front": "Catchall",
+    "back": "A salvage cover laid on the floor with rolled edges to hold water, usually built by two firefighters."
+  },
+  {
+    "id": "ff1-ch15-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 765"
+    },
+    "reviewStatus": "draft",
+    "front": "Salvage cover types",
+    "back": "Canvas must be cleaned and dried before folding. Vinyl is light but can melt. Synthetic covers can be folded wet."
+  },
+  {
+    "id": "ff1-ch15-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 774"
+    },
+    "reviewStatus": "draft",
+    "front": "Area vs. point of origin",
+    "back": "The area of origin is the general location where the fire started. The point of origin is the exact spot. Leave debris near it in place."
+  },
+  {
+    "id": "ff1-ch15-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 776"
+    },
+    "reviewStatus": "draft",
+    "front": "Fire scene perimeter",
+    "back": "Start bigger than needed; for explosions, 1.5 times the distance to the farthest debris. Log everyone who enters."
+  },
+  {
+    "id": "ff1-ch15-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 778"
+    },
+    "reviewStatus": "draft",
+    "front": "Arson indicators",
+    "back": "Trailers (materials spreading fire between areas), multiple origins, flashbacks when water hits, blocked hydrants, missing personal items, and tampered fire protection systems."
+  },
+  {
+    "id": "ff1-ch15-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch15",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 15,
+      "pages": "p. 781"
+    },
+    "reviewStatus": "draft",
+    "front": "Field reduction of contaminants",
+    "back": "Rinse PPE with a hoseline and bag it before leaving the scene; shower right after returning to the station."
+  },
+  {
+    "id": "ff1-ch16-card-01",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 802"
+    },
+    "reviewStatus": "draft",
+    "front": "EMS provider levels",
+    "back": "First aid provider (minimum for entry-level firefighters), emergency medical responder, EMT (basic life support), advanced EMT, and paramedic (highest level)."
+  },
+  {
+    "id": "ff1-ch16-card-02",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 804"
+    },
+    "reviewStatus": "draft",
+    "front": "HIPAA",
+    "back": "The U.S. law protecting patient health information. Departments that provide medical care must follow it and have a privacy officer. Share PHI only with those who need it."
+  },
+  {
+    "id": "ff1-ch16-card-03",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 805"
+    },
+    "reviewStatus": "draft",
+    "front": "Body substance isolation (BSI)",
+    "back": "Handwashing, proper PPE, and proper disposal or cleaning of contaminated items."
+  },
+  {
+    "id": "ff1-ch16-card-04",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 806"
+    },
+    "reviewStatus": "draft",
+    "front": "Handwashing",
+    "back": "At least 30 seconds. Use alcohol-based cleaner when you can't wash."
+  },
+  {
+    "id": "ff1-ch16-card-05",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 807"
+    },
+    "reviewStatus": "draft",
+    "front": "Gloves on medical calls",
+    "back": "Change gloves between patients, peel them off inside out, and discard them in a biohazard container. Wear more PPE rather than less."
+  },
+  {
+    "id": "ff1-ch16-card-06",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 808"
+    },
+    "reviewStatus": "draft",
+    "front": "N-95 respirator",
+    "back": "Worn for suspected tuberculosis or airborne disease; it must be fit-tested. A mask on the patient also helps."
+  },
+  {
+    "id": "ff1-ch16-card-07",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 809"
+    },
+    "reviewStatus": "draft",
+    "front": "Sharps container",
+    "back": "A closable, puncture-proof, leakproof container for used needles and blades."
+  },
+  {
+    "id": "ff1-ch16-card-08",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 810"
+    },
+    "reviewStatus": "draft",
+    "front": "Hepatitis types",
+    "back": "Hepatitis A spreads through food and water and is least serious. Hepatitis C can damage the liver silently for years. Hepatitis D occurs only with B. Vaccines exist for A and B."
+  },
+  {
+    "id": "ff1-ch16-card-09",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 811"
+    },
+    "reviewStatus": "draft",
+    "front": "MRSA",
+    "back": "Methicillin-resistant Staphylococcus aureus. Abscesses can look like spider bites; sanitize equipment after each patient."
+  },
+  {
+    "id": "ff1-ch16-card-10",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "front": "ABC vs. CAB",
+    "back": "ABC (Airway, Breathing, Circulation) for assessment. CAB (compressions first) for unresponsive patients not breathing or only gasping."
+  },
+  {
+    "id": "ff1-ch16-card-11",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 812"
+    },
+    "reviewStatus": "draft",
+    "front": "Agonal respirations",
+    "back": "Irregular gasping breaths. They are not normal breathing."
+  },
+  {
+    "id": "ff1-ch16-card-12",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 813"
+    },
+    "reviewStatus": "draft",
+    "front": "Pulse check sites",
+    "back": "Infants: brachial artery. Adults: radial, then carotid if no radial pulse. Check within 10 seconds before compressions."
+  },
+  {
+    "id": "ff1-ch16-card-13",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 813"
+    },
+    "reviewStatus": "draft",
+    "front": "Clinical vs. biological death",
+    "back": "Clinical death: the heart has stopped and there's no breathing. Biological death: organs are permanently damaged and the patient can't be revived."
+  },
+  {
+    "id": "ff1-ch16-card-14",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 814"
+    },
+    "reviewStatus": "draft",
+    "front": "AED",
+    "back": "Automated external defibrillator: decides if a shock is needed and talks the user through it. Use it as soon as it arrives."
+  },
+  {
+    "id": "ff1-ch16-card-15",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 816"
+    },
+    "reviewStatus": "draft",
+    "front": "Adult CPR compressions",
+    "back": "Center of the chest, 2 to 2.4 inches deep, 100 to 120 per minute, with full recoil. Arms straight and elbows locked. Rotate compressors to prevent fatigue."
+  },
+  {
+    "id": "ff1-ch16-card-16",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 818"
+    },
+    "reviewStatus": "draft",
+    "front": "Child and infant CPR",
+    "back": "Child (1 to about 12): one or two hands, about 2 inches deep, 2 breaths per 30 compressions. Infant (under 1): two fingers, about 1½ inches deep."
+  },
+  {
+    "id": "ff1-ch16-card-17",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 815"
+    },
+    "reviewStatus": "draft",
+    "front": "When not to start CPR",
+    "back": "Obvious signs of death, such as rigor mortis and lividity."
+  },
+  {
+    "id": "ff1-ch16-card-18",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 819"
+    },
+    "reviewStatus": "draft",
+    "front": "Wound types",
+    "back": "An abrasion is a scrape; a laceration is a cut."
+  },
+  {
+    "id": "ff1-ch16-card-19",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 820"
+    },
+    "reviewStatus": "draft",
+    "front": "Arterial, venous, and capillary bleeding",
+    "back": "Arterial: bright red and spurting. Venous: darker and steady. Capillary: oozing, mainly an infection concern."
+  },
+  {
+    "id": "ff1-ch16-card-20",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 821"
+    },
+    "reviewStatus": "draft",
+    "front": "Stop the Bleed",
+    "back": "Uncontrolled bleeding is the top preventable trauma death. Use direct pressure first, pack deep wounds, and add dressings without removing soaked ones. Elevation was dropped."
+  },
+  {
+    "id": "ff1-ch16-card-21",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 822"
+    },
+    "reviewStatus": "draft",
+    "front": "Tourniquet",
+    "back": "2 to 3 inches above the wound, never on a joint, tightened with a windlass. Record the time it was applied."
+  },
+  {
+    "id": "ff1-ch16-card-22",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "front": "Shock",
+    "back": "The body can't get enough blood to vital organs. Signs: pale, cool, moist skin, fast pulse and breathing, and confusion. Lay the patient flat with feet raised, keep them warm, and don't delay transport."
+  },
+  {
+    "id": "ff1-ch16-card-23",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 824"
+    },
+    "reviewStatus": "draft",
+    "front": "Types of shock",
+    "back": "Hypovolemic: a volume problem and the most common. Cardiogenic: a pump problem. Neurogenic: a container problem from spinal or head injury. Others include anaphylactic and septic."
+  },
+  {
+    "id": "ff1-ch16-card-24",
+    "kind": "flashcard",
+    "readingId": "ifsta-eff1-8e-ch16",
+    "sourceRef": {
+      "sourceId": "ifsta-eff1-8e",
+      "unit": 16,
+      "pages": "p. 823"
+    },
+    "reviewStatus": "draft",
+    "front": "Internal bleeding signs",
+    "back": "Signs like vomit that looks like coffee grounds. Treat for shock and transport right away."
+  }
+]

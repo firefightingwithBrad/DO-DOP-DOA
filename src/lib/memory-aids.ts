@@ -1,4 +1,5 @@
 import ff1DraftAids from '@/content/practice/drafts/memory-aids/ifsta-eff1-8e.json';
+import ff2DraftAids from '@/content/practice/drafts/memory-aids/ifsta-eff2-8e.json';
 import rawMemoryAids from '@/content/practice/memory-aids.json';
 import { ContentValidationError } from '@/content/schema';
 
@@ -38,7 +39,11 @@ export const memoryAids: Readonly<Record<string, string>> = validateMemoryAids(r
  * EXPO_PUBLIC_SHOW_UNREVIEWED=1), and `npm run review -- approve` moves each one into
  * memory-aids.json together with its item.
  */
-export const draftMemoryAids: Readonly<Record<string, string>> = validateMemoryAids(ff1DraftAids, undefined, 'Draft memory aids');
+export const draftMemoryAids: Readonly<Record<string, string>> = validateMemoryAids(
+  { ...ff1DraftAids, ...ff2DraftAids },
+  undefined,
+  'Draft memory aids',
+);
 
 const showDraftAids = typeof __DEV__ !== 'undefined' && __DEV__ && process.env.EXPO_PUBLIC_SHOW_UNREVIEWED === '1';
 

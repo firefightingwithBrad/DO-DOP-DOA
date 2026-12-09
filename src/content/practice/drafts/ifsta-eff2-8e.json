@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "ff2-ch01-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 7"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The \"NIOSH 5\" list summarizes what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The five required positions in every Incident Command System"
+      },
+      {
+        "id": "b",
+        "text": "The most frequent operational causal factors in firefighter line-of-duty deaths"
+      },
+      {
+        "id": "c",
+        "text": "The five phases of fire development"
+      },
+      {
+        "id": "d",
+        "text": "The five steps of a postincident analysis"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "NIOSH built the list from many years of fire fatality investigations to show the causes that come up again and again."
+  },
+  {
+    "id": "ff2-ch01-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 7"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is one of the NIOSH 5 causal factors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Too many ladder companies on scene"
+      },
+      {
+        "id": "b",
+        "text": "Excess water supply"
+      },
+      {
+        "id": "c",
+        "text": "Lack of accountability"
+      },
+      {
+        "id": "d",
+        "text": "Using thermal imagers too early"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The NIOSH 5 are improper risk assessment, lack of incident command, lack of accountability, inadequate communications, and lack of SOPs."
+  },
+  {
+    "id": "ff2-ch01-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 7"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the NIOSH 5, \"improper risk assessment\" means a failure to do what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Request mutual aid"
+      },
+      {
+        "id": "b",
+        "text": "Perform a size-up, or perform a complete one"
+      },
+      {
+        "id": "c",
+        "text": "Wear SCBA on arrival"
+      },
+      {
+        "id": "d",
+        "text": "Complete the postincident report"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Improper risk assessment is failing to perform size-up or to perform a complete size-up."
+  },
+  {
+    "id": "ff2-ch01-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 7"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which agency runs the Firefighter Fatality Investigation and Prevention Program (FFFIPP)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA"
+      },
+      {
+        "id": "b",
+        "text": "OSHA"
+      },
+      {
+        "id": "c",
+        "text": "FEMA"
+      },
+      {
+        "id": "d",
+        "text": "NIOSH"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NIOSH, part of the CDC, operates the FFFIPP and issues advisories on emerging firefighter safety issues."
+  },
+  {
+    "id": "ff2-ch01-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 7"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In the NIOSH 5, \"inadequate communications\" refers to failing to follow protocols for what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Emergency or nonemergency radio traffic at the scene"
+      },
+      {
+        "id": "b",
+        "text": "Calling the public information officer"
+      },
+      {
+        "id": "c",
+        "text": "Notifying the media"
+      },
+      {
+        "id": "d",
+        "text": "Writing the incident report"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Inadequate communications is a failure to follow protocols for emergency or nonemergency radio traffic."
+  },
+  {
+    "id": "ff2-ch01-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "As a Firefighter II, what are you expected to provide to members with less training and experience?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Leadership"
+      },
+      {
+        "id": "b",
+        "text": "Medical direction"
+      },
+      {
+        "id": "c",
+        "text": "Legal advice"
+      },
+      {
+        "id": "d",
+        "text": "Apparatus maintenance records"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "As knowledge and experience grow, a Firefighter II is expected to lead those with less training."
+  },
+  {
+    "id": "ff2-ch01-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which leadership trait means planning, organizing, directing, and controlling to coordinate efforts?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Supervisory ability"
+      },
+      {
+        "id": "b",
+        "text": "Self-assurance"
+      },
+      {
+        "id": "c",
+        "text": "Initiative"
+      },
+      {
+        "id": "d",
+        "text": "Empowerment"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Supervisory ability is planning, organizing, directing, and controlling to accomplish objectives."
+  },
+  {
+    "id": "ff2-ch01-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which leadership trait means identifying and accomplishing goals with minimum supervision?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Initiative"
+      },
+      {
+        "id": "b",
+        "text": "Decisiveness"
+      },
+      {
+        "id": "c",
+        "text": "Judgment"
+      },
+      {
+        "id": "d",
+        "text": "Preparedness"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Initiative is identifying and accomplishing goals and objectives with little supervision."
+  },
+  {
+    "id": "ff2-ch01-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which leadership trait means using logic, reasoning, and experience in making decisions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Decisiveness"
+      },
+      {
+        "id": "b",
+        "text": "Judgment"
+      },
+      {
+        "id": "c",
+        "text": "Communication"
+      },
+      {
+        "id": "d",
+        "text": "Proactiveness"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Judgment is using logic, reasoning, and experience to make decisions; decisiveness is making them quickly."
+  },
+  {
+    "id": "ff2-ch01-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which leadership trait means determining an effective action order to reach a desired outcome?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Interpersonal skills"
+      },
+      {
+        "id": "b",
+        "text": "Supervisory ability"
+      },
+      {
+        "id": "c",
+        "text": "Sense of priority"
+      },
+      {
+        "id": "d",
+        "text": "Empowerment"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Sense of priority is deciding what to do first, second, and third to reach the goal."
+  },
+  {
+    "id": "ff2-ch01-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which leadership trait means giving subordinates support, tools, and methods to succeed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Self-assurance"
+      },
+      {
+        "id": "b",
+        "text": "Initiative"
+      },
+      {
+        "id": "c",
+        "text": "Judgment"
+      },
+      {
+        "id": "d",
+        "text": "Empowerment"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Empowerment is supporting others to succeed and giving them the tools and methods to solve the problem."
+  },
+  {
+    "id": "ff2-ch01-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which leadership trait means anticipating, embracing, and meeting changes to incident plans?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Preparedness"
+      },
+      {
+        "id": "b",
+        "text": "Decisiveness"
+      },
+      {
+        "id": "c",
+        "text": "Proactiveness"
+      },
+      {
+        "id": "d",
+        "text": "Communication"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Proactiveness is anticipating and meeting changes; preparedness is being ready for various situations."
+  },
+  {
+    "id": "ff2-ch01-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 8"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When you must assume command, which action supports good leadership?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Do every task yourself so it is done right"
+      },
+      {
+        "id": "b",
+        "text": "Avoid accepting input from crew members"
+      },
+      {
+        "id": "c",
+        "text": "Maintain situational awareness to protect yourself and your subordinates"
+      },
+      {
+        "id": "d",
+        "text": "Ignore SOPs that slow you down"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A leader keeps situational awareness, monitors the incident, and accepts their scope of responsibility."
+  },
+  {
+    "id": "ff2-ch01-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A leader in command should delegate which tasks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every task, including size-up"
+      },
+      {
+        "id": "b",
+        "text": "Only tasks nobody else wants"
+      },
+      {
+        "id": "c",
+        "text": "No tasks at all"
+      },
+      {
+        "id": "d",
+        "text": "Tasks that do not require the leader's attention"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Leaders delegate tasks that do not need their attention so they can focus on command."
+  },
+  {
+    "id": "ff2-ch01-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which three leadership values does the text say gain the trust of subordinates?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Speed, strength, and seniority"
+      },
+      {
+        "id": "b",
+        "text": "Strong work ethic, ethical behavior, and integrity"
+      },
+      {
+        "id": "c",
+        "text": "Rank, tenure, and certifications"
+      },
+      {
+        "id": "d",
+        "text": "Humor, popularity, and confidence"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Exhibiting a strong work ethic, ethical behavior, and integrity gains subordinates' trust."
+  },
+  {
+    "id": "ff2-ch01-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Doing the right thing even when no one is watching describes which leadership value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Strong work ethic"
+      },
+      {
+        "id": "b",
+        "text": "Self-assurance"
+      },
+      {
+        "id": "c",
+        "text": "Initiative"
+      },
+      {
+        "id": "d",
+        "text": "Ethical behavior"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Being ethical means doing right even when wrong is easier or has no immediate consequences."
+  },
+  {
+    "id": "ff2-ch01-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A person who takes responsibility for mistakes, follows through on commitments, and reports activities accurately shows what value?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Decisiveness"
+      },
+      {
+        "id": "b",
+        "text": "Supervisory ability"
+      },
+      {
+        "id": "c",
+        "text": "Integrity"
+      },
+      {
+        "id": "d",
+        "text": "Preparedness"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "People with integrity own their mistakes, keep their word, give credit to others, and report honestly."
+  },
+  {
+    "id": "ff2-ch01-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 9"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Firefighters learn incident management for commanding incidents according to which system?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The Unified Fire Code"
+      },
+      {
+        "id": "b",
+        "text": "The National Incident Management System-Incident Command System (NIMS-ICS)"
+      },
+      {
+        "id": "c",
+        "text": "The NFPA 1500 command matrix"
+      },
+      {
+        "id": "d",
+        "text": "The Federal Response Ladder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The chapter presents incident management information according to NIMS-ICS."
+  },
+  {
+    "id": "ff2-ch01-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "In most jurisdictions, the authority for protecting citizens rests with whom?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Elected officials"
+      },
+      {
+        "id": "b",
+        "text": "The state fire marshal"
+      },
+      {
+        "id": "c",
+        "text": "The firefighters' union"
+      },
+      {
+        "id": "d",
+        "text": "The National Fire Protection Association"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The fire department's authority to respond is an extension of the elected officials' authority to protect citizens."
+  },
+  {
+    "id": "ff2-ch01-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When might an IC need additional authority delegated to them?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the first engine arrives on time"
+      },
+      {
+        "id": "b",
+        "text": "When the incident is a routine medical call"
+      },
+      {
+        "id": "c",
+        "text": "When the incident is outside the IC's jurisdiction"
+      },
+      {
+        "id": "d",
+        "text": "When the crew has worked together before"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Extra authority may be needed when the incident is outside the IC's jurisdiction, beyond existing authorities, or legally requires a designation."
+  },
+  {
+    "id": "ff2-ch01-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A delegation of authority should transfer which of these command functions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only the radio channel assignment"
+      },
+      {
+        "id": "b",
+        "text": "Only the apparatus keys"
+      },
+      {
+        "id": "c",
+        "text": "Only the incident's name"
+      },
+      {
+        "id": "d",
+        "text": "Legal authority, reporting requirements, communications process, and planning for the ongoing incident"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "A delegation of authority includes legal authority, reporting requirements, the communications process, and ongoing planning."
+  },
+  {
+    "id": "ff2-ch01-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "An uninterrupted series of steps, or chain of command, describes which organizational principle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Scalar structure"
+      },
+      {
+        "id": "b",
+        "text": "Span of control"
+      },
+      {
+        "id": "c",
+        "text": "Division of labor"
+      },
+      {
+        "id": "d",
+        "text": "Organizational flexibility"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "In a scalar structure, decisions flow down through intermediate levels and feedback flows back up."
+  },
+  {
+    "id": "ff2-ch01-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Each firefighter answering to only one supervisor during an incident describes which principle?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Unity of command"
+      },
+      {
+        "id": "b",
+        "text": "Span of control"
+      },
+      {
+        "id": "c",
+        "text": "Scalar structure"
+      },
+      {
+        "id": "d",
+        "text": "Division of labor"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Unity of command means each responder answers to a single supervisor."
+  },
+  {
+    "id": "ff2-ch01-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Span of control refers to what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The distance a hoseline can reach"
+      },
+      {
+        "id": "b",
+        "text": "The number of radio channels at an incident"
+      },
+      {
+        "id": "c",
+        "text": "The number of subordinates or functions one person can effectively supervise"
+      },
+      {
+        "id": "d",
+        "text": "The length of an operational period"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Span of control is how many people or functions one person can supervise effectively."
+  },
+  {
+    "id": "ff2-ch01-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Effective span of control is usually considered to be between how many subordinates?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One and two"
+      },
+      {
+        "id": "b",
+        "text": "Ten and fifteen"
+      },
+      {
+        "id": "c",
+        "text": "Three and seven"
+      },
+      {
+        "id": "d",
+        "text": "Twenty and twenty-five"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "There is no firm rule, but effective span of control is usually three to seven."
+  },
+  {
+    "id": "ff2-ch01-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Dividing large jobs into smaller tasks assigned to individuals is called what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Unity of command"
+      },
+      {
+        "id": "b",
+        "text": "Division of labor"
+      },
+      {
+        "id": "c",
+        "text": "Scalar structure"
+      },
+      {
+        "id": "d",
+        "text": "Delegation of authority"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Division of labor breaks big jobs into smaller tasks; work groups can be formed by task type, area, season, resources, or skills."
+  },
+  {
+    "id": "ff2-ch01-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Assigning personnel based on the arrangement of districts or battalions uses which division-of-labor element?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Type of task"
+      },
+      {
+        "id": "b",
+        "text": "Time of year or season"
+      },
+      {
+        "id": "c",
+        "text": "Geographical area"
+      },
+      {
+        "id": "d",
+        "text": "Skills specialization"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Geographical area assignments follow the districts or battalions within the response area."
+  },
+  {
+    "id": "ff2-ch01-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 10"
+    },
+    "reviewStatus": "draft",
+    "prompt": "A public education program focused on heating appliances is an example of assignments based on what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Geographical area"
+      },
+      {
+        "id": "b",
+        "text": "Skills specialization"
+      },
+      {
+        "id": "c",
+        "text": "Time of year or season"
+      },
+      {
+        "id": "d",
+        "text": "Type of task"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Assignments can be based on the season, such as a winter heating safety program."
+  },
+  {
+    "id": "ff2-ch01-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Giving assignments to the best available personnel, or training people for anticipated jobs, describes which element?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Available resources"
+      },
+      {
+        "id": "b",
+        "text": "Skills specialization"
+      },
+      {
+        "id": "c",
+        "text": "Type of task"
+      },
+      {
+        "id": "d",
+        "text": "Geographical area"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Skills specialization matches jobs to qualified people and builds training tracks to develop skills."
+  },
+  {
+    "id": "ff2-ch01-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is NIMS-ICS described as modular?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Every position must be filled at every incident"
+      },
+      {
+        "id": "b",
+        "text": "Only the pieces needed at a scene are implemented, and more can be added as the incident grows"
+      },
+      {
+        "id": "c",
+        "text": "It can only be used at large incidents"
+      },
+      {
+        "id": "d",
+        "text": "It cannot change once command is established"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Organizational flexibility means resources are divided into sections, branches, divisions, groups, and units that are used only as needed."
+  },
+  {
+    "id": "ff2-ch01-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under organizational flexibility, who can modify the structure within their own area without first getting permission?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Group supervisors and unit leaders"
+      },
+      {
+        "id": "b",
+        "text": "Only the agency administrator"
+      },
+      {
+        "id": "c",
+        "text": "Only the Planning Section Chief"
+      },
+      {
+        "id": "d",
+        "text": "No one below the IC"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Group supervisors and unit leaders can modify the structure within their areas of authority without first receiving orders."
+  },
+  {
+    "id": "ff2-ch01-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What document results from the Planning \"P\" process?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The postincident analysis"
+      },
+      {
+        "id": "b",
+        "text": "The preincident survey"
+      },
+      {
+        "id": "c",
+        "text": "The incident action plan (IAP)"
+      },
+      {
+        "id": "d",
+        "text": "The fire investigation report"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The IAP results from the Planning \"P\" planning process."
+  },
+  {
+    "id": "ff2-ch01-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "The Planning \"P\" focuses on the first five steps of what?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The fire investigation process"
+      },
+      {
+        "id": "b",
+        "text": "The hose testing procedure"
+      },
+      {
+        "id": "c",
+        "text": "The NIMS-ICS planning process"
+      },
+      {
+        "id": "d",
+        "text": "A home safety survey"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The Planning \"P\" describes an ICS planning process focusing on the first five steps of NIMS-ICS planning."
+  },
+  {
+    "id": "ff2-ch01-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the first step in the Planning \"P\" process?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Prepare and disseminate the plan"
+      },
+      {
+        "id": "b",
+        "text": "Evaluate and revise the plan"
+      },
+      {
+        "id": "c",
+        "text": "Develop the IAP"
+      },
+      {
+        "id": "d",
+        "text": "Understand the situation (size-up)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The steps are: understand the situation, set objectives and strategies, develop the IAP, prepare and disseminate the plan, and evaluate and revise."
+  },
+  {
+    "id": "ff2-ch01-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When does the size-up process actually begin?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When the first engine arrives"
+      },
+      {
+        "id": "b",
+        "text": "When command is transferred"
+      },
+      {
+        "id": "c",
+        "text": "Before an incident is reported"
+      },
+      {
+        "id": "d",
+        "text": "After the fire is under control"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Size-up begins before the incident with preparedness plans and preincident surveys and continues throughout the incident."
+  },
+  {
+    "id": "ff2-ch01-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 11"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a source of size-up information named in the text?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The postincident report"
+      },
+      {
+        "id": "b",
+        "text": "Observations from a 360-degree walkaround of the scene"
+      },
+      {
+        "id": "c",
+        "text": "The insurance claim"
+      },
+      {
+        "id": "d",
+        "text": "The next shift's training schedule"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Size-up information comes from preparedness plans and preincident surveys, dispatch information, and a 360-degree walkaround."
+  },
+  {
+    "id": "ff2-ch01-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is one of the strategic goals that apply to all emergency situations?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Apply water to exposures"
+      },
+      {
+        "id": "b",
+        "text": "Initiate search and rescue"
+      },
+      {
+        "id": "c",
+        "text": "Use salvage covers to route water"
+      },
+      {
+        "id": "d",
+        "text": "Incident stabilization"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The three strategic goals for all emergencies are life safety, incident stabilization, and property conservation."
+  },
+  {
+    "id": "ff2-ch01-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the difference between strategic goals and tactical objectives?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They mean the same thing"
+      },
+      {
+        "id": "b",
+        "text": "Strategic goals are the overall desired outcomes; tactical objectives are the activities used to reach them"
+      },
+      {
+        "id": "c",
+        "text": "Tactical objectives are broader than strategic goals"
+      },
+      {
+        "id": "d",
+        "text": "Strategic goals are only used at hazmat incidents"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Strategic goals are broad final outcomes; tactical objectives are the specific activities assigned to reach them."
+  },
+  {
+    "id": "ff2-ch01-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which of these is a tactical objective rather than a strategic goal?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Life safety"
+      },
+      {
+        "id": "b",
+        "text": "Apply water to exposures to prevent fire spread"
+      },
+      {
+        "id": "c",
+        "text": "Property conservation"
+      },
+      {
+        "id": "d",
+        "text": "Incident stabilization"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Applying water to exposures is a specific activity, which makes it a tactical objective."
+  },
+  {
+    "id": "ff2-ch01-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch01",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "pages": "p. 12"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Size-up observations should identify locations for which of these?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Control zones, the Incident Command Post, and the staging area"
+      },
+      {
+        "id": "b",
+        "text": "The nearest hospital's parking garage"
+      },
+      {
+        "id": "c",
+        "text": "The fire chief's home"
+      },
+      {
+        "id": "d",
+        "text": "The training tower"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Size-up identifies locations for control zones, the ICP, staging, entry and exit routes, and decon corridors if needed."
+  }
+]

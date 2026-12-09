@@ -39,6 +39,14 @@
       "title": "Essentials of Fire Fighting: Firefighter 1",
       "edition": "8th Edition",
       "unitLabel": "Chapter"
+    },
+    {
+      "id": "ifsta-eff2-8e",
+      "shortName": "Essentials FF2",
+      "abbreviation": "FF2",
+      "title": "Essentials of Fire Fighting: Firefighter 2",
+      "edition": "8th Edition",
+      "unitLabel": "Chapter"
     }
   ],
   "readings": [
@@ -1336,6 +1344,187 @@
       ],
       "links": [],
       "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch01",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 1,
+      "title": "Incident Scene Operations",
+      "pages": "pp. 7-56",
+      "sections": [
+        {
+          "title": "Role of the Firefighter II in the Organization",
+          "page": 8
+        },
+        {
+          "title": "Initiating Operations",
+          "page": 19
+        },
+        {
+          "title": "Transferring Command",
+          "page": 30
+        },
+        {
+          "title": "Coordinating Unit Operations",
+          "page": 31
+        },
+        {
+          "title": "Postincident Reports",
+          "page": 47
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch02",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 2,
+      "title": "Building Materials, Structural Collapse, and Effects of Fire Suppression",
+      "pages": "pp. 59-80",
+      "sections": [
+        {
+          "title": "Building Materials",
+          "page": 59
+        },
+        {
+          "title": "Structural Collapse",
+          "page": 70
+        },
+        {
+          "title": "Dangerous Building Conditions and Fire Suppression Activities",
+          "page": 77
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch03",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 3,
+      "title": "Technical Rescue Support and Vehicle Extrication Operations",
+      "pages": "pp. 83-142",
+      "sections": [
+        {
+          "title": "Assistance at Technical Rescue Incidents",
+          "page": 83
+        },
+        {
+          "title": "Rescue Tools",
+          "page": 97
+        },
+        {
+          "title": "General Vehicle Anatomy",
+          "page": 107
+        },
+        {
+          "title": "Vehicle Extrication Incidents: Size-Up and Stabilization",
+          "page": 112
+        },
+        {
+          "title": "Vehicle Extrication Incidents: Victim Access",
+          "page": 123
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch04",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "title": "Foam Fire Fighting, Liquid Fires, and Gas Fires",
+      "pages": "pp. 145-174",
+      "sections": [
+        {
+          "title": "Foam Fire Fighting",
+          "page": 145
+        },
+        {
+          "title": "Flammable Liquid Fires",
+          "page": 155
+        },
+        {
+          "title": "Gas Fires in Pressurized Containers",
+          "page": 158
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch05",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 5,
+      "title": "Fire Origin and Cause Determination",
+      "pages": "pp. 177-200",
+      "sections": [
+        {
+          "title": "Fire Investigation Roles and Responsibilities",
+          "page": 177
+        },
+        {
+          "title": "Area of Origin Assessment",
+          "page": 180
+        },
+        {
+          "title": "Fire Cause Assessment",
+          "page": 185
+        },
+        {
+          "title": "Evidence Preservation",
+          "page": 190
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch06",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 6,
+      "title": "Maintenance and Testing Responsibilities",
+      "pages": "pp. 203-216",
+      "sections": [
+        {
+          "title": "Equipment Maintenance",
+          "page": 203
+        },
+        {
+          "title": "Service Testing Fire Hose",
+          "page": 206
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
+    },
+    {
+      "id": "ifsta-eff2-8e-ch07",
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 7,
+      "title": "Community Risk Reduction",
+      "pages": "pp. 219-270",
+      "sections": [
+        {
+          "title": "Importance of Fire and Life Safety Programs",
+          "page": 219
+        },
+        {
+          "title": "Private Dwelling Fire and Life Safety Surveys",
+          "page": 221
+        },
+        {
+          "title": "Fire and Life Safety Presentations",
+          "page": 228
+        },
+        {
+          "title": "Preincident Surveys",
+          "page": 239
+        }
+      ],
+      "links": [],
+      "studyMaterials": []
     }
   ],
   "tracks": [
@@ -1414,6 +1603,21 @@
         "ifsta-eff1-8e-ch14",
         "ifsta-eff1-8e-ch15",
         "ifsta-eff1-8e-ch16"
+      ]
+    },
+    {
+      "id": "firefighter-2",
+      "program": "firefighter",
+      "name": "Firefighter II",
+      "shortName": "Firefighter II",
+      "readingIds": [
+        "ifsta-eff2-8e-ch01",
+        "ifsta-eff2-8e-ch02",
+        "ifsta-eff2-8e-ch03",
+        "ifsta-eff2-8e-ch04",
+        "ifsta-eff2-8e-ch05",
+        "ifsta-eff2-8e-ch06",
+        "ifsta-eff2-8e-ch07"
       ]
     }
   ]

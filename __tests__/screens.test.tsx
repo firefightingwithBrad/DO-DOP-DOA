@@ -29,6 +29,7 @@ test('home shows each track under its program with its own totals', async () => 
   expect(screen.getByTestId('program-driver-operator')).toBeTruthy();
   expect(screen.getByTestId('program-firefighter')).toBeTruthy();
   expect(screen.getByLabelText('Firefighter I, 0 of 16 readings complete')).toBeTruthy();
+  expect(screen.getByLabelText('Firefighter II, 0 of 7 readings complete')).toBeTruthy();
   expect(screen.getByLabelText('Driver Operator, 0 of 5 readings complete')).toBeTruthy();
   expect(screen.getByLabelText('Driver Operator Pumper, 0 of 16 readings complete')).toBeTruthy();
   expect(screen.getByLabelText('Driver Operator Aerial, 0 of 8 readings complete')).toBeTruthy();

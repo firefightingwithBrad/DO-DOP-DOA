@@ -21598,5 +21598,5125 @@
     ],
     "answerId": "b",
     "explanation": "Cutting the ring risks air bag deployment and spring-back of the wheel."
+  },
+  {
+    "id": "ff2-ch04-q-01",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is water less effective on Class B fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is too cold"
+      },
+      {
+        "id": "b",
+        "text": "It evaporates before reaching the fire"
+      },
+      {
+        "id": "c",
+        "text": "It conducts electricity"
+      },
+      {
+        "id": "d",
+        "text": "It can spread burning flammable and combustible liquids if used incorrectly"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Water is less effective on Class B fires and can spread burning liquids if used incorrectly."
+  },
+  {
+    "id": "ff2-ch04-q-02",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For which Class B application is water still the best option?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline spill fires"
+      },
+      {
+        "id": "b",
+        "text": "Flammable gas fires"
+      },
+      {
+        "id": "c",
+        "text": "Alcohol fires"
+      },
+      {
+        "id": "d",
+        "text": "Oil tank fires"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Water is still the best option for applications like flammable gas fires."
+  },
+  {
+    "id": "ff2-ch04-q-03",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do fire fighting foams work?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By absorbing oxygen chemically"
+      },
+      {
+        "id": "b",
+        "text": "By forming a blanket of foam on the surface of burning fuels"
+      },
+      {
+        "id": "c",
+        "text": "By freezing the fuel"
+      },
+      {
+        "id": "d",
+        "text": "By adding fuel to the fire"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Foams form a blanket over burning liquids and solids."
+  },
+  {
+    "id": "ff2-ch04-q-04",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which foam extinguishing method creates a barrier between fuel gases and ignition sources?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Separating"
+      },
+      {
+        "id": "b",
+        "text": "Cooling"
+      },
+      {
+        "id": "c",
+        "text": "Penetrating"
+      },
+      {
+        "id": "d",
+        "text": "Smothering"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Separating creates a barrier between fuel gases and possible ignition sources."
+  },
+  {
+    "id": "ff2-ch04-q-05",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which foam extinguishing method prevents air from reaching the fuel and mixing with vapors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Separating"
+      },
+      {
+        "id": "b",
+        "text": "Cooling"
+      },
+      {
+        "id": "c",
+        "text": "Penetrating"
+      },
+      {
+        "id": "d",
+        "text": "Smothering"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Smothering prevents air from reaching the fuel and mixing with flammable vapors."
+  },
+  {
+    "id": "ff2-ch04-q-06",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which foam extinguishing method lowers water's surface tension so it soaks into Class A fuels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Smothering"
+      },
+      {
+        "id": "b",
+        "text": "Penetrating"
+      },
+      {
+        "id": "c",
+        "text": "Separating"
+      },
+      {
+        "id": "d",
+        "text": "Cooling"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Penetrating lowers surface tension so water penetrates Class A fuels."
+  },
+  {
+    "id": "ff2-ch04-q-07",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 145"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the four ways foams extinguish or prevent ignition?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Diluting, scrubbing, freezing, and burning"
+      },
+      {
+        "id": "b",
+        "text": "Heating, venting, sealing, and lifting"
+      },
+      {
+        "id": "c",
+        "text": "Separating, cooling, smothering, and penetrating"
+      },
+      {
+        "id": "d",
+        "text": "Pushing, pulling, cutting, and spreading"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Foams separate, cool, smother, and penetrate."
+  },
+  {
+    "id": "ff2-ch04-q-08",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Class A foam penetration works best on which fuels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline"
+      },
+      {
+        "id": "b",
+        "text": "Propane"
+      },
+      {
+        "id": "c",
+        "text": "Porous fuels, such as hay or cotton bales"
+      },
+      {
+        "id": "d",
+        "text": "Metals"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Class A foam's penetration works best on porous fuels like hay or cotton bales."
+  },
+  {
+    "id": "ff2-ch04-q-09",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Class B foam is especially effective on which two categories of flammable liquids?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Water and milk"
+      },
+      {
+        "id": "b",
+        "text": "Hydrocarbon fuels and polar solvents"
+      },
+      {
+        "id": "c",
+        "text": "Metals and plastics"
+      },
+      {
+        "id": "d",
+        "text": "Wood and paper"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Class B foam is effective on hydrocarbon fuels and polar solvents."
+  },
+  {
+    "id": "ff2-ch04-q-10",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a foam proportioner do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mixes foam concentrate and water to produce a foam solution"
+      },
+      {
+        "id": "b",
+        "text": "Adds air to make finished foam"
+      },
+      {
+        "id": "c",
+        "text": "Stores foam concentrate"
+      },
+      {
+        "id": "d",
+        "text": "Measures the fire's temperature"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A proportioner mixes concentrate and water into foam solution; air is then added to make finished foam."
+  },
+  {
+    "id": "ff2-ch04-q-11",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is added to the foam solution to produce finished foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "More water"
+      },
+      {
+        "id": "b",
+        "text": "Air, through mechanical agitation or aeration"
+      },
+      {
+        "id": "c",
+        "text": "Dry chemical"
+      },
+      {
+        "id": "d",
+        "text": "Carbon dioxide"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Air is added to the solution through aeration to produce finished foam."
+  },
+  {
+    "id": "ff2-ch04-q-12",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if any of the three foam elements is removed?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Better quality foam"
+      },
+      {
+        "id": "b",
+        "text": "Faster foam production"
+      },
+      {
+        "id": "c",
+        "text": "The foam turns into gel"
+      },
+      {
+        "id": "d",
+        "text": "No foam production or poor-quality foam"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Concentrate, water, and air must be blended correctly; removing one gives no foam or poor foam."
+  },
+  {
+    "id": "ff2-ch04-q-13",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 146"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does proper aeration produce?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Uniform-sized bubbles that provide a longer-lasting blanket"
+      },
+      {
+        "id": "b",
+        "text": "Large uneven bubbles that pop quickly"
+      },
+      {
+        "id": "c",
+        "text": "A liquid with no bubbles"
+      },
+      {
+        "id": "d",
+        "text": "A solid foam block"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Proper aeration produces uniform bubbles and a longer-lasting blanket."
+  },
+  {
+    "id": "ff2-ch04-q-14",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is foam expansion?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The spread of foam across a fire"
+      },
+      {
+        "id": "b",
+        "text": "The increase in volume of a foam solution when it is aerated"
+      },
+      {
+        "id": "c",
+        "text": "The shelf-life of foam concentrate"
+      },
+      {
+        "id": "d",
+        "text": "The time foam takes to collapse"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Foam expansion is the increase in volume of the solution when aerated."
+  },
+  {
+    "id": "ff2-ch04-q-15",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which factor affects the degree of foam expansion?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the hose"
+      },
+      {
+        "id": "b",
+        "text": "Method of aeration and sizing of bubbles"
+      },
+      {
+        "id": "c",
+        "text": "The time of day"
+      },
+      {
+        "id": "d",
+        "text": "The size of the fire apparatus"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Expansion depends on concentrate type, accurate proportioning, concentrate quality, and aeration method."
+  },
+  {
+    "id": "ff2-ch04-q-16",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if you fail to match the foam type and concentrate to the burning fuel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Faster extinguishment"
+      },
+      {
+        "id": "b",
+        "text": "Nothing; all foams work on all fuels"
+      },
+      {
+        "id": "c",
+        "text": "Better quality foam"
+      },
+      {
+        "id": "d",
+        "text": "An unsuccessful extinguishing attempt that could endanger firefighters"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Mismatched foam will result in an unsuccessful attempt and could endanger firefighters."
+  },
+  {
+    "id": "ff2-ch04-q-17",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can result from mixing different types of foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Stronger foam"
+      },
+      {
+        "id": "b",
+        "text": "Substandard foam and fouled pumps and equipment"
+      },
+      {
+        "id": "c",
+        "text": "Longer-lasting foam"
+      },
+      {
+        "id": "d",
+        "text": "Cheaper foam"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Mixing foam types can give substandard foam and foul pumps and equipment."
+  },
+  {
+    "id": "ff2-ch04-q-18",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why must equipment be flushed thoroughly after using foam concentrates?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Concentrates have solvent characteristics and are mildly corrosive"
+      },
+      {
+        "id": "b",
+        "text": "They freeze in the lines"
+      },
+      {
+        "id": "c",
+        "text": "They change color"
+      },
+      {
+        "id": "d",
+        "text": "They are flammable"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Foam concentrates are solvent-like and mildly corrosive, so flush equipment after use."
+  },
+  {
+    "id": "ff2-ch04-q-19",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are wetting agents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A type of Class B foam"
+      },
+      {
+        "id": "b",
+        "text": "A kind of dry chemical"
+      },
+      {
+        "id": "c",
+        "text": "Fuels used in training"
+      },
+      {
+        "id": "d",
+        "text": "Water additives that penetrate fuels better than water by reducing surface tension"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Wetting agents are not foams; they penetrate or encapsulate fuels, especially baled-cellulosic fuels."
+  },
+  {
+    "id": "ff2-ch04-q-20",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 147"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which equipment can be used with both Class A and Class B foams?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only smooth bore nozzles"
+      },
+      {
+        "id": "b",
+        "text": "Only booster lines"
+      },
+      {
+        "id": "c",
+        "text": "Only dry chemical extinguishers"
+      },
+      {
+        "id": "d",
+        "text": "Fog nozzles, air-aspirating nozzles, medium- and high-expansion devices, and CAFS"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Both foams may be used with fog nozzles, air-aspirating nozzles, expansion devices, and CAFS."
+  },
+  {
+    "id": "ff2-ch04-q-21",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is Class A foam a special formulation of?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fluoroproteins"
+      },
+      {
+        "id": "b",
+        "text": "Hydrocarbon-based surfactants"
+      },
+      {
+        "id": "c",
+        "text": "Alcohol and water"
+      },
+      {
+        "id": "d",
+        "text": "Dry chemical powder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Class A foam is a formulation of hydrocarbon-based surfactants that reduce water's surface tension."
+  },
+  {
+    "id": "ff2-ch04-q-22",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does aerated Class A foam do to fuels?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Heats them"
+      },
+      {
+        "id": "b",
+        "text": "Dissolves them"
+      },
+      {
+        "id": "c",
+        "text": "Coats and insulates them, preventing pyrolysis and ignition from an adjacent fire"
+      },
+      {
+        "id": "d",
+        "text": "Makes them more flammable"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Aerated Class A foam coats and insulates fuels, preventing pyrolysis and ignition."
+  },
+  {
+    "id": "ff2-ch04-q-23",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of Class B fuel floats on water?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Polar solvents, such as ethanol"
+      },
+      {
+        "id": "b",
+        "text": "Hydrocarbon fuels, such as gasoline"
+      },
+      {
+        "id": "c",
+        "text": "Both float equally"
+      },
+      {
+        "id": "d",
+        "text": "Neither floats"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Hydrocarbon fuels float on water; polar solvents mix readily with water."
+  },
+  {
+    "id": "ff2-ch04-q-24",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Will Class B foams designed solely for hydrocarbon fires extinguish polar solvent fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, at any concentration"
+      },
+      {
+        "id": "b",
+        "text": "Yes, at 6 percent"
+      },
+      {
+        "id": "c",
+        "text": "Only at night"
+      },
+      {
+        "id": "d",
+        "text": "No, regardless of the concentration used"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Hydrocarbon-only Class B foams will not extinguish polar solvent fires."
+  },
+  {
+    "id": "ff2-ch04-q-25",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Some foam concentrates suggest what mixtures for hydrocarbons and polar solvents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 percent for hydrocarbons and 6 percent for polar solvents"
+      },
+      {
+        "id": "b",
+        "text": "6 percent for hydrocarbons and 3 percent for polar solvents"
+      },
+      {
+        "id": "c",
+        "text": "1 percent for both"
+      },
+      {
+        "id": "d",
+        "text": "10 percent for both"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Some products suggest 3 percent for hydrocarbons and 6 percent for polar solvents."
+  },
+  {
+    "id": "ff2-ch04-q-26",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a variable affecting the rate of foam application?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The color of the foam"
+      },
+      {
+        "id": "b",
+        "text": "The day of the week"
+      },
+      {
+        "id": "c",
+        "text": "The age of the firefighter"
+      },
+      {
+        "id": "d",
+        "text": "Whether the fuel is spilled or contained in a tank"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Rate of application depends on foam type, whether burning, fuel type, spill vs tank, and fixed vs portable."
+  },
+  {
+    "id": "ff2-ch04-q-27",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Once foam application has started, what should happen?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It should stop every minute to check"
+      },
+      {
+        "id": "b",
+        "text": "It should alternate with water"
+      },
+      {
+        "id": "c",
+        "text": "It should continue uninterrupted until extinguishment is complete"
+      },
+      {
+        "id": "d",
+        "text": "It should stop when the fire darkens"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Stopping and restarting may allow the fire to consume the foam blanket."
+  },
+  {
+    "id": "ff2-ch04-q-28",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should foam concentrate supplies be before application starts?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the fireground at the point of proportioning"
+      },
+      {
+        "id": "b",
+        "text": "At the station"
+      },
+      {
+        "id": "c",
+        "text": "In the tanker only"
+      },
+      {
+        "id": "d",
+        "text": "Ordered after starting"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Concentrate should be at the point of proportioning before application is started."
+  },
+  {
+    "id": "ff2-ch04-q-29",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 148"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which NFPA standard covers low-, medium-, and high-expansion foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "NFPA 11"
+      },
+      {
+        "id": "b",
+        "text": "NFPA 1010"
+      },
+      {
+        "id": "c",
+        "text": "NFPA 1962"
+      },
+      {
+        "id": "d",
+        "text": "NFPA 901"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "NFPA 11 is the Standard for Low-, Medium-, and High-Expansion Foam."
+  },
+  {
+    "id": "ff2-ch04-q-30",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which foam is the best option for suppressing flammable liquid vapors?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Class A foam"
+      },
+      {
+        "id": "b",
+        "text": "Wetting agents"
+      },
+      {
+        "id": "c",
+        "text": "Class B foam"
+      },
+      {
+        "id": "d",
+        "text": "Plain water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Class B foams create a barrier between fuel and oxygen and are best for suppressing flammable vapors."
+  },
+  {
+    "id": "ff2-ch04-q-31",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Who should train you on the water additives carried on your apparatus?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The foam salesperson"
+      },
+      {
+        "id": "b",
+        "text": "The media"
+      },
+      {
+        "id": "c",
+        "text": "The state police"
+      },
+      {
+        "id": "d",
+        "text": "Your AHJ"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Your AHJ should train you on the water additives carried on apparatus."
+  },
+  {
+    "id": "ff2-ch04-q-32",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which harmful substances does AFFF contain?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Asbestos fibers"
+      },
+      {
+        "id": "b",
+        "text": "Lead compounds"
+      },
+      {
+        "id": "c",
+        "text": "Per- and polyfluoroalkyl substances (PFAS)"
+      },
+      {
+        "id": "d",
+        "text": "Carbon monoxide"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "AFFF contains PFAS, including PFOS and PFOA, which harm animals and humans."
+  },
+  {
+    "id": "ff2-ch04-q-33",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a health effect of PFAS substances?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Improved immune function"
+      },
+      {
+        "id": "b",
+        "text": "Increased cancer risk"
+      },
+      {
+        "id": "c",
+        "text": "Better thyroid function"
+      },
+      {
+        "id": "d",
+        "text": "Stronger bones"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "PFAS can cause cancer risk, liver and immune damage, stunted growth, neonatal mortality, and endocrine and thyroid problems."
+  },
+  {
+    "id": "ff2-ch04-q-34",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 149"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done if foam concentrate contacts the skin or eyes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Flush the affected areas with water"
+      },
+      {
+        "id": "b",
+        "text": "Cover them with a dry cloth"
+      },
+      {
+        "id": "c",
+        "text": "Apply more foam"
+      },
+      {
+        "id": "d",
+        "text": "Ignore it; foam is harmless"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Concentrate can be mildly irritating; flush affected areas with water."
+  },
+  {
+    "id": "ff2-ch04-q-35",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why do PFOA- and PFOS-containing foams pose environmental concern?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They evaporate instantly"
+      },
+      {
+        "id": "b",
+        "text": "They turn into water"
+      },
+      {
+        "id": "c",
+        "text": "They only affect plants"
+      },
+      {
+        "id": "d",
+        "text": "They do not break down and can accumulate in the environment and body over time"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "These foams are persistent and accumulate over time; PFAS exposure can lead to adverse health effects."
+  },
+  {
+    "id": "ff2-ch04-q-36",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is biodegradability of foam based on?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The rate at which environmental bacteria cause it to decompose"
+      },
+      {
+        "id": "b",
+        "text": "How fast it extinguishes fire"
+      },
+      {
+        "id": "c",
+        "text": "How much water it uses"
+      },
+      {
+        "id": "d",
+        "text": "Its color"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Biodegradability is rated by how fast bacteria decompose the foam, which consumes oxygen."
+  },
+  {
+    "id": "ff2-ch04-q-37",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should foam be kept out of bodies of water?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It makes the water too warm"
+      },
+      {
+        "id": "b",
+        "text": "It turns the water purple"
+      },
+      {
+        "id": "c",
+        "text": "It floats away"
+      },
+      {
+        "id": "d",
+        "text": "Its decomposition reduces oxygen in the water, which can kill fish and other animals"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Decomposing foam consumes oxygen in rivers, ponds, and lakes, which can kill fish."
+  },
+  {
+    "id": "ff2-ch04-q-38",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why is field decontamination important at incidents where foam was used?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Foam stains the apparatus"
+      },
+      {
+        "id": "b",
+        "text": "Foam smells bad"
+      },
+      {
+        "id": "c",
+        "text": "It is required by the media"
+      },
+      {
+        "id": "d",
+        "text": "Foam can degrade PPE if left on the clothing for long periods"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Foam can degrade PPE; field decon and washing after use protect the gear and you."
+  },
+  {
+    "id": "ff2-ch04-q-39",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should firefighters consult for information on a specific foam concentrate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A social media post"
+      },
+      {
+        "id": "b",
+        "text": "The manufacturer's safety data sheets (SDS)"
+      },
+      {
+        "id": "c",
+        "text": "The incident report"
+      },
+      {
+        "id": "d",
+        "text": "The apparatus manual"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Consult the manufacturer's SDS for information on any specific foam concentrate."
+  },
+  {
+    "id": "ff2-ch04-q-40",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is expected to happen to AFFF as new agents enter the field?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It will become the only allowed foam"
+      },
+      {
+        "id": "b",
+        "text": "It will be used more widely"
+      },
+      {
+        "id": "c",
+        "text": "It will be renamed"
+      },
+      {
+        "id": "d",
+        "text": "It will be pulled from the market and supplies destroyed"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Global restrictions apply to AFFF; it is expected to be pulled from the market."
+  },
+  {
+    "id": "ff2-ch04-q-41",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is foam proportioning?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Mixing water with foam concentrate to form a foam solution"
+      },
+      {
+        "id": "b",
+        "text": "Adding air to foam"
+      },
+      {
+        "id": "c",
+        "text": "Spraying foam on a fire"
+      },
+      {
+        "id": "d",
+        "text": "Storing foam concentrate"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Proportioning is mixing water with concentrate at the designed percentage."
+  },
+  {
+    "id": "ff2-ch04-q-42",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the proper proportioning percentage for a foam concentrate found?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In the incident report"
+      },
+      {
+        "id": "b",
+        "text": "On the apparatus door"
+      },
+      {
+        "id": "c",
+        "text": "In the hydrant record"
+      },
+      {
+        "id": "d",
+        "text": "On the outside of every foam container"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The percentage varies with the intended fuel and is written on the outside of every foam container."
+  },
+  {
+    "id": "ff2-ch04-q-43",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What results from using 6-percent foam at a 3-percent concentration?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Better foam that lasts longer"
+      },
+      {
+        "id": "b",
+        "text": "No change in performance"
+      },
+      {
+        "id": "c",
+        "text": "Poor-quality foam that may not perform and depletes faster"
+      },
+      {
+        "id": "d",
+        "text": "Twice as much foam"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Using the wrong percentage results in poor-quality foam and faster depletion."
+  },
+  {
+    "id": "ff2-ch04-q-44",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With 3-percent foam concentrate, how much water is mixed with 3 parts concentrate to make 100 parts solution?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "94 parts water"
+      },
+      {
+        "id": "b",
+        "text": "3 parts water"
+      },
+      {
+        "id": "c",
+        "text": "97 parts water"
+      },
+      {
+        "id": "d",
+        "text": "50 parts water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "97 parts water + 3 parts concentrate = 100 parts solution; 6-percent uses 94 + 6."
+  },
+  {
+    "id": "ff2-ch04-q-45",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 150"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Most fire fighting foam concentrates are intended to be mixed with what percentage of water?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "94 to 99.9 percent water"
+      },
+      {
+        "id": "b",
+        "text": "50 to 60 percent water"
+      },
+      {
+        "id": "c",
+        "text": "10 to 20 percent water"
+      },
+      {
+        "id": "d",
+        "text": "100 percent water"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Most foam concentrates are mixed with 94 to 99.9 percent water."
+  },
+  {
+    "id": "ff2-ch04-q-46",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "To produce a dry, thick Class A foam for exposure protection, how is the concentrate adjusted?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "To a lower percentage"
+      },
+      {
+        "id": "b",
+        "text": "To a higher percentage"
+      },
+      {
+        "id": "c",
+        "text": "To zero percent"
+      },
+      {
+        "id": "d",
+        "text": "It cannot be adjusted"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Higher percentage makes dry, thick foam; lower percentage makes wet, thin foam that penetrates."
+  },
+  {
+    "id": "ff2-ch04-q-47",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Most Class A foams are mixed in what proportion?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "3 percent"
+      },
+      {
+        "id": "b",
+        "text": "1 percent or less"
+      },
+      {
+        "id": "c",
+        "text": "6 percent"
+      },
+      {
+        "id": "d",
+        "text": "10 percent"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Most Class A foams are mixed at 1 percent or less."
+  },
+  {
+    "id": "ff2-ch04-q-48",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a factor in selecting a foam proportioner?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Foam solution flow requirements"
+      },
+      {
+        "id": "b",
+        "text": "The apparatus paint color"
+      },
+      {
+        "id": "c",
+        "text": "The weather forecast"
+      },
+      {
+        "id": "d",
+        "text": "The crew's shift schedule"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Selection depends on flow requirements, water pressure, intended use, and the foam agent."
+  },
+  {
+    "id": "ff2-ch04-q-49",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen if a proportioner is not compatible with the delivery device?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Twice as much foam"
+      },
+      {
+        "id": "b",
+        "text": "Faster extinguishment"
+      },
+      {
+        "id": "c",
+        "text": "Unsatisfactory foam or no foam at all"
+      },
+      {
+        "id": "d",
+        "text": "The nozzle will lock"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Incompatible proportioner and delivery device, even from the same maker, can give poor or no foam."
+  },
+  {
+    "id": "ff2-ch04-q-50",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are the three basic methods of proportioning foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Aeration, dilution, and expansion"
+      },
+      {
+        "id": "b",
+        "text": "Batch, burst, and blend"
+      },
+      {
+        "id": "c",
+        "text": "Eduction, injection, and premixing"
+      },
+      {
+        "id": "d",
+        "text": "Fog, stream, and spray"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Foam may be proportioned by eduction, injection, or premixing."
+  },
+  {
+    "id": "ff2-ch04-q-51",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which proportioning method uses the pressure energy of the water stream to draft concentrate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Injection"
+      },
+      {
+        "id": "b",
+        "text": "Premixing"
+      },
+      {
+        "id": "c",
+        "text": "Batch mixing"
+      },
+      {
+        "id": "d",
+        "text": "Eduction (induction)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Eduction passes water through an eductor, using the Venturi effect to draw concentrate into the stream."
+  },
+  {
+    "id": "ff2-ch04-q-52",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What principle causes an eductor to draw foam concentrate into the water stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Newton's third law"
+      },
+      {
+        "id": "b",
+        "text": "The Venturi effect, a result of Bernoulli's principle"
+      },
+      {
+        "id": "c",
+        "text": "Boyle's law"
+      },
+      {
+        "id": "d",
+        "text": "Archimedes' principle"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The eductor depends on the Venturi effect from Bernoulli's principle."
+  },
+  {
+    "id": "ff2-ch04-q-53",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Per Figure 4.7, what is the maximum height an eductor should be above the concentrate container?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "20 feet (6 m)"
+      },
+      {
+        "id": "b",
+        "text": "50 feet (15 m)"
+      },
+      {
+        "id": "c",
+        "text": "6 feet (2 m) or less"
+      },
+      {
+        "id": "d",
+        "text": "No limit"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Figure 4.7 shows the eductor 6 feet or less above the concentrate."
+  },
+  {
+    "id": "ff2-ch04-q-54",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 151"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which proportioning method uses an external pump or head pressure to force concentrate into the stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Eduction"
+      },
+      {
+        "id": "b",
+        "text": "Premixing"
+      },
+      {
+        "id": "c",
+        "text": "Aspiration"
+      },
+      {
+        "id": "d",
+        "text": "Injection"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Injection uses an external pump or head pressure and is common on apparatus-mounted or fixed systems."
+  },
+  {
+    "id": "ff2-ch04-q-55",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is typically used with the premix method?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Large fixed tank systems only"
+      },
+      {
+        "id": "b",
+        "text": "Portable extinguishers"
+      },
+      {
+        "id": "c",
+        "text": "Hydrants"
+      },
+      {
+        "id": "d",
+        "text": "Master stream eductors"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Premix is used with portable and wheeled extinguishers, skid-mounted twin-agent units, and vehicle tanks."
+  },
+  {
+    "id": "ff2-ch04-q-56",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can storing premixed Class A foam solution for long periods be a problem?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It freezes solid"
+      },
+      {
+        "id": "b",
+        "text": "It becomes explosive"
+      },
+      {
+        "id": "c",
+        "text": "Most Class A foam solutions are biodegradable, which decreases foaming ability over time"
+      },
+      {
+        "id": "d",
+        "text": "It turns into Class B foam"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Since most Class A solutions are biodegradable, long storage decreases foaming ability."
+  },
+  {
+    "id": "ff2-ch04-q-57",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Besides a pump and hose, what two pieces of equipment are needed to produce a foam fire stream?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A foam proportioner and a foam delivery device"
+      },
+      {
+        "id": "b",
+        "text": "A ladder and a salvage cover"
+      },
+      {
+        "id": "c",
+        "text": "A hydrant and a wye"
+      },
+      {
+        "id": "d",
+        "text": "A thermal imager and radio"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A foam stream needs a proportioner and a delivery device (nozzle or generating system)."
+  },
+  {
+    "id": "ff2-ch04-q-58",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common type of foam proportioner used in the fire service?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Around-the-pump proportioner"
+      },
+      {
+        "id": "b",
+        "text": "In-line foam eductor"
+      },
+      {
+        "id": "c",
+        "text": "Balanced-pressure system"
+      },
+      {
+        "id": "d",
+        "text": "Premix tank"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The in-line eductor is the most common foam proportioner in the fire service."
+  },
+  {
+    "id": "ff2-ch04-q-59",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "With an in-line eductor, what manufacturer instructions are important to follow?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Paint color and storage temperature"
+      },
+      {
+        "id": "b",
+        "text": "Nozzle brand and hose color"
+      },
+      {
+        "id": "c",
+        "text": "Crew size and apparatus age"
+      },
+      {
+        "id": "d",
+        "text": "Inlet pressure and the maximum hose lay between the eductor and the nozzle"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Follow instructions about inlet pressure and maximum hose lay between eductor and nozzle."
+  },
+  {
+    "id": "ff2-ch04-q-60",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 152"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What draws concentrate into the water stream in an in-line eductor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A separate electric pump"
+      },
+      {
+        "id": "b",
+        "text": "Gravity alone"
+      },
+      {
+        "id": "c",
+        "text": "A pickup tube submerged in the foam concentrate at the low-pressure point"
+      },
+      {
+        "id": "d",
+        "text": "Compressed air"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The pickup tube, connected at the low-pressure point, draws concentrate into the stream."
+  },
+  {
+    "id": "ff2-ch04-q-61",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does a foam nozzle eductor differ from an in-line eductor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is built into the nozzle rather than the hoseline"
+      },
+      {
+        "id": "b",
+        "text": "It is mounted on the pump panel"
+      },
+      {
+        "id": "c",
+        "text": "It uses compressed air"
+      },
+      {
+        "id": "d",
+        "text": "It doesn't use the Venturi principle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A foam nozzle eductor works the same way but is built into the nozzle."
+  },
+  {
+    "id": "ff2-ch04-q-62",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a safety drawback of a foam nozzle eductor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is too light to control"
+      },
+      {
+        "id": "b",
+        "text": "It produces too much foam"
+      },
+      {
+        "id": "c",
+        "text": "It cannot be used outdoors"
+      },
+      {
+        "id": "d",
+        "text": "Firefighters may have to leave concentrate supplies behind if they must retreat"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Concentrate must be at the nozzle, so moving or retreating is harder and supplies may be left behind."
+  },
+  {
+    "id": "ff2-ch04-q-63",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which are the three types of apparatus-mounted foam proportioning systems?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "In-line eductors, around-the-pump proportioners, and balanced-pressure proportioners"
+      },
+      {
+        "id": "b",
+        "text": "Premix tanks, buckets, and backpacks"
+      },
+      {
+        "id": "c",
+        "text": "Fog, smooth bore, and piercing nozzles"
+      },
+      {
+        "id": "d",
+        "text": "CAFS, hydrants, and wyes"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Apparatus-mounted proportioners include in-line eductors, around-the-pump, and balanced-pressure."
+  },
+  {
+    "id": "ff2-ch04-q-64",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do compressed air foam systems (CAFS) mix the foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Direct injection proportions concentrate into water at the pump, then compressed air is added"
+      },
+      {
+        "id": "b",
+        "text": "By hand mixing in buckets"
+      },
+      {
+        "id": "c",
+        "text": "By gravity feed only"
+      },
+      {
+        "id": "d",
+        "text": "By using a fog nozzle to add air"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "CAFS inject concentrate as water passes through the pump, then add compressed air before discharge."
+  },
+  {
+    "id": "ff2-ch04-q-65",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 153"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What type of foam do fog nozzles produce?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "High-expansion, long-lasting foam"
+      },
+      {
+        "id": "b",
+        "text": "No foam at all"
+      },
+      {
+        "id": "c",
+        "text": "Dry powder"
+      },
+      {
+        "id": "d",
+        "text": "Low-expansion, short-lasting foam"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fog nozzles break solution into droplets and agitate them through air, making low-expansion, short-lasting foam."
+  },
+  {
+    "id": "ff2-ch04-q-66",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an advantage of fog nozzles for applying foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Better foam quality than aeration nozzles"
+      },
+      {
+        "id": "b",
+        "text": "Less maintenance when used for foam"
+      },
+      {
+        "id": "c",
+        "text": "Optimal foam expansion"
+      },
+      {
+        "id": "d",
+        "text": "Greater reach than foam nozzles"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Fog nozzles are widely available, adjustable, fast to apply, and reach farther than foam nozzles."
+  },
+  {
+    "id": "ff2-ch04-q-67",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a disadvantage of fog nozzles for applying foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They have the shortest reach"
+      },
+      {
+        "id": "b",
+        "text": "They are rarely available"
+      },
+      {
+        "id": "c",
+        "text": "They may produce lower quality foam with less air"
+      },
+      {
+        "id": "d",
+        "text": "They cannot adjust flow"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Fog nozzles may make wetter, less-aerated foam and don't provide optimal expansion."
+  },
+  {
+    "id": "ff2-ch04-q-68",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which nozzle is the most effective appliance for generating low-, medium-, or high-expansion foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A foam aeration nozzle"
+      },
+      {
+        "id": "b",
+        "text": "A fog nozzle"
+      },
+      {
+        "id": "c",
+        "text": "A smooth bore nozzle"
+      },
+      {
+        "id": "d",
+        "text": "A piercing nozzle"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The foam aeration nozzle inducts air via the Venturi effect for the highest quality foam."
+  },
+  {
+    "id": "ff2-ch04-q-69",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a disadvantage of foam aeration nozzles?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They make poor-quality foam"
+      },
+      {
+        "id": "b",
+        "text": "They are too versatile"
+      },
+      {
+        "id": "c",
+        "text": "Limited reach compared to other nozzles"
+      },
+      {
+        "id": "d",
+        "text": "They need no air"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Aeration nozzles make higher-quality foam but have less reach and versatility than fog nozzles."
+  },
+  {
+    "id": "ff2-ch04-q-70",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a common reason for failing to generate foam?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The hose is too short"
+      },
+      {
+        "id": "b",
+        "text": "Eductor and nozzle flow ratings do not match"
+      },
+      {
+        "id": "c",
+        "text": "The weather is sunny"
+      },
+      {
+        "id": "d",
+        "text": "The apparatus is new"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Mismatched eductor and nozzle ratings prevent concentrate from inducting into the stream."
+  },
+  {
+    "id": "ff2-ch04-q-71",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens if the hose lay on the discharge side of the eductor is too long?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The foam becomes thicker"
+      },
+      {
+        "id": "b",
+        "text": "Nothing changes"
+      },
+      {
+        "id": "c",
+        "text": "The pump overheats instantly"
+      },
+      {
+        "id": "d",
+        "text": "Excess back pressure reduces foam pickup at the eductor"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Too long a hose lay creates back pressure and reduces foam pickup."
+  },
+  {
+    "id": "ff2-ch04-q-72",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens when the nozzle is too far above the eductor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Excessive elevation pressure prevents good foam production"
+      },
+      {
+        "id": "b",
+        "text": "The foam gets better"
+      },
+      {
+        "id": "c",
+        "text": "The hose straightens"
+      },
+      {
+        "id": "d",
+        "text": "The nozzle gets lighter"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "A nozzle too far above the eductor causes excessive elevation pressure."
+  },
+  {
+    "id": "ff2-ch04-q-73",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should different foam concentrates not be mixed in the same tank?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It creates a toxic gas"
+      },
+      {
+        "id": "b",
+        "text": "It becomes flammable"
+      },
+      {
+        "id": "c",
+        "text": "It changes color only"
+      },
+      {
+        "id": "d",
+        "text": "The mixture can become too viscous to pass through the eductor"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Mixing concentrates can make a mixture too viscous to pass through the eductor."
+  },
+  {
+    "id": "ff2-ch04-q-74",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 154"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a cause of clogged foam passages?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Improper cleaning of proportioning equipment"
+      },
+      {
+        "id": "b",
+        "text": "Too much water pressure"
+      },
+      {
+        "id": "c",
+        "text": "Cold weather alone"
+      },
+      {
+        "id": "d",
+        "text": "Using the right foam"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Improper cleaning of proportioning equipment causes clogged foam passages."
+  },
+  {
+    "id": "ff2-ch04-q-75",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Flammable liquids have flash points below what temperature?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "212°F (100°C)"
+      },
+      {
+        "id": "b",
+        "text": "100°F (38°C)"
+      },
+      {
+        "id": "c",
+        "text": "32°F (0°C)"
+      },
+      {
+        "id": "d",
+        "text": "500°F (260°C)"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Flammable liquids flash below 100°F (gasoline, acetone); combustible liquids flash above it (kerosene, vegetable oil)."
+  },
+  {
+    "id": "ff2-ch04-q-76",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of a combustible liquid?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline"
+      },
+      {
+        "id": "b",
+        "text": "Acetone"
+      },
+      {
+        "id": "c",
+        "text": "Ethanol"
+      },
+      {
+        "id": "d",
+        "text": "Kerosene"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Combustible liquids, such as kerosene and vegetable oil, have flash points above 100°F."
+  },
+  {
+    "id": "ff2-ch04-q-77",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must happen before a combustible liquid can be ignited?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It must be frozen"
+      },
+      {
+        "id": "b",
+        "text": "It must be mixed with water"
+      },
+      {
+        "id": "c",
+        "text": "It must be heated above its flash point"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; it ignites at any temperature"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Combustible liquids must be heated above their flashpoint; flammable liquids ignite without preheating."
+  },
+  {
+    "id": "ff2-ch04-q-78",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What method is most often used to control flammable liquid fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Applying a solid stream of water"
+      },
+      {
+        "id": "b",
+        "text": "Applying foam"
+      },
+      {
+        "id": "c",
+        "text": "Using a dry chemical alone"
+      },
+      {
+        "id": "d",
+        "text": "Letting them burn out"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Applying foam is the method most often used to control flammable liquids."
+  },
+  {
+    "id": "ff2-ch04-q-79",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a way water can be used to control Class B fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "As a fuel"
+      },
+      {
+        "id": "b",
+        "text": "As a mechanical tool"
+      },
+      {
+        "id": "c",
+        "text": "As a vapor accelerant"
+      },
+      {
+        "id": "d",
+        "text": "As a fire starter"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Water can be used as a cooling agent, a mechanical tool, or for crew protection."
+  },
+  {
+    "id": "ff2-ch04-q-80",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At a Class B spill or leak, what should be the first action?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Apply water to the spill"
+      },
+      {
+        "id": "b",
+        "text": "Walk into the spill to check it"
+      },
+      {
+        "id": "c",
+        "text": "Determine the wind direction"
+      },
+      {
+        "id": "d",
+        "text": "Call the media"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Because wind can spread vapors, the first action is to determine wind direction."
+  },
+  {
+    "id": "ff2-ch04-q-81",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should apparatus be located at a flammable liquid incident?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Downwind and downhill"
+      },
+      {
+        "id": "b",
+        "text": "Upwind and uphill of the incident"
+      },
+      {
+        "id": "c",
+        "text": "Directly in the spill"
+      },
+      {
+        "id": "d",
+        "text": "Anywhere convenient"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "After checking the wind, locate apparatus upwind and uphill."
+  },
+  {
+    "id": "ff2-ch04-q-82",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should firefighters avoid standing in pools of fuel or contaminated runoff?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It makes boots slippery only"
+      },
+      {
+        "id": "b",
+        "text": "Protective clothing can wick up fuel, causing irritation or catching fire"
+      },
+      {
+        "id": "c",
+        "text": "It is too cold"
+      },
+      {
+        "id": "d",
+        "text": "It damages the hose"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "PPE can absorb fuel by wicking, leading to irritation or ignition, and the pool itself could ignite."
+  },
+  {
+    "id": "ff2-ch04-q-83",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What known carcinogen is found in the fumes of petroleum products?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Oxygen"
+      },
+      {
+        "id": "b",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "c",
+        "text": "Benzene"
+      },
+      {
+        "id": "d",
+        "text": "Helium"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Benzene in petroleum fumes is a known carcinogen."
+  },
+  {
+    "id": "ff2-ch04-q-84",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 155"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What must be done with PPE soaked with flammable or combustible liquids?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Remove it from service until it is cleaned per the manufacturer's recommendations"
+      },
+      {
+        "id": "b",
+        "text": "Keep wearing it until the shift ends"
+      },
+      {
+        "id": "c",
+        "text": "Dry it in the sun and reuse it"
+      },
+      {
+        "id": "d",
+        "text": "Burn it on scene"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Soaked PPE must be removed from service until cleaned; it may ignite when exposed to heat."
+  },
+  {
+    "id": "ff2-ch04-q-85",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What reduces the effectiveness of foam during application?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Applying it gently"
+      },
+      {
+        "id": "b",
+        "text": "Using the correct proportion"
+      },
+      {
+        "id": "c",
+        "text": "Using the roll-on method"
+      },
+      {
+        "id": "d",
+        "text": "Plunging the foam into a liquid fuel"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Incorrect techniques, like plunging foam into the fuel, reduce its effectiveness."
+  },
+  {
+    "id": "ff2-ch04-q-86",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which foam application technique directs the stream on the ground near the front edge of the spill?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Roll-on method"
+      },
+      {
+        "id": "b",
+        "text": "Bank-down method"
+      },
+      {
+        "id": "c",
+        "text": "Rain-down method"
+      },
+      {
+        "id": "d",
+        "text": "Plunge method"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The roll-on method lets foam roll across the fuel surface and is used on pools on open ground."
+  },
+  {
+    "id": "ff2-ch04-q-87",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which technique bounces foam off a wall or tank shell onto the fuel?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Roll-on method"
+      },
+      {
+        "id": "b",
+        "text": "Bank-down method"
+      },
+      {
+        "id": "c",
+        "text": "Rain-down method"
+      },
+      {
+        "id": "d",
+        "text": "Sweep method"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Bank-down deflects foam off a vertical object so it runs down onto the fuel."
+  },
+  {
+    "id": "ff2-ch04-q-88",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the bank-down method used primarily?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Open fields with no objects"
+      },
+      {
+        "id": "b",
+        "text": "Kitchen grease fires"
+      },
+      {
+        "id": "c",
+        "text": "Vehicle interiors"
+      },
+      {
+        "id": "d",
+        "text": "Fires in diked pools around storage tanks and spills around damaged transport vehicles"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Bank-down is used mainly for diked pools near tanks and spills around transport vehicles."
+  },
+  {
+    "id": "ff2-ch04-q-89",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 156"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which technique is the primary manual method for aboveground storage tank fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Roll-on method"
+      },
+      {
+        "id": "b",
+        "text": "Bank-down method"
+      },
+      {
+        "id": "c",
+        "text": "Plunge method"
+      },
+      {
+        "id": "d",
+        "text": "Rain-down method"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Rain-down lofts foam into the air so it floats gently onto the fuel; it's primary for aboveground tanks."
+  },
+  {
+    "id": "ff2-ch04-q-90",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which difficulty do bulk transport fires share with flammable fuel storage facility fires?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The possibility of vessel failure"
+      },
+      {
+        "id": "b",
+        "text": "No fuel to burn"
+      },
+      {
+        "id": "c",
+        "text": "Unlimited water supply"
+      },
+      {
+        "id": "d",
+        "text": "No exposures"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Both present difficulties with the amount of fuel, possible vessel failure, and danger to exposures."
+  },
+  {
+    "id": "ff2-ch04-q-91",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "During initial emergency operations at a serious transport accident, how many traffic lanes should be closed besides the incident lane?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "At least one"
+      },
+      {
+        "id": "c",
+        "text": "All lanes for 10 miles"
+      },
+      {
+        "id": "d",
+        "text": "Only the shoulder"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "At least one lane of traffic, in addition to the incident lane, should be closed initially."
+  },
+  {
+    "id": "ff2-ch04-q-92",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why should road flares be avoided at fuel transport incidents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "They could ignite leaking fuels"
+      },
+      {
+        "id": "b",
+        "text": "They are too dim"
+      },
+      {
+        "id": "c",
+        "text": "They are too expensive"
+      },
+      {
+        "id": "d",
+        "text": "They confuse dispatchers"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Avoid flares because they could ignite leaking fuels."
+  },
+  {
+    "id": "ff2-ch04-q-93",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can firefighters identify a transport vehicle's cargo?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "By tasting the product"
+      },
+      {
+        "id": "b",
+        "text": "From bills of lading, manifests, placards, or the driver"
+      },
+      {
+        "id": "c",
+        "text": "By smelling the vapors up close"
+      },
+      {
+        "id": "d",
+        "text": "By guessing from the truck color"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Determine cargo from bills of lading, manifests, placards, or the driver; if unavailable, contact shippers or manufacturers."
+  },
+  {
+    "id": "ff2-ch04-q-94",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "To prevent runoff of contaminated water and spilled liquids, what should be blocked?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fire hydrants"
+      },
+      {
+        "id": "b",
+        "text": "Traffic signals"
+      },
+      {
+        "id": "c",
+        "text": "Apparatus exhaust"
+      },
+      {
+        "id": "d",
+        "text": "Storm water drains"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Block storm drains to protect the environment from contaminated runoff."
+  },
+  {
+    "id": "ff2-ch04-q-95",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 157"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can expose the fuel under a foam blanket and allow reignition?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Additional foam"
+      },
+      {
+        "id": "b",
+        "text": "Cooler temperatures"
+      },
+      {
+        "id": "c",
+        "text": "Nightfall"
+      },
+      {
+        "id": "d",
+        "text": "Wind, scene activities, or other disturbances to the blanket"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Foam breaks down slowly; wind or activities can disturb it and expose the fuel."
+  },
+  {
+    "id": "ff2-ch04-q-96",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should personnel monitoring a foam blanket prevent?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Others adding fresh foam"
+      },
+      {
+        "id": "b",
+        "text": "The blanket from cooling"
+      },
+      {
+        "id": "c",
+        "text": "The media from photographing it"
+      },
+      {
+        "id": "d",
+        "text": "Others walking through the blanket or directing straight or solid streams into it"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Monitors should keep people from walking through or streaming into the blanket and be ready to add foam."
+  },
+  {
+    "id": "ff2-ch04-q-97",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should safe locations be when retreating from a spreading liquid fuel fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Downhill and downwind"
+      },
+      {
+        "id": "b",
+        "text": "Inside the spill area"
+      },
+      {
+        "id": "c",
+        "text": "Next to the burning tank"
+      },
+      {
+        "id": "d",
+        "text": "Uphill and upwind from the spreading fire"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Safe locations should be uphill and upwind; vehicles should not drive through fuel."
+  },
+  {
+    "id": "ff2-ch04-q-98",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is a drawback of using water handlines to protect firefighters during retreat from a liquid fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The water streams may displace foam already applied"
+      },
+      {
+        "id": "b",
+        "text": "Water won't protect them at all"
+      },
+      {
+        "id": "c",
+        "text": "Water makes the fire grow in every case"
+      },
+      {
+        "id": "d",
+        "text": "Water lines can't move"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Water handlines protect retreats but may displace foam already applied."
+  },
+  {
+    "id": "ff2-ch04-q-99",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What happens to liquefied gas when it leaves its pressurized container?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It stays liquid"
+      },
+      {
+        "id": "b",
+        "text": "It freezes solid"
+      },
+      {
+        "id": "c",
+        "text": "It returns to a gaseous state and rapidly expands"
+      },
+      {
+        "id": "d",
+        "text": "It turns into foam"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Liquefied gases return to gas as soon as they leave the container, releasing energy and expanding rapidly."
+  },
+  {
+    "id": "ff2-ch04-q-100",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should firefighters do as quickly as possible at fires involving pressurized flammable gas containers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cool them with water"
+      },
+      {
+        "id": "b",
+        "text": "Cut them open"
+      },
+      {
+        "id": "c",
+        "text": "Apply dry foam only"
+      },
+      {
+        "id": "d",
+        "text": "Move them by hand"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Cool these containers with water quickly, identify safe havens, and know when to retreat."
+  },
+  {
+    "id": "ff2-ch04-q-101",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What thermal stressor can cause a BLEVE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Rain"
+      },
+      {
+        "id": "b",
+        "text": "Wind"
+      },
+      {
+        "id": "c",
+        "text": "Darkness"
+      },
+      {
+        "id": "d",
+        "text": "Exposure to heat or flame"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Thermal stress from heat or flame can cause boiling liquid expanding vapor explosions (BLEVEs)."
+  },
+  {
+    "id": "ff2-ch04-q-102",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does BLEVE stand for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Burning liquid evaporating vapor event"
+      },
+      {
+        "id": "b",
+        "text": "Basic liquid emergency venting equipment"
+      },
+      {
+        "id": "c",
+        "text": "Boiling liquid expanding vapor explosion"
+      },
+      {
+        "id": "d",
+        "text": "Bulk leak emergency vapor evacuation"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "BLEVE is a boiling liquid expanding vapor explosion."
+  },
+  {
+    "id": "ff2-ch04-q-103",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a chemical stressor on pressure containers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Released corrosive gases damaging the container"
+      },
+      {
+        "id": "b",
+        "text": "Exposure to flame"
+      },
+      {
+        "id": "c",
+        "text": "A collision"
+      },
+      {
+        "id": "d",
+        "text": "Being dropped"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Chemical stress comes from corrosive gases or reactions of contents increasing pressure."
+  },
+  {
+    "id": "ff2-ch04-q-104",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 158"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How long after damage have damaged pressure containers been known to fail?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only within seconds"
+      },
+      {
+        "id": "b",
+        "text": "Never"
+      },
+      {
+        "id": "c",
+        "text": "Several hours to days"
+      },
+      {
+        "id": "d",
+        "text": "Only after one year"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Damaged pressure containers can fail hours to days later; continuous damage assessment is vital."
+  },
+  {
+    "id": "ff2-ch04-q-105",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 159"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is an example of a pressure container shown in Table 4.1?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Y-cylinders"
+      },
+      {
+        "id": "b",
+        "text": "Salvage covers"
+      },
+      {
+        "id": "c",
+        "text": "Hose rollers"
+      },
+      {
+        "id": "d",
+        "text": "Fire hydrants"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Table 4.1 shows fixed facility, ton container, railway tank car, Y-cylinders, cargo tank, compressed gas cylinders, intermodal, and propane cylinders."
+  },
+  {
+    "id": "ff2-ch04-q-106",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 159"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Pressure relief devices are typically set to activate at what percent of the tank's test pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "75 percent"
+      },
+      {
+        "id": "b",
+        "text": "25 percent"
+      },
+      {
+        "id": "c",
+        "text": "100 percent"
+      },
+      {
+        "id": "d",
+        "text": "150 percent"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Pressure relief devices typically activate at 75 percent of the tank's test pressure."
+  },
+  {
+    "id": "ff2-ch04-q-107",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 159"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What do exterior fuel tanks most commonly contain?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Gasoline"
+      },
+      {
+        "id": "b",
+        "text": "Hydrogen"
+      },
+      {
+        "id": "c",
+        "text": "Oxygen"
+      },
+      {
+        "id": "d",
+        "text": "Propane (LPG)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Exterior fuel tanks most commonly contain propane (LPG)."
+  },
+  {
+    "id": "ff2-ch04-q-108",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Under DOT, a flammable gas is a gas at 68°F and normal pressure that is ignitable in a mixture of how much or less by volume with air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 percent or less"
+      },
+      {
+        "id": "b",
+        "text": "1 percent or less"
+      },
+      {
+        "id": "c",
+        "text": "13 percent or less"
+      },
+      {
+        "id": "d",
+        "text": "80 percent or less"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "DOT Division 2.1 gases are ignitable at 13 percent or less by volume in air, or have a flammable range of at least 12 percent."
+  },
+  {
+    "id": "ff2-ch04-q-109",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the DOT hazard class number for flammable gas?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The DOT flammable gas placard shows hazard class 2 (Division 2.1) on a red background."
+  },
+  {
+    "id": "ff2-ch04-q-110",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On the NFPA 704 diamond, what does a flammability rating of 4 mean?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Will not burn"
+      },
+      {
+        "id": "b",
+        "text": "Must be preheated to burn"
+      },
+      {
+        "id": "c",
+        "text": "Ignites when moderately heated"
+      },
+      {
+        "id": "d",
+        "text": "Flammable gases, volatile liquids, pyrophoric materials"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "NFPA 704 flammability: 4 flammable gases/volatile, 3 ignites at ambient, 2 moderately heated, 1 preheated, 0 won't burn."
+  },
+  {
+    "id": "ff2-ch04-q-111",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "prompt": "On the NFPA 704 diamond, what does a flammability rating of 0 mean?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Ignites at ambient temperatures"
+      },
+      {
+        "id": "b",
+        "text": "Must be preheated to burn"
+      },
+      {
+        "id": "c",
+        "text": "Will not burn"
+      },
+      {
+        "id": "d",
+        "text": "Volatile liquids"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "A flammability rating of 0 means the material will not burn."
+  },
+  {
+    "id": "ff2-ch04-q-112",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 160"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What color is the flammability section of the NFPA 704 diamond?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Blue"
+      },
+      {
+        "id": "b",
+        "text": "Yellow"
+      },
+      {
+        "id": "c",
+        "text": "White"
+      },
+      {
+        "id": "d",
+        "text": "Red"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The red top section of the NFPA 704 diamond shows flammability."
+  },
+  {
+    "id": "ff2-ch04-q-113",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common form of liquefied petroleum gas (LPG)?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Methane"
+      },
+      {
+        "id": "b",
+        "text": "Hydrogen"
+      },
+      {
+        "id": "c",
+        "text": "Acetylene"
+      },
+      {
+        "id": "d",
+        "text": "Propane"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Propane is the most common form of LPG, stored in pressurized tanks where natural gas is unavailable."
+  },
+  {
+    "id": "ff2-ch04-q-114",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does propane's weight compare to air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is lighter than air"
+      },
+      {
+        "id": "b",
+        "text": "It weighs the same as air"
+      },
+      {
+        "id": "c",
+        "text": "It is heavier than air"
+      },
+      {
+        "id": "d",
+        "text": "It has no weight"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Propane is an odorless gas that is heavier than air."
+  },
+  {
+    "id": "ff2-ch04-q-115",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What additive gives propane a distinct odor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Benzene"
+      },
+      {
+        "id": "b",
+        "text": "Ethyl mercaptan"
+      },
+      {
+        "id": "c",
+        "text": "Chlorine"
+      },
+      {
+        "id": "d",
+        "text": "Ammonia"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The propane industry adds ethyl mercaptan so leaks can be detected by smell."
+  },
+  {
+    "id": "ff2-ch04-q-116",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should any fire department response to a reported propane leak include?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "An attempted notification of the responsible propane company"
+      },
+      {
+        "id": "b",
+        "text": "An immediate interior attack"
+      },
+      {
+        "id": "c",
+        "text": "Lighting a flare to burn off gas"
+      },
+      {
+        "id": "d",
+        "text": "Closing every road in the county"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Responses should notify the propane company, whose employees can detect, isolate, and repair leaks."
+  },
+  {
+    "id": "ff2-ch04-q-117",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What can happen when a propane tank is sufficiently heated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It will safely vent forever"
+      },
+      {
+        "id": "b",
+        "text": "It will freeze"
+      },
+      {
+        "id": "c",
+        "text": "It will explode, sending shrapnel great distances"
+      },
+      {
+        "id": "d",
+        "text": "It will turn into water"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Heated propane tanks explode and throw shrapnel; crews may set up unattended water monitors."
+  },
+  {
+    "id": "ff2-ch04-q-118",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How can fire crews cool heated propane tanks without constant attendance?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Use handlines held by firefighters at the tank"
+      },
+      {
+        "id": "b",
+        "text": "Cover them with salvage covers"
+      },
+      {
+        "id": "c",
+        "text": "Set up water monitors"
+      },
+      {
+        "id": "d",
+        "text": "Spray foam once and leave"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Crews may set up water monitors to cool heated tanks without constant attendance."
+  },
+  {
+    "id": "ff2-ch04-q-119",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What pressures do high-pressure cargo tank trucks typically carry?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Between 5 and 15 psi"
+      },
+      {
+        "id": "b",
+        "text": "Between 100 and 500 psi (690 to 3 448 kPa)"
+      },
+      {
+        "id": "c",
+        "text": "Between 1,000 and 5,000 psi"
+      },
+      {
+        "id": "d",
+        "text": "Exactly atmospheric pressure"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "High-pressure cargo tanks typically run 100 to 500 psi with capacities of 3,000 to 11,000 gallons."
+  },
+  {
+    "id": "ff2-ch04-q-120",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the typical capacity of a high-pressure cargo tank truck?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 to 500 gallons"
+      },
+      {
+        "id": "b",
+        "text": "50,000 to 100,000 gallons"
+      },
+      {
+        "id": "c",
+        "text": "3,000 to 11,000 gallons (11 356 to 41 640 L)"
+      },
+      {
+        "id": "d",
+        "text": "500 to 1,000 gallons"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Typical capacities are between 3,000 and 11,000 gallons."
+  },
+  {
+    "id": "ff2-ch04-q-121",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 161"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What are high-pressure \"bobtail tanks\" used for?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Local delivery of LPG and anhydrous ammonia"
+      },
+      {
+        "id": "b",
+        "text": "Long-haul gasoline transport"
+      },
+      {
+        "id": "c",
+        "text": "Water supply at fires"
+      },
+      {
+        "id": "d",
+        "text": "Hauling dry bulk cement"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Bobtail tanks are used for local delivery of LPG and anhydrous ammonia."
+  },
+  {
+    "id": "ff2-ch04-q-122",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 162"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which is a feature of high-pressure cargo tank trucks?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Multiple compartments with flat ends"
+      },
+      {
+        "id": "b",
+        "text": "Open tops"
+      },
+      {
+        "id": "c",
+        "text": "Large hemispherical heads on both ends"
+      },
+      {
+        "id": "d",
+        "text": "Wooden walls"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Features include bolted manway, valves, white paint, hemispherical heads, guard cage, emergency shutoffs, and shipping name."
+  },
+  {
+    "id": "ff2-ch04-q-123",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 162"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to the ERG, what is the initial evacuation distance if a high-pressure cargo tank truck is involved in a fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "100 feet (30 m)"
+      },
+      {
+        "id": "b",
+        "text": "One mile (1.6 km) in all directions"
+      },
+      {
+        "id": "c",
+        "text": "500 feet (150 m)"
+      },
+      {
+        "id": "d",
+        "text": "Ten miles (16 km)"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The ERG lists an initial evacuation of one mile in all directions because the tank may BLEVE."
+  },
+  {
+    "id": "ff2-ch04-q-124",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 162"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the emergency shutoff typically located on a high-pressure cargo tank truck?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the left-front corner of the tank, behind the driver compartment"
+      },
+      {
+        "id": "b",
+        "text": "On the roof of the cab"
+      },
+      {
+        "id": "c",
+        "text": "Under the front bumper"
+      },
+      {
+        "id": "d",
+        "text": "Inside the sleeper cab"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The shutoff is on the left-front corner behind the driver; some also have one on a rear corner."
+  },
+  {
+    "id": "ff2-ch04-q-125",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 162"
+    },
+    "reviewStatus": "draft",
+    "prompt": "From how far away can an electronically operated shutdown device on some high-pressure tanks be activated?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "15 feet (4.6 m)"
+      },
+      {
+        "id": "b",
+        "text": "1 mile (1.6 km)"
+      },
+      {
+        "id": "c",
+        "text": "1,500 feet (460 m)"
+      },
+      {
+        "id": "d",
+        "text": "150 feet (46 m)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Some tanks have an electronic shutdown that can be activated 150 feet from the vehicle."
+  },
+  {
+    "id": "ff2-ch04-q-126",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "OSHA defines a pressurized vessel as one that operates above what pressure?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1 psig"
+      },
+      {
+        "id": "b",
+        "text": "150 psig"
+      },
+      {
+        "id": "c",
+        "text": "15 psig (approximately 105 kPa)"
+      },
+      {
+        "id": "d",
+        "text": "1,500 psig"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "OSHA defines a pressurized vessel as operating above 15 pounds per square inch gauge."
+  },
+  {
+    "id": "ff2-ch04-q-127",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "At industrial pressure vessel emergencies, whose help should responders obtain?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The media"
+      },
+      {
+        "id": "b",
+        "text": "Passing motorists"
+      },
+      {
+        "id": "c",
+        "text": "Facility maintenance personnel"
+      },
+      {
+        "id": "d",
+        "text": "The insurance company"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Responders should not isolate pressure vessel operations without specific training; get facility maintenance help."
+  },
+  {
+    "id": "ff2-ch04-q-128",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is one of the simplest ways to contain a leak in pressure containers?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Patching it with duct tape"
+      },
+      {
+        "id": "b",
+        "text": "Spraying foam on it"
+      },
+      {
+        "id": "c",
+        "text": "Cutting the line"
+      },
+      {
+        "id": "d",
+        "text": "Closing a valve"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Closing a valve can be one of the simplest ways to contain a leak."
+  },
+  {
+    "id": "ff2-ch04-q-129",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why can closing valves in a pumping system be dangerous without full knowledge of the system?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Valves never work"
+      },
+      {
+        "id": "b",
+        "text": "It is illegal"
+      },
+      {
+        "id": "c",
+        "text": "It can have a devastating effect, since pumping systems are complex and valves are often unmarked"
+      },
+      {
+        "id": "d",
+        "text": "It always causes a BLEVE"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Closing valves without knowing the whole system can be devastating; coordinate with facility personnel."
+  },
+  {
+    "id": "ff2-ch04-q-130",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the shutoff for utility gas located?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the roof"
+      },
+      {
+        "id": "b",
+        "text": "Inside the furnace"
+      },
+      {
+        "id": "c",
+        "text": "An inline valve on the owner supply side of the meter"
+      },
+      {
+        "id": "d",
+        "text": "At the street light"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "The utility gas shutoff is an inline valve on the supply side of the meter, between distribution and meter."
+  },
+  {
+    "id": "ff2-ch04-q-131",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 163"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where is the shutoff for an LPG tank supply to a house located?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "On the tank itself, ahead of the distribution system"
+      },
+      {
+        "id": "b",
+        "text": "At the meter on the house"
+      },
+      {
+        "id": "c",
+        "text": "Inside the kitchen"
+      },
+      {
+        "id": "d",
+        "text": "At the street"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "The LPG shutoff is located on the tank itself ahead of the distribution system."
+  },
+  {
+    "id": "ff2-ch04-q-132",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How do you close a gas utility valve that uses a tang?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turn the tang 90 degrees to the pipe with a spanner or pipe wrench"
+      },
+      {
+        "id": "b",
+        "text": "Turn it a full 360 degrees"
+      },
+      {
+        "id": "c",
+        "text": "Pull it out of the valve"
+      },
+      {
+        "id": "d",
+        "text": "Push it in like a button"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "When open, the tang is in line with the pipe; turn it 90 degrees to close."
+  },
+  {
+    "id": "ff2-ch04-q-133",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should be done when the gas has been shut off?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Turn it back on after an hour"
+      },
+      {
+        "id": "b",
+        "text": "Leave without telling anyone"
+      },
+      {
+        "id": "c",
+        "text": "Call the media"
+      },
+      {
+        "id": "d",
+        "text": "Contact the local utility company"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Contact the local utility company when gas has been shut off or a natural gas emergency occurs."
+  },
+  {
+    "id": "ff2-ch04-q-134",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which valve type has no open/closed marking, unlike a post indicator valve?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Butterfly valves"
+      },
+      {
+        "id": "b",
+        "text": "Post indicator valves"
+      },
+      {
+        "id": "c",
+        "text": "Tang valves with signs"
+      },
+      {
+        "id": "d",
+        "text": "Hydrant gate valves with flags"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "PIVs show open or closed; some types, such as butterfly valves, have no marking."
+  },
+  {
+    "id": "ff2-ch04-q-135",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For a BLEVE to occur, what must be true of the liquid when the container fails?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It must be frozen"
+      },
+      {
+        "id": "b",
+        "text": "It must be below its flash point"
+      },
+      {
+        "id": "c",
+        "text": "It must be water"
+      },
+      {
+        "id": "d",
+        "text": "It must be above its boiling point at standard temperature and pressure"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "The liquid or liquefied gas must be above its boiling point at standard conditions when the container fails."
+  },
+  {
+    "id": "ff2-ch04-q-136",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the most common cause of a BLEVE?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Cold weather"
+      },
+      {
+        "id": "b",
+        "text": "Flames contacting the tank shell above the liquid level when insufficient water is applied"
+      },
+      {
+        "id": "c",
+        "text": "A tank being too full of water"
+      },
+      {
+        "id": "d",
+        "text": "Sunlight on a painted tank"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "The most common cause is flame impingement above the liquid level with insufficient cooling water."
+  },
+  {
+    "id": "ff2-ch04-q-137",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which type of breach is associated with BLEVEs?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Small pinhole leaks"
+      },
+      {
+        "id": "b",
+        "text": "Runaway cracking"
+      },
+      {
+        "id": "c",
+        "text": "Loose caps"
+      },
+      {
+        "id": "d",
+        "text": "Slow drips"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Runaway cracking is associated with BLEVEs; PRD releases and damaged fittings are most common."
+  },
+  {
+    "id": "ff2-ch04-q-138",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What does a whistling pressure relief device (PRD) indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The tank is empty"
+      },
+      {
+        "id": "b",
+        "text": "The tank is safe"
+      },
+      {
+        "id": "c",
+        "text": "It is active, letting gas exit to relieve pressure"
+      },
+      {
+        "id": "d",
+        "text": "The fire is out"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Active PRDs whistle; the valve relieves pressure, but the tank is what fails."
+  },
+  {
+    "id": "ff2-ch04-q-139",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 164"
+    },
+    "reviewStatus": "draft",
+    "prompt": "As fire weakens a pressure tank, what happens?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Pressure falls and integrity rises"
+      },
+      {
+        "id": "b",
+        "text": "Nothing changes"
+      },
+      {
+        "id": "c",
+        "text": "The tank becomes stronger"
+      },
+      {
+        "id": "d",
+        "text": "Pressure rises and structural integrity falls"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "As fire weakens the tank, its chance of failure increases: pressure rises and integrity falls."
+  },
+  {
+    "id": "ff2-ch04-q-140",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Should firefighters assume relief valves are enough to relieve excess pressure under severe fire conditions?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "No; ruptures of both large and small vessels have caused firefighter fatalities"
+      },
+      {
+        "id": "c",
+        "text": "Yes, for small tanks only"
+      },
+      {
+        "id": "d",
+        "text": "Yes, if the valve is whistling"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Do not assume relief valves are sufficient; vessel ruptures have killed firefighters."
+  },
+  {
+    "id": "ff2-ch04-q-141",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Where should water be applied on a pressurized liquid fuel tank exposed to fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only to the bottom of the tank"
+      },
+      {
+        "id": "b",
+        "text": "To the upper portions of the tank, preferably from unattended master streams"
+      },
+      {
+        "id": "c",
+        "text": "Only to the relief valve"
+      },
+      {
+        "id": "d",
+        "text": "Directly into the leak"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Apply water to the upper portions so it runs down all sides, preferably with unattended master streams."
+  },
+  {
+    "id": "ff2-ch04-q-142",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What should you do if you hear a rising sound from venting safety devices or see the tank discolor?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Move closer to cool it"
+      },
+      {
+        "id": "b",
+        "text": "Shut off the water"
+      },
+      {
+        "id": "c",
+        "text": "Open the relief valve"
+      },
+      {
+        "id": "d",
+        "text": "Leave the area immediately"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Leave immediately if you hear a rising sound from venting devices or see tank discoloration."
+  },
+  {
+    "id": "ff2-ch04-q-143",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How long should firefighters keep flooding the outside of a fire-exposed container?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only until the flames darken"
+      },
+      {
+        "id": "b",
+        "text": "For five minutes"
+      },
+      {
+        "id": "c",
+        "text": "Only while the relief valve is whistling"
+      },
+      {
+        "id": "d",
+        "text": "Until well after the fire is out"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Continue flooding containers with large quantities of water until well after the fire is out."
+  },
+  {
+    "id": "ff2-ch04-q-144",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "For crew protection when advancing to shut off gas control valves, how many lines are preferred?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "One line with no backup"
+      },
+      {
+        "id": "b",
+        "text": "Two lines with a backup line"
+      },
+      {
+        "id": "c",
+        "text": "Only a master stream"
+      },
+      {
+        "id": "d",
+        "text": "No lines; just walk in"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "One line can protect a crew, but two lines with a backup are preferred."
+  },
+  {
+    "id": "ff2-ch04-q-145",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How should streams be applied to pressure vessels exposed to flame impingement?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Fog streams from close range at the bottom"
+      },
+      {
+        "id": "b",
+        "text": "Foam only, from handlines"
+      },
+      {
+        "id": "c",
+        "text": "Solid streams from maximum effective reach, from unstaffed master stream devices, along the top of the vessel"
+      },
+      {
+        "id": "d",
+        "text": "No water until the relief valve closes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Apply solid streams from max reach with unstaffed masters along the top so water runs down both sides."
+  },
+  {
+    "id": "ff2-ch04-q-146",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 4.2, what is the minimum time to tank failure for a 1,060 gallon (4 000 L) tank?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "4 minutes"
+      },
+      {
+        "id": "b",
+        "text": "7 minutes"
+      },
+      {
+        "id": "c",
+        "text": "5 minutes"
+      },
+      {
+        "id": "d",
+        "text": "30 minutes"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Table 4.2 lists 4 minutes for 110 gal, 5 minutes for 1,060 gal, and 7 minutes for 11,100 gal."
+  },
+  {
+    "id": "ff2-ch04-q-147",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 4.2, what is the safe attack distance for an 11,100 gallon (40 000 L) tank?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1,000 feet (310 m)"
+      },
+      {
+        "id": "b",
+        "text": "300 feet (90 m)"
+      },
+      {
+        "id": "c",
+        "text": "460 feet (140 m)"
+      },
+      {
+        "id": "d",
+        "text": "100 feet (30 m)"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Table 4.2 lists safe attack distances of 300 ft, 460 ft, and 1,000 ft by tank size."
+  },
+  {
+    "id": "ff2-ch04-q-148",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 165"
+    },
+    "reviewStatus": "draft",
+    "prompt": "According to Table 4.2, what waterflow is necessary to attack a fire involving a 110 gallon (400 L) tank?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "50 gpm (190 L/min)"
+      },
+      {
+        "id": "b",
+        "text": "160 gpm (600 L/min)"
+      },
+      {
+        "id": "c",
+        "text": "510 gpm (1 940 L/min)"
+      },
+      {
+        "id": "d",
+        "text": "1,000 gpm"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Table 4.2 lists 50 gpm for 110 gal, 160 gpm for 1,060 gal, and 510 gpm for 11,100 gal."
+  },
+  {
+    "id": "ff2-ch04-q-149",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When a fire-involved pressurized storage tank ruptures, where do metal fragments fly?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Only toward the ends of the tank"
+      },
+      {
+        "id": "b",
+        "text": "Only straight up"
+      },
+      {
+        "id": "c",
+        "text": "Only downwind"
+      },
+      {
+        "id": "d",
+        "text": "In all directions"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Research shows fragments fly in all directions when a tank ruptures."
+  },
+  {
+    "id": "ff2-ch04-q-150",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If firefighters must approach a burning tank to make repairs or shut off fuel, what protects them?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "A salvage cover held in front"
+      },
+      {
+        "id": "b",
+        "text": "Running quickly"
+      },
+      {
+        "id": "c",
+        "text": "An aerial ladder"
+      },
+      {
+        "id": "d",
+        "text": "A hoseline advanced with a wide protective fog pattern, plus a separate backup supply"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Advance a hoseline with a wide fog pattern and use a separate pump and water source for a backup line."
+  },
+  {
+    "id": "ff2-ch04-q-151",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When should safe havens be identified at a pressurized tank fire?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "After the tank ruptures"
+      },
+      {
+        "id": "b",
+        "text": "Before firefighters engage the fire"
+      },
+      {
+        "id": "c",
+        "text": "Only if the IC asks later"
+      },
+      {
+        "id": "d",
+        "text": "Never"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Because of explosion debris, safe havens must be identified before engaging; otherwise evacuate."
+  },
+  {
+    "id": "ff2-ch04-q-152",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "How does natural gas compare to air?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "It is heavier than air"
+      },
+      {
+        "id": "b",
+        "text": "It is lighter than air"
+      },
+      {
+        "id": "c",
+        "text": "It weighs the same"
+      },
+      {
+        "id": "d",
+        "text": "It is a liquid at room temperature"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "Natural gas is lighter than air; underground leaks can travel far and lose their odorant."
+  },
+  {
+    "id": "ff2-ch04-q-153",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Why might a natural gas leak traveling underground become odorless?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Natural gas never has an odor"
+      },
+      {
+        "id": "b",
+        "text": "Cold weather removes it"
+      },
+      {
+        "id": "c",
+        "text": "The soil can scrub out the ethyl mercaptan"
+      },
+      {
+        "id": "d",
+        "text": "The gas company removes it"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Leaks in underground piping can travel long distances and the mercaptan can be scrubbed out."
+  },
+  {
+    "id": "ff2-ch04-q-154",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What is the usual pressure in residential natural gas distribution piping?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Above 1,000 psi"
+      },
+      {
+        "id": "b",
+        "text": "Exactly 250 psi always"
+      },
+      {
+        "id": "c",
+        "text": "Below 1 psi"
+      },
+      {
+        "id": "d",
+        "text": "Below 50 psi (350 kPa)"
+      }
+    ],
+    "answerId": "d",
+    "explanation": "Pipeline pressure is up to 1,000 psi; residential distribution is usually below 50 psi."
+  },
+  {
+    "id": "ff2-ch04-q-155",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What usually causes most CNG and LPG incidents involving underground pipes?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Excavation equipment damaging the pipes"
+      },
+      {
+        "id": "b",
+        "text": "Lightning strikes"
+      },
+      {
+        "id": "c",
+        "text": "Earthquakes"
+      },
+      {
+        "id": "d",
+        "text": "Squirrels"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Excavation equipment damaging underground pipes generally causes most of these incidents."
+  },
+  {
+    "id": "ff2-ch04-q-156",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If gas is burning from a broken gas pipe, what should firefighters do?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Not extinguish the flame, but protect exposures"
+      },
+      {
+        "id": "b",
+        "text": "Extinguish it immediately with foam"
+      },
+      {
+        "id": "c",
+        "text": "Cover it with dirt"
+      },
+      {
+        "id": "d",
+        "text": "Cut the pipe"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "If gas is burning from a broken pipe, do not extinguish it; protect exposures and contact the utility."
+  },
+  {
+    "id": "ff2-ch04-q-157",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 166"
+    },
+    "reviewStatus": "draft",
+    "prompt": "When might letting a fire burn until the fuel is consumed be the best course of action?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "When extinguishing would place firefighters at undue risk or products of combustion pose fewer hazards than the leak"
+      },
+      {
+        "id": "b",
+        "text": "Whenever the IC is tired"
+      },
+      {
+        "id": "c",
+        "text": "Always at gas fires"
+      },
+      {
+        "id": "d",
+        "text": "Never"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Sometimes protecting exposures and letting the fuel burn off is the safest, best tactic."
+  },
+  {
+    "id": "ff2-ch04-q-158",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 167"
+    },
+    "reviewStatus": "draft",
+    "prompt": "Which three considerations does Figure 4.19 list for fire control at flammable/combustible liquid incidents?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Vapors, ignition sources, and extinguishment"
+      },
+      {
+        "id": "b",
+        "text": "Weather, traffic, and media"
+      },
+      {
+        "id": "c",
+        "text": "Water, foam, and dry chemical"
+      },
+      {
+        "id": "d",
+        "text": "Command, staging, and rehab"
+      }
+    ],
+    "answerId": "a",
+    "explanation": "Figure 4.19 lists vapors, ignition sources, and extinguishment as fire control considerations."
+  },
+  {
+    "id": "ff2-ch04-q-159",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 167"
+    },
+    "reviewStatus": "draft",
+    "prompt": "What may it mean if the sound of gas escaping a relief valve gets louder?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The tank is cooling down"
+      },
+      {
+        "id": "b",
+        "text": "The vessel is overheating and rupture is imminent"
+      },
+      {
+        "id": "c",
+        "text": "The fire is nearly out"
+      },
+      {
+        "id": "d",
+        "text": "The valve is closing"
+      }
+    ],
+    "answerId": "b",
+    "explanation": "A louder relief valve may mean overheating and imminent rupture; reach a safe distance immediately."
+  },
+  {
+    "id": "ff2-ch04-q-160",
+    "kind": "multipleChoice",
+    "readingId": "ifsta-eff2-8e-ch04",
+    "sourceRef": {
+      "sourceId": "ifsta-eff2-8e",
+      "unit": 4,
+      "pages": "p. 167"
+    },
+    "reviewStatus": "draft",
+    "prompt": "If a relief valve is opening at faster intervals, what does it indicate?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "The tank is empty"
+      },
+      {
+        "id": "b",
+        "text": "The tank is safe"
+      },
+      {
+        "id": "c",
+        "text": "The tank is overheating and pressure is increasing rapidly"
+      },
+      {
+        "id": "d",
+        "text": "The fire is under control"
+      }
+    ],
+    "answerId": "c",
+    "explanation": "Faster opening intervals mean the tank is overheating and pressure is rising rapidly."
   }
 ]

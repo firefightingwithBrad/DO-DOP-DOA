@@ -4749,4 +4749,2570 @@ handbook. Fix wording in `src/content/practice/drafts/`, then approve with
     - **When other forced ventilation is unavailable, or to clear a room after the fire is controlled** (answer)
   - Why: Hydraulic ventilation uses a spray stream to draw smoke out an opening when other methods are unavailable.
   - Remember it: No fan? Fog the smoke out the window.
+- [ ] `ff1-ch12-q-52` Question (p. 532)
+  - For vertical ventilation to work, where must a horizontal inlet opening be?
+    - Nowhere; none is needed
+    - **At or below the level of the fire** (answer)
+    - On the opposite building
+    - Above the roof opening
+  - Why: Vertical ventilation needs a horizontal inlet at or below the fire level so fresh air can flow in.
+  - Remember it: Air in low, smoke out high.
+- [ ] `ff1-ch12-q-53` Question (p. 532)
+  - Which is a disadvantage of hydraulic ventilation?
+    - It needs fans
+    - It cannot remove smoke
+    - It requires a roof opening
+    - **The nozzle crew must stay in the heated, hazardous atmosphere, and it can deplete water supply** (answer)
+  - Why: Hydraulic ventilation keeps firefighters in the contaminated area and uses water, which matters with water shuttles.
+  - Remember it: Fog vent costs water and keeps you in the smoke.
+- [ ] `ff1-ch12-q-54` Question (p. 533)
+  - When cutting a roof opening, how should firefighters position themselves relative to the wind?
+    - Facing into the wind
+    - **With the wind at their back or side** (answer)
+    - It doesn't matter
+    - Downwind of the opening
+  - Why: Work with the wind at your back or side for protection from heat, smoke and embers.
+  - Remember it: Wind at your back keeps smoke off your face.
+- [ ] `ff1-ch12-q-55` Question (p. 533)
+  - Where should power tools be started before roof work?
+    - **On the ground, then shut off before hoisting or carrying them up** (answer)
+    - On the ladder
+    - On the roof at the cut
+    - Inside the building
+  - Why: Start power tools on the ground to make sure they work, then shut them off before hoisting or carrying them to the roof.
+  - Remember it: Test on the ground, carry it off.
+- [ ] `ff1-ch12-q-56` Question (p. 534)
+  - How far should ground ladders extend above a roof edge for roof access?
+    - One rung
+    - **At least three rungs** (answer)
+    - Even with the edge
+    - Ten feet
+  - Why: Ground ladders should extend at least three rungs above the roof edge or parapet and be secured.
+  - Remember it: Three rungs above the edge.
+- [ ] `ff1-ch12-q-57` Question (p. 534)
+  - Where should firefighters walk on a roof before and after ventilating?
+    - In the center of spans
+    - Wherever is shortest
+    - On skylights
+    - **Along load-bearing walls and the strongest points of the roof** (answer)
+  - Why: Walk along load-bearing walls and strong points whenever possible.
+  - Remember it: Walk the walls, not the middle.
+- [ ] `ff1-ch12-q-58` Question (p. 534)
+  - What does sounding a roof tell you, and what can it not tell you?
+    - **Whether the sheathing feels solid; nothing about the structural members beneath** (answer)
+    - The trusses' condition
+    - The roof's age
+    - The fire's exact location
+  - Why: Sounding gives information about the sheathing only, not about the trusses or supports below.
+  - Remember it: Sounding checks the skin, not the bones.
+- [ ] `ff1-ch12-q-59` Question (p. 535)
+  - Which roofs cannot be reliably sounded?
+    - Plywood roofs
+    - Flat roofs only
+    - Metal roofs only
+    - **Tile or slate roofs, or roofs with several layers of composition shingles** (answer)
+  - Why: Multiple shingle layers can sound solid when supports are damaged, and tile or slate cannot be sounded.
+  - Remember it: Layers and tile lie to your tool.
+- [ ] `ff1-ch12-q-60` Question (p. 536)
+  - How many means of egress should a roof ventilation team have?
+    - None
+    - One
+    - Three minimum
+    - **Two** (answer)
+  - Why: The team leader ensures there are two means of egress from the roof.
+  - Remember it: Two ways off, always.
+- [ ] `ff1-ch12-q-61` Question (p. 536)
+  - What is a kerf cut?
+    - A large ventilation hole
+    - A trench cut
+    - A ceiling pull
+    - **A quick inspection cut the width of the saw blade** (answer)
+  - Why: A kerf cut is the easiest, fastest inspection cut; flames from it mean leave the area.
+  - Remember it: Kerf = one blade-wide peek.
+- [ ] `ff1-ch12-q-62` Question (p. 536)
+  - What should the team do if flames come through a kerf cut?
+    - **Leave the area and do not proceed with ventilation cuts** (answer)
+    - Spray water in
+    - Enlarge the hole
+    - Sound the roof again
+  - Why: Flames through the kerf cut mean leave the area and don't proceed.
+  - Remember it: Fire in the kerf: get off the roof.
+- [ ] `ff1-ch12-q-63` Question (p. 536)
+  - How is a triangle inspection cut made?
+    - Two parallel cuts
+    - **Three overlapping cuts forming a triangle** (answer)
+    - A circle
+    - One long cut
+  - Why: Three overlapping cuts make a triangle that gives a better view than a kerf.
+  - Remember it: Three cuts, three sides, better view.
+- [ ] `ff1-ch12-q-64` Question (p. 537)
+  - Which is the most common ventilation opening on a flat roof?
+    - Kerf
+    - Triangle
+    - Trench
+    - **Square or rectangular opening** (answer)
+  - Why: Square or rectangular openings are most common on flat roofs.
+  - Remember it: Flat roof, square hole.
+- [ ] `ff1-ch12-q-65` Question (p. 537)
+  - What cut is used when a truss runs through the middle of the opening?
+    - Triangle cut
+    - Trench cut
+    - Kerf cut
+    - **Louver cut** (answer)
+  - Why: A louver cut is used when the truss is in the middle of the opening.
+  - Remember it: Truss in the middle? Louver it.
+- [ ] `ff1-ch12-q-66` Question (p. 537)
+  - Where is the ventilation opening cut on a shingle-covered pitched roof?
+    - **A few inches below the peak on the downwind side** (answer)
+    - On the upwind side
+    - At the center of the slope
+    - At the eaves
+  - Why: Cut a few inches below the peak on the downwind side, working from a roof ladder or aerial.
+  - Remember it: Near the top, downwind side.
+- [ ] `ff1-ch12-q-67` Question (p. 538)
+  - Why should firefighters avoid stepping on skylights?
+    - They are alarmed
+    - They are hot
+    - **They may not support a firefighter's weight** (answer)
+    - They are slippery
+  - Why: Skylights may not support a firefighter's weight; when in doubt, assume they won't.
+  - Remember it: Skylights are holes with lids.
+- [ ] `ff1-ch12-q-68` Question (p. 538)
+  - What is the purpose of a trench cut?
+    - **Create a defensible line ahead of the fire's spread** (answer)
+    - Access the attic for search
+    - Inspect the roof
+    - Drain water
+  - Why: A trench (strip) cut makes a defensible line ahead of the fire where streams can stop it.
+  - Remember it: Trench = firebreak in the roof.
+- [ ] `ff1-ch12-q-69` Question (p. 539)
+  - How wide should a trench cut be?
+    - 1 ft
+    - The width of a saw blade
+    - **4 ft (1.2 m) or more, extending the width of the building** (answer)
+    - 10 ft
+  - Why: A trench cut should be 4 ft (1.2 m) or more wide and run the width of the building.
+  - Remember it: Four feet wide, wall to wall.
+- [ ] `ff1-ch12-q-70` Question (p. 539)
+  - Which is a disadvantage of a trench cut?
+    - It is quick
+    - It needs no coordination
+    - **It can place firefighters in a dangerous position ahead of the fire** (answer)
+    - It only works in small buildings
+  - Why: Trench cuts can put firefighters ahead of the fire, are labor intensive, and can spread fire if done wrong.
+  - Remember it: Trench work = working in the fire's path.
+- [ ] `ff1-ch12-q-71` Question (p. 540)
+  - Why are basement fires especially dangerous to ventilate?
+    - **They are likely ventilation-limited and can create a flow path through the floors above** (answer)
+    - Smoke stays in the basement
+    - They are small
+    - Basements have sprinklers
+  - Why: Basement fires tend to be ventilation-limited; uncoordinated ventilation can create flow paths that trap firefighters above.
+  - Remember it: Basement fire waits for air, then climbs.
+- [ ] `ff1-ch12-q-72` Question (p. 540)
+  - Which basement type is most likely to produce a flashover from oxygen supply limits?
+    - One with doors
+    - **One with no exterior access** (answer)
+    - One with full exterior access
+    - One with large windows
+  - Why: Basements with no exterior access are least likely to flash over due to limited oxygen, but those with access can change fast.
+  - Remember it: No outside access = starved fire.
+- [ ] `ff1-ch12-q-73` Question (p. 541)
+  - How can a basement fire be attacked before ventilation in a windowless basement?
+    - **Piercing nozzle driven through the floor** (answer)
+    - Opening the roof
+    - Trench cut
+    - Fog into the stairs
+  - Why: A piercing nozzle can be driven into place to reduce risk before ventilation.
+  - Remember it: Pierce first, then vent.
+- [ ] `ff1-ch12-q-74` Question (p. 542)
+  - Why should firefighters use caution at a basement stairwell?
+    - It is narrow
+    - **Heat from the fire will travel up the stairwell** (answer)
+    - It is dark
+    - It has no railing
+  - Why: Heat and smoke rise through the stairwell toward firefighters entering it.
+  - Remember it: Stairs are a chimney.
+- [ ] `ff1-ch12-q-75` Question (p. 543)
+  - What is the stack effect in high-rise buildings?
+    - Cooling of smoke
+    - Smoke falling down shafts
+    - Stacking hose
+    - **An upward draft through shafts that spreads smoke and hinders evacuation and ventilation** (answer)
+  - Why: Vertical openings create an upward draft (stack effect), spreading smoke and complicating ventilation.
+  - Remember it: Tall building = chimney: smoke rides the draft up.
+- [ ] `ff1-ch12-q-76` Question (p. 543)
+  - What happens when heated smoke in a high-rise cools to the temperature of the surrounding air?
+    - **It stops rising, spreads horizontally and stratifies** (answer)
+    - It falls to the ground floor
+    - It ignites
+    - It disappears
+  - Why: When smoke cools to ambient temperature it stops rising and stratifies in layers below the top floor.
+  - Remember it: Cooled smoke stalls and spreads sideways.
+- [ ] `ff1-ch12-q-77` Question (p. 543)
+  - How are windowless buildings usually ventilated?
+    - They can't be ventilated
+    - **Mechanical ventilation, often with HVAC systems controlled properly** (answer)
+    - Natural ventilation
+    - Hydraulic only
+  - Why: Windowless buildings usually require mechanical ventilation; HVAC may help if designed for it or controlled manually.
+  - Remember it: No windows, use machines.
+## Chapter 13
+
+- [ ] `ff1-ch13-q-01` Question (p. 564)
+  - What does supply hose do?
+    - Carries water from the pump to the nozzle
+    - **Carries water from a hydrant or other source to the pumping apparatus** (answer)
+    - Feeds sprinkler heads
+    - Drafts water from a lake only
+  - Why: Supply hose moves water from the source, such as a hydrant, to the pumper.
+  - Remember it: Supply hose supplies the pump.
+- [ ] `ff1-ch13-q-02` Question (p. 564)
+  - How is fire hose size identified?
+    - By its outside diameter
+    - By its length
+    - By its jacket color
+    - **By its internal diameter** (answer)
+  - Why: Hose size refers to the internal diameter, which must not be less than the labeled size.
+  - Remember it: Size is measured inside the hose.
+- [ ] `ff1-ch13-q-03` Question (p. 564)
+  - What section lengths is fire hose commonly cut to in North America?
+    - 25 or 75 ft
+    - 10 ft
+    - **50 or 100 ft (15 or 30 m)** (answer)
+    - 200 ft
+  - Why: Hose is commonly cut into 50 or 100 ft (15 or 30 m) lengths, with 50 ft the most common.
+  - Remember it: Fifty-foot sections are standard.
+- [ ] `ff1-ch13-q-04` Question (p. 566)
+  - Why should soft-sleeve intake hose not be used for drafting?
+    - It is too heavy
+    - It has no couplings
+    - It is too short
+    - **It collapses under the vacuum of drafting** (answer)
+  - Why: Soft-sleeve hose connects the pumper to a pressurized source and is not designed for drafting.
+  - Remember it: Soft sleeve goes soft under suction.
+- [ ] `ff1-ch13-q-05` Question (p. 566)
+  - What does a hard-suction hose marked "FOR VACUUM USE ONLY" indicate?
+    - It may be used on hydrants
+    - **It must not be used on a pressurized hydrant** (answer)
+    - It is for supply lines
+    - It is out of service
+  - Why: Hose labeled for vacuum use only is for drafting and must not be connected to a pressurized hydrant.
+  - Remember it: Vacuum only = drafting only.
+- [ ] `ff1-ch13-q-06` Question (p. 567)
+  - On a threaded hose coupling, where are the male threads?
+    - Nowhere
+    - **On the exterior of the coupling** (answer)
+    - On both ends
+    - Inside the swivel
+  - Why: Male threads are on the outside; female threads are on the inside of the swivel.
+  - Remember it: Male threads show on the outside.
+- [ ] `ff1-ch13-q-07` Question (p. 567)
+  - What is the Higbee cut?
+    - A cut in the hose jacket
+    - A gasket
+    - A type of roof cut
+    - **A flattened end of the first thread that prevents cross-threading** (answer)
+  - Why: The Higbee cut is a blunt start to the thread that prevents cross-threading; a notch on the lug marks it.
+  - Remember it: Higbee helps the threads begin straight.
+- [ ] `ff1-ch13-q-08` Question (p. 567)
+  - What is the purpose of the Higbee indicator?
+    - Shows hose size
+    - **A notch on the coupling's exterior that marks where the Higbee cut begins** (answer)
+    - Marks the male end
+    - Shows test date
+  - Why: The Higbee indicator notch lines up couplings so the threads start correctly.
+  - Remember it: Line up the notches, thread it right.
+- [ ] `ff1-ch13-q-09` Question (p. 567)
+  - What happens if the gasket is missing from a female coupling?
+    - The coupling will not thread
+    - Pressure increases
+    - Nothing
+    - **The connection will leak** (answer)
+  - Why: The gasket in the female coupling seals the connection; without it the coupling leaks.
+  - Remember it: No gasket, leaky coupling.
+- [ ] `ff1-ch13-q-10` Question (p. 568)
+  - Why can overtightening a threaded coupling with spanner wrenches be a problem?
+    - It cross-threads hose
+    - **It can damage the gasket** (answer)
+    - It voids testing
+    - It shortens hose
+  - Why: Couplings are tightened hand-tight; overtightening can damage the gasket.
+  - Remember it: Hand-tight; wrenches crush gaskets.
+- [ ] `ff1-ch13-q-100` Question (p. 625)
+  - Which is a disadvantage of fog streams?
+    - **Shorter reach, more affected by wind, and can push air into the fire if used incorrectly** (answer)
+    - Long reach
+    - Too little surface area
+    - They can't cool gases
+  - Why: Fog streams have shorter reach, are wind-affected and can disturb thermal layering or push air into the fire.
+  - Remember it: Fog: wide but short, can push the fire.
+- [ ] `ff1-ch13-q-101` Question (p. 625)
+  - What is a straight stream?
+    - A broken stream
+    - **A semisolid stream produced by a fog nozzle** (answer)
+    - A master stream
+    - A solid stream from a smooth bore
+  - Why: A straight stream is a semisolid pattern from a fog nozzle, similar to a solid stream.
+  - Remember it: Straight stream is fog nozzle's solid.
+- [ ] `ff1-ch13-q-102` Question (p. 626)
+  - Which four factors limit the reach of a hose stream?
+    - Heat, smoke, light and sound
+    - Size, color, length and weight
+    - Pump, hose, nozzle and agent
+    - **Gravity, velocity loss, air friction (drag) and wind** (answer)
+  - Why: Gravity, velocity loss, air friction and wind limit reach.
+  - Remember it: Gravity, Velocity, Drag, Wind.
+- [ ] `ff1-ch13-q-103` Question (p. 627)
+  - Which is the minimum number of firefighters needed for any attack line during interior structural operations?
+    - **Two** (answer)
+    - One
+    - Four
+    - Three
+  - Why: Two firefighters are the minimum for handling attack lines during interior operations.
+  - Remember it: Interior line: two minimum.
+- [ ] `ff1-ch13-q-104` Question (p. 627)
+  - Where does the backup firefighter position on a small hoseline?
+    - On the other side
+    - Ahead of the nozzle
+    - At the pump
+    - **About 3 ft (1 m) behind the nozzle operator** (answer)
+  - Why: The backup is about 3 ft behind the nozzle operator, holding the hose against the waist.
+  - Remember it: Backup three feet back.
+- [ ] `ff1-ch13-q-105` Question (p. 628)
+  - How does the reaction of a fog nozzle change from straight stream to wide fog?
+    - **It decreases as the pattern widens** (answer)
+    - It disappears
+    - It increases
+    - It stays the same
+  - Why: Reaction is highest on straight stream and decreases as the pattern widens.
+  - Remember it: Wider fog, less push.
+- [ ] `ff1-ch13-q-106` Question (p. 629)
+  - Why should master streams be aimed to enter an opening at an upward angle?
+    - **So the stream deflects off the ceiling and rains down on the fire** (answer)
+    - To avoid windows
+    - To reach the roof
+    - To save water
+  - Why: An upward angle deflects the stream off the ceiling so droplets rain down on the fire.
+  - Remember it: Aim up, let it rain down.
+- [ ] `ff1-ch13-q-107` Question (p. 630)
+  - Why is added water weight from master streams a concern?
+    - It ruins the pump
+    - **It increases the potential for structural collapse** (answer)
+    - It freezes
+    - It cools too fast
+  - Why: Water accumulating in a structure adds weight and increases collapse potential.
+  - Remember it: Tons of water, weaker building.
+- [ ] `ff1-ch13-q-108` Question (p. 630)
+  - What is the minimum flow of a master stream device?
+    - **350 gpm (1,400 L/min)** (answer)
+    - 500 gpm
+    - 1,000 gpm
+    - 150 gpm
+  - Why: Master stream devices flow a minimum of 350 gpm.
+  - Remember it: Master starts at 350.
+- [ ] `ff1-ch13-q-11` Question (p. 569)
+  - Why are rocker lugs rounded?
+    - To hold gaskets
+    - **So they don't catch on objects when hose is dragged** (answer)
+    - For heavier hose
+    - To look better
+  - Why: Rocker lugs are rounded to keep couplings from snagging; one scalloped lug serves as the Higbee indicator.
+  - Remember it: Round lugs roll past snags.
+- [ ] `ff1-ch13-q-12` Question (p. 570)
+  - How is a Storz coupling connected?
+    - Clamped with a strap
+    - Threaded clockwise several turns
+    - Pushed straight on
+    - **Matched and turned about one-third of a turn** (answer)
+  - Why: Storz (sexless) couplings connect with a partial turn, about one-third of a turn.
+  - Remember it: Storz: snap and a third turn.
+- [ ] `ff1-ch13-q-13` Question (p. 570)
+  - Which is an advantage of nonthreaded couplings?
+    - They need double-male adapters
+    - **They connect quickly and cannot cross-thread** (answer)
+    - They never need adapters at hydrants
+    - They never leak
+  - Why: Nonthreaded couplings are quick to connect, can't cross-thread and need no double-male or double-female adapters.
+  - Remember it: No threads, no cross-threading.
+- [ ] `ff1-ch13-q-14` Question (p. 570)
+  - Which is a disadvantage of nonthreaded couplings?
+    - They are slower
+    - They need gaskets on both sides
+    - They only fit small hose
+    - **They can uncouple suddenly if not fully connected** (answer)
+  - Why: An incomplete connection can uncouple under pressure; hydrants often need adapters and debris can give a false seal.
+  - Remember it: Half-locked Storz can let go.
+- [ ] `ff1-ch13-q-15` Question (p. 571)
+  - How often must fire hose be service-tested under NFPA 1962?
+    - **Before first use and at least annually** (answer)
+    - Every five years
+    - Only after damage
+    - Monthly
+  - Why: Hose is service-tested before being placed in service and at least annually.
+  - Remember it: Test new, test yearly.
+- [ ] `ff1-ch13-q-16` Question (p. 571)
+  - How should woven-jacket hose with oil on it be cleaned?
+    - Gasoline
+    - Bleach
+    - Solvent
+    - **Mild soap or detergent and water, scrubbed** (answer)
+  - Why: Oil is removed with mild soap or detergent and scrubbing, then rinsed with clear water.
+  - Remember it: Soap for oil, never solvent.
+- [ ] `ff1-ch13-q-17` Question (p. 572)
+  - Which hose must be thoroughly dried before being reloaded?
+    - Hard intake hose
+    - Rubber booster hose
+    - Synthetic jacket hose
+    - **Woven-jacket hose with natural fibers** (answer)
+  - Why: Natural-fiber woven-jacket hose must be dried to prevent mildew; rubber and synthetic types can be reloaded wet.
+  - Remember it: Natural fiber + damp = mildew.
+- [ ] `ff1-ch13-q-18` Question (p. 574)
+  - Why should hose be stored out of direct sunlight?
+    - It warms the water
+    - It is required for testing
+    - It fades the color
+    - **UV light damages hose** (answer)
+  - Why: Ultraviolet light damages fire hose, so store it away from direct sunlight.
+  - Remember it: Sun rots hose.
+- [ ] `ff1-ch13-q-19` Question (p. 574)
+  - When rolling hose for storage, where is the male coupling?
+    - It doesn't matter
+    - Outside the roll
+    - Removed
+    - **Inside the roll, protecting its threads** (answer)
+  - Why: Hose is rolled with the male end inside to protect its threads.
+  - Remember it: Male inside, threads safe.
+- [ ] `ff1-ch13-q-20` Question (p. 575)
+  - How can mechanical damage from water hammer be prevented?
+    - Use smaller hose
+    - Shut valves quickly
+    - **Open and close nozzles, valves and hydrants slowly** (answer)
+    - Pump at maximum pressure
+  - Why: Opening and closing valves slowly prevents water hammer that can damage hose and equipment.
+  - Remember it: Slow on, slow off.
+- [ ] `ff1-ch13-q-21` Question (p. 575)
+  - What does a chafing block protect against?
+    - **Abrasion from vibration against hard surfaces** (answer)
+    - Chemicals
+    - Freezing
+    - Heat
+  - Why: Chafing blocks protect hose from abrasion caused by vibration, especially near pumpers.
+  - Remember it: Block the rub.
+- [ ] `ff1-ch13-q-22` Question (p. 576)
+  - Which is a form of thermal damage to fire hose?
+    - Mildew
+    - Corrosion of couplings
+    - Acid
+    - **Charring, melting or dehydration of the lining** (answer)
+  - Why: Excessive heat can char or melt the jacket and dry out the lining.
+  - Remember it: Heat chars and dries hose.
+- [ ] `ff1-ch13-q-23` Question (p. 577)
+  - How can mildew damage be prevented on hose that hasn't been used?
+    - Spray it with oil
+    - Never unload it
+    - **Reload it periodically, folding at different points** (answer)
+    - Store it wet
+  - Why: Hose not unloaded for a long time should be reloaded and folded at different points.
+  - Remember it: Refold to fight mildew and creases.
+- [ ] `ff1-ch13-q-24` Question (p. 577)
+  - How far from the curb or gutter should hose be placed to avoid chemical damage?
+    - 10 ft
+    - It doesn't matter
+    - **2 to 4 ft (0.6 to 1.2 m)** (answer)
+    - Directly in the gutter
+  - Why: Lay hose 2 to 4 ft away from curbs and gutters, where chemicals collect.
+  - Remember it: Keep hose out of the gutter.
+- [ ] `ff1-ch13-q-25` Question (p. 577)
+  - What should be used to clean hose exposed to acid?
+    - Gasoline
+    - Vinegar
+    - Bleach
+    - **Baking soda (bicarbonate of soda) and water** (answer)
+  - Why: Scrub with a mixture of bicarbonate of soda and water to neutralize acid.
+  - Remember it: Baking soda beats acid.
+- [ ] `ff1-ch13-q-26` Question (p. 578)
+  - Why is hanging hose in a drying tower too long harmful?
+    - It changes color
+    - It stretches
+    - **It can weaken the lining where the hose bends over the peg** (answer)
+    - It freezes
+  - Why: Hose left too long can weaken at the fold over the peg.
+  - Remember it: Long hang = weak spot at the peg.
+- [ ] `ff1-ch13-q-27` Question (p. 579)
+  - Where does a straight roll begin?
+    - In the middle
+    - At either end
+    - **At the male coupling, rolling toward the female** (answer)
+    - At the female coupling
+  - Why: A straight roll starts at the male end so the male threads are protected inside.
+  - Remember it: Start at the male, end at the female.
+- [ ] `ff1-ch13-q-28` Question (p. 579)
+  - What is an advantage of the donut roll?
+    - It is the slowest
+    - It protects only the male
+    - It needs two people
+    - **Couplings are protected and both are accessible, and it rolls out with fewer twists** (answer)
+  - Why: The donut roll gives access to both couplings and deploys quickly with fewer twists.
+  - Remember it: Donut: both ends handy.
+- [ ] `ff1-ch13-q-29` Question (p. 580)
+  - Which hose size works best for the twin donut roll?
+    - 5 in
+    - 2.5 in
+    - **1.5 or 1.75 in** (answer)
+    - 3 in
+  - Why: The twin donut roll works best on 1.5 or 1.75 in hose and is compact for carrying.
+  - Remember it: Twin donut for small lines.
+- [ ] `ff1-ch13-q-30` Question (p. 580)
+  - What minimum amount of supply hose does NFPA 1900 require on a pumper?
+    - **800 ft (240 m) of 2.5 in or larger** (answer)
+    - 1,000 ft of LDH
+    - 200 ft
+    - 400 ft of 1.5 in
+  - Why: NFPA 1900 requires at least 800 ft of 2.5 in or larger supply hose and 400 ft of attack hose.
+  - Remember it: 800 supply, 400 attack.
+- [ ] `ff1-ch13-q-31` Question (p. 580)
+  - Why do hose beds have slats?
+    - **To allow air circulation and prevent mildew** (answer)
+    - To hold couplings
+    - To mark lengths
+    - To save weight
+  - Why: Slats let air circulate through the hose load to prevent mildew.
+  - Remember it: Slats let hose breathe.
+- [ ] `ff1-ch13-q-32` Question (p. 581)
+  - What are the three most common supply hose loads?
+    - Skid, reverse and forward
+    - **Flat, accordion and combination** (answer)
+    - Straight, donut and twin donut
+    - Minuteman, triple layer and horseshoe
+  - Why: The flat, accordion and combination loads are the most common supply loads.
+  - Remember it: Supply loads: Flat, Accordion, Combination.
+- [ ] `ff1-ch13-q-33` Question (p. 582)
+  - Which is a disadvantage of the horseshoe load?
+    - It never wears
+    - It is best for LDH
+    - It is too flat
+    - **Hose lays out in a wavy, snakelike pattern** (answer)
+  - Why: Horseshoe loads lay out wavy, are hard to shoulder-carry and are not used for LDH.
+  - Remember it: Horseshoe hose snakes.
+- [ ] `ff1-ch13-q-34` Question (p. 583)
+  - What is a Dutchman in a hose load?
+    - A double-female adapter
+    - A hose strap
+    - **A short fold or reverse bend that changes a coupling's position** (answer)
+    - A type of nozzle
+  - Why: A Dutchman is a short fold that moves a coupling so it won't flip over or sit at a bend.
+  - Remember it: Dutchman moves the coupling.
+- [ ] `ff1-ch13-q-35` Question (p. 584)
+  - How tightly should hose be loaded?
+    - Bunched at the front
+    - **Loosely enough to slide a gloved hand between folds** (answer)
+    - Wet
+    - As tight as possible
+  - Why: Hose should not be packed so tight that a gloved hand can't fit between folds.
+  - Remember it: Gloved hand between folds.
+- [ ] `ff1-ch13-q-36` Question (p. 584)
+  - Which load is easiest to load and best suited for LDH?
+    - Accordion
+    - **Flat load** (answer)
+    - Minuteman
+    - Horseshoe
+  - Why: The flat load is easiest, suits any supply hose and is best for LDH.
+  - Remember it: LDH lies flat.
+- [ ] `ff1-ch13-q-37` Question (p. 585)
+  - What is a feature of the accordion load?
+    - Hose is preconnected
+    - Hose is rolled
+    - **Hose lies on edge in adjacent folds that are easy to shoulder-carry** (answer)
+    - Hose lies flat
+  - Why: In the accordion load hose stands on edge in adjacent folds, easy to pick up for a shoulder carry.
+  - Remember it: Accordion folds stand on edge.
+- [ ] `ff1-ch13-q-38` Question (p. 585)
+  - How is a combination load connected between beds?
+    - **With a double-female adapter** (answer)
+    - With a reducer
+    - With a wye
+    - It isn't connected
+  - Why: A combination load in a split bed allows forward and reverse lays, connected with a double-female adapter.
+  - Remember it: Two beds, double-female joins them.
+- [ ] `ff1-ch13-q-39` Question (p. 586)
+  - How long are preconnected attack lines typically?
+    - **50 to 250 ft (15 to 75 m)** (answer)
+    - 10 to 50 ft
+    - 1,000 ft
+    - 300 to 500 ft
+  - Why: Preconnects are typically 50 to 250 ft and connected to a discharge.
+  - Remember it: Preconnects: 50-250 feet.
+- [ ] `ff1-ch13-q-40` Question (p. 587)
+  - What does "clearing the bed" mean?
+    - **Fully pulling the preconnect from the bed before it is charged** (answer)
+    - Checking couplings
+    - Washing the bed
+    - Removing all hose
+  - Why: The whole preconnect should be pulled clear of the bed before charging.
+  - Remember it: Pull it all before the water comes.
+- [ ] `ff1-ch13-q-41` Question (p. 588)
+  - Which preconnect load is designed for one firefighter to pull?
+    - **Triple layer load** (answer)
+    - Combination
+    - Accordion
+    - Horseshoe
+  - Why: The triple layer load is folded into three layers and can be pulled by one person.
+  - Remember it: Triple layer = one-person pull.
+- [ ] `ff1-ch13-q-42` Question (p. 588)
+  - What is a drawback of the minuteman load?
+    - It can't be shoulder carried
+    - It is too slow
+    - It drags hose on the ground
+    - **It can be awkward with SCBA and may collapse if in a single stack** (answer)
+  - Why: The minuteman is carried on the shoulder but can be awkward with SCBA and may collapse if loaded as a single stack.
+  - Remember it: Minuteman sits on the shoulder, clumsy with SCBA.
+- [ ] `ff1-ch13-q-43` Question (p. 588)
+  - Why are booster lines not appropriate for interior or vehicle fires?
+    - **They don't provide enough water volume** (answer)
+    - They freeze
+    - They are too long
+    - They are too heavy
+  - Why: Booster lines lack the flow needed for interior or vehicle fires.
+  - Remember it: Booster = too little water for the big ones.
+- [ ] `ff1-ch13-q-44` Question (p. 589)
+  - How do hose diameter and length affect friction loss?
+    - Only length matters
+    - Larger and shorter = more loss
+    - **Smaller diameter and longer lay = more friction loss** (answer)
+    - They have no effect
+  - Why: Friction loss rises with smaller hose and longer lays.
+  - Remember it: Skinny and long = big friction.
+- [ ] `ff1-ch13-q-45` Question (p. 590)
+  - Which action reduces friction loss?
+    - **Using larger hose or parallel lines and removing kinks** (answer)
+    - Adding adapters
+    - Sharp bends
+    - Using longer lines
+  - Why: Larger hose, parallel lines and fewer kinks reduce friction loss.
+  - Remember it: Bigger, straighter, fewer fittings.
+- [ ] `ff1-ch13-q-46` Question (p. 590)
+  - What is the effect of a nozzle positioned above the pump?
+    - Pressure gain
+    - No effect
+    - More flow
+    - **Pressure loss** (answer)
+  - Why: Elevation above the pump causes a pressure loss; below the pump, a gain.
+  - Remember it: Uphill loses pressure.
+- [ ] `ff1-ch13-q-47` Question (p. 591)
+  - Which water source is the most dependable?
+    - Rain
+    - **Fire hydrants** (answer)
+    - Swimming pools
+    - Ponds
+  - Why: Hydrants are typically the most dependable water source.
+  - Remember it: Hydrant = most reliable.
+- [ ] `ff1-ch13-q-48` Question (p. 592)
+  - What is a dry-barrel hydrant designed for?
+    - Sprinklers
+    - Drafting
+    - **Climates with freezing weather; the valve is below the frost line and the barrel drains** (answer)
+    - Warm climates
+  - Why: Dry-barrel hydrants keep water below the frost line and drain after use.
+  - Remember it: Dry barrel stays dry so it won't freeze.
+- [ ] `ff1-ch13-q-49` Question (p. 592)
+  - What is the large outlet on a hydrant called?
+    - Siamese
+    - Stem
+    - **Steamer or pumper outlet** (answer)
+    - Gate
+  - Why: The large pumper outlet nozzle (steamer connection) is 4 or 4.5 in.
+  - Remember it: Big outlet = steamer.
+- [ ] `ff1-ch13-q-50` Question (p. 593)
+  - What feature distinguishes a wet-barrel hydrant?
+    - It is for drafting
+    - **Water is in the barrel at all times and each outlet has its own valve** (answer)
+    - It's always dry
+    - It needs a pump
+  - Why: Wet-barrel hydrants hold water at all times and have a valve at each outlet.
+  - Remember it: Wet barrel: water always, valve per outlet.
+- [ ] `ff1-ch13-q-51` Question (p. 593)
+  - What is a dry hydrant used for?
+    - Sprinklers
+    - Pressurized supply
+    - Storage
+    - **Drafting from a static source** (answer)
+  - Why: Dry hydrants are nonpressurized pipes used for drafting from static sources.
+  - Remember it: Dry hydrant = drafting point.
+- [ ] `ff1-ch13-q-52` Question (p. 593)
+  - Water bubbling around the base of a fully opened dry-barrel hydrant indicates what?
+    - Freezing
+    - **A broken component; report it** (answer)
+    - Normal operation
+    - Low pressure
+  - Why: Bubbling at the base suggests a broken component that should be reported.
+  - Remember it: Bubbles at the base = broken part.
+- [ ] `ff1-ch13-q-53` Question (p. 594)
+  - Which tool has a pentagonal opening for operating hydrant stems?
+    - Rubber mallet
+    - Gate valve
+    - Spanner wrench
+    - **Hydrant wrench** (answer)
+  - Why: The hydrant wrench has a pentagonal head to fit the operating nut.
+  - Remember it: Five sides fit the hydrant nut.
+- [ ] `ff1-ch13-q-54` Question (p. 594)
+  - What does a four-way hydrant valve allow?
+    - Drafting
+    - **A second pumper to boost pressure without interrupting flow** (answer)
+    - Hydrant to be shut
+    - Foam
+  - Why: A hydrant valve allows the supply line to be charged first and later boosted by a pumper without stopping water.
+  - Remember it: Four-way: boost later, no interruption.
+- [ ] `ff1-ch13-q-55` Question (p. 595)
+  - Where should a hose clamp be placed on a supply line?
+    - Inside the pumper
+    - At the nozzle
+    - **At least 20 ft (6 m) behind the apparatus, about 5 ft (1.5 m) from a coupling on the supply side** (answer)
+    - At the coupling
+  - Why: Clamp at least 20 ft behind the apparatus and about 5 ft from a coupling on the supply side.
+  - Remember it: Twenty back, five from the coupling.
+- [ ] `ff1-ch13-q-56` Question (p. 595)
+  - Why should a firefighter stand to one side when applying a hose clamp?
+    - **The handle can snap open** (answer)
+    - To see better
+    - It's quieter
+    - For balance only
+  - Why: Stand to the side; the handle may suddenly snap.
+  - Remember it: Clamp handles snap.
+- [ ] `ff1-ch13-q-57` Question (p. 596)
+  - Why should a dry-barrel hydrant be fully opened?
+    - To prevent freezing in summer
+    - To save time
+    - **A partly open valve leaves the drain open and can erode the soil** (answer)
+    - To check pressure
+  - Why: Fully open, the drain closes; partly open, water escapes through the drain and erodes the soil.
+  - Remember it: All the way open, or it drains underground.
+- [ ] `ff1-ch13-q-58` Question (p. 596)
+  - How can you check that a dry-barrel hydrant is draining?
+    - **Place your palm over the discharge and feel for a vacuum** (answer)
+    - Look at the cap
+    - Tap it
+    - Listen for water
+  - Why: Placing a palm over the outlet should produce a slight vacuum as the barrel drains.
+  - Remember it: Palm on the outlet feels the suck.
+- [ ] `ff1-ch13-q-59` Question (p. 598)
+  - Why is a strainer placed on the drafting end of hard-suction hose?
+    - **To keep debris out of the pump** (answer)
+    - To measure depth
+    - To float the hose
+    - To increase flow
+  - Why: Intake strainers keep debris from entering the pump.
+  - Remember it: Strainer keeps junk out.
+- [ ] `ff1-ch13-q-60` Question (p. 598)
+  - What are the two types of portable water tanks?
+    - Plastic and glass
+    - Pressurized and vacuum
+    - **Square folding metal-frame tanks and round self-supporting floating-collar tanks** (answer)
+    - Fixed and mobile
+  - Why: Portable tanks include square folding metal-frame and round self-supporting floating-collar types.
+  - Remember it: Square frame or round collar.
+- [ ] `ff1-ch13-q-61` Question (p. 599)
+  - What is a jet siphon used for?
+    - Filling hydrants
+    - Drafting
+    - Foam
+    - **Transferring water between portable tanks** (answer)
+  - Why: A jet siphon connected to a 1.5 in discharge moves water between portable tanks.
+  - Remember it: Jet siphon moves tank to tank.
+- [ ] `ff1-ch13-q-62` Question (p. 600)
+  - What is the purpose of hose bridges or ramps?
+    - Hold hose up to ladders
+    - **Protect hose from vehicles driving over it** (answer)
+    - Drain hose
+    - Store hose
+  - Why: Hose bridges and ramps prevent vehicles from compressing and damaging hose.
+  - Remember it: Bridges let trucks cross the hose.
+- [ ] `ff1-ch13-q-63` Question (p. 602)
+  - When is a ball valve open?
+    - When the ball faces up
+    - Always
+    - **When the handle is in line with the hose** (answer)
+    - When the handle is at right angles to the hose
+  - Why: Ball valves are open when the handle is in line with the hose and closed when at right angles.
+  - Remember it: Handle in line = water on.
+- [ ] `ff1-ch13-q-64` Question (p. 602)
+  - What does a clapper valve do?
+    - Controls nozzle pattern
+    - **Allows water to flow in one direction only** (answer)
+    - Divides a line
+    - Lowers pressure
+  - Why: Clapper valves in siamese appliances and FDCs allow flow one direction and prevent backflow.
+  - Remember it: Clapper swings one way.
+- [ ] `ff1-ch13-q-65` Question (p. 602)
+  - What does a wye appliance do?
+    - **Divides one hoseline into two or more lines** (answer)
+    - Adapts threads
+    - Boosts pressure
+    - Combines lines into one
+  - Why: A wye divides a single line into multiple lines.
+  - Remember it: Y splits into two arms.
+- [ ] `ff1-ch13-q-66` Question (p. 602)
+  - What does a siamese appliance do?
+    - Divides one line into two
+    - Strains debris
+    - Shuts off water
+    - **Combines two or more hoselines into one** (answer)
+  - Why: A siamese combines multiple lines into one, usually with two female inlets and one male outlet.
+  - Remember it: Siamese twins join together.
+- [ ] `ff1-ch13-q-67` Question (p. 603)
+  - What is a water thief?
+    - A broken hydrant
+    - **A wye with an added larger outlet, used to tap water from a supply line** (answer)
+    - A hose clamp
+    - A cellar nozzle
+  - Why: The water thief is like a wye with a larger outlet, letting crews take water from a large line.
+  - Remember it: Water thief steals from the main line.
+- [ ] `ff1-ch13-q-68` Question (p. 603)
+  - What is the difference between an adapter and a reducer?
+    - A reducer increases size
+    - **An adapter connects couplings of the same diameter but different thread types; a reducer connects a smaller line to a larger one** (answer)
+    - An adapter divides flow
+    - They are the same
+  - Why: Adapters join same-size couplings with different threads; reducers join different sizes.
+  - Remember it: Adapter fixes threads; reducer changes size.
+- [ ] `ff1-ch13-q-69` Question (p. 603)
+  - In a forward lay, which way is hose laid?
+    - **From the water source toward the incident** (answer)
+    - Uphill only
+    - Around the building
+    - From the fire to the water source
+  - Why: A forward lay goes from the water source toward the fire.
+  - Remember it: Forward: hydrant to fire.
+- [ ] `ff1-ch13-q-70` Question (p. 604)
+  - What is the main advantage of a forward lay?
+    - It needs no hydrant
+    - It uses less hose
+    - **The pumper stays at the fire scene with its equipment** (answer)
+    - It's fastest for drafting
+  - Why: With a forward lay, the pumper remains at the scene where its hose and tools are available.
+  - Remember it: Forward lay keeps the truck at the fire.
+- [ ] `ff1-ch13-q-71` Question (p. 606)
+  - In a reverse lay, which direction is hose laid?
+    - Hydrant to fire
+    - Along the street
+    - **From the incident to the water source** (answer)
+    - Toward exposures
+  - Why: A reverse lay goes from the fire back to the water source.
+  - Remember it: Reverse: fire to hydrant.
+- [ ] `ff1-ch13-q-72` Question (p. 606)
+  - Which is a disadvantage of a reverse lay?
+    - It is slow to supply water
+    - It needs no pumper
+    - **It delays initial fire attack while tools and attack hose are removed** (answer)
+    - It requires drafting
+  - Why: Crews must remove tools and attack hose before the pumper goes to the water source, delaying attack.
+  - Remember it: Reverse lay = slower first water.
+- [ ] `ff1-ch13-q-73` Question (p. 608)
+  - Why is it unsafe to enter a burning building with an uncharged hoseline?
+    - It's heavier
+    - It kinks less
+    - **An uncharged line provides no protection if conditions worsen** (answer)
+    - It's against code
+  - Why: Charged lines are required to enter burning buildings; uncharged lines offer no protection.
+  - Remember it: No water in the line, no shield.
+- [ ] `ff1-ch13-q-74` Question (p. 608)
+  - Before entering a structure with a hoseline, why open the nozzle fully?
+    - To scare the fire
+    - To cool the doorway
+    - To test pressure only
+    - **To bleed air from the line and check adequate flow** (answer)
+  - Why: Opening the nozzle bleeds air and confirms adequate water flow.
+  - Remember it: Bleed the air, check the flow.
+- [ ] `ff1-ch13-q-75` Question (p. 609)
+  - How should an uncharged hoseline be laid when advancing up a stairway?
+    - Across the landing
+    - **Against the outside wall, keeping stairs clear** (answer)
+    - Over the railing only
+    - Down the center
+  - Why: Lay hose against the outside wall to keep stairs clear and avoid kinks.
+  - Remember it: Hose hugs the outside wall.
+- [ ] `ff1-ch13-q-76` Question (p. 610)
+  - Where should firefighters connect to a standpipe in a multistory building?
+    - On the fire floor always
+    - **One floor below the fire floor (or on the fire floor if in an enclosed stairway)** (answer)
+    - Two floors above
+    - At the ground floor only
+  - Why: Crews normally connect one floor below the fire floor.
+  - Remember it: Hook up one floor below the fire.
+- [ ] `ff1-ch13-q-77` Question (p. 611)
+  - At what building height do most codes require standpipes?
+    - Two stories
+    - **Three stories and higher** (answer)
+    - Ten stories
+    - Only high-rises over 75 ft
+  - Why: Building codes generally require standpipes in structures three stories and higher.
+  - Remember it: Three stories, standpipe required.
+- [ ] `ff1-ch13-q-78` Question (p. 612)
+  - How many firefighters should be on each section of a ladder when advancing hose up it?
+    - Any number
+    - Three
+    - **Only one person per section** (answer)
+    - Two per section
+  - Why: Only one person is allowed on each section to avoid overloading the ladder.
+  - Remember it: One firefighter per fly.
+- [ ] `ff1-ch13-q-79` Question (p. 614)
+  - How does a smooth bore nozzle's pattern differ from a fog nozzle's?
+    - Fog makes only solid streams
+    - **Smooth bore makes a solid stream; fog makes fog or straight streams** (answer)
+    - They are identical
+    - Smooth bore makes fog
+  - Why: Smooth bore nozzles produce solid streams; adjustable fog nozzles produce fog or straight streams.
+  - Remember it: Smooth = solid; fog = spray.
+- [ ] `ff1-ch13-q-80` Question (p. 614)
+  - Which is a reason water is an effective extinguishing agent?
+    - It's expensive
+    - It is toxic
+    - It's flammable
+    - **It has greater heat-absorbing capacity than most other agents** (answer)
+  - Why: Water is available, inexpensive and absorbs large amounts of heat, especially converting to steam.
+  - Remember it: Water soaks up heat.
+- [ ] `ff1-ch13-q-81` Question (p. 615)
+  - About how much does water expand when it turns to steam at 212°F (100°C)?
+    - **1,700 times** (answer)
+    - 5,000 times
+    - 100 times
+    - 10 times
+  - Why: Water expands about 1,700 times when converted to steam.
+  - Remember it: One drop, 1,700 drops of steam.
+- [ ] `ff1-ch13-q-82` Question (p. 615)
+  - Why does a fog pattern absorb heat faster than a solid stream?
+    - It flows more
+    - **Smaller droplets expose more surface area** (answer)
+    - It's hotter
+    - It's denser
+  - Why: Breaking water into droplets increases surface area, so it absorbs heat and becomes steam faster.
+  - Remember it: More surface, faster cooling.
+- [ ] `ff1-ch13-q-83` Question (p. 616)
+  - What nozzle pressure is typically used for smooth bore handlines?
+    - 150 psi
+    - 100 psi
+    - 80 psi
+    - **50 psi (350 kPa)** (answer)
+  - Why: Smooth bore handlines are usually operated at 50 psi; master streams at 80 psi.
+  - Remember it: Smooth bore handline: 50.
+- [ ] `ff1-ch13-q-84` Question (p. 616)
+  - What is a disadvantage of smooth bore nozzles?
+    - They need high pressure
+    - They clog easily
+    - They can't be used with foam
+    - **They can't produce different patterns and hoselines may kink due to low pressure** (answer)
+  - Why: Smooth bores can't change patterns and the lower pressure can let hose kink.
+  - Remember it: One pattern, low pressure, kinky hose.
+- [ ] `ff1-ch13-q-85` Question (p. 618)
+  - What does a constant pressure (automatic) fog nozzle do?
+    - Lets the operator set gpm manually
+    - **Keeps pressure constant through a range of discharge rates** (answer)
+    - Keeps flow constant at all patterns
+    - Only flows 50 gpm
+  - Why: Automatic nozzles adjust the flow to maintain a relatively constant nozzle pressure.
+  - Remember it: Automatic holds the pressure steady.
+- [ ] `ff1-ch13-q-86` Question (p. 618)
+  - What does a constant gallonage fog nozzle do?
+    - Changes flow with pattern
+    - **Discharges a constant rate through all patterns at a designated pressure** (answer)
+    - Adjusts pressure automatically
+    - Only produces straight streams
+  - Why: A constant gallonage nozzle flows the same rate across all patterns at its designated pressure.
+  - Remember it: Constant gallonage: same gallons every pattern.
+- [ ] `ff1-ch13-q-87` Question (p. 618)
+  - Why should flow adjustments be made in small increments?
+    - **To avoid abrupt changes in nozzle reaction that can throw firefighters off balance** (answer)
+    - To save water
+    - To prevent freezing
+    - For the pump's sake only
+  - Why: Small changes prevent abrupt changes in reaction force.
+  - Remember it: Small turns, steady feet.
+- [ ] `ff1-ch13-q-88` Question (p. 619)
+  - At what pressure are most fog nozzles designed to operate?
+    - 50 psi
+    - 150 psi
+    - 200 psi
+    - **100 psi (700 kPa)** (answer)
+  - Why: Most fog nozzles operate at 100 psi; low-pressure versions operate at 75, 50 or 45 psi.
+  - Remember it: Fog: 100 psi.
+- [ ] `ff1-ch13-q-89` Question (p. 619)
+  - What is a piercing nozzle used for?
+    - **Penetrating walls, block or lightweight steel to reach concealed fires** (answer)
+    - Drafting
+    - Long-range streams
+    - Master streams
+  - Why: Piercing nozzles are driven through materials to spray water into concealed spaces.
+  - Remember it: Pierce the wall, spray inside.
+- [ ] `ff1-ch13-q-90` Question (p. 619)
+  - What does a cellar nozzle do?
+    - **Distributes water in a circular pattern through a hole into a cellar or attic** (answer)
+    - Drafts water
+    - Pierces floors
+    - Fights vehicle fires
+  - Why: A cellar nozzle's rotating head distributes water in a circular pattern from above.
+  - Remember it: Cellar nozzle spins in the hole.
+- [ ] `ff1-ch13-q-91` Question (p. 619)
+  - How often should nozzles be inspected?
+    - Never
+    - **After each use and at least annually** (answer)
+    - Monthly only
+    - Every five years
+  - Why: Nozzles are inspected after each use and at least annually.
+  - Remember it: Check after use, check yearly.
+- [ ] `ff1-ch13-q-92` Question (p. 620)
+  - How should nozzles be stored?
+    - Disassembled
+    - Wet
+    - With the bale open
+    - **With the control valve bale in the closed position** (answer)
+  - Why: Store nozzles with the bale closed; never drop or drag them.
+  - Remember it: Store it shut.
+- [ ] `ff1-ch13-q-93` Question (p. 621)
+  - What advantage does a slide valve have?
+    - **It does not cause turbulence** (answer)
+    - It's lighter
+    - It controls patterns
+    - It's cheaper
+  - Why: Slide valves let the operator control flow without causing turbulence.
+  - Remember it: Slide = smooth flow.
+- [ ] `ff1-ch13-q-94` Question (p. 621)
+  - Where are rotary control valves commonly found?
+    - Smooth bore nozzles
+    - **Rotary control fog nozzles, often in standpipe cabinets for occupant use** (answer)
+    - Master streams
+    - Cellar nozzles
+  - Why: Rotary control valves are found only on rotary control fog nozzles, common in occupant-use standpipe cabinets.
+  - Remember it: Twist the barrel, change the flow.
+- [ ] `ff1-ch13-q-95` Question (p. 622)
+  - What flow rate separates handline streams from master streams?
+    - **350 gpm (1,400 L/min)** (answer)
+    - 1,000 gpm
+    - 100 gpm
+    - 50 gpm
+  - Why: Handline streams are under 350 gpm; master streams are over 350 gpm.
+  - Remember it: 350 gpm is the line.
+- [ ] `ff1-ch13-q-96` Question (p. 622)
+  - What nozzle pressures are common for master streams?
+    - 5 psi
+    - 20-40 psi
+    - 150-200 psi
+    - **80-100 psi (560-700 kPa)** (answer)
+  - Why: Master stream nozzle pressures of 80 to 100 psi are common.
+  - Remember it: Master streams: 80-100.
+- [ ] `ff1-ch13-q-97` Question (p. 623)
+  - What four elements are needed for an effective hose stream?
+    - Water, foam, air and steam
+    - **Agent, pump, hose and nozzle** (answer)
+    - Pump, hydrant, ladder and nozzle
+    - Pressure, gravity, wind and heat
+  - Why: An effective stream needs an agent, a pump, hose and a nozzle.
+  - Remember it: Agent, Pump, Hose, Nozzle.
+- [ ] `ff1-ch13-q-98` Question (p. 624)
+  - Why must solid streams not be used on energized electrical equipment?
+    - They're weak
+    - They're too short
+    - **Solid streams can conduct electricity to the firefighter** (answer)
+    - They freeze
+  - Why: Do not use solid streams on energized electrical equipment.
+  - Remember it: Solid stream + live wire = shock.
+- [ ] `ff1-ch13-q-99` Question (p. 624)
+  - What is the breakover point of a solid stream?
+    - **Where it loses forward velocity and falls into spray** (answer)
+    - Where pressure is highest
+    - Where it hits the fire
+    - Where it starts
+  - Why: The breakover point is where the stream loses velocity and falls into showers.
+  - Remember it: Breakover = where it falls apart.
+## Chapter 14
+
+- [ ] `ff1-ch14-q-01` Question (p. 687)
+  - Which is the most common method of extinguishing fire?
+    - Chemical flame inhibition
+    - **Cooling with water (temperature reduction)** (answer)
+    - Oxygen exclusion
+    - Fuel removal
+  - Why: Reducing temperature by cooling with water is the most common extinguishing method.
+  - Remember it: Water cools: the go-to method.
+- [ ] `ff1-ch14-q-02` Question (p. 687)
+  - Cooling is the most effective method for which kind of fire?
+    - Flammable gas fires
+    - Electrical fires
+    - **Smoldering fires** (answer)
+    - Metal fires
+  - Why: Cooling with water is most effective on smoldering fires.
+  - Remember it: Smoldering? Cool it.
+- [ ] `ff1-ch14-q-03` Question (p. 688)
+  - Why does water have its greatest cooling effect when it vaporizes?
+    - Steam is cold
+    - **Vaporizing absorbs about five times more energy than heating water to its boiling point** (answer)
+    - It smothers the fire
+    - Steam is heavier
+  - Why: Water absorbs far more energy turning to steam than it does warming to boiling.
+  - Remember it: Steam conversion soaks up the most heat.
+- [ ] `ff1-ch14-q-04` Question (p. 688)
+  - Which is a benefit of cooling burning gases in the upper layer?
+    - Raises the neutral plane only
+    - Adds oxygen
+    - Increases pyrolysis
+    - **Reduces radiant heat and the potential for flashover** (answer)
+  - Why: Cooling the gas layer limits flaming, slows pyrolysis, reduces radiant heat and reduces flashover potential.
+  - Remember it: Cool the ceiling, calm the room.
+- [ ] `ff1-ch14-q-05` Question (p. 689)
+  - When might fire be allowed to burn rather than be extinguished?
+    - **When runoff from extinguishment would harm the environment** (answer)
+    - Never
+    - Only in winter
+    - Always for vehicles
+  - Why: Allowing a fire to burn can be the best option to protect the environment from contaminated runoff.
+  - Remember it: Sometimes burn beats runoff.
+- [ ] `ff1-ch14-q-06` Question (p. 689)
+  - Which is an example of fuel removal?
+    - Using dry chemical
+    - **Closing a valve that supplies a flammable gas** (answer)
+    - Applying a foam blanket
+    - Cooling with fog
+  - Why: Fuel is removed by stopping flow, closing valves, moving solid fuels or protecting exposures.
+  - Remember it: Shut the valve, starve the fire.
+- [ ] `ff1-ch14-q-07` Question (p. 689)
+  - Why is oxygen exclusion ineffective on materials such as ammonium nitrate?
+    - They are too cold
+    - **They are self-oxidizing and supply their own oxygen** (answer)
+    - They are liquids
+    - They are wet
+  - Why: Oxygen exclusion doesn't work on self-oxidizing materials.
+  - Remember it: Brings its own oxygen, smothering won't work.
+- [ ] `ff1-ch14-q-08` Question (p. 690)
+  - Why are chemical flame inhibitors not effective on smoldering fires?
+    - They need water
+    - **They interrupt the chemical chain reaction but provide no cooling** (answer)
+    - They are too cold
+    - They add fuel
+  - Why: Dry chemicals and halogenated agents stop flaming but don't cool smoldering fuel.
+  - Remember it: Inhibitors stop flames, not embers.
+- [ ] `ff1-ch14-q-09` Question (p. 691)
+  - Which observation shows that fire control efforts are working?
+    - Rising temperatures
+    - Increased flame
+    - **Smoke color changing from darker to lighter and reduced smoke volume** (answer)
+    - Darker, faster smoke
+  - Why: Signs include reduced flame, reduced smoke, lighter smoke color and lower temperature.
+  - Remember it: Lighter smoke, less fire.
+- [ ] `ff1-ch14-q-10` Question (p. 691)
+  - When advancing hose into a structure, where should firefighters be positioned to help move the line?
+    - **At each 90-degree turn** (answer)
+    - At the pump
+    - Outside only
+    - Only at the nozzle
+  - Why: A firefighter at each 90-degree turn helps advance hose.
+  - Remember it: Person at every corner.
+- [ ] `ff1-ch14-q-100` Question (p. 731)
+  - Why should units working near the fire line work from the burned side?
+    - **It provides a safe refuge and escape** (answer)
+    - It's faster
+    - It has more fuel
+    - It's cooler
+  - Why: Work from the burned side and always have an escape route.
+  - Remember it: Keep one foot in the black.
+- [ ] `ff1-ch14-q-101` Question (p. 732)
+  - Which is a nonfire hazard at ground cover fires?
+    - Elevators
+    - Standpipes
+    - Sprinklers
+    - **Electrified fences and downed power lines** (answer)
+  - Why: Hazards include unstable trees, animals, insects, temperature extremes, electrified fences and power lines.
+  - Remember it: Fences and wires bite too.
+- [ ] `ff1-ch14-q-102` Question (p. 732)
+  - What should you do if your hair stands on end during a lightning storm in an open field?
+    - Lie flat
+    - Run
+    - Stand under a tree
+    - **Drop to your knees and bend forward with hands on thighs; don't lie flat** (answer)
+  - Why: Crouch on your knees with hands on thighs; don't lie flat on the ground.
+  - Remember it: Hair up? Crouch down.
+- [ ] `ff1-ch14-q-11` Question (p. 692)
+  - What is the purpose of a transitional attack (resetting the fire)?
+    - **Exterior water application to change a ventilation-limited fire to a fuel-limited one before interior entry** (answer)
+    - Searching for victims
+    - Roof ventilation
+    - Overhaul
+  - Why: A transitional attack applies water from outside, usually through a window or door, to reset the fire before crews enter.
+  - Remember it: Hit it from outside, then go in.
+- [ ] `ff1-ch14-q-12` Question (p. 693)
+  - About how long should an exterior water application into a compartment typically take?
+    - Until all smoke stops
+    - 15 minutes
+    - **Less than 30 seconds** (answer)
+    - 5 minutes
+  - Why: Exterior application to cool the compartment should typically take less than 30 seconds.
+  - Remember it: Short burst: under 30 seconds.
+- [ ] `ff1-ch14-q-13` Question (p. 693)
+  - If in doubt, when should interior crews enter during an exterior attack?
+    - During the attack from the opposite side
+    - Immediately
+    - **Not until exterior water application ends** (answer)
+    - Before the attack begins
+  - Why: When in doubt, do not enter until exterior water application ends.
+  - Remember it: Doubt? Wait for the water to stop.
+- [ ] `ff1-ch14-q-14` Question (p. 694)
+  - What should the nozzle firefighter do just before entry?
+    - Close the nozzle tightly
+    - Turn off the PASS
+    - Remove the SCBA
+    - **Bleed air, open the nozzle fully to check flow, check pattern and remove kinks** (answer)
+  - Why: Bleed air, confirm flow and pattern, and make sure the line is kink free.
+  - Remember it: Bleed, check flow, check pattern, no kinks.
+- [ ] `ff1-ch14-q-15` Question (p. 695)
+  - Which fires should be extinguished before advancing into a structure?
+    - **Fires in the exit path, such as soffits, overhangs and entry points** (answer)
+    - Fires in the basement
+    - Only the main fire
+    - Fires on the roof
+  - Why: Fires that threaten the exit path, such as soffits, cornices and entry points, are knocked down before advancing.
+  - Remember it: Clear your way out before you go in.
+- [ ] `ff1-ch14-q-16` Question (p. 695)
+  - Fast air in at the bottom of a doorway and smoke out the top indicate what?
+    - The fire is out
+    - **An active, ventilation-controlled fire** (answer)
+    - Normal conditions
+    - A gas leak
+  - Why: Air rushing in low and smoke pushing out high indicate an active fire that the door opening is feeding.
+  - Remember it: Air in low, smoke out high = fire feeding.
+- [ ] `ff1-ch14-q-17` Question (p. 695)
+  - What should crews do on high, turbulent smoke with a low neutral plane at a doorway?
+    - Remove the door
+    - **Cool the gas layer, don't enter, and close the door or retreat if necessary** (answer)
+    - Open more windows
+    - Enter immediately
+  - Why: These are preflashover signs; cool the gases, control the door and retreat if needed.
+  - Remember it: Low, angry smoke: cool it and hold the door.
+- [ ] `ff1-ch14-q-18` Question (p. 696)
+  - According to UL research, what is true about attack position?
+    - **The "attack from the unburned side" rule does not apply; apply water as quickly as possible** (answer)
+    - Only attack from the roof
+    - Always attack from the unburned side
+    - Wait for ventilation first
+  - Why: UL found that water should be applied as quickly as possible; the unburned-side rule doesn't hold.
+  - Remember it: Fastest water wins, any side.
+- [ ] `ff1-ch14-q-19` Question (p. 696)
+  - How should crews use the wind during fire attack when possible?
+    - Attack into the wind
+    - Wait for calm
+    - Ignore it
+    - **Attack with the wind at their backs** (answer)
+  - Why: Attacking with the wind at your back reduces exposure to heat and smoke.
+  - Remember it: Wind behind you, not in your face.
+- [ ] `ff1-ch14-q-20` Question (p. 697)
+  - Why is the hot gas layer dangerous?
+    - **Smoke is fuel and can transition to rollover, flashover or a smoke explosion** (answer)
+    - It's just smoke
+    - It's cool
+    - It's oxygen
+  - Why: Smoke is fuel; the gas layer can ignite and radiate heat downward.
+  - Remember it: Smoke is fuel.
+- [ ] `ff1-ch14-q-21` Question (p. 697)
+  - How can a stream be redirected to cool the fire room from a safer distance?
+    - Use a fog pattern on the doorway
+    - Aim at the outside wall
+    - **Deflect it off a doorframe into the room** (answer)
+    - Spray the floor
+  - Why: Deflecting the stream off a doorframe lets crews cool the hot gas layer and fuel from a distance.
+  - Remember it: Bounce it off the frame.
+- [ ] `ff1-ch14-q-22` Question (p. 697)
+  - What is direct fire control?
+    - Ventilating
+    - Closing doors
+    - Spraying steam
+    - **A solid or straight stream applied directly onto the burning fuel** (answer)
+  - Why: Direct fire control applies water onto the burning fuels until extinguished.
+  - Remember it: Direct = water right on the fuel.
+- [ ] `ff1-ch14-q-23` Question (p. 698)
+  - Which tactic does NIOSH advise when fire may be in an overhead space?
+    - Wait outside only
+    - **Position the crew between the nearest exit and the concealed space** (answer)
+    - Stand under the opening
+    - Open the ceiling with no hoseline
+  - Why: Keep the crew between the exit and the concealed space, with charged lines ready, and don't let fire get over you.
+  - Remember it: Stay between the exit and the ceiling fire.
+- [ ] `ff1-ch14-q-24` Question (p. 698)
+  - What does indirect fire control do?
+    - Uses foam
+    - Applies water directly to fuel
+    - Removes fuel
+    - **Flows water into the fire area to create steam, then limits air flow to the compartment** (answer)
+  - Why: Indirect attack fills the compartment with steam, which cools the environment; it requires a compartment that can be closed off.
+  - Remember it: Steam the room, shut the door.
+- [ ] `ff1-ch14-q-25` Question (p. 698)
+  - When might indirect fire control be the only option?
+    - On vehicles only
+    - Always
+    - Never
+    - **When entry isn't possible due to limited water or staffing** (answer)
+  - Why: Indirect attack may be desirable when entry is not possible.
+  - Remember it: Can't go in? Go indirect.
+- [ ] `ff1-ch14-q-26` Question (p. 699)
+  - During indirect attack from an interior position, where should firefighters be?
+    - Inside the fire compartment
+    - **Outside the compartment, closing the door with a tool after flowing water** (answer)
+    - Upstairs
+    - On the roof
+  - Why: Firefighters stay out of the compartment, flow water into the hot gases, then close the door.
+  - Remember it: Flow, close, stay out.
+- [ ] `ff1-ch14-q-27` Question (p. 699)
+  - In older structures, where are standpipe connections often located?
+    - **In corridors or near open stairwells** (answer)
+    - In protected stairways
+    - On the roof
+    - In the basement only
+  - Why: Older standpipes may be in corridors or near open stairwells; modern ones are usually in protected stairways.
+  - Remember it: Old = hallways; new = stairwells.
+- [ ] `ff1-ch14-q-28` Question (p. 700)
+  - Why should elevators not be used to take crews to the fire floor?
+    - They lack lighting
+    - They're for civilians
+    - **Fire can damage elevator controls and strand firefighters or deposit them on the fire floor** (answer)
+    - They're slow
+  - Why: Elevators can malfunction and deliver crews into the fire; use them only to staging per SOPs, usually two floors below.
+  - Remember it: No elevator to the fire floor.
+- [ ] `ff1-ch14-q-29` Question (p. 700)
+  - Why should safe paths into a high-rise fire building be cordoned off?
+    - To slow traffic
+    - To keep the media out
+    - For parking
+    - **Falling glass and debris can injure firefighters and cut hoselines** (answer)
+  - Why: Glass and debris falling from above can injure personnel and damage hose.
+  - Remember it: Watch for falling glass.
+- [ ] `ff1-ch14-q-30` Question (p. 701)
+  - Which basement hazard can cause early collapse?
+    - Carpets
+    - **Exposed floor joists in unfinished basements and lightweight construction** (answer)
+    - Concrete walls
+    - Windows
+  - Why: Unfinished basements expose joists directly to fire, and lightweight construction can fail quickly.
+  - Remember it: Exposed joists fail first.
+- [ ] `ff1-ch14-q-31` Question (p. 701)
+  - What did UL tests find about floors over basement fires?
+    - Floors never collapse
+    - Sprinklers always held
+    - Decking burned through first
+    - **Supporting joists collapsed before the floor decking burned through** (answer)
+  - Why: Joists failed before the decking burned through, so crews above may get no warning.
+  - Remember it: Floor looks fine, joists are gone.
+- [ ] `ff1-ch14-q-32` Question (p. 701)
+  - Why is a thermal imager unreliable for judging floor integrity over a basement fire?
+    - **A TI will not always accurately assess structural integrity** (answer)
+    - It's too heavy
+    - It needs a ladder
+    - It shows only cold spots
+  - Why: A TI cannot always tell whether the floor system is structurally sound.
+  - Remember it: TI can't promise the floor will hold.
+- [ ] `ff1-ch14-q-33` Question (p. 702)
+  - Why is attacking a basement fire via the interior stairs dangerous?
+    - **The stairway acts like a chimney for heat, smoke and fire** (answer)
+    - It's dark
+    - Stairs are narrow
+    - It's slower
+  - Why: Interior stairs become a flow path and chimney, especially if the basement has exterior ventilation.
+  - Remember it: Basement stairs are a chimney.
+- [ ] `ff1-ch14-q-34` Question (p. 702)
+  - At what temperature can unprotected steel girders elongate and topple walls?
+    - **1,000°F (538°C) or more** (answer)
+    - 2,000°F only
+    - 212°F
+    - 500°F
+  - Why: Unprotected steel can elongate at temperatures of 1,000°F (538°C) or more.
+  - Remember it: Steel stretches at 1,000°F.
+- [ ] `ff1-ch14-q-35` Question (p. 703)
+  - What does interior exposure protection generally involve?
+    - **Closing doors between the fire and unaffected areas and using tactical ventilation** (answer)
+    - Applying foam to neighboring buildings
+    - Shutting off water
+    - Removing the roof
+  - Why: Interior exposure protection closes openings and uses ventilation or PPV to keep smoke out of uninvolved areas.
+  - Remember it: Inside: close doors, control air.
+- [ ] `ff1-ch14-q-36` Question (p. 703)
+  - What is the most likely approach to exterior exposure protection?
+    - **Applying water spray or foam to the exposure** (answer)
+    - Moving the fire
+    - Ventilating the exposure
+    - Turning off utilities
+  - Why: Applying water spray or foam keeps the exposed surface cool.
+  - Remember it: Wet the neighbor.
+- [ ] `ff1-ch14-q-37` Question (p. 704)
+  - What are most automatic sprinklers designed to do?
+    - Vent smoke
+    - **Control fire growth and prevent flashover (control mode)** (answer)
+    - Extinguish every fire
+    - Only sound alarms
+  - Why: Most sprinkler systems use control mode sprinklers to contain growth and prevent flashover.
+  - Remember it: Sprinklers hold the fire for you.
+- [ ] `ff1-ch14-q-38` Question (p. 704)
+  - What is one of the first priorities at a fire in a protected structure?
+    - Close all doors
+    - **Connect a pumper to the FDC** (answer)
+    - Ventilate the roof
+    - Shut off sprinklers
+  - Why: Connecting to the fire department connection supplements water supply and pressure to the system.
+  - Remember it: Feed the FDC first.
+- [ ] `ff1-ch14-q-39` Question (p. 704)
+  - When should a sprinkler system's main control valve be closed?
+    - Before entering
+    - On arrival
+    - **Only when the fire is under control and the IC orders it** (answer)
+    - Never
+  - Why: Closing the valve too early can let the fire grow rapidly.
+  - Remember it: Valve stays open until the fire is controlled.
+- [ ] `ff1-ch14-q-40` Question (p. 705)
+  - Why should a firefighter with a radio stay at a closed sprinkler control valve?
+    - To record times
+    - **To reopen it immediately if needed** (answer)
+    - To guard it from theft
+    - To drain the system
+  - Why: A firefighter stationed at the closed valve can reopen it if the fire rekindles.
+  - Remember it: Close it, then guard it.
+- [ ] `ff1-ch14-q-41` Question (p. 705)
+  - How does an OS&Y valve show it is open?
+    - **The threaded stem is visible beyond the yoke** (answer)
+    - A disk is perpendicular
+    - A light turns green
+    - A window reads OPEN
+  - Why: On an outside screw and yoke valve, the visible threaded stem means the valve is open.
+  - Remember it: Stem out = water out.
+- [ ] `ff1-ch14-q-42` Question (p. 705)
+  - How does a post indicator valve (PIV) show its status?
+    - A flag
+    - A disk
+    - Threaded stem
+    - **A window showing OPEN or SHUT** (answer)
+  - Why: A PIV has a window showing OPEN or SHUT.
+  - Remember it: PIV: read the window.
+- [ ] `ff1-ch14-q-43` Question (p. 705)
+  - On a PIVA, how is an open valve indicated?
+    - **The disk is perpendicular to the surrounding plate** (answer)
+    - The stem is visible
+    - The disk is aligned flat
+    - A window says OPEN
+  - Why: A PIVA's circular disk stands perpendicular when open and lies aligned when closed.
+  - Remember it: Disk standing up = open.
+- [ ] `ff1-ch14-q-44` Question (p. 706)
+  - Which tools stop water from a single activated sprinkler?
+    - **Sprinkler tongs, stoppers or wooden wedges** (answer)
+    - Pike poles
+    - Hose clamps
+    - Spanner wrenches
+  - Why: Sprinkler tongs, stoppers and wooden wedges stop flow from an open head.
+  - Remember it: Wedge the head.
+- [ ] `ff1-ch14-q-45` Question (p. 706)
+  - Who is responsible for turning utilities back on after a fire?
+    - **The utility provider** (answer)
+    - The homeowner only
+    - The IC
+    - The fire department
+  - Why: Utility providers decide when it's safe to reestablish service.
+  - Remember it: FD turns off; utility turns on.
+- [ ] `ff1-ch14-q-46` Question (p. 707)
+  - Where is the primary location for shutting off electrical power to a structure?
+    - **The electric meter** (answer)
+    - The breaker in the kitchen
+    - The attic
+    - The utility pole
+  - Why: The meter is the primary location for shutting off power.
+  - Remember it: Kill it at the meter.
+- [ ] `ff1-ch14-q-47` Question (p. 707)
+  - Why should power to an entire building not always be shut off immediately?
+    - It's slow
+    - **Elevators, air handling, fire pumps and lighting may be needed** (answer)
+    - It's illegal
+    - Utilities charge fees
+  - Why: Power may be needed for fire protection and building systems; shut it off only when ordered.
+  - Remember it: Keep the power that helps you.
+- [ ] `ff1-ch14-q-48` Question (p. 707)
+  - If lockout/tagout devices aren't available after shutting off power, what should be done?
+    - **Assign a firefighter with a portable radio to stand at the switch** (answer)
+    - Leave a note
+    - Tape the switch
+    - Nothing
+  - Why: A firefighter with a radio is assigned at the switch to prevent it from being turned back on.
+  - Remember it: No lock? Post a guard.
+- [ ] `ff1-ch14-q-49` Question (p. 708)
+  - When do solar panels generate electricity?
+    - Never after shutoff
+    - **Whenever there is any light source, natural or artificial** (answer)
+    - Only in full sun
+    - Only when connected
+  - Why: PV panels produce current whenever light reaches them, even moonlight or scene lighting.
+  - Remember it: Light on panel = power on.
+- [ ] `ff1-ch14-q-50` Question (p. 708)
+  - What minimum distance does UL research recommend when applying water to solar panel fires with a straight stream from an automatic nozzle?
+    - 100 ft
+    - 5 ft
+    - 50 ft
+    - **15 ft (5 m)** (answer)
+  - Why: Apply water from at least 15 ft with a straight stream (automatic nozzle) or 20 ft with a smooth bore.
+  - Remember it: Fifteen feet from the panels.
+- [ ] `ff1-ch14-q-51` Question (p. 709)
+  - What is thermal runaway in lithium-ion batteries?
+    - Water reaction
+    - A charging error
+    - A cooling cycle
+    - **An exothermic reaction in which rising temperature drives more temperature increases** (answer)
+  - Why: In thermal runaway, heat causes reactions that produce more heat, leading to fires or explosions.
+  - Remember it: Heat feeds heat: runaway.
+- [ ] `ff1-ch14-q-52` Question (p. 709)
+  - Why is mercaptan added to natural gas?
+    - **To give the odorless gas a distinctive rotten-egg smell** (answer)
+    - To make it heavier
+    - To cool it
+    - To make it burn
+  - Why: Natural gas is odorless; mercaptan is added so leaks can be smelled.
+  - Remember it: Rotten eggs = gas leak.
+- [ ] `ff1-ch14-q-53` Question (p. 709)
+  - Is natural gas lighter or heavier than air?
+    - The same
+    - Heavier; it pools
+    - It depends on temperature only
+    - **Lighter; it rises and diffuses** (answer)
+  - Why: Natural gas (methane) is lighter than air and tends to rise and diffuse.
+  - Remember it: Natural gas floats.
+- [ ] `ff1-ch14-q-54` Question (p. 710)
+  - How do you close a natural gas meter shutoff valve?
+    - Push the tang in
+    - **Turn the tang 90 degrees so it is crosswise to the pipe** (answer)
+    - Close the regulator
+    - Unscrew the meter
+  - Why: Open means the tang is in line with the pipe; turn it 90 degrees to close.
+  - Remember it: Tang across the pipe = closed.
+- [ ] `ff1-ch14-q-55` Question (p. 710)
+  - Why can natural gas leaking underground be hard to detect?
+    - It's heavy
+    - It's toxic
+    - **It can lose its odorant in wet soil** (answer)
+    - It's colorless
+  - Why: Gas leaking through wet soil can lose its odorant and may need instruments to detect.
+  - Remember it: Wet soil steals the smell.
+- [ ] `ff1-ch14-q-56` Question (p. 710)
+  - How does LPG behave compared with air?
+    - Lighter, rises
+    - Same weight
+    - Disappears
+    - **About 1.5 times heavier, sinks to low points** (answer)
+  - Why: LPG is about 1.5 times as heavy as air and settles in low areas.
+  - Remember it: Propane sinks.
+- [ ] `ff1-ch14-q-57` Question (p. 710)
+  - What flow of fog stream can be used to disperse an LPG vapor cloud?
+    - **At least 100 gpm (400 L/min)** (answer)
+    - 1,000 gpm
+    - 50 gpm
+    - 10 gpm
+  - Why: A fog stream of at least 100 gpm can disperse unburned LPG vapor.
+  - Remember it: 100 gpm fog to push propane.
+- [ ] `ff1-ch14-q-58` Question (p. 711)
+  - Why use caution touching water pipes in residential structures?
+    - They leak
+    - **The electrical ground wire may be connected to the water pipe** (answer)
+    - They're fragile
+    - They're hot
+  - Why: The electrical ground may be attached to the water pipe.
+  - Remember it: Water pipe may be the ground.
+- [ ] `ff1-ch14-q-59` Question (p. 711)
+  - What is the minimum protection recommended for a vehicle fire?
+    - A master stream
+    - **At least two firefighters in full PPE with SCBA and a charged 1.5 in (38 mm) or larger hoseline** (answer)
+    - One firefighter with an extinguisher
+    - A booster line
+  - Why: At least two firefighters with full PPE and SCBA and a charged 1.5 in or larger line are recommended.
+  - Remember it: Two people, full PPE, 1.5-inch line.
+- [ ] `ff1-ch14-q-60` Question (p. 712)
+  - Why can bumpers and hood or trunk struts be dangerous at a vehicle fire?
+    - **Heated struts can explode and launch components** (answer)
+    - They contain fuel
+    - They block access
+    - They burn hot
+  - Why: Pressurized struts can explode when heated and launch parts; avoid their travel paths.
+  - Remember it: Struts become missiles.
+- [ ] `ff1-ch14-q-61` Question (p. 712)
+  - How can a broken fuel line be controlled?
+    - Light it
+    - Ignore it
+    - **Crimp it with pliers or plug it** (answer)
+    - Cut it
+  - Why: A broken fuel line may be crimped with pliers or plugged with rubber, plastic or wood.
+  - Remember it: Crimp or plug the line.
+- [ ] `ff1-ch14-q-62` Question (p. 713)
+  - What hoseline is typically used for a passenger vehicle fire?
+    - A master stream
+    - A booster reel only
+    - **One or two 1.5 or 1.75 in handlines** (answer)
+    - A 5 in supply line
+  - Why: One or two 1.5 or 1.75 in handlines can extinguish most passenger vehicle fires; larger vehicles need 2.5 in.
+  - Remember it: Car fire: 1.5-1.75 line.
+- [ ] `ff1-ch14-q-63` Question (p. 713)
+  - Where should the handline be positioned at a vehicle fire?
+    - **Uphill of the fire, between the vehicle and exposures** (answer)
+    - Directly in front of the bumper
+    - Downhill of the fire
+    - Behind the vehicle only
+  - Why: Position uphill to avoid running fuel and between the vehicle and exposures.
+  - Remember it: Uphill, between car and exposures.
+- [ ] `ff1-ch14-q-64` Question (p. 713)
+  - At what angle should firefighters approach a burning vehicle?
+    - **About 45 degrees from the side** (answer)
+    - From underneath
+    - Straight from the front
+    - Straight from the rear
+  - Why: Approach at a 45-degree angle to avoid strut and bumper explosions.
+  - Remember it: 45 degrees from the side.
+- [ ] `ff1-ch14-q-65` Question (p. 714)
+  - During vehicle fire overhaul, which actions are important?
+    - **Disconnecting the battery, securing airbags and cooling fuel tanks** (answer)
+    - Opening fuel lines
+    - Reinflating tires
+    - Removing the engine
+  - Why: Overhaul includes disconnecting the battery, securing airbags and cooling fuel tanks.
+  - Remember it: Battery off, bags secured, tanks cool.
+- [ ] `ff1-ch14-q-66` Question (p. 714)
+  - Which agent is used on burning combustible metal vehicle components?
+    - Halon
+    - Class A foam
+    - **Class D extinguishing agent** (answer)
+    - Plain water directly
+  - Why: Use Class D agent on combustible metals, and water to protect adjacent combustibles.
+  - Remember it: Burning metal = Class D.
+- [ ] `ff1-ch14-q-67` Question (p. 715)
+  - Before forcing entry into a burning vehicle's trunk or engine compartment, what should be done?
+    - Remove the tires
+    - **Cool the front and rear bumper struts** (answer)
+    - Break all windows
+    - Disconnect the fuel line
+  - Why: Cool the bumper struts to prevent accidental activation from heat.
+  - Remember it: Cool the struts before you pry.
+- [ ] `ff1-ch14-q-68` Question (p. 716)
+  - Why should firefighters not drive a piercing nozzle through the hood of a hybrid or electric vehicle?
+    - It damages the nozzle
+    - It's too slow
+    - It won't work
+    - **It can result in electrocution** (answer)
+  - Why: Piercing the hood of hybrid or electric vehicles can cause electrocution.
+  - Remember it: Don't pierce an EV.
+- [ ] `ff1-ch14-q-69` Question (p. 716)
+  - How should a fire in the undercarriage be attacked if the vehicle is on concrete or asphalt?
+    - Wait
+    - Use foam on the tires
+    - **Direct the stream downward so it deflects up to the underside** (answer)
+    - Spray the roof
+  - Why: On a hard surface, aim down so the water bounces up into the undercarriage.
+  - Remember it: Bounce water off the pavement.
+- [ ] `ff1-ch14-q-70` Question (p. 718)
+  - Why might firefighters not know that a vehicle uses an alternative fuel?
+    - **There's no national requirement for fuel-type markings** (answer)
+    - They smell different
+    - They're louder
+    - All are marked
+  - Why: There may be no visual indicators of alternative fuels.
+  - Remember it: No marking doesn't mean gasoline.
+- [ ] `ff1-ch14-q-71` Question (p. 718)
+  - What tactic is used when a CNG vehicle is on fire?
+    - Shut off flames with dirt
+    - **Allow the fuel to burn itself out, using water or foam as needed and avoiding the high-velocity jet** (answer)
+    - Puncture the tank
+    - Pour foam into the tank
+  - Why: With visible fire, let CNG burn off, use water or foam if needed and avoid the escaping jet.
+  - Remember it: Let CNG burn out; stay off the jet.
+- [ ] `ff1-ch14-q-72` Question (p. 718)
+  - What does frost on an LNG fuel tank exterior indicate?
+    - Cold weather only
+    - Normal operation
+    - Full tank
+    - **Tank failure** (answer)
+  - Why: Frost on the exterior indicates the vacuum-insulated tank has failed.
+  - Remember it: Frosty tank = broken tank.
+- [ ] `ff1-ch14-q-73` Question (p. 719)
+  - Why should orange cables on electric vehicles never be cut?
+    - **They carry high voltage and can electrocute** (answer)
+    - They contain fuel
+    - They hold airbags
+    - They're structural
+  - Why: Orange cables carry high voltage; blue and yellow cables also present hazards.
+  - Remember it: Orange cable = high voltage.
+- [ ] `ff1-ch14-q-74` Question (p. 719)
+  - How far should the remote of a keyless push-button vehicle be moved after shutoff?
+    - **20 ft (6 m) or more** (answer)
+    - It doesn't matter
+    - 5 ft
+    - 100 ft
+  - Why: Move the remote at least 20 ft away so the vehicle can't be restarted.
+  - Remember it: Key fob 20 feet away.
+- [ ] `ff1-ch14-q-75` Question (p. 720)
+  - What is "stranded energy" in electric vehicle batteries?
+    - **Energy that remains in damaged batteries after a fire, which can cause reignition** (answer)
+    - Fuel left in tank
+    - Energy used for driving
+    - Solar charge
+  - Why: Damaged batteries can retain energy and reignite later, even at a tow yard.
+  - Remember it: Out isn't over: stranded energy.
+- [ ] `ff1-ch14-q-76` Question (p. 720)
+  - How can firefighters locate a hydrogen fire that burns with an invisible flame?
+    - **Use a thermal imager** (answer)
+    - Listen
+    - Look for smoke
+    - Smell
+  - Why: Hydrogen burns with an almost invisible flame, so use a thermal imager.
+  - Remember it: Can't see it? TI it.
+- [ ] `ff1-ch14-q-77` Question (p. 721)
+  - When fighting stacked or piled material fires, where should streams first be directed?
+    - Exposures only
+    - The top
+    - The center
+    - **The extreme edge of the fire to control spread** (answer)
+  - Why: Direct streams at the fire's extreme edge, using straight stream at a distance then fog.
+  - Remember it: Hit the edge, then work in.
+- [ ] `ff1-ch14-q-78` Question (p. 721)
+  - Why is Class A foam effective on stacked materials?
+    - It's heavier
+    - **It soaks in and coats ground cover and exposures** (answer)
+    - It evaporates
+    - It's cheap
+  - Why: Class A foam soaks into materials and coats exposures to prevent spread.
+  - Remember it: Foam soaks in deep.
+- [ ] `ff1-ch14-q-79` Question (p. 722)
+  - How should a small unattached structure fire typically be attacked?
+    - From the roof
+    - Only with foam
+    - **From the exterior, prioritizing exposures unless there's a compelling reason to enter** (answer)
+    - Interior attack always
+  - Why: Unless there's a compelling reason, attack small structures from the exterior and protect exposures.
+  - Remember it: Shed fire: fight from outside.
+- [ ] `ff1-ch14-q-80` Question (p. 722)
+  - What should firefighters assume about contents of small storage structures?
+    - They're empty
+    - **They may hold chemicals, flammable liquids or explosives** (answer)
+    - Only tools
+    - Only wood
+  - Why: Assume hazardous materials may be inside sheds and storage containers.
+  - Remember it: Sheds hide hazards.
+- [ ] `ff1-ch14-q-81` Question (p. 723)
+  - Why is full PPE and SCBA needed at trash container fires?
+    - For visibility
+    - For the media
+    - For warmth
+    - **Toxic smoke, exploding aerosol cans and batteries, and biological waste may be present** (answer)
+  - Why: Trash fires may produce toxic gases and explosions from aerosols and batteries.
+  - Remember it: Trash fire smoke is toxic.
+- [ ] `ff1-ch14-q-82` Question (p. 724)
+  - What are the three main influences on ground cover fire behavior?
+    - Wind, water and wood
+    - Heat, oxygen and fuel
+    - **Fuel, weather and topography** (answer)
+    - Slope, sun and soil
+  - Why: Fuel, weather and topography influence ground cover fires, with weather most significant.
+  - Remember it: Fuel, Weather, Topography (FWT).
+- [ ] `ff1-ch14-q-83` Question (p. 724)
+  - Which factor is most significant in ground cover fire behavior?
+    - Time of day
+    - Fuel size
+    - Slope
+    - **Weather** (answer)
+  - Why: Weather is the most significant influence on ground cover fire behavior.
+  - Remember it: Weather rules the wildland.
+- [ ] `ff1-ch14-q-84` Question (p. 725)
+  - Which ground cover fire type burns in the humus layer and can go undetected for months?
+    - **Ground fire** (answer)
+    - Crown fire
+    - Spot fire
+    - Surface fire
+  - Why: Ground fires smolder in decaying organic matter and are slow-moving and hard to extinguish.
+  - Remember it: Ground fire hides underground.
+- [ ] `ff1-ch14-q-85` Question (p. 725)
+  - Which is the most common type of ground cover fire?
+    - Spot fire
+    - **Surface (crawling) fire** (answer)
+    - Crown fire
+    - Ground fire
+  - Why: Surface fires consuming grass and low vegetation are most common.
+  - Remember it: Surface fires crawl across most fields.
+- [ ] `ff1-ch14-q-86` Question (p. 725)
+  - How can a surface fire become a crown fire?
+    - **By spreading up through ladder fuels such as small trees and vines** (answer)
+    - By burning downhill
+    - By wind dying
+    - By rain
+  - Why: Ladder fuels let fire climb from the surface into the canopy.
+  - Remember it: Ladder fuels carry fire up to the crowns.
+- [ ] `ff1-ch14-q-87` Question (p. 726)
+  - How does fuel compactness affect burning?
+    - Compact fuels can't burn
+    - Tightly compacted fuels burn faster
+    - No effect
+    - **Tightly compacted fuels burn slower than loosely piled fuels** (answer)
+  - Why: Compacted fuels burn more slowly than loosely piled or grouped fuels.
+  - Remember it: Packed tight burns slow.
+- [ ] `ff1-ch14-q-88` Question (p. 726)
+  - How does fuel moisture affect a ground cover fire?
+    - **Fuels with less moisture ignite more easily and burn more intensely** (answer)
+    - No effect
+    - Moist fuels spread faster
+    - Wet fuels burn hotter
+  - Why: Drier fuels ignite more easily and burn with greater intensity.
+  - Remember it: Dry fuel, fast fire.
+- [ ] `ff1-ch14-q-89` Question (p. 727)
+  - How does slope affect ground cover fire spread?
+    - **Fires spread faster uphill, and steeper slopes mean faster spread** (answer)
+    - Fires spread faster downhill
+    - No effect
+    - Fire stops on slopes
+  - Why: Fires spread faster uphill, especially on steep slopes.
+  - Remember it: Fire runs uphill.
+- [ ] `ff1-ch14-q-90` Question (p. 727)
+  - Why do ground cover fires typically burn faster on southern exposures in North America?
+    - Higher humidity
+    - More wind
+    - Less fuel
+    - **They receive more direct sun and heat** (answer)
+  - Why: Southern aspects get more of the sun's direct rays, drying fuels.
+  - Remember it: South slopes bake in the sun.
+- [ ] `ff1-ch14-q-91` Question (p. 727)
+  - What is the head of a ground cover fire?
+    - **The part that spreads most rapidly, usually in the direction the wind blows** (answer)
+    - Where it started
+    - An unburned patch
+    - The rear
+  - Why: The head spreads fastest, usually downwind; controlling it is key.
+  - Remember it: Head races with the wind.
+- [ ] `ff1-ch14-q-92` Question (p. 728)
+  - What is the heel of a ground cover fire?
+    - A side
+    - The front
+    - A spot fire
+    - **The rear, opposite the head, usually easier to control** (answer)
+  - Why: The heel burns downhill or against the wind and is easier to control.
+  - Remember it: Heel is the slow back end.
+- [ ] `ff1-ch14-q-93` Question (p. 728)
+  - What is a spot fire?
+    - An island
+    - The origin
+    - The perimeter
+    - **A fire started outside the main fire by sparks or embers** (answer)
+  - Why: Spot fires start from flying sparks or embers outside the main fire and can trap crews.
+  - Remember it: Embers jump, spots start.
+- [ ] `ff1-ch14-q-94` Question (p. 728)
+  - Which area is usually the relatively safe area during a ground cover fire?
+    - The head
+    - Islands
+    - **The black (already burned)** (answer)
+    - The green
+  - Why: The black has already consumed fuel and is relatively safe, though hot and smoky.
+  - Remember it: Black is back: safe zone.
+- [ ] `ff1-ch14-q-95` Question (p. 729)
+  - What is a direct attack on a ground cover fire?
+    - Aerial drops only
+    - Building a line far ahead of the fire
+    - Backfiring
+    - **Action taken directly against the flames at or near the fire's edge** (answer)
+  - Why: Direct attack works at the flame edge; indirect attack works at a distance.
+  - Remember it: Direct = at the flames.
+- [ ] `ff1-ch14-q-96` Question (p. 729)
+  - When is an indirect attack generally used?
+    - **When fires are too hot, fast or big for direct attack** (answer)
+    - Never
+    - Always first
+    - On small grass fires
+  - Why: Indirect attacks are used when the fire is too hot, fast or large for direct attack.
+  - Remember it: Too big to touch? Go indirect.
+- [ ] `ff1-ch14-q-97` Question (p. 729)
+  - What is an anchor point?
+    - A rope tie
+    - **A secure starting point such as a road or body of water for a control line** (answer)
+    - A ladder
+    - A hydrant
+  - Why: Attacks start at an anchor point so the fire can't hook behind the crews.
+  - Remember it: Anchor first, so it can't flank you.
+- [ ] `ff1-ch14-q-98` Question (p. 730)
+  - What must be done when constructing a fire line?
+    - Keep branches overhead
+    - Leave roots in place
+    - **Clear the line down to mineral soil** (answer)
+    - Throw cut fuel into the black
+  - Why: Remove vegetation and debris down to mineral soil, throw burned material into the black and unburned into the green.
+  - Remember it: Scrape to mineral soil.
+- [ ] `ff1-ch14-q-99` Question (p. 731)
+  - What does LCES stand for?
+    - Lines, Crews, Engines, Supplies
+    - Ladders, Chains, Equipment, Saws
+    - **Lookouts, Communications, Escape Routes, Safety Zones** (answer)
+    - Locate, Contain, Extinguish, Secure
+  - Why: LCES is a situational awareness technique: Lookouts, Communications, Escape Routes and Safety Zones.
+  - Remember it: LCES: Look, Communicate, Escape, Safety.
+## Chapter 15
+
+- [ ] `ff1-ch15-q-01` Question (p. 757)
+  - What does the fire service mean by "loss control"?
+    - Insurance paperwork
+    - **Activities before, during and after a fire to minimize losses to property** (answer)
+    - Reducing staffing costs
+    - Controlling fire spread only
+  - Why: Loss control covers actions that minimize property losses before, during and after a fire.
+  - Remember it: Loss control = keep the loss small.
+- [ ] `ff1-ch15-q-02` Question (p. 757)
+  - What causes primary damage at a structure fire?
+    - **Fire and smoke** (answer)
+    - Hose streams
+    - Ventilation
+    - Forcible entry
+  - Why: Primary damage comes from fire and smoke; secondary damage comes from suppression and later weather or vandalism.
+  - Remember it: Primary = fire and smoke did it.
+- [ ] `ff1-ch15-q-03` Question (p. 757)
+  - Which is an example of secondary damage?
+    - Charring
+    - Smoke staining
+    - Melted plastics
+    - **Damage from forcible entry, ventilation or hose streams** (answer)
+  - Why: Suppression activities such as forcible entry and water cause secondary damage, as do weather and vandalism afterward.
+  - Remember it: Secondary = we (or weather) did it.
+- [ ] `ff1-ch15-q-04` Question (p. 758)
+  - Which activity is part of overhaul?
+    - Initial fire attack
+    - **Searching for and extinguishing hidden or remaining fire** (answer)
+    - Size-up
+    - Laying supply lines
+  - Why: Overhaul searches for hidden fire, makes the building safe and preserves the scene for investigation.
+  - Remember it: Overhaul hunts hidden fire.
+- [ ] `ff1-ch15-q-05` Question (p. 758)
+  - Who should authorize when overhaul begins?
+    - Any firefighter
+    - **The IC and the lead fire investigator** (answer)
+    - The building owner
+    - Dispatch
+  - Why: The IC and lead investigator decide when overhaul starts.
+  - Remember it: IC + investigator say go.
+- [ ] `ff1-ch15-q-06` Question (p. 758)
+  - What are carryalls, buckets and tubs used for during overhaul?
+    - Cutting walls
+    - Opening ceilings
+    - **Carrying debris or holding water for immersing smoldering material** (answer)
+    - Ventilation
+  - Why: These containers carry debris and hold water for soaking smoldering items.
+  - Remember it: Carryall carries and soaks.
+- [ ] `ff1-ch15-q-07` Question (p. 758)
+  - Why should SCBA be worn until overhaul is complete?
+    - To hide your face
+    - **Smoldering materials still produce toxic gases such as CO and HCN** (answer)
+    - It's warmer
+    - For radio use
+  - Why: Incomplete combustion produces carbon monoxide, hydrogen cyanide and carcinogenic particulates during overhaul.
+  - Remember it: No smoke still means poison.
+- [ ] `ff1-ch15-q-08` Question (p. 759)
+  - Which is described as a preventable cause of injury during overhaul?
+    - Wind
+    - Darkness
+    - Rain
+    - **Fatigue** (answer)
+  - Why: Exhausted firefighters are more prone to injury; overhaul crews should be rested.
+  - Remember it: Tired hands get hurt.
+- [ ] `ff1-ch15-q-09` Question (p. 759)
+  - What hoseline is typically used during overhaul?
+    - 5 in supply
+    - Booster reel only
+    - **1.5 or 1.75 in attack line** (answer)
+    - Master stream
+  - Why: Charged 1.5 or 1.75 in lines are typically used in case of rekindle.
+  - Remember it: Overhaul keeps a small line charged.
+- [ ] `ff1-ch15-q-10` Question (p. 760)
+  - Which is an indicator of possible loss of structural integrity?
+    - Clean walls
+    - **Spalling concrete and weakened floors** (answer)
+    - Intact windows
+    - Dry floors
+  - Why: Spalling concrete, burned joists, sagging trusses and pooled water are warning signs.
+  - Remember it: Spalling, sagging, soaked = weak.
+- [ ] `ff1-ch15-q-11` Question (p. 760)
+  - Why is water pooled on upper floors a concern?
+    - It cools too fast
+    - It conducts sound
+    - **It adds weight to fire-weakened structures** (answer)
+    - It reflects heat
+  - Why: Water adds significant weight to already weakened floors.
+  - Remember it: Water weighs a lot.
+- [ ] `ff1-ch15-q-12` Question (p. 760)
+  - Which sight indicator may reveal a hidden fire?
+    - Dry walls
+    - Fresh plaster
+    - **Discoloration, peeling paint or smoke from cracks** (answer)
+    - Clean paint
+  - Why: Discoloration, peeling paint and smoke from cracks indicate hidden fire.
+  - Remember it: Peeling paint hides heat.
+- [ ] `ff1-ch15-q-13` Question (p. 761)
+  - Which sound may indicate a hidden fire?
+    - Silence
+    - Radio static
+    - **Popping or cracking of burning materials** (answer)
+    - Wind
+  - Why: Popping, cracking and hissing steam can reveal hidden fire.
+  - Remember it: Hear it crackle, find it.
+- [ ] `ff1-ch15-q-14` Question (p. 761)
+  - Why can a thermal imager miss fires behind some surfaces?
+    - It needs smoke
+    - Battery issues
+    - It's too dark
+    - **It only senses surface heat, and reflective or poor-emitting surfaces give misleading images** (answer)
+  - Why: Shiny metals, mirrors and low-emissivity glass give misleading images; TIs detect surface heat only.
+  - Remember it: Shiny surfaces fool the camera.
+- [ ] `ff1-ch15-q-15` Question (p. 761)
+  - How should a TI be used relative to your own senses?
+    - Replace them
+    - **Supplement them; when in doubt, open up the member** (answer)
+    - Only trust TI
+    - Ignore TI
+  - Why: The TI does not replace your senses; open up members when in doubt.
+  - Remember it: Doubt? Open it up.
+- [ ] `ff1-ch15-q-16` Question (p. 762)
+  - Where does structural overhaul typically begin?
+    - The roof
+    - The area of least damage
+    - The basement always
+    - **The area of most severe fire involvement** (answer)
+  - Why: Overhaul usually begins where the fire burned most severely.
+  - Remember it: Start where it burned hardest.
+- [ ] `ff1-ch15-q-17` Question (p. 762)
+  - Why must insulation be checked thoroughly during overhaul?
+    - It's toxic
+    - **It can hold hidden fire for long periods** (answer)
+    - It's flammable gas
+    - It's heavy
+  - Why: Insulation retains hidden fire; removing it may be needed to extinguish fire within it.
+  - Remember it: Insulation hides embers.
+- [ ] `ff1-ch15-q-18` Question (p. 762)
+  - In balloon-frame construction, where should crews check for extension?
+    - **The attic and basement** (answer)
+    - Outside walls
+    - Only the roof
+    - Only the fire room
+  - Why: Balloon framing lets fire travel to the attic and basement.
+  - Remember it: Balloon frame: check top and bottom.
+- [ ] `ff1-ch15-q-19` Question (p. 762)
+  - What can a wet roll of commercial paper weigh?
+    - 100 lb
+    - 10 lb
+    - **A ton (900 kg) or more** (answer)
+    - 50 lb
+  - Why: Some wet rolls of commercial paper weigh a ton or more and can kill if they fall.
+  - Remember it: Wet paper rolls weigh a ton.
+- [ ] `ff1-ch15-q-20` Question (p. 762)
+  - What is the only sure way to extinguish fire in baled materials such as rags or cotton?
+    - Let them burn
+    - **Break them apart** (answer)
+    - Water spray
+    - Cover them
+  - Why: Baled materials must be broken apart to fully extinguish them.
+  - Remember it: Bales must be broken.
+- [ ] `ff1-ch15-q-21` Question (p. 762)
+  - Before opening walls during overhaul, what should be done with furnishings?
+    - Soak them
+    - Leave them
+    - **Move them away or protect them with salvage covers** (answer)
+    - Throw them out the window
+  - Why: Move contents or protect them with salvage covers to reduce damage.
+  - Remember it: Cover it before you open it.
+- [ ] `ff1-ch15-q-22` Question (p. 763)
+  - Why should openings in walls and ceilings be neat and planned?
+    - It's faster
+    - For appearance only
+    - **To check for extension while limiting damage and future repair** (answer)
+    - It's required by OSHA
+  - Why: Neat openings reduce repair work and show professionalism.
+  - Remember it: Clean cuts, cheaper fixes.
+- [ ] `ff1-ch15-q-23` Question (p. 763)
+  - Where should a firefighter stand when pulling a ceiling?
+    - Directly under the area
+    - On a ladder
+    - In another room
+    - **Between the area being pulled and the exit, not underneath it** (answer)
+  - Why: Stand clear of falling debris, between the area being pulled and the doorway.
+  - Remember it: Pull from the side, near the door.
+- [ ] `ff1-ch15-q-24` Question (p. 764)
+  - How are small burning objects often best extinguished during overhaul?
+    - With foam
+    - By stomping
+    - With a master stream
+    - **By submerging them in water, such as a bathtub or sink** (answer)
+  - Why: Submerging small burning objects is often more effective than hose streams.
+  - Remember it: Dunk it.
+- [ ] `ff1-ch15-q-25` Question (p. 764)
+  - When moving large smoldering items such as mattresses outside, what must firefighters coordinate with?
+    - The media
+    - The utility
+    - Neighbors
+    - **The fire investigator's instructions** (answer)
+  - Why: Investigators may want items photographed or left in place before removal.
+  - Remember it: Ask the investigator before moving it.
+- [ ] `ff1-ch15-q-26` Question (p. 764)
+  - Which vehicle items may need removal to check for hidden fire?
+    - Tires
+    - The engine
+    - Windows only
+    - **Floor carpets, seats, ceiling liner, interior trim and insulation** (answer)
+  - Why: Carpets, seats, liners, trims and insulation may hide fire in vehicles.
+  - Remember it: Strip the interior to find it.
+- [ ] `ff1-ch15-q-27` Question (p. 764)
+  - What is property conservation also called?
+    - Overhaul
+    - Size-up
+    - Exposure protection
+    - **Salvage** (answer)
+  - Why: Property conservation is also called salvage.
+  - Remember it: Salvage saves stuff.
+- [ ] `ff1-ch15-q-28` Question (p. 765)
+  - Which salvage cover type is lightweight and economical but may melt on hot objects?
+    - Canvas
+    - Wool
+    - Steel
+    - **Vinyl** (answer)
+  - Why: Vinyl covers are light and practical but may melt or tear.
+  - Remember it: Vinyl melts.
+- [ ] `ff1-ch15-q-29` Question (p. 766)
+  - What is a carryall used for?
+    - Ventilation
+    - Search
+    - **Catching debris, carrying debris and serving as a basin for smoldering objects** (answer)
+    - Cutting
+  - Why: Carryalls catch and carry debris and hold water for soaking.
+  - Remember it: Catch, carry, soak.
+- [ ] `ff1-ch15-q-30` Question (p. 766)
+  - What do floor runners do?
+    - Hold hose
+    - Remove water
+    - Mark exits
+    - **Protect flooring during overhaul** (answer)
+  - Why: Floor runners protect floors from damage during overhaul operations.
+  - Remember it: Runners protect the floor.
+- [ ] `ff1-ch15-q-31` Question (p. 766)
+  - What is one of the easiest and fastest ways to remove standing water?
+    - **Water vacuums** (answer)
+    - Buckets
+    - Mops
+    - Fans
+  - Why: Water vacuums are among the fastest ways to remove water.
+  - Remember it: Vacuum the puddle.
+- [ ] `ff1-ch15-q-32` Question (p. 766)
+  - What warning applies to using electrical salvage equipment?
+    - Ground it in water
+    - **Use caution operating electrical equipment near standing water** (answer)
+    - Never use it
+    - Use near standing water freely
+  - Why: Electrical equipment near standing water poses a shock hazard.
+  - Remember it: Water + power = danger.
+- [ ] `ff1-ch15-q-33` Question (p. 767)
+  - What is the main advantage of the one-firefighter rolled salvage cover?
+    - It never tears
+    - It's waterproof
+    - It's lighter
+    - **One person can quickly unroll it across the top of an object** (answer)
+  - Why: A single firefighter can rapidly unroll a rolled cover over an object.
+  - Remember it: Roll it, one person spreads it.
+- [ ] `ff1-ch15-q-34` Question (p. 768)
+  - What is the balloon throw?
+    - A hose roll
+    - A ladder carry
+    - A rope throw
+    - **A two-firefighter method that traps air under a salvage cover so it floats into place** (answer)
+  - Why: The balloon throw pockets air so the cover parachutes over the item.
+  - Remember it: Trap air, float it down.
+- [ ] `ff1-ch15-q-35` Question (p. 768)
+  - When do salvage operations begin and end?
+    - Only during overhaul
+    - Only after investigation
+    - After the fire is out until overhaul
+    - **Upon arrival until the last unit leaves** (answer)
+  - Why: Salvage begins on arrival and continues until the last unit leaves.
+  - Remember it: Salvage from start to finish.
+- [ ] `ff1-ch15-q-36` Question (p. 768)
+  - Who decides whether to delay fire suppression to remove valuable contents?
+    - Any firefighter
+    - Investigator
+    - Owner
+    - **The IC** (answer)
+  - Why: The IC makes any decision about delaying suppression for salvage.
+  - Remember it: IC calls the delay.
+- [ ] `ff1-ch15-q-37` Question (p. 769)
+  - What is the most common method of protecting contents?
+    - Soak them
+    - Throw them outside
+    - Remove all contents
+    - **Leave them in the room and cover them with salvage covers** (answer)
+  - Why: Contents are usually grouped and covered in place.
+  - Remember it: Group it, cover it.
+- [ ] `ff1-ch15-q-38` Question (p. 769)
+  - When grouping furniture in a room for salvage, where should it be placed?
+    - **In the center of the room** (answer)
+    - Outside
+    - In the hallway
+    - Against the walls
+  - Why: Furniture is grouped in the center of the room where possible.
+  - Remember it: Center pile, one cover.
+- [ ] `ff1-ch15-q-39` Question (p. 769)
+  - Why place a tall object at the end of a bed when grouping items?
+    - **To create a high point so water runs off the cover** (answer)
+    - For balance
+    - To hide it
+    - To block windows
+  - Why: A high point lets water run off instead of pooling.
+  - Remember it: High point, runoff.
+- [ ] `ff1-ch15-q-40` Question (p. 769)
+  - Why can removing contents from a structure interfere with fire operations?
+    - It's slow
+    - It's illegal
+    - It's noisy
+    - **Opening doors and windows can disrupt suppression and change the flow path** (answer)
+  - Why: Opening doors and windows can interfere with the flow path and ventilation.
+  - Remember it: Carrying stuff out opens doors.
+- [ ] `ff1-ch15-q-41` Question (p. 770)
+  - Why is salvage difficult in commercial occupancies?
+    - They're small
+    - **Large stocks and shelving to the ceiling make contents hard to cover** (answer)
+    - They have no doors
+    - They lack water
+  - Why: High shelving and large stock make covering difficult.
+  - Remember it: Tall shelves, hard to cover.
+- [ ] `ff1-ch15-q-42` Question (p. 770)
+  - What can be used to remove water from a building?
+    - **Scuppers, chutes, drains and removing toilet fixtures** (answer)
+    - Closing windows
+    - Fans only
+    - Foam
+  - Why: Water can be removed through sanitary piping, scuppers, chutes, cleared drains and removed toilets.
+  - Remember it: Route water out every way you can.
+- [ ] `ff1-ch15-q-43` Question (p. 770)
+  - What is a catchall?
+    - A pump
+    - A rope bag
+    - A drain
+    - **A salvage cover laid on the floor with rolled edges to hold water** (answer)
+  - Why: A catchall is a salvage cover with rolled edges that temporarily holds water.
+  - Remember it: Catchall = cover pool.
+- [ ] `ff1-ch15-q-44` Question (p. 770)
+  - How many firefighters are usually needed to construct a catchall?
+    - Five
+    - Ten
+    - One
+    - **Two** (answer)
+  - Why: Two firefighters are usually needed.
+  - Remember it: Two build a catchall.
+- [ ] `ff1-ch15-q-45` Question (p. 771)
+  - Why use disposable rolled plastic sheeting for large areas?
+    - It's reusable
+    - It's stronger
+    - It's heavier
+    - **It can be cut to size, eliminating the need to splice covers** (answer)
+  - Why: Rolled plastic saves time and eliminates splicing and leaks.
+  - Remember it: Cut to fit, no splicing.
+- [ ] `ff1-ch15-q-46` Question (p. 771)
+  - Why are doors and windows covered after suppression?
+    - **To prevent further damage from weather and trespassers** (answer)
+    - To ventilate
+    - For appearance
+    - To keep smoke in
+  - Why: Openings are covered with plywood, OSB or plastic to protect against weather and trespassers.
+  - Remember it: Board it up.
+- [ ] `ff1-ch15-q-47` Question (p. 772)
+  - Openings cut in floors over basements should be covered with what?
+    - **Lumber or thick plywood that supports a fully equipped responder** (answer)
+    - Plastic
+    - Tarps
+    - Cardboard
+  - Why: Floor openings need lumber or thick plywood strong enough to support a responder.
+  - Remember it: Cover holes strong enough to stand on.
+- [ ] `ff1-ch15-q-48` Question (p. 772)
+  - How are canvas salvage covers typically cleaned?
+    - **Rinsed with a hose and scrubbed with a broom** (answer)
+    - With gasoline
+    - Dry cleaned
+    - Machine washed
+  - Why: Canvas covers are usually wetted and scrubbed with a broom, using detergent for heavy soil.
+  - Remember it: Hose and broom.
+- [ ] `ff1-ch15-q-49` Question (p. 772)
+  - Why must canvas salvage covers be dry before folding?
+    - To save space
+    - To keep color
+    - **To prevent mildew and rot** (answer)
+    - For weight
+  - Why: Damp canvas mildews and rots.
+  - Remember it: Dry canvas lasts.
+- [ ] `ff1-ch15-q-50` Question (p. 772)
+  - Why shouldn't canvas covers be allowed to dry while dirty?
+    - They tear
+    - They shrink
+    - They smell
+    - **Carbon and ash stains can set into the canvas** (answer)
+  - Why: Letting dirty covers dry can set carbon and ash stains.
+  - Remember it: Wash before it dries.
+- [ ] `ff1-ch15-q-51` Question (p. 772)
+  - Which salvage cover type can be folded wet without mildew?
+    - Cotton
+    - **Synthetic** (answer)
+    - Wool
+    - Canvas
+  - Why: Synthetic covers may be folded wet.
+  - Remember it: Synthetic doesn't mildew.
+- [ ] `ff1-ch15-q-52` Question (p. 773)
+  - How are salvage covers inspected for holes?
+    - By smell
+    - **Firefighters pass the cover overhead and look for light showing through** (answer)
+    - By filling with water
+    - By weighing
+  - Why: Light shows through even small holes when the cover is passed overhead.
+  - Remember it: Light finds holes.
+- [ ] `ff1-ch15-q-53` Question (p. 773)
+  - How are holes in vinyl covers marked?
+    - Chalk
+    - Tape
+    - Paint
+    - **Marking pen** (answer)
+  - Why: Mark canvas with chalk and vinyl with a marking pen.
+  - Remember it: Chalk canvas, pen vinyl.
+- [ ] `ff1-ch15-q-54` Question (p. 773)
+  - Who is responsible for preserving evidence at a fire scene?
+    - **All fire officers and firefighters** (answer)
+    - Police only
+    - The owner
+    - Only investigators
+  - Why: Preserving evidence is the responsibility of all fire officers and firefighters.
+  - Remember it: Everyone guards evidence.
+- [ ] `ff1-ch15-q-55` Question (p. 773)
+  - What is the first step in establishing the chain of custody?
+    - Court testimony
+    - Photographs
+    - Lab testing
+    - **Scene security** (answer)
+  - Why: Scene security is the first step in the chain of custody.
+  - Remember it: Secure first, custody follows.
+- [ ] `ff1-ch15-q-56` Question (p. 773)
+  - When might an air-purifying respirator be used instead of SCBA at a post-fire scene?
+    - Never
+    - During attack
+    - Always
+    - **When oxygen levels are in an acceptable range** (answer)
+  - Why: SCBA is best; an APR with chemical cartridges may be used if oxygen levels are acceptable.
+  - Remember it: APR only with good oxygen.
+- [ ] `ff1-ch15-q-57` Question (p. 774)
+  - What is the difference between area of origin and point of origin?
+    - **Area is the general location; point is the precise location where the fire began** (answer)
+    - Area is the room with most damage
+    - They're the same
+    - Point is larger
+  - Why: The area of origin contains the precise point of origin.
+  - Remember it: Area holds the point.
+- [ ] `ff1-ch15-q-58` Question (p. 774)
+  - Until ordered otherwise, what should happen to debris near the area of origin?
+    - Bag it
+    - Wet it down heavily
+    - **Leave it in place** (answer)
+    - Shovel it out
+  - Why: Debris should remain in place until ordered moved.
+  - Remember it: Leave it lie.
+- [ ] `ff1-ch15-q-59` Question (p. 774)
+  - Why are first-in reports important?
+    - They're optional
+    - **They are legal documents that record what responders saw and may be reviewed in court** (answer)
+    - They track overtime
+    - They're for training
+  - Why: First-in reports are legal documents that help investigators and you in court.
+  - Remember it: Write it like a judge will read it.
+- [ ] `ff1-ch15-q-60` Question (p. 775)
+  - Why might the area with the most damage not be the area of origin?
+    - **Ventilation or high heat release fuels can cause more damage elsewhere** (answer)
+    - Damage is random
+    - Fire always starts in the corner
+    - Investigators move it
+  - Why: Heavy damage near a vent or high-HRR fuel may not be where the fire started.
+  - Remember it: Most burned isn't always where it began.
+- [ ] `ff1-ch15-q-61` Question (p. 775)
+  - What should firefighters do if the area of origin cannot be determined?
+    - Clean up
+    - **Delay further overhaul beyond locating and extinguishing fires, protect the scene and request an investigator** (answer)
+    - Overhaul fully
+    - Leave
+  - Why: Delay further overhaul and request a thorough investigation.
+  - Remember it: Can't find origin? Stop and call an investigator.
+- [ ] `ff1-ch15-q-62` Question (p. 775)
+  - Which is an early fire scene security measure?
+    - **Restricting access to the scene** (answer)
+    - Opening the building
+    - Removing debris
+    - Inviting the public
+  - Why: Restrict access, protect evidence and minimize destructive activities.
+  - Remember it: Lock down the scene.
+- [ ] `ff1-ch15-q-63` Question (p. 776)
+  - How far should the perimeter be established for an explosion?
+    - **1.5 times the distance from the farthest piece of debris** (answer)
+    - 100 ft
+    - At the debris line
+    - At the property line
+  - Why: Explosion perimeters are set at 1.5 times the distance to the farthest debris.
+  - Remember it: Explosion: farthest debris times 1.5.
+- [ ] `ff1-ch15-q-64` Question (p. 776)
+  - Why make the initial perimeter larger than necessary?
+    - To look busy
+    - For parking
+    - For the media
+    - **It can always be made smaller; enlarging it later is harder** (answer)
+  - Why: A perimeter is easier to shrink than to expand.
+  - Remember it: Start big, shrink later.
+- [ ] `ff1-ch15-q-65` Question (p. 776)
+  - What is commonly used to mark a perimeter?
+    - Chalk
+    - Hose
+    - **Rope, traffic cones, A-frame barricades or barrier tape** (answer)
+    - Salvage covers
+  - Why: Rope, cones, barricades and barrier tape make perimeters visible.
+  - Remember it: Tape and cones mark the line.
+- [ ] `ff1-ch15-q-66` Question (p. 776)
+  - What procedure do investigators commonly use at a secured scene?
+    - No records
+    - Allow free access
+    - **Keep a log of all persons entering and leaving the perimeter** (answer)
+    - Remove all evidence
+  - Why: A log documents everyone who enters or leaves.
+  - Remember it: Log every entry.
+- [ ] `ff1-ch15-q-67` Question (p. 777)
+  - After the fire is out and the investigation complete, who is the structure turned over to?
+    - The fire department permanently
+    - Neighbors
+    - Media
+    - **The owner/occupant or law enforcement officials** (answer)
+  - Why: The scene is secured and turned over to the owner/occupant or law enforcement.
+  - Remember it: Hand it back properly.
+- [ ] `ff1-ch15-q-68` Question (p. 777)
+  - Where should debris be dumped when removing it from the structure?
+    - Into the street
+    - On sidewalks
+    - **In areas not visible to the public, preferably on plastic tarps** (answer)
+    - Into neighbor's yard
+  - Why: Dump debris out of public view, ideally on tarps.
+  - Remember it: Tarp it, out of sight.
+- [ ] `ff1-ch15-q-69` Question (p. 777)
+  - Why note the time of day and what occupants are wearing?
+    - For weather
+    - **Inconsistencies may indicate arson** (answer)
+    - No reason
+    - For billing
+  - Why: Unusual circumstances, like street clothes at 0300, may be important to investigators.
+  - Remember it: Odd clothes, odd hour, take note.
+- [ ] `ff1-ch15-q-70` Question (p. 777)
+  - Why might arsonists set fires during inclement weather?
+    - It's easier to light
+    - **The fire department's response may be delayed** (answer)
+    - Smoke is hidden
+    - Water freezes
+  - Why: Bad weather can delay the fire department's response.
+  - Remember it: Storms slow us down.
+- [ ] `ff1-ch15-q-71` Question (p. 778)
+  - Which observation might indicate an arsonist's attempt to impede firefighters?
+    - **Obstructions blocking hydrants, FDCs or access** (answer)
+    - Lights on
+    - Open doors
+    - Clear streets
+  - Why: Barriers blocking hydrants, connections or streets may be deliberate.
+  - Remember it: Blocked hydrant? Suspicious.
+- [ ] `ff1-ch15-q-72` Question (p. 778)
+  - What are trailers in arson investigation?
+    - Fire trucks
+    - Mobile homes
+    - Hose lays
+    - **Combustible materials used to spread fire from one area to another** (answer)
+  - Why: Trailers are materials like rolled rags or ignitable liquids used to spread fire.
+  - Remember it: Trailers carry fire room to room.
+- [ ] `ff1-ch15-q-73` Question (p. 778)
+  - What abnormal fire behavior when water is applied may indicate accelerants?
+    - Smoke turning white
+    - Fire going out
+    - Steam
+    - **Flashbacks, reignition or increased intensity** (answer)
+  - Why: Flashbacks, rekindles and spreading when water is applied may indicate accelerants.
+  - Remember it: Water makes it worse? Accelerant.
+- [ ] `ff1-ch15-q-74` Question (p. 779)
+  - What should firefighters do on finding fragments of glass, containers or devices that may be incendiary?
+    - Collect them
+    - Wash them
+    - Throw them away
+    - **Note them and leave them for investigators** (answer)
+  - Why: Incendiary devices leave evidence that must be noted and protected.
+  - Remember it: See a device? Note it, don't move it.
+- [ ] `ff1-ch15-q-75` Question (p. 779)
+  - Which structural alteration may indicate arson?
+    - New paint
+    - New windows
+    - Clean floors
+    - **Removal of plaster or drywall, holes in ceilings, or fire doors secured open** (answer)
+  - Why: Alterations that let fire spread quickly are suspicious.
+  - Remember it: Holes made to help fire spread.
+- [ ] `ff1-ch15-q-76` Question (p. 780)
+  - What might the absence of personal possessions, like photos or pets, suggest?
+    - **That preparations were made for a fire** (answer)
+    - Moving day
+    - Nothing
+    - Normal living
+  - Why: Missing sentimental items or pets may suggest the fire was planned.
+  - Remember it: Missing keepsakes, maybe planned.
+- [ ] `ff1-ch15-q-77` Question (p. 780)
+  - What should firefighters check about fire protection systems after a suspicious fire?
+    - Age only
+    - **Evidence of tampering or intentional damage** (answer)
+    - Paint color
+    - Nothing
+  - Why: Note tampering with detection, suppression or intrusion systems.
+  - Remember it: Disabled alarms are clues.
+- [ ] `ff1-ch15-q-78` Question (p. 780)
+  - Who should be stationed with evidence that can't be processed right away?
+    - Nobody
+    - The owner
+    - A neighbor
+    - **A firefighter or investigator** (answer)
+  - Why: Someone should stay with evidence that may be damaged by traffic or operations.
+  - Remember it: Guard the evidence.
+- [ ] `ff1-ch15-q-79` Question (p. 781)
+  - How should footprints and tire marks at the scene be protected?
+    - Walk over them
+    - Ignore
+    - Hose them off
+    - **Cover them with cardboard boxes** (answer)
+  - Why: Cardboard boxes placed over prints protect them for photographs or casts.
+  - Remember it: Box the print.
+- [ ] `ff1-ch15-q-80` Question (p. 781)
+  - What should be done to protect partially burned papers in a furnace or fireplace?
+    - **Close dampers and openings** (answer)
+    - Burn them
+    - Spray them
+    - Remove them
+  - Why: Closing dampers protects papers from air flow that could disturb them.
+  - Remember it: Shut the damper, save the paper.
+- [ ] `ff1-ch15-q-81` Question (p. 781)
+  - What happens if you handle, move or gather evidence?
+    - Nothing
+    - **You become part of the chain of custody and must document your actions** (answer)
+    - You're fined
+    - It's destroyed
+  - Why: Handling evidence makes you part of the chain of custody; document everything.
+  - Remember it: Touch it, own it, write it down.
+- [ ] `ff1-ch15-q-82` Question (p. 781)
+  - What is the purpose of field reduction of contaminants?
+    - Train recruits
+    - **Prevent contaminating the apparatus and yourself with carcinogens** (answer)
+    - Save water
+    - Speed up overhaul
+  - Why: Field reduction removes soot and particulates before leaving the scene.
+  - Remember it: Clean off before you climb in.
+- [ ] `ff1-ch15-q-83` Question (p. 781)
+  - Which is a recommended field reduction step before leaving the scene?
+    - Skip it
+    - Wear turnouts into the cab
+    - **Rinse PPE with a hoseline, remove turnout gear and bag contaminated equipment** (answer)
+    - Shake off soot inside
+  - Why: Brush and rinse PPE, remove gear, wash exposed skin and bag contaminated equipment.
+  - Remember it: Rinse, remove, wipe, bag.
+- [ ] `ff1-ch15-q-84` Question (p. 781)
+  - After returning to the station, what should firefighters do first?
+    - **Shower immediately, then clean gear and apparatus** (answer)
+    - Sleep
+    - Eat
+    - Cook
+  - Why: Shower immediately and clean gear and apparatus interiors afterward.
+  - Remember it: Shower within the hour.
 

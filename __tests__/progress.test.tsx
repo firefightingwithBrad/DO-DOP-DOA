@@ -23,6 +23,7 @@ describe('shared reading completion', () => {
       'driver-operator-pumper': 1,
       'driver-operator-aerial': 0,
       'firefighter-1': 0,
+      'firefighter-2': 0,
     });
   });
 
@@ -34,6 +35,7 @@ describe('shared reading completion', () => {
       'driver-operator-pumper': 2,
       'driver-operator-aerial': 2,
       'firefighter-1': 0,
+      'firefighter-2': 0,
     });
   });
 
@@ -51,6 +53,7 @@ describe('shared reading completion', () => {
       'driver-operator-pumper': 1,
       'driver-operator-aerial': 1,
       'firefighter-1': 0,
+      'firefighter-2': 0,
     });
     s = studyReducer(s, { type: 'setReadingComplete', readingId: 'co-cdl-2023-sec11m', complete: false, at: AT });
     expect(totals(new Set(Object.keys(s.completedReadings)))).toEqual({
@@ -58,6 +61,7 @@ describe('shared reading completion', () => {
       'driver-operator-pumper': 0,
       'driver-operator-aerial': 0,
       'firefighter-1': 0,
+      'firefighter-2': 0,
     });
   });
 
@@ -92,7 +96,7 @@ describe('persistence across app restarts', () => {
     await waitFor(() => expect(second.result.current.hydrated).toBe(true));
     const { state, completed } = second.result.current;
     expect(completed.has('ifsta-paad-4e-ch02')).toBe(true);
-    expect(totals(completed)).toEqual({ 'driver-operator': 1, 'driver-operator-pumper': 1, 'driver-operator-aerial': 0, 'firefighter-1': 0 });
+    expect(totals(completed)).toEqual({ 'driver-operator': 1, 'driver-operator-pumper': 1, 'driver-operator-aerial': 0, 'firefighter-1': 0, 'firefighter-2': 0 });
     expect(state.notes['ifsta-paad-4e-ch02'].text).toBe('Review pump panel');
     expect(state.bookmarks['fixture-q-ch02']).toBeDefined();
     expect(state.quizHistory.map((a) => a.id)).toEqual(['a1']);
@@ -103,7 +107,7 @@ describe('persistence across app restarts', () => {
 
     const third = await mount(storage);
     await waitFor(() => expect(third.result.current.hydrated).toBe(true));
-    expect(totals(third.result.current.completed)).toEqual({ 'driver-operator': 0, 'driver-operator-pumper': 0, 'driver-operator-aerial': 0, 'firefighter-1': 0 });
+    expect(totals(third.result.current.completed)).toEqual({ 'driver-operator': 0, 'driver-operator-pumper': 0, 'driver-operator-aerial': 0, 'firefighter-1': 0, 'firefighter-2': 0 });
     await third.unmount();
   });
 

@@ -188,8 +188,8 @@ test('a missed quiz question shows up in weak spots and can be reviewed', async 
   expect(screen.getByTestId('question-position')).toHaveTextContent('Question 1 of 1');
 });
 
-test('the Study page header shows the First In Exam Prep wordmark instead of the app name', async () => {
+test('the Study page header shows the First In Exam Prep wordmark image, not plain text', async () => {
   await openApp('/', 'Your reading');
   expect(screen.getByTestId('header-wordmark')).toBeTruthy();
-  expect(screen.queryByText('Driver Operator Study')).toBeNull();
+  expect(screen.queryByText('First In Exam Prep')).toBeNull();
 });

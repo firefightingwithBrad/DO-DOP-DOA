@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, fireEvent, renderRouter, screen } from 'expo-router/testing-library';
 
 import { loadPracticeItems } from '@/lib/practice';
-import { getBookProgress, latestQuestionResults } from '@/lib/chapter-progress';
+import { getBookProgress, getOverallProgress, groupBooksByProgram, latestQuestionResults } from '@/lib/chapter-progress';
 import { initialState, serializeState, STORAGE_KEY, type QuizAttempt } from '@/state/study-state';
 import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
 
@@ -64,6 +64,18 @@ describe('getBookProgress', () => {
   });
 });
 
+describe('grouping and overall', () => {
+  it('puts books under the same programs as Home, and totals everything', () => {
+    const books = getBookProgress(items, history, new Set(['ifsta-paad-4e-ch02']));
+    const groups = groupBooksByProgram(books);
+    expect(groups.map((g) => [g.program.id, g.books.map((b) => b.source.id)])).toEqual([
+      ['firefighter', ['ifsta-eff1-8e', 'ifsta-eff2-8e']],
+      ['driver-operator', ['ifsta-paad-4e', 'co-cdl-2023']],
+    ]);
+    expect(getOverallProgress(books)).toMatchObject({ readCount: 1, questions: 3, practiced: 2, coveragePercent: 66, scorePercent: 50 });
+  });
+});
+
 test('progress tab shows each book and opens to its chapters', async () => {
   await AsyncStorage.clear();
   await AsyncStorage.setItem(
@@ -76,6 +88,8 @@ test('progress tab shows each book and opens to its chapters', async () => {
   expect(screen.getByTestId('book-summary-ifsta-paad-4e')).toHaveTextContent('1 of 19 chapters read · 1 of 2 questions');
   expect(screen.getByTestId('book-score-ifsta-paad-4e')).toHaveTextContent('100%');
   expect(screen.getByTestId('book-score-co-cdl-2023')).toHaveTextContent('0%');
+  expect(screen.getByTestId('overall-score')).toHaveTextContent('50%');
+  expect(screen.getByTestId('overall-practiced')).toHaveTextContent('2 of 3 questions practiced');
   expect(screen.queryByTestId('chapter-progress-ifsta-paad-4e-ch02')).toBeNull();
 
   await act(async () => fireEvent.press(screen.getByLabelText(/^IFSTA\. /)));

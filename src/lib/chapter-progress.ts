@@ -1,4 +1,4 @@
-import type { PracticeItem, Reading, Source } from '@/content/schema';
+import type { PracticeItem, Program, Reading, Source } from '@/content/schema';
 import { curriculum } from '@/lib/curriculum';
 import type { QuizAttempt } from '@/state/study-state';
 
@@ -108,4 +108,53 @@ export function getBookProgress(
       };
     })
     .filter((b) => b.chapters.length > 0);
+}
+
+export interface ProgramBooks {
+  program: Program;
+  books: BookProgress[];
+}
+
+/**
+ * Books grouped under the program that assigns them (Firefighter, Driver Operator), matching
+ * Home. A book goes under the first program, in curriculum order, with a track that uses it.
+ */
+export function groupBooksByProgram(books: readonly BookProgress[], c = curriculum): ProgramBooks[] {
+  const programFor = (sourceId: string) => {
+    const readingIds = new Set(c.readings.filter((r) => r.sourceId === sourceId).map((r) => r.id));
+    const programIds = new Set(c.tracks.filter((t) => t.readingIds.some((id) => readingIds.has(id))).map((t) => t.program));
+    return c.programs.find((p) => programIds.has(p.id))?.id;
+  };
+  const groups = c.programs.map((program) => ({ program, books: [] as BookProgress[] }));
+  const other: BookProgress[] = [];
+  for (const book of books) {
+    const group = groups.find((g) => g.program.id === programFor(book.source.id));
+    (group ? group.books : other).push(book);
+  }
+  const result = groups.filter((g) => g.books.length > 0);
+  if (other.length) result.push({ program: { id: 'other', name: 'Other' }, books: other });
+  return result;
+}
+
+export interface OverallProgress {
+  readCount: number;
+  chapters: number;
+  questions: number;
+  practiced: number;
+  coveragePercent: number;
+  scorePercent: number | null;
+}
+
+export function getOverallProgress(books: readonly BookProgress[]): OverallProgress {
+  const sum = (pick: (b: BookProgress) => number) => books.reduce((n, b) => n + pick(b), 0);
+  const practiced = sum((b) => b.practiced);
+  const questions = sum((b) => b.questions);
+  return {
+    readCount: sum((b) => b.readCount),
+    chapters: sum((b) => b.chapters.length),
+    questions,
+    practiced,
+    coveragePercent: percentDown(practiced, questions),
+    scorePercent: score(sum((b) => b.correct), practiced),
+  };
 }

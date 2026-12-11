@@ -6,7 +6,7 @@ import { curriculum, formatReadingLabel, getNextUnread, getProgramGroups, getRea
 import { describeFilter } from '@/lib/practice';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { TestCountdown } from '@/ui/TestCountdown';
-import { Body, Button, Card, Eyebrow, Heading, Icon, PressableCard, ProgressBar, Screen, SectionHeader, shared } from '@/ui/components';
+import { Body, Button, Eyebrow, Heading, Icon, PressableCard, ProgressBar, Screen, SectionHeader, shared } from '@/ui/components';
 import { colors } from '@/ui/theme';
 
 function ContinueStudying() {
@@ -87,26 +87,11 @@ function TrackCard({ track, completed }: { track: Track; completed: ReadonlySet<
   );
 }
 
-const SUPPLEMENT_NOTICE = 'This is designed to be a supplement. You absolutely need to read the text.';
-
-function SupplementNotice() {
-  return (
-    <View testID="supplement-notice" accessible accessibilityRole="text" accessibilityLabel={SUPPLEMENT_NOTICE}>
-      <Card accent={colors.gold} style={[shared.row, { alignItems: 'flex-start' }]}>
-        <Icon name={{ ios: 'book.fill', android: 'menu_book', web: 'menu_book' }} color={colors.gold} />
-        <Body style={{ flex: 1, fontWeight: '700' }}>{SUPPLEMENT_NOTICE}</Body>
-      </Card>
-    </View>
-  );
-}
-
 export default function HomeScreen() {
   const { completed } = useStudy();
 
   return (
     <Screen>
-      <SupplementNotice />
-
       <View style={shared.gapSm}>
         <Eyebrow>{curriculum.curriculumVersion.label}</Eyebrow>
         <Heading size="xl">Your reading</Heading>

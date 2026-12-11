@@ -36,13 +36,6 @@ test('home shows each track under its program with its own totals', async () => 
   expect(screen.queryByText(/tender/i)).toBeNull();
 });
 
-test('study page opens with the read-the-text supplement notice', async () => {
-  await openApp('/', 'Your reading');
-  expect(screen.getByTestId('supplement-notice')).toHaveTextContent(
-    'This is designed to be a supplement. You absolutely need to read the text.',
-  );
-});
-
 test('marking a shared reading on one track updates the others, and unmarking reverts them', async () => {
   await openApp('/track/driver-operator', '0 of 5 readings complete');
   expect(screen.getByText('IFSTA reading list')).toBeTruthy();

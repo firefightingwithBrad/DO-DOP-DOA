@@ -19,6 +19,30 @@ const BRANDING_DIR = path.join(__dirname, 'assets', 'branding');
 const OPAQUE_ICON = './assets/branding/app-icon-1024.png';
 const FOREGROUND_ICON = './assets/branding/icon-foreground.png';
 const hasForeground = fs.existsSync(path.join(BRANDING_DIR, 'icon-foreground.png'));
+// White-on-transparent versions of the truck, built by scripts/build-icons.py (Android only).
+const MONOCHROME_ICON = './assets/branding/icon-monochrome.png';
+const NOTIFICATION_ICON = './assets/branding/notification-icon.png';
+
+/**
+ * Apple "required reason" API declarations for the App Store privacy manifest (PrivacyInfo.xcprivacy).
+ * Apple doesn't always read the manifests that ship inside static CocoaPods libraries, so the reasons
+ * those libraries declare are repeated here (React Native, AsyncStorage and the expo-* modules).
+ * The app collects no data and does no tracking.
+ */
+const PRIVACY_MANIFEST = {
+  NSPrivacyTracking: false,
+  NSPrivacyTrackingDomains: [],
+  NSPrivacyCollectedDataTypes: [],
+  NSPrivacyAccessedAPITypes: [
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryUserDefaults', NSPrivacyAccessedAPITypeReasons: ['CA92.1'] },
+    {
+      NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryFileTimestamp',
+      NSPrivacyAccessedAPITypeReasons: ['C617.1', '0A2A.1', '3B52.1'],
+    },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryDiskSpace', NSPrivacyAccessedAPITypeReasons: ['E174.1', '85F4.1'] },
+    { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategorySystemBootTime', NSPrivacyAccessedAPITypeReasons: ['35F9.1'] },
+  ],
+};
 
 /** Short label under the home-screen icon. Runs as a mod so it wins over the full app name. */
 const withHomeScreenName: ConfigPlugin<string> = (cfg, label) => {
@@ -42,6 +66,8 @@ const baseUrl = process.env.EXPO_BASE_URL?.replace(/\/+$/, '') || undefined;
 const config: ExpoConfig = {
   name: brand.displayName,
   slug: brand.slug,
+  // The version people see in the stores. Raise it by hand for each store release (1.0.1, 1.1.0...).
+  // Build numbers (iOS buildNumber, Android versionCode) are counted by EAS: see eas.json.
   version: '1.0.0',
   orientation: 'portrait',
   icon: OPAQUE_ICON,
@@ -52,13 +78,28 @@ const config: ExpoConfig = {
     bundleIdentifier: brand.iosBundleIdentifier,
     supportsTablet: false,
     icon: OPAQUE_ICON,
+    infoPlist: {
+      // The app uses no encryption beyond Apple's own (HTTPS), so App Store Connect can skip the
+      // export-compliance question on every upload.
+      ITSAppUsesNonExemptEncryption: false,
+    },
+    privacyManifests: PRIVACY_MANIFEST,
   },
   android: {
     package: brand.androidPackage,
     adaptiveIcon: {
       backgroundColor: brand.colors.charcoal,
       foregroundImage: hasForeground ? FOREGROUND_ICON : OPAQUE_ICON,
+      monochromeImage: MONOCHROME_ICON,
     },
+    // Permissions Expo adds by default that this offline app never uses. Keeping them out avoids
+    // extra Play Console declarations and a scarier install page.
+    blockedPermissions: [
+      'android.permission.READ_EXTERNAL_STORAGE',
+      'android.permission.WRITE_EXTERNAL_STORAGE',
+      'android.permission.SYSTEM_ALERT_WINDOW',
+      'android.permission.RECORD_AUDIO',
+    ],
     predictiveBackGestureEnabled: false,
   },
   web: {
@@ -79,7 +120,7 @@ const config: ExpoConfig = {
       },
     ],
     // Daily study reminders on native builds. The web build uses in-app and calendar reminders instead.
-    ['expo-notifications', { color: brand.colors.charcoal }],
+    ['expo-notifications', { icon: NOTIFICATION_ICON, color: brand.colors.red }],
     // Go Mode (audio quizzing) keeps speaking with the screen locked: adds UIBackgroundModes "audio"
     // on iOS and a media-playback foreground service on Android. The app never records, so no
     // microphone permission is requested on either platform.

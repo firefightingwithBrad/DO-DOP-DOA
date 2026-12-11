@@ -1,11 +1,13 @@
 {
   "displayName": "First In Exam Prep",
   "homeScreenName": "First In",
-  "slug": "driver-operator-study",
+  "slug": "first-in-exam-prep",
   "scheme": "driveroperatorstudy",
   "iosBundleIdentifier": "com.driveroperatorstudy.app",
   "androidPackage": "com.driveroperatorstudy.app",
+  "privacyPolicyUrl": "https://firefightingwithbrad.github.io/DO-DOP-DOA/privacy.html",
   "colors": {
-    "charcoal": "#17191C"
+    "charcoal": "#17191C",
+    "red": "#D7262B"
   }
 }

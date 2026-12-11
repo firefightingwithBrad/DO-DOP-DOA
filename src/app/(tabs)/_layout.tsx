@@ -41,6 +41,13 @@ export default function TabsLayout() {
           tabBarIcon: ({ color }) => <Icon name={{ ios: 'headphones', android: 'headphones', web: 'headphones' }} color={color} size={24} />,
         }}
       />
+      <Tabs.Screen
+        name="progress"
+        options={{
+          title: 'Progress',
+          tabBarIcon: ({ color }) => <Icon name={{ ios: 'chart.bar.fill', android: 'bar_chart', web: 'bar_chart' }} color={color} size={24} />,
+        }}
+      />
     </Tabs>
   );
 }

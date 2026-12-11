@@ -5,6 +5,7 @@ import { View } from 'react-native';
 import { formatReadingLabel, getReading, getSource, getTrack, getTrackReadings, getTracks, unitNumber } from '@/lib/curriculum';
 import { describeFilter, filterPracticeItems, itemsForMode, practiceItems, type PracticeFilter, type PracticeMode } from '@/lib/practice';
 import { buildSession } from '@/lib/session';
+import { findWeakSpots } from '@/lib/weak-spots';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, Chip, EmptyState, Eyebrow, Heading, PressableCard, Screen, SectionHeader, shared } from '@/ui/components';
 import { colors } from '@/ui/theme';
@@ -37,6 +38,16 @@ export default function PracticeScreen() {
   const bookmarkedItems = filterPracticeItems(practiceItems, { bookmarkedOnly: true }, bookmarks);
   const bookmarkedCards = itemsForMode(bookmarkedItems, 'flashcards').length;
   const bookmarkedQuestions = itemsForMode(bookmarkedItems, 'quiz').length;
+
+  const weakSpots = findWeakSpots(practiceItems, state.quizHistory, filter);
+
+  const startWeakSpots = () => {
+    const at = nowIso();
+    const session = buildSession(weakSpots.map((w) => w.item), 'quiz', {}, bookmarks, at);
+    if (!session) return;
+    dispatch({ type: 'startSession', session: { ...session, filter: { ...filter, weakSpots: true } }, at });
+    router.push('/session/quiz');
+  };
 
   const start = (mode: PracticeMode, f: PracticeFilter) => {
     const at = nowIso();
@@ -111,6 +122,20 @@ export default function PracticeScreen() {
           </View>
         </Card>
       )}
+
+      <View style={shared.gapSm}>
+        <SectionHeader title="Weak spots" />
+        {weakSpots.length ? (
+          <Card accent={colors.red}>
+            <Body testID="weak-spot-count">
+              {weakSpots.length} question{weakSpots.length === 1 ? '' : 's'}{' you\u2019ve missed most'}
+            </Body>
+            <Button label="Review weak spots" variant="ghost" onPress={startWeakSpots} />
+          </Card>
+        ) : (
+          <Body muted>Questions you miss in quizzes will show up here until you get them right twice in a row.</Body>
+        )}
+      </View>
 
       <View style={shared.gapSm}>
         <SectionHeader title="Bookmarked queue" />

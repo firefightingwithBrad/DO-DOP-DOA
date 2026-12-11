@@ -170,3 +170,20 @@ test.each(['/', '/practice', '/go', '/track/driver-operator', '/test-date'])(
     expect(screen.getByTestId('footer-logo')).toBeTruthy();
   },
 );
+
+test('a missed quiz question shows up in weak spots and can be reviewed', async () => {
+  await openApp('/practice?trackId=driver-operator', 'Flashcards & quizzes');
+  expect(screen.getByText(/Questions you miss in quizzes will show up here/)).toBeTruthy();
+  await act(async () => fireEvent.press(screen.getByText('Start quiz')));
+  await screen.findByTestId('question-position');
+  await act(async () => fireEvent.press(screen.getByTestId('choice-a'))); // wrong (answer is b)
+  await act(async () => fireEvent.press(screen.getByText('See results')));
+  await screen.findByTestId('score');
+
+  await act(async () => fireEvent.press(screen.getByText('Back to practice')));
+  expect(await screen.findByTestId('weak-spot-count')).toHaveTextContent("1 question you\u2019ve missed most");
+  await act(async () => fireEvent.press(screen.getByText('Review weak spots')));
+  // Back to practice clears the track filter, so this is the all-tracks weak-spot list.
+  expect(await screen.findByText('Weak spots')).toBeTruthy();
+  expect(screen.getByTestId('question-position')).toHaveTextContent('Question 1 of 1');
+});

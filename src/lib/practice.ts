@@ -51,6 +51,8 @@ export interface PracticeFilter {
   trackId?: string;
   readingId?: string;
   bookmarkedOnly?: boolean;
+  /** Marks a weak-spot review session (questions chosen from quiz history, see weak-spots.ts). */
+  weakSpots?: boolean;
 }
 
 export function filterPracticeItems(
@@ -100,6 +102,7 @@ export function scoreQuiz(
 
 export function describeFilter(filter: PracticeFilter): string {
   const parts: string[] = [];
+  if (filter.weakSpots) parts.push('Weak spots');
   if (filter.bookmarkedOnly) parts.push('Bookmarked');
   if (filter.trackId) parts.push(getTrack(filter.trackId)?.name ?? filter.trackId);
   if (filter.readingId) {

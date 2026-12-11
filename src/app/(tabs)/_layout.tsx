@@ -1,8 +1,8 @@
 import { Tabs } from 'expo-router';
 
-import { APP_NAME } from '@/config/brand';
 import { Icon } from '@/ui/components';
 import { HeaderLogo } from '@/ui/HeaderLogo';
+import { HeaderWordmark } from '@/ui/HeaderWordmark';
 import { colors, fonts } from '@/ui/theme';
 
 export default function TabsLayout() {
@@ -23,7 +23,7 @@ export default function TabsLayout() {
         name="index"
         options={{
           title: 'Study',
-          headerTitle: APP_NAME,
+          headerTitle: () => <HeaderWordmark />,
           tabBarIcon: ({ color }) => <Icon name={{ ios: 'book.fill', android: 'menu_book', web: 'menu_book' }} color={color} size={24} />,
         }}
       />

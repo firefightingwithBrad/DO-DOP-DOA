@@ -1,4 +1,4 @@
-# Driver Operator Study
+# First In Exam Prep
 
 An iOS-first study app for the IFSTA Driver Operator reading list. Learners can see
 what they need to read for each track, track their progress, keep private notes, and practice

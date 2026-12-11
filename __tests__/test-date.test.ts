@@ -66,7 +66,7 @@ describe('daily study reminder', () => {
 
 describe('calendar reminder file', () => {
   it('repeats daily until the day before the test and adds the test with an alert', () => {
-    const ics = buildReminderCalendar({ appName: 'Driver Operator Study', reminder: { enabled: true, time: '19:00' }, test, now: local(2026, 12, 8, 10), url: 'https://example.test/app/' });
+    const ics = buildReminderCalendar({ appName: 'First In Exam Prep', reminder: { enabled: true, time: '19:00' }, test, now: local(2026, 12, 8, 10), url: 'https://example.test/app/' });
     expect(ics).toContain('DTSTART:20261208T190000');
     expect(ics).toContain('DTEND:20261208T193000');
     expect(ics).toContain('RRULE:FREQ=DAILY;UNTIL=20270111T235959');

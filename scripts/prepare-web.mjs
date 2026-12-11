@@ -22,7 +22,7 @@ for (const f of ['apple-touch-icon.png', 'icon-192.png', 'icon-512.png']) {
 
 const manifest = {
   name: brand.displayName,
-  short_name: 'DO Study',
+  short_name: 'First In',
   id: url(''),
   start_url: url(''),
   scope: url(''),
@@ -44,7 +44,7 @@ const head = [
   `<meta name="theme-color" content="${brand.colors.charcoal}" />`,
   '<meta name="mobile-web-app-capable" content="yes" />',
   '<meta name="apple-mobile-web-app-capable" content="yes" />',
-  `<meta name="apple-mobile-web-app-title" content="DO Study" />`,
+  `<meta name="apple-mobile-web-app-title" content="First In" />`,
   '<meta name="apple-mobile-web-app-status-bar-style" content="black" />',
 ].join('\n    ');
 

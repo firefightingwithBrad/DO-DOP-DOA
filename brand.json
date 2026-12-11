@@ -1,5 +1,6 @@
 {
   "displayName": "First In Exam Prep",
+  "homeScreenName": "First In",
   "slug": "driver-operator-study",
   "scheme": "driveroperatorstudy",
   "iosBundleIdentifier": "com.driveroperatorstudy.app",

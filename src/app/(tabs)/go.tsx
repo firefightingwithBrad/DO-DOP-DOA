@@ -9,7 +9,7 @@ import { practiceItems } from '@/lib/practice';
 import { useDeviceVoices } from '@/lib/use-device-voices';
 import { VOICE_SAMPLE } from '@/lib/voices';
 import { useStudy } from '@/state/StudyProvider';
-import { VoiceTip } from '@/ui/VoiceTip';
+import { tipPlatform, VoiceTip } from '@/ui/VoiceTip';
 import { Body, Button, Card, Chip, EmptyState, Eyebrow, Heading, Screen, SectionHeader, shared } from '@/ui/components';
 import { colors, radius, spacing } from '@/ui/theme';
 
@@ -51,8 +51,8 @@ export default function GoModeSetupScreen() {
   const voices = useDeviceVoices(settings.voiceId);
   const [showAllVoices, setShowAllVoices] = useState(false);
   const shownVoices = showAllVoices ? voices.choices : voices.choices.slice(0, 6);
+  // Speak inside the tap: Safari on iPhone (and the home-screen app) drops speech started later.
   const preview = (voiceId: string | undefined) => {
-    primeSpeech();
     stopSpeaking().catch(() => undefined);
     speak(VOICE_SAMPLE, { rate: settings.rate, voice: voiceId, onDone: () => undefined });
   };
@@ -166,6 +166,11 @@ export default function GoModeSetupScreen() {
           </Card>
         )}
         <Button label="Play sample" variant="secondary" icon={{ ios: 'speaker.wave.2.fill', android: 'volume_up', web: 'volume_up' }} onPress={() => preview(voices.voice)} />
+        {tipPlatform() === 'ios' ? (
+          <Body muted style={shared.small}>
+            No sound? Check that Silent mode is off and the volume is up.
+          </Body>
+        ) : null}
         {voices.loaded ? <VoiceTip hasNaturalVoice={voices.choices.some((v) => v.natural)} /> : null}
       </View>
 

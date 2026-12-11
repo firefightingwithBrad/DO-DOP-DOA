@@ -96,7 +96,8 @@ export function speak(text: string, options: SpeakOptions): void {
     useApplicationAudioSession: false,
     onDone: options.onDone,
     onStopped: options.onStopped,
-    onError: () => options.onDone(),
+    // A saved voice that is no longer installed fails; retry once with the system voice.
+    onError: () => (options.voice ? speak(text, { ...options, voice: undefined }) : options.onDone()),
   });
 }
 

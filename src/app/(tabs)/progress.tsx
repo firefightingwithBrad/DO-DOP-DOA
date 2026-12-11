@@ -2,12 +2,12 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { getBookProgress, type BookProgress, type ChapterProgress } from '@/lib/chapter-progress';
+import { getBookProgress, getOverallProgress, groupBooksByProgram, type BookProgress, type ChapterProgress } from '@/lib/chapter-progress';
 import { formatReadingLabel } from '@/lib/curriculum';
 import { practiceItems } from '@/lib/practice';
 import { useStudy } from '@/state/StudyProvider';
-import { Body, Heading, Icon, ProgressBar, Screen, shared } from '@/ui/components';
-import { colors, radius, spacing } from '@/ui/theme';
+import { Body, Card, Eyebrow, Heading, Icon, ProgressBar, Screen, SectionHeader, shared } from '@/ui/components';
+import { colors, fonts, radius, spacing } from '@/ui/theme';
 
 /** 1059 -> "1,059" without relying on Intl, which varies between native engines. */
 const formatCount = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
@@ -62,7 +62,9 @@ function ChapterRow({ chapter, sourceName }: { chapter: ChapterProgress; sourceN
 function BookCard({ book, open, onToggle }: { book: BookProgress; open: boolean; onToggle: () => void }) {
   const unit = book.source.unitLabel.toLowerCase();
   return (
-    <View style={styles.card} testID={`book-progress-${book.source.id}`}>
+    <View
+      style={[styles.card, book.scorePercent !== null && { borderLeftWidth: 4, borderLeftColor: scoreColor(book.scorePercent) }]}
+      testID={`book-progress-${book.source.id}`}>
       <Pressable
         accessibilityRole="button"
         accessibilityState={{ expanded: open }}
@@ -81,13 +83,16 @@ function BookCard({ book, open, onToggle }: { book: BookProgress; open: boolean;
             color={colors.textFaint}
           />
         </View>
-        <Body muted style={[shared.small, { marginTop: -6 }]} numberOfLines={1}>
+        <Body muted style={shared.small} numberOfLines={1}>
           {book.source.title}
         </Body>
         <ProgressBar percent={book.coveragePercent} label={`${book.source.shortName} questions practiced`} color={book.coveragePercent === 100 ? colors.success : colors.red} />
-        <Body muted style={shared.small} testID={`book-summary-${book.source.id}`}>
-          {book.readCount} of {book.chapters.length} {unit}s read · {formatCount(book.practiced)} of {formatCount(book.questions)} questions
-        </Body>
+        <View style={[shared.row, { justifyContent: 'space-between' }]}>
+          <Body style={[shared.small, { flex: 1 }]} testID={`book-summary-${book.source.id}`}>
+            {book.readCount} of {book.chapters.length} {unit}s read · {formatCount(book.practiced)} of {formatCount(book.questions)} questions
+          </Body>
+          <Body style={[shared.small, { color: colors.gold, fontWeight: '700' }]}>{book.coveragePercent}%</Body>
+        </View>
       </Pressable>
       {open ? (
         <View style={styles.chapters}>
@@ -112,17 +117,61 @@ export default function ProgressScreen() {
       return next;
     });
 
+  const overall = getOverallProgress(books);
+  const groups = groupBooksByProgram(books);
+
   return (
     <Screen>
       <View style={shared.gapSm}>
+        <Eyebrow>Your progress</Eyebrow>
         <Heading size="xl">By chapter</Heading>
-        <Body muted>Bars show questions practiced. Scores use your latest answer to each question.</Body>
+        <Body muted>See how much of each book you’ve covered and how you’re scoring. Tap a book to see its chapters.</Body>
       </View>
 
-      {books.map((book) => (
-        <BookCard key={book.source.id} book={book} open={openIds.has(book.source.id)} onToggle={() => toggle(book.source.id)} />
+      <Card accent={colors.gold}>
+        <Eyebrow>Overall</Eyebrow>
+        <View style={[shared.row, { justifyContent: 'space-between', alignItems: 'flex-end' }]}>
+          <View style={{ flex: 1, gap: 2 }}>
+            <Body style={{ fontWeight: '700' }} testID="overall-practiced">
+              {formatCount(overall.practiced)} of {formatCount(overall.questions)} questions practiced
+            </Body>
+            <Body muted style={shared.small}>
+              {overall.readCount} of {overall.chapters} chapters read
+            </Body>
+          </View>
+          <View style={{ alignItems: 'flex-end' }}>
+            <Text style={[styles.bigScore, { color: scoreColor(overall.scorePercent) }]} testID="overall-score">
+              {overall.scorePercent === null ? '–' : `${overall.scorePercent}%`}
+            </Text>
+            <Text style={styles.scoreLabel}>Score</Text>
+          </View>
+        </View>
+        <ProgressBar percent={overall.coveragePercent} label="Questions practiced overall" color={colors.red} />
+        <View style={styles.legend}>
+          <LegendDot color={colors.success} label="80%+" />
+          <LegendDot color={colors.gold} label="70–79%" />
+          <LegendDot color={colors.redText} label="Under 70%" />
+        </View>
+      </Card>
+
+      {groups.map((group) => (
+        <View key={group.program.id} style={shared.gapMd} testID={`progress-program-${group.program.id}`}>
+          <SectionHeader title={group.program.name} />
+          {group.books.map((book) => (
+            <BookCard key={book.source.id} book={book} open={openIds.has(book.source.id)} onToggle={() => toggle(book.source.id)} />
+          ))}
+        </View>
       ))}
     </Screen>
+  );
+}
+
+function LegendDot({ color, label }: { color: string; label: string }) {
+  return (
+    <View style={styles.legendItem}>
+      <View style={[styles.legendDot, { backgroundColor: color }]} />
+      <Text style={styles.legendLabel}>{label}</Text>
+    </View>
   );
 }
 
@@ -134,6 +183,12 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
     overflow: 'hidden',
   },
+  bigScore: { fontFamily: fonts.heading, fontSize: 34, lineHeight: 38 },
+  scoreLabel: { color: colors.textFaint, fontSize: 11, fontWeight: '700', letterSpacing: 1, textTransform: 'uppercase' },
+  legend: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
+  legendItem: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  legendDot: { width: 10, height: 10, borderRadius: 5 },
+  legendLabel: { color: colors.textMuted, fontSize: 12, fontWeight: '600' },
   bookHeader: { padding: spacing.lg, gap: spacing.sm },
   score: { fontSize: 16, fontWeight: '700', minWidth: 44, textAlign: 'right' },
   chapters: { borderTopWidth: 1, borderTopColor: colors.border, paddingVertical: spacing.xs },

@@ -125,7 +125,7 @@ export default function ProgressScreen() {
       <View style={shared.gapSm}>
         <Eyebrow>Your progress</Eyebrow>
         <Heading size="xl">By chapter</Heading>
-        <Body muted>See how much of each book you’ve covered and how you’re scoring. Tap a book to see its chapters.</Body>
+        <Body muted>See how much of each book you’ve covered and how you’re scoring.</Body>
       </View>
 
       <Card accent={colors.gold}>

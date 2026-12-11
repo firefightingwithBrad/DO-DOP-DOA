@@ -14,17 +14,25 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { FooterLogo } from '@/ui/FooterLogo';
 import { colors, fonts, radius, spacing } from '@/ui/theme';
 
 export function Screen({ children, scroll = true }: { children: ReactNode; scroll?: boolean }) {
   const insets = useSafeAreaInsets();
-  if (!scroll) return <View style={[styles.screen, styles.screenPad]}>{children}</View>;
+  if (!scroll)
+    return (
+      <View style={[styles.screen, styles.screenPad, { paddingBottom: spacing.lg + insets.bottom }]}>
+        <View style={styles.fill}>{children}</View>
+        <FooterLogo />
+      </View>
+    );
   return (
     <ScrollView
       style={styles.screen}
       contentContainerStyle={[styles.screenPad, { paddingBottom: spacing.xxl + insets.bottom }]}
       keyboardShouldPersistTaps="handled">
       <View style={styles.content}>{children}</View>
+      <FooterLogo />
     </ScrollView>
   );
 }
@@ -196,6 +204,7 @@ const headingSizes = StyleSheet.create({
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.background },
   screenPad: { padding: spacing.lg },
+  fill: { flex: 1 },
   content: { width: '100%', maxWidth: 640, alignSelf: 'center', gap: spacing.lg },
   eyebrow: { fontFamily: fonts.headingMedium, fontSize: 13, letterSpacing: 1.6, textTransform: 'uppercase' },
   heading: { fontFamily: fonts.heading, color: colors.text, textTransform: 'uppercase', letterSpacing: 0.5 },

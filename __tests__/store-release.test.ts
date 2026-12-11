@@ -13,6 +13,8 @@ describe('store release setup', () => {
       const html = read(page);
       expect(html).toContain('First In Exam Prep');
       expect(html).not.toMatch(/colorado|cbfpd/i);
+      expect(html).toMatch(/mailto:[^"@]+@[^"]+\.[a-z]+"/);
+      expect(html).not.toContain('CONTACT_EMAIL');
     }
     expect(read('public/privacy.html')).toMatch(/does not collect/i);
     expect(brand.privacyPolicyUrl).toMatch(/^https:\/\/.+\/privacy\.html$/);

@@ -1,0 +1,84 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { act, fireEvent, renderRouter, screen } from 'expo-router/testing-library';
+
+import { loadPracticeItems } from '@/lib/practice';
+import { getBookProgress, latestQuestionResults } from '@/lib/chapter-progress';
+import { initialState, serializeState, STORAGE_KEY, type QuizAttempt } from '@/state/study-state';
+import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
+
+jest.mock('@/content/practice/reviewed.json', () => jest.requireActual('@/content/practice/__fixtures__/practice-fixtures.json'));
+
+const items = loadPracticeItems(fixtures);
+
+const attempt = (id: string, finishedAt: string, answers: Record<string, string>, missedIds: string[], itemIds = Object.keys(answers)): QuizAttempt => ({
+  id,
+  filter: {},
+  itemIds,
+  answers,
+  correct: itemIds.length - missedIds.length,
+  total: itemIds.length,
+  missedIds,
+  finishedAt,
+});
+
+// Newest first, like quizHistory.
+const history: QuizAttempt[] = [
+  attempt('new', '2026-12-10T10:00:00Z', { 'fixture-q-ch02': 'b' }, []),
+  attempt('old', '2026-12-09T10:00:00Z', { 'fixture-q-ch02': 'a', 'fixture-q-sec05': 'b' }, ['fixture-q-ch02', 'fixture-q-sec05', 'fixture-q-ch16'], [
+    'fixture-q-ch02',
+    'fixture-q-sec05',
+    'fixture-q-ch16',
+  ]),
+];
+
+describe('latestQuestionResults', () => {
+  it('keeps the newest answer and ignores unanswered questions', () => {
+    const results = latestQuestionResults(history);
+    expect(results.get('fixture-q-ch02')).toBe(true);
+    expect(results.get('fixture-q-sec05')).toBe(false);
+    expect(results.has('fixture-q-ch16')).toBe(false);
+  });
+});
+
+describe('getBookProgress', () => {
+  it('rolls chapters up into books with coverage and score', () => {
+    const books = getBookProgress(items, history, new Set(['ifsta-paad-4e-ch02']));
+    const paad = books.find((b) => b.source.id === 'ifsta-paad-4e')!;
+    const ch02 = paad.chapters.find((c) => c.reading.id === 'ifsta-paad-4e-ch02')!;
+    expect(ch02).toMatchObject({ read: true, questions: 1, practiced: 1, correct: 1, coveragePercent: 100, scorePercent: 100 });
+    const ch16 = paad.chapters.find((c) => c.reading.id === 'ifsta-paad-4e-ch16')!;
+    expect(ch16).toMatchObject({ read: false, questions: 1, practiced: 0, scorePercent: null, coveragePercent: 0 });
+    expect(paad).toMatchObject({ readCount: 1, questions: 2, practiced: 1, coveragePercent: 50, scorePercent: 100 });
+
+    const cdl = books.find((b) => b.source.id === 'co-cdl-2023')!;
+    expect(cdl).toMatchObject({ questions: 1, practiced: 1, correct: 0, scorePercent: 0 });
+    // Unreviewed items never count.
+    const ch01 = paad.chapters.find((c) => c.reading.id === 'ifsta-paad-4e-ch01')!;
+    expect(ch01.questions).toBe(0);
+  });
+
+  it('lists every book in curriculum order, Firefighter first', () => {
+    const books = getBookProgress(items, [], new Set());
+    expect(books.map((b) => b.source.id).slice(0, 2)).toEqual(['ifsta-eff1-8e', 'ifsta-eff2-8e']);
+    expect(books.every((b) => b.scorePercent === null)).toBe(true);
+  });
+});
+
+test('progress tab shows each book and opens to its chapters', async () => {
+  await AsyncStorage.clear();
+  await AsyncStorage.setItem(
+    STORAGE_KEY,
+    serializeState({ ...initialState, quizHistory: history, completedReadings: { 'ifsta-paad-4e-ch02': { completedAt: '2026-12-09T10:00:00Z' } } }),
+  );
+  await renderRouter('src/app', { initialUrl: '/progress' });
+  await screen.findByText('By chapter');
+
+  expect(screen.getByTestId('book-summary-ifsta-paad-4e')).toHaveTextContent('1 of 19 chapters read · 1 of 2 questions');
+  expect(screen.getByTestId('book-score-ifsta-paad-4e')).toHaveTextContent('100%');
+  expect(screen.getByTestId('book-score-co-cdl-2023')).toHaveTextContent('0%');
+  expect(screen.queryByTestId('chapter-progress-ifsta-paad-4e-ch02')).toBeNull();
+
+  await act(async () => fireEvent.press(screen.getByLabelText(/^IFSTA\. /)));
+  expect(screen.getByLabelText(/Chapter 2.*Read\. 1 of 1 questions practiced, scoring 100%/)).toBeTruthy();
+  expect(screen.getByLabelText(/Chapter 16.*Not read\. 0 of 1 questions practiced, no score yet/)).toBeTruthy();
+});

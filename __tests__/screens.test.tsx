@@ -40,7 +40,7 @@ test('marking a shared reading on one track updates the others, and unmarking re
   await openApp('/track/driver-operator', '0 of 5 readings complete');
   expect(screen.getByText('IFSTA reading list')).toBeTruthy();
   expect(screen.getByText('Pumping and Aerial Apparatus Driver/Operator Handbook · 4th Edition')).toBeTruthy();
-  expect(screen.getByText('Colorado Commercial Driver’s License Manual · 2023 Printing')).toBeTruthy();
+  expect(screen.getByText('Commercial Driver’s License Manual · 2023 Printing')).toBeTruthy();
 
   await act(async () => fireEvent.press(screen.getByTestId('toggle-co-cdl-2023-sec02')));
   expect(screen.getByText('1 of 5 readings complete')).toBeTruthy();
@@ -67,7 +67,7 @@ test('reading detail saves a private note and Continue Studying resumes it', asy
   expect(screen.queryByText('Unsaved changes')).toBeNull();
 
   await act(async () => r.replace('/'));
-  const resume = await screen.findByLabelText('Continue studying: Colorado CDL Manual Section 5: Air Brakes');
+  const resume = await screen.findByLabelText('Continue studying: CDL Manual Section 5: Air Brakes');
   await act(async () => fireEvent.press(resume));
   expect(await screen.findByDisplayValue('Check governor')).toBeTruthy();
 });

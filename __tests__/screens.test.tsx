@@ -161,3 +161,12 @@ test('Go Mode explains how to get natural voices when only basic ones are instal
   await act(async () => fireEvent.press(screen.getByText('Hide tip')));
   expect(screen.getByTestId('voice-tip-open')).toBeTruthy();
 });
+
+test.each(['/', '/practice', '/go', '/track/driver-operator', '/test-date'])(
+  'the First In Exam Prep logo sits at the bottom of %s',
+  async (url) => {
+    await renderRouter(APP_DIR, { initialUrl: url });
+    expect(await screen.findByLabelText('First In Exam Prep')).toBeTruthy();
+    expect(screen.getByTestId('footer-logo')).toBeTruthy();
+  },
+);

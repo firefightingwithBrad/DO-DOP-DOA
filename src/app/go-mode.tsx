@@ -12,6 +12,7 @@ import { useDeviceVoices } from '@/lib/use-device-voices';
 import { useGoModePlayer, type GoPhase } from '@/lib/use-go-mode-player';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Button, EmptyState, Icon, Screen } from '@/ui/components';
+import { FooterLogo } from '@/ui/FooterLogo';
 import { sourceRefLabel } from '@/ui/practice-parts';
 import { colors, fonts, radius, spacing } from '@/ui/theme';
 
@@ -170,6 +171,7 @@ export default function GoModePlayerScreen() {
           </View>
         </View>
       )}
+      <FooterLogo compact />
     </View>
   );
 }

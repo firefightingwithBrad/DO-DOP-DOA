@@ -84,7 +84,6 @@ const config: ExpoConfig = {
     // on iOS and a media-playback foreground service on Android. The app never records, so no
     // microphone permission is requested on either platform.
     ['expo-audio', { microphonePermission: false, recordAudioAndroid: false, enableBackgroundPlayback: true }],
-    [withHomeScreenName, brand.homeScreenName],
   ],
   experiments: {
     typedRoutes: true,
@@ -93,4 +92,4 @@ const config: ExpoConfig = {
   },
 };
 
-export default config;
+export default withHomeScreenName(config, brand.homeScreenName);

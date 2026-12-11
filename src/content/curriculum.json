@@ -1,5 +1,5 @@
 {
-  "$comment": "IFSTA Driver Operator reading list. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07). Colorado CDL Manual section titles, page ranges and subsection headings verified against the June 2023 printing (DR 2251) from the Colorado DMV website, 2026-12-08. Essentials of Fire Fighting: Firefighter 1, 8th Edition chapter titles, page ranges and section headings verified against its table of contents (VitalSource, 2026-12-08); the whole book maps to Firefighter I under NFPA 1010 (book Appendix A).",
+  "$comment": "IFSTA Driver Operator reading list. Chapter titles, page ranges and section headings verified against the 4th Edition table of contents (VitalSource, 2026-12-07). CDL Manual section titles, page ranges and subsection headings verified against the June 2023 printing (DR 2251) from the state DMV website, 2026-12-08. Essentials of Fire Fighting: Firefighter 1, 8th Edition chapter titles, page ranges and section headings verified against its table of contents (VitalSource, 2026-12-08); the whole book maps to Firefighter I under NFPA 1010 (book Appendix A).",
   "curriculumVersion": {
     "id": "ifsta",
     "organization": "IFSTA",
@@ -42,8 +42,8 @@
     },
     {
       "id": "co-cdl-2023",
-      "shortName": "Colorado CDL Manual",
-      "title": "Colorado Commercial Driver’s License Manual",
+      "shortName": "CDL Manual",
+      "title": "Commercial Driver’s License Manual",
       "edition": "2023 Printing",
       "unitLabel": "Section",
       "abbreviation": "CDL"

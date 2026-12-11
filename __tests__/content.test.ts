@@ -67,12 +67,12 @@ describe('curriculum (IFSTA)', () => {
     expect(curriculum.sources.map((s) => s.abbreviation)).toEqual(['FF1', 'FF2', 'IFSTA', 'CDL']);
     const [ifsta, cdl] = curriculum.sources.slice(2);
     expect(ifsta).toMatchObject({ title: 'Pumping and Aerial Apparatus Driver/Operator Handbook', edition: '4th Edition' });
-    expect(cdl).toMatchObject({ title: 'Colorado Commercial Driver’s License Manual', edition: '2023 Printing' });
+    expect(cdl).toMatchObject({ title: 'Commercial Driver’s License Manual', edition: '2023 Printing' });
     const titles = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.title]));
     expect(titles).toEqual({ 2: 'Driving Safely', 5: 'Air Brakes', 11: 'Vehicle Inspection Test' });
     expect(getReading('co-cdl-2023-sec11m')).toMatchObject({ unit: 11, unitSuffix: 'M' });
     expect(formatReadingLabel(getReading('co-cdl-2023-sec11m')!)).toBe('Section 11M: Vehicle Inspection Test');
-    // Verified against the June 2023 printing of the Colorado CDL Manual.
+    // Verified against the June 2023 printing of the CDL Manual.
     const cdlPages = Object.fromEntries(curriculum.readings.filter((r) => r.sourceId === 'co-cdl-2023').map((r) => [r.unit, r.pages]));
     expect(cdlPages).toEqual({ 2: 'pp. 16-55', 5: 'pp. 62-70', 11: 'pp. 134-146' });
     const ifstaReadings = curriculum.readings.filter((r) => r.sourceId === 'ifsta-paad-4e');
@@ -134,7 +134,7 @@ describe('curriculum (IFSTA)', () => {
     expect([...units].sort((a, b) => Number(a) - Number(b))).toEqual(Array.from({ length: chapters }, (_, i) => i + 1));
   });
 
-  it('ships Colorado CDL practice items with page references inside each section', () => {
+  it('ships CDL practice items with page references inside each section', () => {
     const drafts = validatePracticeItems(cdlDrafts, curriculum, 'CDL drafts');
     expect(drafts.every((i) => i.reviewStatus !== 'reviewed' && i.sourceRef.sourceId === 'co-cdl-2023')).toBe(true);
     const approved = validatePracticeItems(reviewed, curriculum, 'Reviewed practice').filter((i) => i.sourceRef.sourceId === 'co-cdl-2023');
@@ -157,11 +157,19 @@ describe('curriculum (IFSTA)', () => {
     }
   });
 
-  it('groups readings by IFSTA then Colorado CDL Manual', () => {
+  it('keeps the word Colorado out of content and screens', () => {
+    const walk = (dir: string): string[] =>
+      fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
+    for (const file of walk(path.join(__dirname, '..', 'src'))) {
+      expect([file, fs.readFileSync(file, 'utf8').match(/colorado/i)?.[0]]).toEqual([file, undefined]);
+    }
+  });
+
+  it('groups readings by IFSTA then CDL Manual', () => {
     const groups = groupReadingsBySource(getTrack('driver-operator-aerial')!);
     expect(groups.map((g) => [g.source.shortName, g.readings.map((r) => r.unit)])).toEqual([
       ['IFSTA', [15, 16, 17, 18, 19]],
-      ['Colorado CDL Manual', [2, 5, 11]],
+      ['CDL Manual', [2, 5, 11]],
     ]);
   });
 

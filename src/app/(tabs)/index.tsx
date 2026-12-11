@@ -1,7 +1,9 @@
 import { router } from 'expo-router';
+import * as WebBrowser from 'expo-web-browser';
 import { View } from 'react-native';
 
 import type { Track } from '@/content/schema';
+import { PRIVACY_POLICY_URL } from '@/config/brand';
 import { curriculum, formatReadingLabel, getNextUnread, getProgramGroups, getReading, getSource, getTrack, getTrackProgress } from '@/lib/curriculum';
 import { describeFilter } from '@/lib/practice';
 import { nowIso, useStudy } from '@/state/StudyProvider';
@@ -120,6 +122,13 @@ export default function HomeScreen() {
       <Body muted style={[shared.small, { color: colors.textFaint }]}>
         Independent study aid built around the {curriculum.curriculumVersion.organization} reading list. It is not an official{' '}
         {curriculum.curriculumVersion.organization} publication and does not replace the assigned texts.
+      </Body>
+      <Body
+        accessibilityRole="link"
+        onPress={() => WebBrowser.openBrowserAsync(PRIVACY_POLICY_URL)}
+        style={[shared.small, { color: colors.textFaint, textDecorationLine: 'underline' }]}
+        testID="privacy-policy-link">
+        Privacy policy
       </Body>
     </Screen>
   );

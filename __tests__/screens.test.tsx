@@ -4,7 +4,7 @@
  * retired items) to prove the screens only ever show reviewed items.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
+import { act, fireEvent, renderRouter, screen, waitFor, within } from 'expo-router/testing-library';
 
 jest.mock('@/content/practice/reviewed.json', () => jest.requireActual('@/content/practice/__fixtures__/practice-fixtures.json'));
 jest.mock('@/content/practice/memory-aids.json', () => ({
@@ -166,8 +166,8 @@ test.each(['/', '/practice', '/go', '/track/driver-operator', '/test-date'])(
   'the First In Exam Prep logo sits at the bottom of %s',
   async (url) => {
     await renderRouter(APP_DIR, { initialUrl: url });
-    expect(await screen.findByLabelText('First In Exam Prep')).toBeTruthy();
-    expect(screen.getByTestId('footer-logo')).toBeTruthy();
+    const footer = await screen.findByTestId('footer-logo');
+    expect(within(footer).getByLabelText('First In Exam Prep')).toBeTruthy();
   },
 );
 
@@ -186,4 +186,10 @@ test('a missed quiz question shows up in weak spots and can be reviewed', async 
   // Back to practice clears the track filter, so this is the all-tracks weak-spot list.
   expect(await screen.findByText('Weak spots')).toBeTruthy();
   expect(screen.getByTestId('question-position')).toHaveTextContent('Question 1 of 1');
+});
+
+test('the Study page header shows the First In Exam Prep wordmark instead of the app name', async () => {
+  await openApp('/', 'Your reading');
+  expect(screen.getByTestId('header-wordmark')).toBeTruthy();
+  expect(screen.queryByText('Driver Operator Study')).toBeNull();
 });

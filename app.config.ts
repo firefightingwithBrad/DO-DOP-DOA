@@ -66,6 +66,8 @@ const baseUrl = process.env.EXPO_BASE_URL?.replace(/\/+$/, '') || undefined;
 const config: ExpoConfig = {
   name: brand.displayName,
   slug: brand.slug,
+  // Expo account that owns the cloud build project.
+  owner: 'firstinexamprep',
   // The version people see in the stores. Raise it by hand for each store release (1.0.1, 1.1.0...).
   // Build numbers (iOS buildNumber, Android versionCode) are counted by EAS: see eas.json.
   version: '1.0.0',
@@ -126,6 +128,10 @@ const config: ExpoConfig = {
     // microphone permission is requested on either platform.
     ['expo-audio', { microphonePermission: false, recordAudioAndroid: false, enableBackgroundPlayback: true }],
   ],
+  extra: {
+    // Links the app to the "first-in-exam-prep" project on expo.dev for cloud builds (EAS).
+    eas: { projectId: 'dde19e63-b4c7-456d-84dd-acab1ed6195f' },
+  },
   experiments: {
     typedRoutes: true,
     reactCompiler: true,

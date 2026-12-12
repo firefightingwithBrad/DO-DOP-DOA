@@ -3,8 +3,10 @@ import * as WebBrowser from 'expo-web-browser';
 import { useEffect, useState } from 'react';
 import { StyleSheet, TextInput, View } from 'react-native';
 
+import { productForReading } from '@/lib/access';
 import { curriculum, formatReadingLabel, getReading, getSource, getTracksForReading, unitNumber } from '@/lib/curriculum';
 import { filterPracticeItems, practiceItems } from '@/lib/practice';
+import { useAccess } from '@/state/AccessProvider';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, EmptyState, Eyebrow, Heading, Screen, SectionHeader, shared, Tag } from '@/ui/components';
 import { colors, radius, spacing } from '@/ui/theme';
@@ -49,11 +51,13 @@ function NoteEditor({ readingId }: { readingId: string }) {
 export default function ReadingScreen() {
   const { readingId, trackId } = useLocalSearchParams<{ readingId: string; trackId?: string }>();
   const { completed, dispatch } = useStudy();
+  const { canOpen } = useAccess();
   const reading = getReading(readingId);
+  const locked = !!reading && !canOpen(reading.id);
 
   useEffect(() => {
-    if (reading) dispatch({ type: 'openReading', readingId: reading.id, trackId: trackId || undefined, at: nowIso() });
-  }, [reading, trackId, dispatch]);
+    if (reading && !locked) dispatch({ type: 'openReading', readingId: reading.id, trackId: trackId || undefined, at: nowIso() });
+  }, [reading, locked, trackId, dispatch]);
 
   if (!reading) {
     return (
@@ -64,6 +68,31 @@ export default function ReadingScreen() {
   }
 
   const source = getSource(reading.sourceId)!;
+
+  if (locked) {
+    return (
+      <Screen>
+        <Stack.Screen options={{ title: `${source.shortName} ${source.unitLabel} ${unitNumber(reading)}` }} />
+        <View style={shared.gapSm}>
+          <Eyebrow>{source.shortName}</Eyebrow>
+          <Heading size="xl">{formatReadingLabel(reading)}</Heading>
+        </View>
+        <Card accent={colors.red}>
+          <Eyebrow color={colors.redText}>Locked</Eyebrow>
+          <Body testID="reading-locked">
+            Chapter 1 of every book is free. Unlock this book to open this {source.unitLabel.toLowerCase()}, its practice questions and Go
+            Mode.
+          </Body>
+          <Button
+            label="See unlock options"
+            icon={{ ios: 'lock.open.fill', android: 'lock_open', web: 'lock_open' }}
+            onPress={() => router.push({ pathname: '/unlock', params: { product: productForReading(reading) } })}
+          />
+        </Card>
+      </Screen>
+    );
+  }
+
   const done = completed.has(reading.id);
   const tracks = getTracksForReading(reading.id);
   const materials = reading.studyMaterials.filter((m) => m.reviewStatus === 'reviewed');

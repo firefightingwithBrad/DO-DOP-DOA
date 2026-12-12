@@ -1,6 +1,7 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { View } from 'react-native';
 
+import { FREE_READING_IDS, productForProgram } from '@/lib/access';
 import {
   curriculum,
   formatReadingLabel,
@@ -10,6 +11,7 @@ import {
   getTrackProgress,
   groupReadingsBySource,
 } from '@/lib/curriculum';
+import { useAccess } from '@/state/AccessProvider';
 import { useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, EmptyState, Eyebrow, Heading, ProgressBar, Screen, SectionHeader, shared, Tag } from '@/ui/components';
 import { ReadingRow } from '@/ui/ReadingRow';
@@ -18,6 +20,7 @@ import { colors } from '@/ui/theme';
 export default function TrackScreen() {
   const { trackId } = useLocalSearchParams<{ trackId: string }>();
   const { completed } = useStudy();
+  const { canOpen } = useAccess();
   const track = getTrack(trackId);
 
   if (!track) {
@@ -31,6 +34,12 @@ export default function TrackScreen() {
   const progress = getTrackProgress(track, completed);
   const next = getNextUnread(track, completed);
   const nextSource = next ? getSource(next.sourceId) : undefined;
+  const lockedCount = track.readingIds.filter((id) => !canOpen(id)).length;
+  const hasFreeReading = track.readingIds.some((id) => FREE_READING_IDS.has(id));
+  // Pumper and Aerial don't assign chapter 1, so point to the track that does.
+  const freeElsewhere = curriculum.tracks.find((t) => t.program === track.program && t.readingIds.some((id) => FREE_READING_IDS.has(id)));
+  const freeLine = hasFreeReading ? 'Chapter 1 is free.' : freeElsewhere ? `Try chapter 1 free on the ${freeElsewhere.name} track.` : '';
+  const unlock = () => router.push({ pathname: '/unlock', params: { product: productForProgram(track.program) } });
 
   return (
     <Screen>
@@ -50,6 +59,16 @@ export default function TrackScreen() {
         <ProgressBar percent={progress.percent} label={`${track.name} progress`} color={progress.percent === 100 ? colors.success : colors.red} />
       </Card>
 
+      {lockedCount ? (
+        <Card accent={colors.red}>
+          <Eyebrow color={colors.redText}>
+            {lockedCount} of {track.readingIds.length} readings locked
+          </Eyebrow>
+          <Body>{`${freeLine} Unlock this track to open every reading and all of its practice questions.`.trim()}</Body>
+          <Button testID="track-unlock" label="See unlock options" icon={{ ios: 'lock.open.fill', android: 'lock_open', web: 'lock_open' }} onPress={unlock} />
+        </Card>
+      ) : null}
+
       {next && nextSource ? (
         <Card accent={colors.gold}>
           <Eyebrow>Next unread assignment</Eyebrow>
@@ -59,10 +78,14 @@ export default function TrackScreen() {
           <Body muted style={shared.small}>
             {nextSource.title}, {nextSource.edition}
           </Body>
-          <Button
-            label="Open reading"
-            onPress={() => router.push({ pathname: '/reading/[readingId]', params: { readingId: next.id, trackId: track.id } })}
-          />
+          {canOpen(next.id) ? (
+            <Button
+              label="Open reading"
+              onPress={() => router.push({ pathname: '/reading/[readingId]', params: { readingId: next.id, trackId: track.id } })}
+            />
+          ) : (
+            <Button label="Unlock to open" variant="secondary" icon={{ ios: 'lock.fill', android: 'lock', web: 'lock' }} onPress={unlock} />
+          )}
         </Card>
       ) : (
         <Card accent={colors.success}>

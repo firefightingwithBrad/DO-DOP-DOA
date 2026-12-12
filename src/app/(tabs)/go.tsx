@@ -8,6 +8,7 @@ import { primeSpeech, speak, stopSpeaking } from '@/lib/go-mode-audio';
 import { practiceItems } from '@/lib/practice';
 import { useDeviceVoices } from '@/lib/use-device-voices';
 import { VOICE_SAMPLE } from '@/lib/voices';
+import { useAccess } from '@/state/AccessProvider';
 import { useStudy } from '@/state/StudyProvider';
 import { tipPlatform, VoiceTip } from '@/ui/VoiceTip';
 import { Body, Button, Card, Chip, EmptyState, Eyebrow, Heading, Screen, SectionHeader, shared } from '@/ui/components';
@@ -47,7 +48,9 @@ export default function GoModeSetupScreen() {
   };
   const set = (patch: Partial<GoModeSettings>) => dispatch({ type: 'setGoMode', settings: { ...settings, ...patch } });
 
-  const pool = goModePool(practiceItems, settings);
+  const { hasAnyUnlock, filterItems, canOpen } = useAccess();
+  const trackLocked = !!settings.trackId && !!getTrack(settings.trackId)?.readingIds.some((id) => !canOpen(id));
+  const pool = goModePool(filterItems(practiceItems), settings);
   const voices = useDeviceVoices(settings.voiceId);
   const [showAllVoices, setShowAllVoices] = useState(false);
   const shownVoices = showAllVoices ? voices.choices : voices.choices.slice(0, 6);
@@ -60,7 +63,7 @@ export default function GoModeSetupScreen() {
   const cardCount = pool.length - questionCount;
 
   const start = () => {
-    if (!pool.length) return;
+    if (!hasAnyUnlock || !pool.length) return;
     primeSpeech();
     if (state.goMode.trackId !== settings.trackId) set({});
     router.push({ pathname: '/go-mode', params: { autostart: '1' } });
@@ -77,28 +80,51 @@ export default function GoModeSetupScreen() {
         </Body>
       </View>
 
-      <View style={shared.gapSm}>
-        <SectionHeader title="Test path" detail="Questions come from every reading in this track." />
-        <View style={shared.wrap}>
-          {goModeTracks().map((t) => (
-            <Chip key={t.id} label={t.shortName} selected={settings.trackId === t.id} onPress={() => set({ trackId: t.id })} />
-          ))}
-        </View>
-      </View>
-
-      {!settings.trackId ? (
-        <Body muted>Pick a test path to start.</Body>
-      ) : pool.length === 0 ? (
-        <EmptyState title="No reviewed questions yet" message="This track has no reviewed practice items yet. They will play here once approved." />
-      ) : (
-        <Card accent={colors.gold}>
-          <Eyebrow>{getTrack(settings.trackId)?.name}</Eyebrow>
-          <Body testID="go-mode-counts">
-            {questionCount} question{questionCount === 1 ? '' : 's'}
-            {settings.includeFlashcards ? ` · ${cardCount} flashcard${cardCount === 1 ? '' : 's'}` : ''} in random order
+      {!hasAnyUnlock ? (
+        <Card accent={colors.red}>
+          <Eyebrow color={colors.redText}>Included with any unlock</Eyebrow>
+          <Body testID="go-mode-locked">
+            Go Mode comes with the Firefighter I & II, Driver Operator or Everything unlock. It plays questions from every chapter you
+            unlock.
           </Body>
-          <Button testID="go-mode-start" label="Start Go Mode" icon={{ ios: 'play.fill', android: 'play_arrow', web: 'play_arrow' }} onPress={start} />
+          <Button
+            testID="go-mode-unlock"
+            label="See unlock options"
+            icon={{ ios: 'lock.open.fill', android: 'lock_open', web: 'lock_open' }}
+            onPress={() => router.push('/unlock')}
+          />
         </Card>
+      ) : (
+        <>
+          <View style={shared.gapSm}>
+            <SectionHeader title="Test path" detail="Questions come from every reading in this track you have unlocked." />
+            <View style={shared.wrap}>
+              {goModeTracks().map((t) => (
+                <Chip key={t.id} label={t.shortName} selected={settings.trackId === t.id} onPress={() => set({ trackId: t.id })} />
+              ))}
+            </View>
+          </View>
+
+          {!settings.trackId ? (
+            <Body muted>Pick a test path to start.</Body>
+          ) : pool.length === 0 && trackLocked ? (
+            <Card accent={colors.red}>
+              <Body>Unlock this track to play its questions in Go Mode.</Body>
+              <Button label="See unlock options" variant="secondary" onPress={() => router.push('/unlock')} />
+            </Card>
+          ) : pool.length === 0 ? (
+            <EmptyState title="No reviewed questions yet" message="This track has no reviewed practice items yet. They will play here once approved." />
+          ) : (
+            <Card accent={colors.gold}>
+              <Eyebrow>{getTrack(settings.trackId)?.name}</Eyebrow>
+              <Body testID="go-mode-counts">
+                {questionCount} question{questionCount === 1 ? '' : 's'}
+                {settings.includeFlashcards ? ` · ${cardCount} flashcard${cardCount === 1 ? '' : 's'}` : ''} in random order
+              </Body>
+              <Button testID="go-mode-start" label="Start Go Mode" icon={{ ios: 'play.fill', android: 'play_arrow', web: 'play_arrow' }} onPress={start} />
+            </Card>
+          )}
+        </>
       )}
 
       <View style={shared.gapSm}>

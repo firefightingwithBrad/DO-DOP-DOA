@@ -2,10 +2,12 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 
+import { productForProgram, productForReading } from '@/lib/access';
 import { formatReadingLabel, getReading, getSource, getTrack, getTrackReadings, getTracks, unitNumber } from '@/lib/curriculum';
 import { describeFilter, filterPracticeItems, itemsForMode, practiceItems, type PracticeFilter, type PracticeMode } from '@/lib/practice';
 import { buildSession } from '@/lib/session';
 import { findWeakSpots } from '@/lib/weak-spots';
+import { useAccess } from '@/state/AccessProvider';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, Card, Chip, EmptyState, Eyebrow, Heading, PressableCard, Screen, SectionHeader, shared } from '@/ui/components';
 import { colors } from '@/ui/theme';
@@ -13,6 +15,9 @@ import { colors } from '@/ui/theme';
 export default function PracticeScreen() {
   const params = useLocalSearchParams<{ trackId?: string; readingId?: string }>();
   const { state, dispatch } = useStudy();
+  const { canOpen, filterItems } = useAccess();
+  // Only practice from readings this person can open (chapter 1 of every book is free).
+  const bank = filterItems(practiceItems);
   const bookmarks = new Set(Object.keys(state.bookmarks));
 
   const initialTrack = params.trackId && getTrack(params.trackId) ? params.trackId : undefined;
@@ -31,15 +36,16 @@ export default function PracticeScreen() {
 
   const track = trackId ? getTrack(trackId) : undefined;
   const filter: PracticeFilter = { trackId, readingId };
-  const matching = filterPracticeItems(practiceItems, filter);
+  const matching = filterPracticeItems(bank, filter);
+  const lockedCount = filterPracticeItems(practiceItems, filter).length - matching.length;
   const cardCount = itemsForMode(matching, 'flashcards').length;
   const questionCount = itemsForMode(matching, 'quiz').length;
 
-  const bookmarkedItems = filterPracticeItems(practiceItems, { bookmarkedOnly: true }, bookmarks);
+  const bookmarkedItems = filterPracticeItems(bank, { bookmarkedOnly: true }, bookmarks);
   const bookmarkedCards = itemsForMode(bookmarkedItems, 'flashcards').length;
   const bookmarkedQuestions = itemsForMode(bookmarkedItems, 'quiz').length;
 
-  const weakSpots = findWeakSpots(practiceItems, state.quizHistory, filter);
+  const weakSpots = findWeakSpots(bank, state.quizHistory, filter);
 
   const startWeakSpots = () => {
     const at = nowIso();
@@ -51,13 +57,15 @@ export default function PracticeScreen() {
 
   const start = (mode: PracticeMode, f: PracticeFilter) => {
     const at = nowIso();
-    const session = buildSession(practiceItems, mode, f, bookmarks, at);
+    const session = buildSession(bank, mode, f, bookmarks, at);
     if (!session) return;
     dispatch({ type: 'startSession', session, at });
     router.push(mode === 'quiz' ? '/session/quiz' : '/session/flashcards');
   };
 
   const readingChoices = track ? getTrackReadings(track) : [];
+  const unlockProduct = readingId && getReading(readingId) ? productForReading(getReading(readingId)!) : track ? productForProgram(track.program) : undefined;
+  const openUnlock = () => router.push({ pathname: '/unlock', params: unlockProduct ? { product: unlockProduct } : {} });
 
   return (
     <Screen>
@@ -92,12 +100,16 @@ export default function PracticeScreen() {
             <Chip label="All readings" selected={!readingId} onPress={() => setReadingId(undefined)} />
             {(readingChoices.length ? readingChoices : readingId ? [getReading(readingId)!] : []).map((r) => {
               const s = getSource(r.sourceId);
+              const open = canOpen(r.id);
+              const chipLabel = `${s?.abbreviation ?? ''} ${s?.unitLabel === 'Chapter' ? 'Ch.' : 'Sec.'} ${unitNumber(r)}`.trim();
               return (
                 <Chip
                   key={r.id}
-                  label={`${s?.abbreviation ?? ''} ${s?.unitLabel === 'Chapter' ? 'Ch.' : 'Sec.'} ${unitNumber(r)}`.trim()}
+                  label={open ? chipLabel : `${chipLabel} \u{1F512}`}
                   selected={readingId === r.id}
-                  onPress={() => setReadingId(r.id)}
+                  onPress={() =>
+                    open ? setReadingId(r.id) : router.push({ pathname: '/unlock', params: { product: productForReading(r) } })
+                  }
                 />
               );
             })}
@@ -105,7 +117,16 @@ export default function PracticeScreen() {
         </View>
       ) : null}
 
-      {matching.length === 0 ? (
+      {matching.length === 0 && lockedCount > 0 ? (
+        <Card accent={colors.red}>
+          <Eyebrow color={colors.redText}>Locked</Eyebrow>
+          <Body testID="practice-locked">
+            {lockedCount} practice item{lockedCount === 1 ? '' : 's'} for {describeFilter(filter)} unlock with a one-time purchase. Chapter 1
+            of every book is free.
+          </Body>
+          <Button label="See unlock options" icon={{ ios: 'lock.open.fill', android: 'lock_open', web: 'lock_open' }} onPress={openUnlock} />
+        </Card>
+      ) : matching.length === 0 ? (
         <EmptyState
           title="No reviewed practice yet"
           message={`There is no reviewed practice content for ${describeFilter(filter)} yet. Flashcards and quiz questions will appear here once they are approved.`}
@@ -120,6 +141,15 @@ export default function PracticeScreen() {
             <Button label="Start flashcards" disabled={!cardCount} onPress={() => start('flashcards', filter)} />
             <Button label="Start quiz" variant="secondary" disabled={!questionCount} onPress={() => start('quiz', filter)} />
           </View>
+          {lockedCount > 0 ? (
+            <Body
+              testID="practice-locked-more"
+              accessibilityRole="link"
+              onPress={openUnlock}
+              style={[shared.small, { color: colors.gold, textDecorationLine: 'underline' }]}>
+              Free: chapter 1 of every book. Unlock {lockedCount} more practice item{lockedCount === 1 ? '' : 's'}
+            </Body>
+          ) : null}
         </Card>
       )}
 

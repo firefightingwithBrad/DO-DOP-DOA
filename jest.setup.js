@@ -41,3 +41,16 @@ jest.mock('expo-audio', () => ({
   })),
 }));
 jest.mock('expo-keep-awake', () => ({ useKeepAwake: jest.fn() }));
+
+// Store billing: no App Store or Google Play in Jest. Store tests pass a fake billing object to AccessProvider.
+jest.mock('expo-iap', () => ({
+  initConnection: jest.fn(async () => false),
+  fetchProducts: jest.fn(async () => []),
+  getAvailablePurchases: jest.fn(async () => []),
+  requestPurchase: jest.fn(async () => null),
+  finishTransaction: jest.fn(async () => undefined),
+  restorePurchases: jest.fn(async () => undefined),
+  purchaseUpdatedListener: jest.fn(() => ({ remove: jest.fn() })),
+  purchaseErrorListener: jest.fn(() => ({ remove: jest.fn() })),
+  ErrorCode: { UserCancelled: 'user-cancelled', AlreadyOwned: 'already-owned' },
+}));

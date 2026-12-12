@@ -16,6 +16,8 @@ const APP_DIR = 'src/app';
 
 beforeEach(async () => {
   await AsyncStorage.clear();
+  // These tests cover the full app; locked (free-tier) behavior is tested in unlocks.test.tsx.
+  await AsyncStorage.setItem('first-in.unlocks.v1', JSON.stringify(['everything_unlock']));
 });
 
 async function openApp(initialUrl: string, readyText: string | RegExp) {

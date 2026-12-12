@@ -4,6 +4,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 
+import { AccessProvider, useAccess } from '@/state/AccessProvider';
 import { ReminderSync } from '@/state/ReminderSync';
 import { StudyProvider, useStudy } from '@/state/StudyProvider';
 import { HeaderLogo } from '@/ui/HeaderLogo';
@@ -25,7 +26,9 @@ const navTheme = {
 };
 
 function AppStack() {
-  const { hydrated } = useStudy();
+  const { hydrated: studyHydrated } = useStudy();
+  const { hydrated: accessHydrated } = useAccess();
+  const hydrated = studyHydrated && accessHydrated;
   const [fontsLoaded, fontError] = useFonts({ Oswald_600SemiBold, Oswald_700Bold });
   const ready = hydrated && (fontsLoaded || !!fontError);
 
@@ -53,6 +56,7 @@ function AppStack() {
       <Stack.Screen name="session/results" options={{ title: 'Quiz Results' }} />
       <Stack.Screen name="test-date" options={{ title: 'Test Date & Reminders' }} />
       <Stack.Screen name="go-mode" options={{ title: 'Go Mode', gestureEnabled: false }} />
+      <Stack.Screen name="unlock" options={{ title: 'Unlock', presentation: 'modal' }} />
     </Stack>
   );
 }
@@ -61,9 +65,11 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={navTheme}>
       <StudyProvider>
-        <StatusBar style="light" />
-        <ReminderSync />
-        <AppStack />
+        <AccessProvider>
+          <StatusBar style="light" />
+          <ReminderSync />
+          <AppStack />
+        </AccessProvider>
       </StudyProvider>
     </ThemeProvider>
   );

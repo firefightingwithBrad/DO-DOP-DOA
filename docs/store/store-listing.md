@@ -8,7 +8,7 @@ short description or keywords: stores reject third-party trademarks there.
 
 - **App name** [30]: `First In Exam Prep` (18)
 - **Category:** Education (secondary: Reference)
-- **Price:** Free, no in-app purchases, no ads
+- **Price:** Free to download with in-app purchases (one-time unlocks, no subscriptions, no ads). See [in-app-purchases.md](in-app-purchases.md).
 - **Privacy policy URL:** https://firefightingwithbrad.github.io/DO-DOP-DOA/privacy.html
 - **Support URL:** https://firefightingwithbrad.github.io/DO-DOP-DOA/support.html
 - **Age rating:** answer "No/None" to every content question. Result: Apple 4+, Google "Everyone".
@@ -52,6 +52,13 @@ STAY ON TRACK
 • Set your test date and see a countdown
 • Optional daily study reminders
 • Progress by book and chapter
+
+TRY IT FREE
+Chapter 1 of every book is free to study and practice. Unlock the rest with a one-time purchase, with no subscription:
+• Firefighter I & II
+• Driver Operator (Driver Operator, Pumper and Aerial)
+• Everything (both, at a lower price)
+Every unlock includes Go Mode. Already bought it? Tap Restore purchases on the Unlock screen.
 
 PRIVATE AND OFFLINE
 No account and no internet connection needed. Your progress stays on your phone. The app collects no personal data.

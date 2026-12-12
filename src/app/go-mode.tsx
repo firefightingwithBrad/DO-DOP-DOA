@@ -10,6 +10,7 @@ import { goModePool } from '@/lib/go-mode';
 import { practiceItems } from '@/lib/practice';
 import { useDeviceVoices } from '@/lib/use-device-voices';
 import { useGoModePlayer, type GoPhase } from '@/lib/use-go-mode-player';
+import { useAccess } from '@/state/AccessProvider';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Button, EmptyState, Icon, Screen } from '@/ui/components';
 import { FooterLogo } from '@/ui/FooterLogo';
@@ -61,7 +62,9 @@ export default function GoModePlayerScreen() {
   const { state, dispatch } = useStudy();
   const settings = state.goMode;
   const track = settings.trackId ? getTrack(settings.trackId) : undefined;
-  const pool = goModePool(practiceItems, settings);
+  const { hasAnyUnlock, filterItems } = useAccess();
+  // Go Mode is part of the paid unlocks, and plays only readings that are unlocked.
+  const pool = hasAnyUnlock ? goModePool(filterItems(practiceItems), settings) : [];
   const insets = useSafeAreaInsets();
 
   const { voice, loaded: voicesLoaded } = useDeviceVoices(settings.voiceId);

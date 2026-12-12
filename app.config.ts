@@ -125,6 +125,9 @@ const config: ExpoConfig = {
     // on iOS and a media-playback foreground service on Android. The app never records, so no
     // microphone permission is requested on either platform.
     ['expo-audio', { microphonePermission: false, recordAudioAndroid: false, enableBackgroundPlayback: true }],
+    // One-time unlocks sold through App Store and Google Play billing (see src/lib/access.ts).
+    // Adds Google Play's BILLING permission; on iOS, In-App Purchase needs no extra entitlement.
+    'expo-iap',
   ],
   extra: {
     // Links the app to the "first-in-exam-prep" project on expo.dev for cloud builds (EAS).

@@ -20,6 +20,7 @@ Android Studio is needed. Store text, declarations and review notes are in
 | Unused Android permissions removed (storage, overlay, microphone) | `app.config.ts` `blockedPermissions` |
 | Privacy policy and support pages (deployed with the web app) | `public/privacy.html`, `public/support.html` |
 | In-app privacy policy link | Home tab, under the disclaimer |
+| Paid unlocks (chapter 1 free; App Store / Google Play billing via `expo-iap`, Restore purchases) | `src/lib/access.ts`, `src/app/unlock.tsx`; store steps in [in-app-purchases.md](in-app-purchases.md) |
 | Build profiles: `preview` (test installs) and `production` (store) | `eas.json` |
 
 ## One-time setup (owner)
@@ -34,6 +35,8 @@ Android Studio is needed. Store text, declarations and review notes are in
 4. **App Store Connect**: My Apps, "+", New App. Platform iOS, name "First In Exam Prep", bundle ID
    from `brand.json`, SKU `first-in-exam-prep`.
 5. **Play Console**: Create app. Name "First In Exam Prep", app (not game), free.
+6. **In-app purchases**: payments profile (Google), Paid Apps Agreement (Apple), then the three
+   products. Step by step in [in-app-purchases.md](in-app-purchases.md).
 
 ## Building (run from the project folder)
 

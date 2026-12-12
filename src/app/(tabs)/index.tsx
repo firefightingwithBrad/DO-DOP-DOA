@@ -6,6 +6,7 @@ import type { Track } from '@/content/schema';
 import { PRIVACY_POLICY_URL } from '@/config/brand';
 import { curriculum, formatReadingLabel, getNextUnread, getProgramGroups, getReading, getSource, getTrack, getTrackProgress } from '@/lib/curriculum';
 import { describeFilter } from '@/lib/practice';
+import { useAccess } from '@/state/AccessProvider';
 import { nowIso, useStudy } from '@/state/StudyProvider';
 import { TestCountdown } from '@/ui/TestCountdown';
 import { Body, Button, Eyebrow, Heading, Icon, PressableCard, ProgressBar, Screen, SectionHeader, shared } from '@/ui/components';
@@ -91,6 +92,7 @@ function TrackCard({ track, completed }: { track: Track; completed: ReadonlySet<
 
 export default function HomeScreen() {
   const { completed } = useStudy();
+  const { hasAnyUnlock } = useAccess();
 
   return (
     <Screen>
@@ -118,6 +120,14 @@ export default function HomeScreen() {
         icon={{ ios: 'rectangle.stack.fill', android: 'style', web: 'style' }}
         onPress={() => router.push('/practice')}
       />
+
+      <Body
+        accessibilityRole="link"
+        onPress={() => router.push('/unlock')}
+        style={[shared.small, { color: colors.gold, textDecorationLine: 'underline' }]}
+        testID="unlock-link">
+        {hasAnyUnlock ? 'Unlocks and restore purchases' : 'Chapter 1 is free. Unlock every chapter or restore purchases'}
+      </Body>
 
       <Body muted style={[shared.small, { color: colors.textFaint }]}>
         Independent study aid built around the {curriculum.curriculumVersion.organization} reading list. It is not an official{' '}

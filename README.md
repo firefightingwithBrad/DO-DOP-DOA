@@ -69,18 +69,22 @@ Icon files live in `assets/branding/`:
 
 | File | Purpose |
 | --- | --- |
-| `icon-artwork-transparent.png` | The approved artwork (red fire truck facing right, gold aerial ladder), transparent background. Kept as the source. |
-| `app-icon-1024.png` | Opaque 1024 × 1024 bundled icon used for iOS and the web favicon. |
-| `icon-foreground.png` | Transparent foreground for the Android adaptive icon and the splash screen. |
+| `icon-logo-source.jpg` | The approved logo (skull in a fire helmet, black on white, no text). The source for every icon. |
+| `icon-artwork-transparent.png` | The logo cut out: white inside the outline, transparent outside. Built by the script. |
+| `app-icon-1024.png` | Opaque 1024 × 1024 bundled icon (white background) used for iOS and the web favicon. |
+| `icon-foreground.png` | Transparent foreground for the Android adaptive icon (white background), inside the safe zone. |
+| `splash-icon.png` | The logo with a white outline, for the charcoal splash screen. |
+| `play-store-icon-512.png` | 512 × 512 icon for the Google Play store listing (upload it in Play Console). |
+| `icon-monochrome.png`, `notification-icon.png` | White silhouettes for the Android themed icon and notification bar. |
 
 To replace the icon:
 
 - If you have an **opaque 1024 × 1024 export**, save it as `assets/branding/app-icon-1024.png`.
   Done.
-- If you only have **transparent artwork**, save it as
-  `assets/branding/icon-artwork-transparent.png` and run `npm run icons`
-  (needs Python 3 with Pillow: `python3 -m pip install pillow`). The script composites it onto
-  the brand charcoal for the opaque icon and sizes the adaptive-icon foreground.
+- If you have **black-on-white logo artwork**, save it as
+  `assets/branding/icon-logo-source.jpg` and run `npm run icons`
+  (needs Python 3 with Pillow: `python3 -m pip install pillow`). The script builds every icon
+  above from it.
 
 Then rebuild the native app (`npx expo prebuild --clean` or a new EAS build) to pick up the
 new icon.

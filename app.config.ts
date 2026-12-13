@@ -14,12 +14,16 @@ import brand from './brand.json';
  *  - assets/branding/app-icon-1024.png      opaque 1024x1024 export (required for the bundled icon)
  *  - assets/branding/icon-foreground.png    optional transparent artwork, used as the Android
  *                                           adaptive-icon foreground when present
+ *  - assets/branding/splash-icon.png        logo with a white outline for the charcoal splash screen
+ * The logo is black on white, so icon backgrounds are white.
  */
 const BRANDING_DIR = path.join(__dirname, 'assets', 'branding');
 const OPAQUE_ICON = './assets/branding/app-icon-1024.png';
 const FOREGROUND_ICON = './assets/branding/icon-foreground.png';
 const hasForeground = fs.existsSync(path.join(BRANDING_DIR, 'icon-foreground.png'));
-// White-on-transparent versions of the truck, built by scripts/build-icons.py (Android only).
+const SPLASH_ICON = './assets/branding/splash-icon.png';
+const ICON_BACKGROUND = '#FFFFFF';
+// White-on-transparent versions of the logo, built by scripts/build-icons.py (Android only).
 const MONOCHROME_ICON = './assets/branding/icon-monochrome.png';
 const NOTIFICATION_ICON = './assets/branding/notification-icon.png';
 
@@ -88,7 +92,7 @@ const config: ExpoConfig = {
   android: {
     package: brand.androidPackage,
     adaptiveIcon: {
-      backgroundColor: brand.colors.charcoal,
+      backgroundColor: ICON_BACKGROUND,
       foregroundImage: hasForeground ? FOREGROUND_ICON : OPAQUE_ICON,
       monochromeImage: MONOCHROME_ICON,
     },
@@ -115,8 +119,8 @@ const config: ExpoConfig = {
       'expo-splash-screen',
       {
         backgroundColor: brand.colors.charcoal,
-        image: hasForeground ? FOREGROUND_ICON : OPAQUE_ICON,
-        imageWidth: 160,
+        image: SPLASH_ICON,
+        imageWidth: 180,
       },
     ],
     // Daily study reminders on native builds. The web build uses in-app and calendar reminders instead.

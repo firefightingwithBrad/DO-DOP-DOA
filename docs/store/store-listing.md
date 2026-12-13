@@ -104,4 +104,4 @@ Choose **"No, we do not collect data from this app."**
 
 - **Apple:** iPhone 6.9" display screenshots (1320 x 2868), 3 to 10 of them. No iPad
   screenshots are needed because the app is iPhone-only.
-- **Google:** at least 2 phone screenshots, plus a 512 x 512 icon and a 1024 x 500 feature graphic.
+- **Google:** at least 2 phone screenshots, plus a 512 x 512 icon (`assets/branding/play-store-icon-512.png`) and a 1024 x 500 feature graphic.

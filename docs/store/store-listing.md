@@ -1,7 +1,7 @@
 # Store listing text: First In Exam Prep
 
 Copy these into App Store Connect and Google Play Console. Character limits are shown in
-brackets. Keep state and department names out of everything. Don't put "IFSTA" in the name, subtitle,
+brackets. Keep state and department names out of everything. Don't put "IFSTA" or "NFPA" in the name, subtitle,
 short description or keywords: stores reject third-party trademarks there.
 
 ## Shared
@@ -19,7 +19,7 @@ short description or keywords: stores reject third-party trademarks there.
 - **Promotional text** [170]:
   `Study for Firefighter I & II and Driver Operator Pumper and Aerial exams with quizzes, flashcards and hands-free Go Mode. Works offline.`
 - **Keywords** [100, comma separated, no spaces]:
-  `firefighter,fire,exam,test,pumper,aerial,apparatus,driver,operator,quiz,flashcards,study,CDL,NFPA`
+  `firefighter,fire,exam,test,pumper,aerial,apparatus,driver,operator,quiz,flashcards,study,CDL,prep`
   (97)
 
 ## Google Play
@@ -63,7 +63,7 @@ Every unlock includes Go Mode. Already bought it? Tap Restore purchases on the U
 PRIVATE AND OFFLINE
 No account and no internet connection needed. Your progress stays on your phone. The app collects no personal data.
 
-First In Exam Prep is an independent study aid. It is not affiliated with or endorsed by IFSTA or any certifying agency, and it does not replace your assigned textbooks.
+First In Exam Prep is an independent study aid. It is not affiliated with or endorsed by IFSTA, NFPA or any certifying agency, and it does not replace your assigned textbooks.
 ```
 
 ## What's new (first release)

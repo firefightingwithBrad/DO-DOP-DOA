@@ -72,7 +72,7 @@ const config: ExpoConfig = {
   slug: brand.slug,
   // The version people see in the stores. Raise it by hand for each store release (1.0.1, 1.1.0...).
   // Build numbers (iOS buildNumber, Android versionCode) are counted by EAS: see eas.json.
-  version: '1.0.0',
+  version: '1.0.1',
   orientation: 'portrait',
   icon: OPAQUE_ICON,
   scheme: brand.scheme,

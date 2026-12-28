@@ -10,7 +10,7 @@ Android Studio is needed. Store text, declarations and review notes are in
 | --- | --- |
 | App name "First In Exam Prep", home-screen label "First In" | `brand.json` |
 | iOS bundle ID and Android package (permanent after first upload) | `brand.json` |
-| Store version (`1.0.0`) | `app.config.ts` `version`; raise it by hand for each release |
+| Store version (`1.0.1`) | `app.config.ts` `version`; raise it by hand for each release |
 | Build numbers | Counted by EAS (`appVersionSource: remote`, `autoIncrement`) |
 | Icon, Android adaptive + themed icon, splash, notification icon | `assets/branding`, `scripts/build-icons.py` |
 | Apple privacy manifest (required-reason APIs, no tracking, no data collected) | `app.config.ts` `PRIVACY_MANIFEST` |

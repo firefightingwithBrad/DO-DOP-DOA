@@ -130,8 +130,9 @@ export default function HomeScreen() {
       </Body>
 
       <Body muted style={[shared.small, { color: colors.textFaint }]}>
-        Independent study aid built around the {curriculum.curriculumVersion.organization} reading list. It is not an official{' '}
-        {curriculum.curriculumVersion.organization} publication and does not replace the assigned texts.
+        Independent study aid built around the {curriculum.curriculumVersion.organization} reading list. Questions, flashcards and
+        memory aids are original. Not affiliated with or endorsed by {curriculum.curriculumVersion.organization}, NFPA or any
+        certifying agency, and it does not replace the assigned texts.
       </Body>
       <Body
         accessibilityRole="link"

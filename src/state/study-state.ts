@@ -1,5 +1,6 @@
 import { DEFAULT_GO_MODE_SETTINGS, parseGoModeSettings, type GoModeSettings } from '@/lib/go-mode';
-import type { PracticeFilter, PracticeMode } from '@/lib/practice';
+import { practiceItems, type PracticeFilter, type PracticeMode } from '@/lib/practice';
+import { parseQuestionStats, recordAnswer, statsFromSavedQuizzes, type QuestionStats } from '@/lib/question-stats';
 import {
   DEFAULT_REMINDER_TIME,
   isDateKey,
@@ -47,7 +48,14 @@ export interface StudyState {
   completedReadings: Record<string, { completedAt: string }>;
   notes: Record<string, { text: string; updatedAt: string }>;
   bookmarks: Record<string, { savedAt: string }>;
+  /** Finished quizzes only, newest first, for the recent list and results screen. */
   quizHistory: QuizAttempt[];
+  /** Every answered question, saved per answer. Progress and Weak Spots read this. */
+  questionStats: QuestionStats;
+  /** Flashcards flipped to the answer at least once. */
+  cardsReviewed: Record<string, true>;
+  /** Items whose answer Go Mode has played. Heard, not answered, so never scored. */
+  goModeHeard: Record<string, true>;
   activeSession: PracticeSession | null;
   lastActivity: LastActivity | null;
   /** Optional test date for the countdown. */
@@ -66,6 +74,9 @@ export const initialState: StudyState = {
   notes: {},
   bookmarks: {},
   quizHistory: [],
+  questionStats: {},
+  cardsReviewed: {},
+  goModeHeard: {},
   activeSession: null,
   lastActivity: null,
   testDate: null,
@@ -83,17 +94,19 @@ export type StudyAction =
   | { type: 'startSession'; session: PracticeSession; at: string }
   | { type: 'resumeSession'; at: string }
   | { type: 'setSessionIndex'; index: number }
-  | { type: 'answerQuestion'; itemId: string; choiceId: string }
+  | { type: 'answerQuestion'; itemId: string; choiceId: string; correct: boolean; at: string }
+  | { type: 'reviewCard'; itemId: string; at: string }
   | { type: 'finishQuiz'; attempt: QuizAttempt }
   | { type: 'endSession' }
   | { type: 'setTestDate'; testDate: TestDate | null }
   | { type: 'setReminder'; reminder: ReminderSettings }
   | { type: 'setGoMode'; settings: GoModeSettings }
   | { type: 'goModeListened'; at: string }
+  | { type: 'goModeHeard'; itemId: string; at: string }
   | { type: 'reset' };
 
 /** Actions that count as studying for the daily reminder. */
-const STUDY_ACTIONS = new Set<StudyAction['type']>(['setReadingComplete', 'openReading', 'saveNote', 'startSession', 'resumeSession', 'answerQuestion', 'finishQuiz', 'goModeListened']);
+const STUDY_ACTIONS = new Set<StudyAction['type']>(['setReadingComplete', 'openReading', 'saveNote', 'startSession', 'resumeSession', 'answerQuestion', 'reviewCard', 'finishQuiz', 'goModeListened', 'goModeHeard']);
 
 const MAX_STUDY_DAYS = 400;
 
@@ -164,12 +177,16 @@ function applyAction(state: StudyState, action: StudyAction): StudyState {
       if (!state.activeSession || state.activeSession.answers[action.itemId]) return state;
       return {
         ...state,
+        questionStats: recordAnswer(state.questionStats, action.itemId, action.correct, action.at),
         activeSession: {
           ...state.activeSession,
           answers: { ...state.activeSession.answers, [action.itemId]: action.choiceId },
         },
       };
+    case 'reviewCard':
+      return { ...state, cardsReviewed: { ...state.cardsReviewed, [action.itemId]: true } };
     case 'finishQuiz':
+      // Its answers were already recorded one by one, so only the finished result is added here.
       return {
         ...state,
         quizHistory: [action.attempt, ...state.quizHistory].slice(0, MAX_QUIZ_HISTORY),
@@ -191,6 +208,8 @@ function applyAction(state: StudyState, action: StudyAction): StudyState {
     case 'goModeListened':
       // Only marks today as a study day (see studyReducer); nothing else to store.
       return { ...state };
+    case 'goModeHeard':
+      return { ...state, goModeHeard: { ...state.goModeHeard, [action.itemId]: true } };
     case 'reset':
       return initialState;
   }
@@ -204,13 +223,20 @@ export function deserializeState(json: string | null): StudyState {
   try {
     const parsed: unknown = JSON.parse(json);
     if (!isRecord(parsed) || parsed.version !== STATE_VERSION) return initialState;
+    const quizHistory = Array.isArray(parsed.quizHistory) ? (parsed.quizHistory as QuizAttempt[]) : [];
+    const activeSession = isRecord(parsed.activeSession) ? (parsed.activeSession as unknown as PracticeSession) : null;
     return {
       version: STATE_VERSION,
       completedReadings: isRecord(parsed.completedReadings) ? (parsed.completedReadings as StudyState['completedReadings']) : {},
       notes: isRecord(parsed.notes) ? (parsed.notes as StudyState['notes']) : {},
       bookmarks: isRecord(parsed.bookmarks) ? (parsed.bookmarks as StudyState['bookmarks']) : {},
-      quizHistory: Array.isArray(parsed.quizHistory) ? (parsed.quizHistory as QuizAttempt[]) : [],
-      activeSession: isRecord(parsed.activeSession) ? (parsed.activeSession as unknown as PracticeSession) : null,
+      quizHistory,
+      questionStats: isRecord(parsed.questionStats)
+        ? parseQuestionStats(parsed.questionStats)
+        : statsFromSavedQuizzes(quizHistory, activeSession, practiceItems),
+      cardsReviewed: parseIdSet(parsed.cardsReviewed),
+      goModeHeard: parseIdSet(parsed.goModeHeard),
+      activeSession,
       lastActivity: isRecord(parsed.lastActivity) ? (parsed.lastActivity as unknown as LastActivity) : null,
       testDate: parseTestDate(parsed.testDate),
       reminder: parseReminder(parsed.reminder),
@@ -222,6 +248,10 @@ export function deserializeState(json: string | null): StudyState {
   } catch {
     return initialState;
   }
+}
+
+function parseIdSet(v: unknown): Record<string, true> {
+  return isRecord(v) ? Object.fromEntries(Object.keys(v).map((id) => [id, true as const])) : {};
 }
 
 function parseTestDate(v: unknown): TestDate | null {

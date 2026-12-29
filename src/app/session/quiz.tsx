@@ -65,7 +65,7 @@ export default function QuizScreen() {
               accessibilityRole="radio"
               accessibilityState={{ checked: isChosen, disabled: answered }}
               disabled={answered}
-              onPress={() => dispatch({ type: 'answerQuestion', itemId: q.id, choiceId: choice.id })}
+              onPress={() => dispatch({ type: 'answerQuestion', itemId: q.id, choiceId: choice.id, correct: isAnswer, at: nowIso() })}
               style={({ pressed }) => [styles.choice, stateStyle, pressed && { opacity: 0.8 }]}>
               <Text style={styles.choiceText}>{choice.text}</Text>
               {answered && isAnswer ? <Icon name={{ ios: 'checkmark.circle.fill', android: 'check_circle', web: 'check_circle' }} color={colors.success} /> : null}

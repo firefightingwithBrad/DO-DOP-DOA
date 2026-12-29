@@ -43,6 +43,8 @@ export interface GoEngineInput {
   voice?: string;
   /** Called each time a new question starts (marks today as a study day). */
   onListened?: () => void;
+  /** Called when an item's answer starts playing. Skipped questions never get here. */
+  onAnswerPlayed?: (itemId: string) => void;
 }
 
 /**
@@ -255,9 +257,10 @@ export class GoModeEngine {
   }
 
   private playAnswer(run: number) {
-    const script = this.state.script;
+    const { script, item } = this.state;
     if (!script) return;
     this.update({ phase: 'answer', secondsLeft: 0 });
+    if (item) this.input.onAnswerPlayed?.(item.id);
     this.sayParts(run, script.answerParts, () => PAUSE_IN_ANSWER_MS, () => {
       this.update({ phase: 'gap' });
       this.timeout = setTimeout(() => {

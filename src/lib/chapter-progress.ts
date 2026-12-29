@@ -1,25 +1,8 @@
 import type { PracticeItem, Program, Reading, Source } from '@/content/schema';
 import { curriculum } from '@/lib/curriculum';
-import type { QuizAttempt } from '@/state/study-state';
+import type { QuestionStats } from '@/lib/question-stats';
 
-/**
- * Per-chapter progress, worked out from data the app already stores (reading completion and
- * finished quizzes), so it needs no extra storage.
- */
-
-/** Latest result for each question answered in a finished quiz: true = right, false = wrong. */
-export function latestQuestionResults(history: readonly QuizAttempt[]): Map<string, boolean> {
-  const results = new Map<string, boolean>();
-  // quizHistory is newest first, so the first time a question is seen is its latest answer.
-  for (const attempt of history) {
-    const missed = new Set(attempt.missedIds);
-    for (const id of attempt.itemIds) {
-      if (results.has(id) || attempt.answers?.[id] === undefined) continue;
-      results.set(id, !missed.has(id));
-    }
-  }
-  return results;
-}
+/** Per-chapter progress, worked out from reading completion and the saved answer for each question. */
 
 export interface ChapterProgress {
   reading: Reading;
@@ -53,7 +36,7 @@ const score = (correct: number, practiced: number) => (practiced === 0 ? null : 
 export function getChapterProgress(
   reading: Reading,
   items: readonly PracticeItem[],
-  results: ReadonlyMap<string, boolean>,
+  stats: QuestionStats,
   completed: ReadonlySet<string>,
 ): ChapterProgress {
   let questions = 0;
@@ -62,10 +45,10 @@ export function getChapterProgress(
   for (const item of items) {
     if (item.readingId !== reading.id || item.kind !== 'multipleChoice') continue;
     questions += 1;
-    const result = results.get(item.id);
-    if (result === undefined) continue;
+    const stat = stats[item.id];
+    if (!stat) continue;
     practiced += 1;
-    if (result) correct += 1;
+    if (stat.streak > 0) correct += 1;
   }
   return {
     reading,
@@ -81,17 +64,16 @@ export function getChapterProgress(
 /** Every book in curriculum order, each with its chapters in order. */
 export function getBookProgress(
   items: readonly PracticeItem[],
-  history: readonly QuizAttempt[],
+  stats: QuestionStats,
   completed: ReadonlySet<string>,
   c = curriculum,
 ): BookProgress[] {
-  const results = latestQuestionResults(history);
   return c.sources
     .map((source) => {
       const chapters = c.readings
         .filter((r) => r.sourceId === source.id)
         .sort((a, b) => a.unit - b.unit || (a.unitSuffix ?? '').localeCompare(b.unitSuffix ?? ''))
-        .map((r) => getChapterProgress(r, items, results, completed));
+        .map((r) => getChapterProgress(r, items, stats, completed));
       const sum = (pick: (ch: ChapterProgress) => number) => chapters.reduce((n, ch) => n + pick(ch), 0);
       const questions = sum((ch) => ch.questions);
       const practiced = sum((ch) => ch.practiced);

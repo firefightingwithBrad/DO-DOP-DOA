@@ -83,10 +83,10 @@ describe('quiz scoring and sessions', () => {
     let s = studyReducer(initialState, { type: 'startSession', session, at: AT });
     expect(s.lastActivity).toMatchObject({ kind: 'practice', mode: 'quiz' });
 
-    s = studyReducer(s, { type: 'answerQuestion', itemId: 'fixture-q-ch02', choiceId: 'a' });
-    s = studyReducer(s, { type: 'answerQuestion', itemId: 'fixture-q-ch02', choiceId: 'b' }); // first answer locks
+    s = studyReducer(s, { type: 'answerQuestion', itemId: 'fixture-q-ch02', choiceId: 'a', correct: false, at: AT });
+    s = studyReducer(s, { type: 'answerQuestion', itemId: 'fixture-q-ch02', choiceId: 'b', correct: true, at: AT }); // first answer locks
     s = studyReducer(s, { type: 'setSessionIndex', index: 1 });
-    s = studyReducer(s, { type: 'answerQuestion', itemId: 'fixture-q-sec05', choiceId: 'a' });
+    s = studyReducer(s, { type: 'answerQuestion', itemId: 'fixture-q-sec05', choiceId: 'a', correct: true, at: AT });
 
     const attempt = buildAttempt(s.activeSession!, resolveItems(bank, s.activeSession!.itemIds), AT);
     expect(attempt).toMatchObject({ correct: 1, total: 2, missedIds: ['fixture-q-ch02'] });

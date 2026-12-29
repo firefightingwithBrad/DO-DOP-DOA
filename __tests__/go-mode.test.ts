@@ -147,14 +147,26 @@ describe('Go Mode engine', () => {
     });
     const pool = goModePool(items, settings({ trackId: 'driver-operator-pumper', ...patch }));
     const onListened = jest.fn();
-    engine.setInput({ pool, settings: settings({ trackId: 'driver-operator-pumper', ...patch }), introText: 'Go Mode.', onListened });
+    const onAnswerPlayed = jest.fn();
+    engine.setInput({ pool, settings: settings({ trackId: 'driver-operator-pumper', ...patch }), introText: 'Go Mode.', onListened, onAnswerPlayed });
     const finishSpeech = () => {
       const p = pending;
       pending = null;
       p?.onDone();
     };
-    return { engine, spoken, finishSpeech, session, onListened, pool };
+    return { engine, spoken, finishSpeech, session, onListened, onAnswerPlayed, pool };
   }
+
+  test('reports an item as heard only once its answer plays, not when it is skipped', () => {
+    const { engine, finishSpeech, onAnswerPlayed } = setup();
+    engine.start();
+    finishSpeech();
+    engine.skip();
+    expect(onAnswerPlayed).not.toHaveBeenCalled();
+    const id = engine.getState().item!.id;
+    engine.revealNow();
+    expect(onAnswerPlayed.mock.calls).toEqual([[id]]);
+  });
 
   test('question, think time, answer, then the next question', () => {
     const { engine, spoken, finishSpeech, session, onListened } = setup({ thinkSeconds: 5 });

@@ -80,6 +80,7 @@ export default function GoModePlayerScreen() {
     appName: APP_NAME,
     introText: `Go Mode. ${track?.name ?? ''}. Here is your first question.`,
     onListened: () => dispatch({ type: 'goModeListened', at: nowIso() }),
+    onAnswerPlayed: (itemId) => dispatch({ type: 'goModeHeard', itemId, at: nowIso() }),
   });
   const { phase, paused, item, script, count, secondsLeft } = player.state;
   const engine = player.engine;

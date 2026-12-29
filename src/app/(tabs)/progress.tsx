@@ -107,7 +107,7 @@ function BookCard({ book, open, onToggle }: { book: BookProgress; open: boolean;
 
 export default function ProgressScreen() {
   const { state, completed } = useStudy();
-  const books = useMemo(() => getBookProgress(practiceItems, state.quizHistory, completed), [state.quizHistory, completed]);
+  const books = useMemo(() => getBookProgress(practiceItems, state.questionStats, completed), [state.questionStats, completed]);
   const [openIds, setOpenIds] = useState<ReadonlySet<string>>(new Set());
   const toggle = (id: string) =>
     setOpenIds((prev) => {
@@ -119,6 +119,13 @@ export default function ProgressScreen() {
 
   const overall = getOverallProgress(books);
   const groups = groupBooksByProgram(books);
+  // Reviewed or heard, not answered, so shown apart from the score.
+  const cardsReviewed = practiceItems.filter((i) => state.cardsReviewed[i.id]).length;
+  const heard = practiceItems.filter((i) => state.goModeHeard[i.id]).length;
+  const extras = [
+    cardsReviewed ? `${formatCount(cardsReviewed)} flashcard${cardsReviewed === 1 ? '' : 's'} reviewed` : '',
+    heard ? `${formatCount(heard)} heard in Go Mode` : '',
+  ].filter(Boolean);
 
   return (
     <Screen>
@@ -138,6 +145,11 @@ export default function ProgressScreen() {
             <Body muted style={shared.small}>
               {overall.readCount} of {overall.chapters} chapters read
             </Body>
+            {extras.length ? (
+              <Body muted style={shared.small} testID="overall-extras">
+                {extras.join(' · ')}
+              </Body>
+            ) : null}
           </View>
           <View style={{ alignItems: 'flex-end' }}>
             <Text style={[styles.bigScore, { color: scoreColor(overall.scorePercent) }]} testID="overall-score">

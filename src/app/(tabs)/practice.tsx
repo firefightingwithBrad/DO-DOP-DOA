@@ -45,7 +45,7 @@ export default function PracticeScreen() {
   const bookmarkedCards = itemsForMode(bookmarkedItems, 'flashcards').length;
   const bookmarkedQuestions = itemsForMode(bookmarkedItems, 'quiz').length;
 
-  const weakSpots = findWeakSpots(bank, state.quizHistory, filter);
+  const weakSpots = findWeakSpots(bank, state.questionStats, filter);
 
   const startWeakSpots = () => {
     const at = nowIso();

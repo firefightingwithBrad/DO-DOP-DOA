@@ -5,19 +5,22 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { Flashcard } from '@/content/schema';
 import { describeFilter, practiceItems } from '@/lib/practice';
 import { resolveItems } from '@/lib/session';
-import { useStudy } from '@/state/StudyProvider';
+import { nowIso, useStudy } from '@/state/StudyProvider';
 import { Body, Button, EmptyState, Eyebrow, ProgressBar, Screen, shared } from '@/ui/components';
 import { BookmarkButton, MemoryAid, sourceRefLabel } from '@/ui/practice-parts';
 import { colors, fonts, radius, spacing } from '@/ui/theme';
 
-function CardFace({ card }: { card: Flashcard }) {
+function CardFace({ card, onReveal }: { card: Flashcard; onReveal: () => void }) {
   const [flipped, setFlipped] = useState(false);
   return (
     <Pressable
       testID="flashcard"
       accessibilityRole="button"
       accessibilityHint={flipped ? 'Shows the front of the card' : 'Shows the answer'}
-      onPress={() => setFlipped((f) => !f)}
+      onPress={() => {
+        if (!flipped) onReveal();
+        setFlipped(!flipped);
+      }}
       style={({ pressed }) => [styles.card, flipped && styles.cardBack, pressed && { opacity: 0.85 }]}>
       <Eyebrow color={flipped ? colors.gold : colors.redText}>{flipped ? 'Answer' : 'Prompt'}</Eyebrow>
       <Text style={styles.cardText}>{flipped ? card.back : card.front}</Text>
@@ -60,7 +63,7 @@ export default function FlashcardsScreen() {
         <ProgressBar percent={((index + 1) / cards.length) * 100} color={colors.gold} label="Flashcard progress" />
       </View>
 
-      <CardFace key={card.id} card={card} />
+      <CardFace key={card.id} card={card} onReveal={() => dispatch({ type: 'reviewCard', itemId: card.id, at: nowIso() })} />
 
       <View style={[shared.row, { justifyContent: 'space-between' }]}>
         <Body muted style={[shared.small, { flex: 1 }]}>

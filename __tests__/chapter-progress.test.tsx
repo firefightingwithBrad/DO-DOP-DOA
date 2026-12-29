@@ -2,7 +2,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, fireEvent, renderRouter, screen } from 'expo-router/testing-library';
 
 import { loadPracticeItems } from '@/lib/practice';
-import { getBookProgress, getOverallProgress, groupBooksByProgram, latestQuestionResults } from '@/lib/chapter-progress';
+import { getBookProgress, getOverallProgress, groupBooksByProgram } from '@/lib/chapter-progress';
+import { statsFromSavedQuizzes } from '@/lib/question-stats';
 import { initialState, serializeState, STORAGE_KEY, type QuizAttempt } from '@/state/study-state';
 import fixtures from '@/content/practice/__fixtures__/practice-fixtures.json';
 
@@ -31,18 +32,19 @@ const history: QuizAttempt[] = [
   ]),
 ];
 
-describe('latestQuestionResults', () => {
+const stats = statsFromSavedQuizzes(history, null, items);
+
+describe('statsFromSavedQuizzes', () => {
   it('keeps the newest answer and ignores unanswered questions', () => {
-    const results = latestQuestionResults(history);
-    expect(results.get('fixture-q-ch02')).toBe(true);
-    expect(results.get('fixture-q-sec05')).toBe(false);
-    expect(results.has('fixture-q-ch16')).toBe(false);
+    expect(stats['fixture-q-ch02']).toEqual({ attempts: 2, misses: 1, streak: 1, lastMissedAt: '2026-12-09T10:00:00Z' });
+    expect(stats['fixture-q-sec05']).toMatchObject({ misses: 1, streak: 0 });
+    expect(stats['fixture-q-ch16']).toBeUndefined();
   });
 });
 
 describe('getBookProgress', () => {
   it('rolls chapters up into books with coverage and score', () => {
-    const books = getBookProgress(items, history, new Set(['ifsta-paad-4e-ch02']));
+    const books = getBookProgress(items, stats, new Set(['ifsta-paad-4e-ch02']));
     const paad = books.find((b) => b.source.id === 'ifsta-paad-4e')!;
     const ch02 = paad.chapters.find((c) => c.reading.id === 'ifsta-paad-4e-ch02')!;
     expect(ch02).toMatchObject({ read: true, questions: 1, practiced: 1, correct: 1, coveragePercent: 100, scorePercent: 100 });
@@ -58,7 +60,7 @@ describe('getBookProgress', () => {
   });
 
   it('lists every book in curriculum order, Firefighter first', () => {
-    const books = getBookProgress(items, [], new Set());
+    const books = getBookProgress(items, {}, new Set());
     expect(books.map((b) => b.source.id).slice(0, 2)).toEqual(['ifsta-eff1-8e', 'ifsta-eff2-8e']);
     expect(books.every((b) => b.scorePercent === null)).toBe(true);
   });
@@ -66,7 +68,7 @@ describe('getBookProgress', () => {
 
 describe('grouping and overall', () => {
   it('puts books under the same programs as Home, and totals everything', () => {
-    const books = getBookProgress(items, history, new Set(['ifsta-paad-4e-ch02']));
+    const books = getBookProgress(items, stats, new Set(['ifsta-paad-4e-ch02']));
     const groups = groupBooksByProgram(books);
     expect(groups.map((g) => [g.program.id, g.books.map((b) => b.source.id)])).toEqual([
       ['firefighter', ['ifsta-eff1-8e', 'ifsta-eff2-8e']],
@@ -80,7 +82,7 @@ test('progress tab shows each book and opens to its chapters', async () => {
   await AsyncStorage.clear();
   await AsyncStorage.setItem(
     STORAGE_KEY,
-    serializeState({ ...initialState, quizHistory: history, completedReadings: { 'ifsta-paad-4e-ch02': { completedAt: '2026-12-09T10:00:00Z' } } }),
+    serializeState({ ...initialState, questionStats: stats, completedReadings: { 'ifsta-paad-4e-ch02': { completedAt: '2026-12-09T10:00:00Z' } } }),
   );
   await renderRouter('src/app', { initialUrl: '/progress' });
   await screen.findByText('By chapter');
